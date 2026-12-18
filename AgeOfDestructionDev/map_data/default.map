@@ -41,6 +41,13 @@ sea_zones = RANGE { 7218 7269 }
 sea_zones = RANGE { 7270 7308 }
 sea_zones = LIST { 7797 } # Pel Dushera
 
+
+
+# First Age: Beleriand and Aman coastal belts, Great Gulf and Sea of Helcar
+sea_zones = RANGE { 8044 8139 }
+
+sea_zones = RANGE { 8140 8238 }
+
 ###############
 # MAJOR RIVERS
 ###############
@@ -73,6 +80,12 @@ river_provinces = RANGE { 7958 7959 }
 # Mumakan Great Lakes 
 river_provinces = LIST { 7786 7791 7792 7795 7796 1208 1240 }
 
+# Beleriand
+river_provinces = RANGE { 8004 8019 }
+river_provinces = RANGE { 8022 8030 }
+river_provinces = RANGE { 8031 8039 }
+river_provinces = LIST { 8041 }
+
 
 ########
 # LAKES
@@ -90,6 +103,8 @@ lakes = RANGE { 5572 5575 } # Thani Hazad Lakes
 lakes = RANGE { 5928 5931 } # Mag Tumag Lakes
 lakes = RANGE { 7787 7790 } # Shayn + Koronande
 lakes = LIST { 7793 7794 } # Mumakan proper 
+lakes = LIST { 8002 8020 } # Beleriand
+lakes = LIST { 8003 } # Valinor
 
 #####################
 # IMPASSABLE TERRAIN
@@ -225,6 +240,9 @@ impassable_mountains = RANGE { 7138 7139 } # Harshandatt
 impassable_mountains = LIST { 7137 } # Western Harshandatt
 impassable_mountains = RANGE { 7140 7166 } # Sirayn
 
+# Beleriand
+
+impassable_mountains = LIST { 8040 }
 
 
 ############
