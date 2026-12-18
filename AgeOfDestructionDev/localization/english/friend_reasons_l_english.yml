@@ -1,0 +1,4 @@
+﻿l_english:
+
+ manwe_ulmo_friends:0 "Among the Powers, few are dearer to [CHARACTER.GetShortUIName] than [TARGET_CHARACTER.GetShortUIName]. Though sea and sky lie far apart, the clouds, rains, and mists are a bridge between their realms, and through them [CHARACTER.GetShortUINameNoTooltip] is ever drawn nearer to [CharYouHerHim(TARGET_CHARACTER)], whom [CharYouSheHe(CHARACTER)] loves."
+ manwe_ulmo_friends_corresponding:0 "Among the Powers, few are dearer to [TARGET_CHARACTER.GetShortUIName] than [CHARACTER.GetShortUIName]. Though sea and sky lie far apart, the clouds, rains, and mists are a bridge between their realms, and through them [TARGET_CHARACTER.GetShortUINameNoTooltip] is ever drawn nearer to [CharYouHerHim(CHARACTER)], whom [CharYouSheHe(TARGET_CHARACTER)] loves."

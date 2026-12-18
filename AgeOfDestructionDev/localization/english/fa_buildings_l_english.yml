@@ -1,0 +1,128 @@
+﻿ l_english:
+
+ # Quoted passages follow the supplied concept file. Italic sayings are original to this mod.
+
+ building_type_wonder_fa_mindon: "Mindon Eldaliéva"
+ building_type_wonder_fa_mindon_desc: "$building_wonder_fa_mindon_desc$"
+ building_wonder_fa_mindon: "Mindon Eldaliéva"
+ building_wonder_fa_mindon_desc: "#TOLKIENQUOTE “Upon the crown of Túna the city of the Elves was built, the white walls and terraces of Tirion.”#!\n#QUOTEDCHARACTER ― Quenta Silmarillion, ‘Of Eldamar and the Princes of the Eldalië’#!\n\nHighest among the towers of [tirion|E] stands the [mindon_eldalieva|E]. From the summit of [tuna|E] its silver lamp looks east through the [calacirya|E], and mariners far out upon the Bay of [eldamar|E] may see it long before they discern the shores of the Blessed Realm.\n\nAt its foot lies the [greatsquare|E], where stands the house of [finwe|E]. Here also grows [galathilion|E], wrought in the likeness of [telperion|E]. Though the White Tree bears no light of its own, when the lamp is kindled high above its boughs, every leaf seems edged with silver."
+
+ building_type_wonder_fa_valimar: "The Bells of Valimar"
+ building_type_wonder_fa_valimar_desc: "$building_wonder_fa_valimar_desc$"
+ building_wonder_fa_valimar: "The Bells of Valimar"
+ building_wonder_fa_valimar_desc: "#TOLKIENQUOTE “And when Valinor was full-wrought and the mansions of the Valar were established, in the midst of the plain beyond the mountains they built their city, Valmar of many bells.”#!\n#QUOTEDCHARACTER ― Quenta Silmarillion, ‘Of the Beginning of Days’#!\n\nWest of the great heights of [taniquetil|E], the bells of [valimar|E] sound across the plain. Some hang in the high towers of the [valargods|E], while others, small and sweet of voice, are set above the doors of the golden halls. The [vanyarelves|E] know the dwelling of each lord by the sound of its bells.\n\nOf all their peals the fairest was heard in the hour of mingled light, when the last silver of [telperion|E] lingered upon the roofs and the first gold of [laurelin|E] stole across the eastern walls."
+
+ building_type_wonder_fa_alqualonde: "The Swan-haven"
+ building_type_wonder_fa_alqualonde_desc: "$building_wonder_fa_alqualonde_desc$"
+ building_wonder_fa_alqualonde: "The Swan-haven"
+ building_wonder_fa_alqualonde_desc: "#TOLKIENQUOTE “In water they had great delight, and those that came at last to the western shores were enamoured of the sea.”#!\n#QUOTEDCHARACTER ― The Silmarillion, ‘Of the Coming of the Elves and the Captivity of Melkor’#!\n\nNorth of the [calacirya|E], the sea has worn a mighty arch through the living rock. Beneath it the swan-ships of the [telerielves|E] pass one by one into [alqualonde|E], their long necks bowed above the water and their wings furled against their sides.\n\nHere are the pearl-strewn halls of [olwe|E]. Yet a visitor seeking the king might sooner find him upon the quays, listening with his people to the singing of the mariners. For much of their music the [falmarielves|E] learned of [ossecharacter|E], and in it the breaking of the waves may still be heard."
+
+ building_type_wonder_fa_quays: "The Quays of Tol Eressëa"
+ building_type_wonder_fa_quays_desc: "$building_wonder_fa_quays_desc$"
+ building_wonder_fa_quays: "The Quays of Tol Eressëa"
+ building_wonder_fa_quays_desc: "#italic “The island has come to rest. Why, then, do I still wake to the sound of a ship under way?”#!\n#weak ― A mariner of the Lonely Isle#!\n\nThere are among the [telerielves|E] those who remember when the ground beneath these quays moved upon the face of the waters. Twice did [ulmocharacter|E] bear the kindreds of the [elves|E] westward upon this isle, until at last it was made fast in the Bay of [eldamar|E].\n\nAlong the eastern shore of [toleressea|E] the mooring stones are worn deep by ropes. Beyond the shelter of the headlands lies [belegaer_sea|E], and on a clear night the lights of the fishing boats may be followed eastward until they mingle with the stars."
+
+ building_type_wonder_fa_gondolin: "The Tower of the King"
+ building_type_wonder_fa_gondolin_desc: "$building_wonder_fa_gondolin_desc$"
+ building_wonder_fa_gondolin: "The Tower of the King"
+ building_wonder_fa_gondolin_desc: "#TOLKIENQUOTE “Rejoice that ye have found it and rest from endless war…”#!\n#QUOTEDCHARACTER ― The Lay of the Fall of Gondolin#!\n\nUpon Amon Gwareth, amid the fountains and white courts of [gondolin|E], rises the Tower of the King. In its making [turgon|E] remembered the high tower of [tirion|E], which he had seen of old beyond the Sea. Yet from these windows no ship may be descried, for on every side the [echoriad|E] rise like a wall about the green plain of Tumladen.\n\nHither come the lords of the [twelvehousesofgondolin|E] to take counsel. Far below, the king may tell which of his people is coming up the winding road by the devices borne upon their shields."
+
+ building_type_wonder_fa_tol_sirion: "Minas Tirith of Tol Sirion"
+ building_type_wonder_fa_tol_sirion_desc: "$building_wonder_fa_tol_sirion_desc$"
+ building_wonder_fa_tol_sirion: "Minas Tirith of Tol Sirion"
+ building_wonder_fa_tol_sirion_desc: "#italic “Two roads run beneath us, one on either bank. Keep a third watch upon the water.”#!\n#weak ― The changing of the guard on Tol Sirion#!\n\nWhere [sirion|E] divides about a long isle in the pass, [finrod|E] raised the tower of [minastirithfinrod|E]. Between the [ered_wethrin|E] to the west and the heights of [dorthonion|E] to the east runs one of the few roads by which a host out of [angband|E] might come down into the heart of [beleriand|E].\n\nThe watch is hardest when the mists rise from the river. Then the guards descend to the very brink, where the knock of an oar upon stone may give the first warning of an enemy."
+
+ building_type_wonder_fa_gram: "Mount Gram"
+ building_type_wonder_fa_gram_desc: "$building_wonder_fa_gram_desc$"
+ building_wonder_fa_gram: "Mount Gram"
+ building_wonder_fa_gram_desc: "#italic “When the wind blows out of the mountain, count the mouths that answer it.”#!\n#weak ― A warning of the northern moors#!\n\nAt the northern end of the [mistymountains|E], Mount Gram lifts a steep shoulder above the moors of [eriador|E]. Snow lies long in the gullies, and the wind, entering by some unseen fissure far above, comes whistling out among the stones at the foot of the mountain.\n\nA traveller may find shelter in the outer caves. Few venture beyond the first turning, for there the ways divide, and a voice calling out of the dark may answer from a passage a hundred paces away."
+
+ building_type_wonder_fa_hidar: "The Springs of Hidar"
+ building_type_wonder_fa_hidar_desc: "$building_wonder_fa_hidar_desc$"
+ building_wonder_fa_hidar: "The Springs of Hidar"
+ building_wonder_fa_hidar_desc: "#italic “Drink first. When you have drunk, tell me how far you came.”#!\n#weak ― A greeting at Hidar#!\n\nIn the dune sea of [harad|E] the springs of Hidar may vanish in a single night. A wind out of the east heaps sand upon the pools, buries the stepping stones and leaves scarcely a green blade to guide a thirsty company.\n\nThose who know this country watch the flight of the little birds before the heat of the day. Where they settle, the sand is cool a hand’s breadth down. A shallow hollow dug there will slowly fill with water, clear enough to show the stars of [middleearth|E] at dusk."
+
+ building_type_wonder_fa_azan: "Azan-zâram"
+ building_type_wonder_fa_azan_desc: "$building_wonder_fa_azan_desc$"
+ building_wonder_fa_azan: "Azan-zâram"
+ building_wonder_fa_azan_desc: "#italic “We had climbed since the first watch, and at our feet there lay another sky.”#!\n#weak ― A Dwarven pathfinder#!\n\nHigh among the [greymountains|E] lies Azan-zâram, a long dark lake fed by the melting snows. On three sides the rock falls sheer into the water. On the fourth, a narrow strand of grey shingle gives the [dwarves|E] a place to beach their little boats.\n\nIn still weather the reflection of the crags is so perfect that a watcher upon the shore may see the first snow falling upon a distant summit merely by looking down. The oldest paths to [nordinbad|E] follow the water’s edge."
+
+ building_type_wonder_fa_starwatch: "The Star Watch of Drêl"
+ building_type_wonder_fa_starwatch_desc: "$building_wonder_fa_starwatch_desc$"
+ building_wonder_fa_starwatch: "The Star Watch of Drêl"
+ building_wonder_fa_starwatch_desc: "#italic “My mother showed me that star between two branches. I have come a hundred leagues, and here it is again.”#!\n#weak ― A wanderer of the Cuind#!\n\nIn the deep woods of Drêl the boughs meet so closely overhead that a whole company may travel for days with scarcely a glimpse of the heavens. Thus the [cuind|E] hold dear this open height, where the stars of [vardacharacter|E] may be seen from their rising to their setting.\n\nSmall stones mark the places where the watchers stand. Here the young learn the old roads of the [avari|E], tracing with a finger the course of a journey along the southern shores of [middleearth|E] before ever they set foot upon it."
+
+ building_type_wonder_fa_talanobel: "The Boughs of Talanobel"
+ building_type_wonder_fa_talanobel_desc: "$building_wonder_fa_talanobel_desc$"
+ building_wonder_fa_talanobel: "The Boughs of Talanobel"
+ building_wonder_fa_talanobel_desc: "#TOLKIENQUOTE “There came even Green-elves from Ossiriand, the Land of Seven Rivers, far off under the walls of the Blue Mountains.”#!\n#QUOTEDCHARACTER ― Quenta Silmarillion, ‘Of the Sindar’#!\n\nThe paths of Talanobel end at the foot of a great elm. Above, where the limbs of many trees grow together, the [laiquendi|E] have laid narrow walks of wood. A messenger may pass the length of the settlement without once descending to the ground.\n\nHere the scattered folk of [ossiriand|E] gather to hear tidings from beyond the [bluemountains|E]. When many have come, the branches bend beneath their weight, yet to a stranger passing below there is little to betray them save the fall of a leaf in windless air."
+
+ building_type_wonder_fa_lanthir: "Lanthir Lamath"
+ building_type_wonder_fa_lanthir_desc: "$building_wonder_fa_lanthir_desc$"
+ building_wonder_fa_lanthir: "Lanthir Lamath"
+ building_wonder_fa_lanthir_desc: "#italic “I knew that spring had come long before I saw a leaf. There was a new voice in the falls.”#!\n#weak ― A singer of Ossiriand#!\n\nIn the eastern woods of [beleriand|E] a stream breaks upon a stair of stone and falls in many slender curtains. The [laiquendi|E] call this place Lanthir Lamath, the Waterfall of Echoing Voices. At the foot of the falls the water gathers again beneath the elms, and there a man may speak softly and be heard upon the farther bank.\n\nMany songs of [ossiriand|E] begin here. One singer takes up the deep note of the pool, while the others follow the lighter voices of the falling streams."
+
+ building_type_wonder_fa_elialond: "The Landings of Elialond"
+ building_type_wonder_fa_elialond_desc: "$building_wonder_fa_elialond_desc$"
+ building_wonder_fa_elialond: "The Landings of Elialond"
+ building_wonder_fa_elialond_desc: "#italic “If you would find the landing, look for the willow whose branches rise out of the water.”#!\n#weak ― A boatman’s directions#!\n\nUpon the wooded banks of Gelion the [laiquendi|E] keep their slender boats drawn up beneath the willows. The lowest branches are trained back upon themselves, leaving room enough for a laden craft to slip beneath the leaves. From midstream the whole bank seems an unbroken wall of green.\n\nAt Elialond the river paths of [ossiriand|E] meet. News borne down from the northern fords passes here from boat to boat, and may reach the southern woods while a runner is still seeking a dry crossing."
+
+ building_type_wonder_fa_cirith_taw: "Cirith Taw"
+ building_type_wonder_fa_cirith_taw_desc: "$building_wonder_fa_cirith_taw_desc$"
+ building_wonder_fa_cirith_taw: "Cirith Taw"
+ building_wonder_fa_cirith_taw_desc: "#italic “Let the stream go before you. Where it vanishes, stoop.”#!\n#weak ― A guide in the Echoriath#!\n\nA cold thread of water issues from a cleft in the [echoriad|E]. Its course is easily lost among the great stones that have fallen from the heights, and in places a traveller must turn sideways to follow it between the walls of rock.\n\nBeyond the constriction lies a prospect seldom granted to the wanderers of [beleriand|E]. The cliffs draw apart, the wind drops, and through a narrow opening one may glimpse the wide green floor of Tumladen. High above, the Great Eagles ride the rising air."
+
+ building_type_wonder_fa_sarul: "The Wells of Sarûl"
+ building_type_wonder_fa_sarul_desc: "$building_wonder_fa_sarul_desc$"
+ building_wonder_fa_sarul: "The Wells of Sarûl"
+ building_wonder_fa_sarul_desc: "#italic “My grandmother cut the lowest step. When the water covers it, we have enough to share.”#!\n#weak ― A keeper of the wells#!\n\nThe first wells of Sarûl were little more than deep hollows in the rock. In the long years of their wandering the [kinnlai|E] returned to them again and again, and on each visit carried away a little more stone. Now broad steps descend in a winding course to the water.\n\nAlong the inner wall are cut the signs of many households. Some are known still to the [avari|E] of the South. Of others the last remembrance is a mark worn smooth by the passing of countless hands."
+
+ building_type_wonder_fa_amon_lanc: "Amon Lanc"
+ building_type_wonder_fa_amon_lanc_desc: "$building_wonder_fa_amon_lanc_desc$"
+ building_wonder_fa_amon_lanc: "Amon Lanc"
+ building_wonder_fa_amon_lanc_desc: "#italic “I climbed to see how far the trees went. I came down no wiser.”#!\n#weak ― A scout of the woodland folk#!\n\nIn the south of [greenwood|E] a single hill rises bare above the forest. From the foot of the slope the summit seems close at hand, yet the ascent is long, and the last trees that cling to the hillside are bent low by the wind.\n\nFrom Amon Lanc the winding course of [anduin|E] may be followed far to the west. Northward lie ridge upon ridge of trees, fading at last into a blue haze where even the keen eyes of the [silvanelves|E] can discern no end to the wood."
+
+ building_type_wonder_fa_naith: "The Naith"
+ building_type_wonder_fa_naith_desc: "$building_wonder_fa_naith_desc$"
+ building_wonder_fa_naith: "The Naith"
+ building_wonder_fa_naith_desc: "#italic “Two rivers guard our borders. In spring they sometimes disagree as to where those borders lie.”#!\n#weak ― A ferryman of the Naith#!\n\nWhere the silver waters of Celebrant draw near to [anduin|E], the land between them narrows like the head of a spear. Hence the name Naith, the Gore. Willows grow thick upon the margins, their roots binding together islands of dark earth among the reeds.\n\nIn flood the lesser channels fill, and the paths beneath the trees become waterways. The [silvanelves|E] who dwell between the Great River and the [mistymountains|E] know which of these channels lead to firm ground and which return a boat to the very place whence it set out."
+
+ building_type_wonder_fa_greenwood: "The Beeches of Greenwood"
+ building_type_wonder_fa_greenwood_desc: "$building_wonder_fa_greenwood_desc$"
+ building_wonder_fa_greenwood: "The Beeches of Greenwood"
+ building_wonder_fa_greenwood_desc: "#italic “For three nights we lay beneath the same beech. On the fourth we discovered that our neighbours had been there all along.”#!\n#weak ― A traveller in the eastern woods#!\n\nThe great beeches of [greenwood|E] stand far apart, with room enough beneath their boughs for a company to ride abreast. Their smooth grey boles bear few marks save those left by the claws of bears, high above the reach of a man.\n\nIn autumn the fallen leaves lie deep and dry. A single footfall may be heard a long way off, and the [silvanelves|E] take to the great limbs overhead. There are paths among those branches older than many a road in [rhovanion|E]."
+
+ building_type_wonder_fa_hen: "The Hill of Sight"
+ building_type_wonder_fa_hen_desc: "$building_wonder_fa_hen_desc$"
+ building_wonder_fa_hen: "The Hill of Sight"
+ building_wonder_fa_hen_desc: "#italic “I saw the storm pass over three countries before a drop of rain fell on the hill.”#!\n#weak ― A watcher above Nen Hithoel#!\n\nOn the western shore of Nen Hithoel a steep path climbs through the trees to a crown of broken stone. From Amon Hen, the Hill of Sight, the eye travels far up the long lake to the grey cleft by which [anduin|E] enters it.\n\nSouthward a white cloud hangs above Rauros. On clear days a watcher may see beyond the spray to the wet lands below, where the river divides into a hundred shining courses on its way towards the [whitemountains|E]."
+
+ building_type_wonder_fa_lhaw: "The Hill of Hearing"
+ building_type_wonder_fa_lhaw_desc: "$building_wonder_fa_lhaw_desc$"
+ building_wonder_fa_lhaw: "The Hill of Hearing"
+ building_wonder_fa_lhaw_desc: "#italic “Across the lake they can see our fire. Here we can hear them splitting the wood.”#!\n#weak ― A boatman at the eastern landing#!\n\nOver against the Hill of Sight, upon the eastern shore of Nen Hithoel, stands Amon Lhaw, the Hill of Hearing. The rocky face of the hill is hollowed towards the water, and sounds that are lost to a boatman in midstream come strangely clear to one seated beneath the brow of the cliff.\n\nThere the voices of [anduin|E] may be heard together. From the north comes the wash of the lake upon the shingle, and from the south the deep and unceasing thunder of Rauros."
+
+ building_type_wonder_fa_sunset: "The Window of Sunset"
+ building_type_wonder_fa_sunset_desc: "$building_wonder_fa_sunset_desc$"
+ building_wonder_fa_sunset: "The Window of Sunset"
+ building_wonder_fa_sunset_desc: "#italic “For a little while we sat in a hall of gold. Then the sun went down and we were wet and cold again.”#!\n#weak ― A wanderer in Ithilien#!\n\nA stream descending from the [ephel_duath|E] leaps clear of a high ledge in the woods of Ithilien. Behind the fall a chamber opens in the rock, its broad window looking west across the vale of [anduin|E] towards the distant [whitemountains|E].\n\nSince the first rising of the Sun, its last rays have found their way into this hidden hall. At the ending of the day the low light passes through the falling water. Every ripple of the stream above sends a band of gold running over the roof of the cavern, until the last gleam gathers at the lip of the fall and is gone."
+
+ building_type_wonder_fa_caverns: "The Deep Galleries"
+ building_type_wonder_fa_caverns_desc: "$building_wonder_fa_caverns_desc$"
+ building_wonder_fa_caverns: "The Deep Galleries"
+ building_wonder_fa_caverns_desc: "#italic “We lowered the lamp until the oil was spent. When we drew it up, there was a moth upon the wick.”#!\n#weak ― A delver of the Yellow Mountains#!\n\nUnder the [yellowmountains|E] the stone opens into vast galleries, one beneath another. A ledge which seems to be the floor of a mighty hall may prove, a few paces farther on, to be the narrow rim of a shaft descending into darkness.\n\nThe [dwarves|E] mark the safer ways with little piles of pale stone. In the lowest passages a warm wind stirs the lamps, and now and again it brings a faint scent of leaves and growing things from some opening yet unfound."
+
+ building_type_wonder_gundabad_02: "$building_wonder_gundabad_02$"
+ building_type_wonder_gundabad_02_desc: "$building_wonder_gundabad_02_desc$"
+ building_type_wonder_celebdil_01_desc: "$building_wonder_celebdil_01_desc$"
+ building_type_wonder_caradhras_01_desc: "$building_wonder_caradhras_01_desc$"
+ building_type_wonder_fanuidhol_01_desc: "$building_wonder_fanuidhol_01_desc$"
+ building_type_wonder_kinnlai_sanctum_of_the_valiant_03: "$building_wonder_kinnlai_sanctum_of_the_valiant_03$"
+ building_type_wonder_kinnlai_sanctum_of_the_valiant_03_desc: "$building_wonder_kinnlai_sanctum_of_the_valiant_03_desc$"
+ building_type_wonder_hall_of_entry_original: "$building_wonder_hall_of_entry_original$"
+ building_type_wonder_denethor_01_desc: "$building_wonder_denethor_01_desc$"
+ building_type_wonder_barad_caranthir_01_desc: "$building_wonder_barad_caranthir_01_desc$"
+ building_type_wonder_himring_01_desc: "$building_wonder_himring_01_desc$"
+ building_type_wonder_amon_ereb_01_desc: "$building_wonder_amon_ereb_01_desc$"
+ building_type_mountain_pass_03: "$building_mountain_pass_03$"
+ building_type_mountain_pass_03_desc: "$building_mountain_pass_03_desc$"

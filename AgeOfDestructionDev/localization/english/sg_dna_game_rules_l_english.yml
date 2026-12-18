@@ -1,0 +1,8 @@
+﻿l_english:
+
+ # Elven DNA Override
+ rule_sg_dnas_rule: "Eldarin #bold DNA Override#!"
+ setting_sg_dnas_rule_on: "#bold Sanguinius DNA#!"
+ setting_sg_dnas_rule_off: "#bold Base Game DNA#!"
+ setting_sg_dnas_rule_on_desc: "Elven characters are assigned #bold lore-based handcrafted DNA#! inspired by Tolkien's descriptions and other Art."
+ setting_sg_dnas_rule_off_desc: "Characters retain their #bold default Realms in Exile DNA#!."

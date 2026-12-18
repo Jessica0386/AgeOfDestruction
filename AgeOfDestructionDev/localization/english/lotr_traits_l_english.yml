@@ -1,0 +1,385 @@
+﻿l_english:
+
+ ### VANILLA TRAIT ADDITIONS ###
+ trait_dwarf_khazad_desc: "$trait_dwarf_character_desc$ \n[ROOT.GetCharacter.GetSheHe|U] is exceptionally tiny, even by [dwarven|E] standards!"
+ trait_dwarf_hobbit_desc: "$trait_dwarf_character_desc$ \n[ROOT.GetCharacter.GetSheHe|U] is exceptionally tiny, even by [hobbit|E] standards!"
+ trait_dwarf_goblin_desc: "$trait_dwarf_character_desc$ \n[ROOT.GetCharacter.GetSheHe|U] is exceptionally tiny, even by [goblin|E] standards!"
+ trait_dwarf_orc_desc: "$trait_dwarf_character_desc$ \n[ROOT.GetCharacter.GetSheHe|U] is exceptionally tiny, more so resembling a [goblin|E] in height than an [orc|E]."
+ trait_dwarf_druedain_desc: "$trait_dwarf_character_desc$ \n[ROOT.GetCharacter.GetSheHe|U] is exceptionally tiny, even by Drúedain standards!"
+
+ trait_giant_khazad_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] towers over other [dwarves|E], and could perhaps fit in among [men|E] undetected."
+ trait_giant_hobbit_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is very tall for a [hobbit|E], perhaps big enough to ride a horse!"
+ trait_giant_goblin_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is very tall for a [goblin|E], but relatively normal-sized by normal [orc|E] standards."
+ trait_giant_druedain_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] towers over other Drúedain, but is still smaller than most [men|E]."
+
+ trait_intellect_bad_1_elf: "Disinterested"
+ trait_intellect_bad_1_elf_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has little interest in the affairs of [middleearth|E]."
+
+ trait_intellect_bad_2_elf: "Unconcerned"
+ trait_intellect_bad_2_elf_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] seldom concerns [ROOT.GetCharacter.GetHerselfHimself] with mundane matters."
+
+ trait_intellect_bad_3_elf: "Apathetic"
+ trait_intellect_bad_3_elf_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is utterly unconcerned with the future of [middleearth|E]."
+
+ trait_dull_elf: "Inattentive"
+ trait_dull_elf_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] often seems distant, seldom focussing on the task at hand."
+
+ trait_holy_warrior_darkness: "Warrior of Darkness"
+ trait_holy_warrior_mahal: "Warrior of Mahal"
+ trait_holy_warrior_free_peoples: "Warrior of the Free Peoples"
+ trait_holy_warrior_darkness_desc: "Burning with dark fervor, [ROOT.GetCharacter.GetFirstNameNoTooltip] will not rest until the Shadow falls upon all peoples of [middleearth|E]."
+ trait_holy_warrior_mahal_desc: "Tempered by unshakable resolve, [ROOT.GetCharacter.GetFirstNameNoTooltip] will fight for the Children of [mahalcharacter|E]."
+ trait_holy_warrior_free_peoples_desc: "Filled with hope and determination, [ROOT.GetCharacter.GetFirstNameNoTooltip] will defend the Free Peoples of [middleearth|E]."
+
+ trait_pilgrim_gurzil: "Pathtreader"
+ trait_pilgrim_2_gurzil: "Experienced Pathtreader"
+ trait_pilgrim_3_gurzil: "Prolific Pathtreader"
+ trait_pilgrim_gurzil_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]'s path has led [ROOT.GetCharacter.GetHerHim] to foreign lands."
+ trait_pilgrim_2_gurzil_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]'s path has led [ROOT.GetCharacter.GetHerHim] to many locations and their experience is respected and valued by their companions."
+ trait_pilgrim_3_gurzil_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]'s path has led [ROOT.GetCharacter.GetHerHim] to journey all over the world. Other Pathtreaders often look to [ROOT.GetCharacter.GetFirstNameNoTooltip] for guidance in both spiritual and navigational matters."
+
+ trait_adventurer_thorins_company: "Leader of Thorin and Company"
+ trait_adventurer_thorins_company_desc: "[ROOT.GetCharacter.GetFirstNameNicknamedNoTooltip] was the Leader of #Bold Thorin and Company#!. [ROOT.GetCharacter.GetSheHe|U] led thirteen [dwarves|E] and one [hobbit|E] on a quest to reclaim the [lonelymountain|E] from the [dragon|E] Smaug, culminating in the [battle_of_the_five_armies|E] and the restoration of the [kingdomunderthemountain|E].\n\nMembers were:\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin83' ).GetFirstNameNicknamed]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin95' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin96' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin98' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin99' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin86' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin87' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin104' ).GetFirstName], [GetScriptedCharacterByHistoryID( 'lineofdurin105' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin106' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofbifur' ).GetFirstName], [GetScriptedCharacterByHistoryID( 'lineofbomfur2' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofbomfur1' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofbaggins12' ).GetFirstName]"
+
+ trait_adventurer_follower_thorins_company: "Member of Thorin and Company"
+ trait_adventurer_follower_thorins_company_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] was a Member of #Bold Thorin and Company#!. [ROOT.GetCharacter.GetSheHe|U] accompanied [GetScriptedCharacterByHistoryID( 'lineofdurin83' ).GetFirstNameNicknamed] on a quest to reclaim the [lonelymountain|E] from the [dragon|E] Smaug, culminating in the [battle_of_the_five_armies|E] and the restoration of the [kingdomunderthemountain|E].\n\nMembers were:\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin83' ).GetFirstNameNicknamed]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin95' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin96' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin98' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin99' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin86' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin87' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofdurin104' ).GetFirstName], [GetScriptedCharacterByHistoryID( 'lineofdurin105' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofdurin106' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofbifur' ).GetFirstName], [GetScriptedCharacterByHistoryID( 'lineofbomfur2' ).GetFirstName] and [GetScriptedCharacterByHistoryID( 'lineofbomfur1' ).GetFirstName]\n$BULLET_WITH_TAB$[GetScriptedCharacterByHistoryID( 'lineofbaggins12' ).GetFirstName]"
+
+ trait_crusader_khyan: "Dinrâwa" # Holy sword in Khyan
+ trait_crusader_king_khyan: "Dinrashân" # Holy King in Khyan
+ ghw_khyan: "Khûdafiruz" # Victory of God (alt Dinfiruz, victory of faith)
+
+ game_concept_crusade_khy: "$ghw_khyan$"
+
+ trait_pipeweed_smoker: "Pipe-Weed Smoker"
+ trait_pipeweed_smoker_gallows_weed: "Gallows-Weed Smoker"
+ trait_pipeweed_smoker_sweet_galenas: "Sweet Galenas Smoker"
+ trait_pipeweed_smoker_westmans_weed: "Westman's Weed Smoker"
+ trait_pipeweed_smoker_swuth: "Swûth-Leaf Smoker"
+ trait_pipeweed_smoker_ucason: "Úcason Smoker"
+ trait_pipeweed_smoker_desc: "This character greatly enjoys smoking in their free time, and takes life a bit less seriously as a result."
+ trait_pipeweed_smoker_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] greatly enjoys smoking in their free time and takes life a bit less seriously as a result."
+
+ trait_viking_corsair: "Corsair"
+
+ ### BLOOD OF NÚMENOR ###
+ trait_blood_of_numenor: "Blood of Númenor"
+ trait_blood_of_numenor_desc: "#Z Uses the [bloodofnumenor|E] trait inheritance mechanics.#!\n\nIn this character flows the [bloodofnumenor|E], in greater or lesser measure.\n"
+ blessing_strength_desc: "A spiritual blessing granting long life associated with those of [numenorean|E] descent. The gift was stronger and more common among those whose ancestry was primarily Númenórean, but was a heritage of spirit and nobility as well as of blood. Its association with the [elvish|E] way of life and dedication to the [valargods|E] meant that the power of the blessing could vary regardless of purity of descent, even among siblings. The gift was gradually withdrawn as [numenor|E] fell into darkness, and waned further as the memory of Númenor faded after the [downfall|E]."
+
+ trait_blood_of_numenor_1: "Blood of Númenor (I)"
+ trait_blood_of_numenor_2: "Blood of Númenor (II)"
+ trait_blood_of_numenor_3: "Blood of Númenor (III)"
+ trait_blood_of_numenor_4: "Blood of Númenor (IV)"
+ trait_blood_of_numenor_5: "Blood of Númenor (V)"
+ trait_blood_of_numenor_6: "Blood of Númenor (VI)"
+ trait_blood_of_numenor_7: "Blood of Númenor (VII)"
+ trait_blood_of_numenor_8: "Blood of Númenor (VIII)"
+ trait_blood_of_numenor_9: "Blood of Númenor (IX)"
+ trait_blood_of_numenor_10: "Blood of Númenor (X)"
+
+ trait_born_on_numenor: "Born in Númenor"
+ trait_born_on_numenor_desc: "This character was born in the isle of [numenor|E] before its [downfall|E]."
+
+ trait_blood_of_numenor_1_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 20.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_2_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 25.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_3_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 30.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_4_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 35.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_5_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 40.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_6_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 45.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_7_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 50.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_8_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 55.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_9_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 60.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+ trait_blood_of_numenor_10_desc: "@warning_icon! #N #italic Due to their increased [life_expectancy|E], AI characters with this trait will not seek [marriage|E] @arrange_marriage_icon! before age 65.#!#!\n\n$blessing_strength_desc$\n\n$trait_blood_of_numenor_desc$"
+
+ ### NAZGÛL ###
+ trait_nazgul: "Nazgûl"
+ trait_nazgul_desc: "Fell and terrible, this character is one of the [nineringwraiths|E], the [nazgulcharacter|E]."
+
+ ### AINUR ###
+ trait_valar: "Vala"
+ trait_valar_desc: "The [valargods|E] are the Powers of [ardaconcept|E] who shaped and formed the world. They are the greatest of the [ainurgods|E] to descend into [ardaconcept|E], and there are fourteen counted among their number. The greatest among their ranks are known as the [aratargods|E]."
+ trait_maiar: "Maia"
+ trait_maiar_desc: "Those beautiful spirits which descended into [middleearth|E] to help shape the World. They were numerous, yet not many were named, and few took visible shapes.\n\nEach of the [maiargods|E] was associated with and served one or more of the powerful [valargods|E]."
+ trait_istari: "Istari"
+ trait_istari_desc: "This character is one of the [istariconcept|E], granting them immense magical power and wisdom."
+ trait_the_white: "the White"
+ trait_the_white_desc: "Saruman the White is great among the Wise. He is the chief of the [istariconcept|E] and head of the White Council. His knowledge is deep, but his pride has grown with it, and he takes ill any meddling. The lore of the Elven-rings, great and small, is his province. He has long studied it, seeking the lost secrets of their making."
+ trait_the_many_coloured: "the Many Coloured"
+ trait_the_many_coloured_desc: "I liked white better."
+
+ ### ELVES ###
+ trait_elf: "Elf"
+ trait_elf_desc: "This character is one of the [eldar|E], known in the common-tongue as [elves|E]. This race is amongst the most noble in [middleearth|E]. They are famed for their natural gifts of immortality, craftsmanship and skill in battle."
+ trait_elf_pregnant: "Maitafëa"
+ trait_elf_pregnant_1: "Maitafëa (Committed)"
+ trait_elf_pregnant_1_desc: "Maitafëa (Quenya: Nourishing Spirit) refers to the period of [elvish|E] pregnancy. An elvish pregnancy is different from a [mannish|E] one as it is a continuing act, one which involves both spouses for the duration of the gestation.\n\nDuring this period, they provide spirit energy to their child, establishing a bond with it and ensuring it grows strong and well. A young elf who loses a parent during this process can suffer grave emotional damage, and even fade from the grief."
+ trait_elf_pregnant_2: "Maitafëa (Focused)"
+ trait_elf_pregnant_2_desc: "Maitafëa (Quenya: Nourishing Spirit) refers to the period of [elvish|E] pregnancy. An elvish pregnancy is different from a [mannish|E] one as it is a continuing act, one which involves both spouses for the duration of the gestation.\n\nDuring this period, they provide spirit energy to their child, establishing a bond with it and ensuring it grows strong and well. A young elf who loses a parent during this process can suffer grave emotional damage, and even fade from the grief."
+ trait_elf_pregnant_3: "Maitafëa (Spirited)"
+ trait_elf_pregnant_3_desc: "Maitafëa (Quenya: Nourishing Spirit) refers to the period of [elvish|E] pregnancy. An elvish pregnancy is different from a [mannish|E] one as it is a continuing act, one which involves both spouses for the duration of the gestation.\n\nDuring this period, they provide spirit energy to their child, establishing a bond with it and ensuring it grows strong and well. A young elf who loses a parent during this process can suffer grave emotional damage, and even fade from the grief."
+ trait_elf_pregnant_4: "Maitafëa (Fervent)"
+ trait_elf_pregnant_4_desc: "Maitafëa (Quenya: Nourishing Spirit) refers to the period of [elvish|E] pregnancy. An elvish pregnancy is different from a [mannish|E] one as it is a continuing act, one which involves both spouses for the duration of the gestation.\n\nDuring this period, they provide spirit energy to their child, establishing a bond with it and ensuring it grows strong and well. A young elf who loses a parent during this process can suffer grave emotional damage, and even fade from the grief."
+ trait_half_elf: "Half-Elf"
+ trait_half_elf_desc: "This character was born from both bloodlines of [elves|E] and [conceptracemen|E], endowing them with unique characteristics from both kindreds."
+ trait_twotreeslight: "Light of the Two Trees"
+ trait_twotreeslight_desc: "This character beheld the light of the [twotrees|E] before they were destroyed, remembering the light from before sun and moon."
+ trait_veteran_of_palisor: "Veteran of Palisor"
+ trait_veteran_of_palisor_desc: "This character is a veteran of the [battleofpalisor|E] that took place in the east of [middleearth|E] in the [firstage|E]."
+ trait_oath_of_feanor: "Oath of Fëanor"
+ trait_oath_of_feanor_desc: "This character swore the [oathoffeanor|E]."
+
+ ### ORCS ###
+ trait_orc: "Orc"
+ trait_orc_desc: "This character is an [orc|E], accursed foe to the all the Free Peoples of Middle-earth"
+ trait_banner_orc: "Banner Orc"
+ trait_banner_orc_desc: "The first step to fighting well is to establish discipline and tactical flexibility... [orcs|E] have neither of those things, usually. Through the ample use of banners and signal devices, the Banner Orc manages to establish a modicum of discipline and tactics among his ranks."
+ trait_whip_master: "Whip Master"
+ trait_whip_master_desc: "Fear will keep the masses in line. That is the central tenet of the Whip Master, whose cruel instrument cracks as he stalks up and down the line, punishing all who defy his orders or break rank. A cruel way, but perhaps an effective one."
+ trait_explosive_engineer: "Explosive Engineer"
+ trait_explosive_engineer_desc: "A master of munitions and siegecraft, the Explosive Engineer possesses the knowledge required to fell even the mightiest fortification."
+
+ ### Mountain Orcs ###
+ trait_skorbuk: "Skorbúk"
+ trait_skorbukob: "Skorbúkob"
+ trait_skorbuk_desc:1 "Through the veins of this character courses the blood of Skorg, First Orc-Lord of Gundabad and bearer of the Ulûkai."
+ trait_skorbuk_character_desc: "Through the veins of [ROOT.GetCharacter.GetFirstNameNoTooltip] courses the blood of Skorg, First Orc-Lord of Gundabad and bearer of the Ulûkai."
+
+ ### SKINCHANGERS ###
+ trait_skinchanger: "Skinchanger"
+ trait_skinchanger_desc: "This character is a skin-changer, able to take the form of a beast of the wild. \n\nThe Skinchanger trait unlocks access to the Skinchange Decision."
+
+ ### Dwarves ###
+ trait_beardless: "Beardless"
+ trait_beardless_desc:1 "@warning_icon! #N #italic Cannot marry#!#! @arrange_marriage_icon!\n\nThis character has suffered the ultimate humiliation of being shaved clean. They are the subject of disdain and mockery from all [dwarves|E]. Though the beard will grow back, eventually, the memory of the humiliation will not fade."
+ trait_beardless_character_desc: "@warning_icon! #N #italic Cannot marry#!#! @arrange_marriage_icon!\n\n[ROOT.GetCharacter.GetFirstNameNoTooltip] has suffered the ultimate humiliation of being shaved clean. They are the subject of disdain and mockery from all [dwarves|E]. Though the beard will grow back, eventually, the memory of the humiliation will not fade."
+
+ dwarf_father: "Dwarf-father"
+ dwarf_mother: "Dwarf-mother"
+ dwarf_father_desc: "This character is a reincarnation of one of the legendary seven [dwarffathers|E]. Each of them has been blessed by [aulecharacter|E] to be reborn into their family periodically, until they have lived seven times."
+ dwarf_mother_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a reincarnation of one of the legendary seven [dwarfmothers|E]. Each of them has been blessed by [aulecharacter|E] to be reborn into their family periodically, until they have lived seven times. Through some strange circumstance, this time she has been reborn into the body of a woman."
+ dwarf_father_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a reincarnation of one of the legendary seven [dwarffathers|E]. Each of them has been blessed by [aulecharacter|E] to be reborn into their family periodically, until they have lived seven times."
+
+ trait_durin_unify: "Ukhzâd"
+ trait_durin_unify_desc: "This character is the current ruler of the High Kingdom of Durin's Folk and commands the respect an office of such magnitude is due."
+ trait_durin_unify_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is the current ruler of the High Kingdom of Durin's Folk and commands the respect an office of such magnitude is due."
+
+ ### MEN ###
+ tamska: "Tamska"
+ born_tamska: "Born Tamska"
+ found_tamska: "Found Tamska"
+ tamska_desc: "This character is a [tamska|E], the spiritual and political leader of her faith. She is the divine daughter of the god [namur|E], incarnated into a physical form. The Tamska holds considerable power within her [realm|E], which leaves little time for distractions."
+ born_tamska_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a [tamska|E], the spiritual and political leader of the Twin Nations. [ROOT.GetCharacter.GetSheHe|U] is the divine daughter of the god [namur|E], incarnated into a physical form. The Tamska holds considerable power within [ROOT.GetCharacter.GetHerHis] [realm|E], which leaves little time for distractions.\n\nThis [tamska|E] was born to a previous Tamska, and confirmed by the council of elders."
+ found_tamska_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a [tamska|E], the spiritual and political leader of the Twin Nations. [ROOT.GetCharacter.GetSheHe|U] is the divine daughter of the god [namur|E], incarnated into a physical form. The Tamska holds considerable power within [ROOT.GetCharacter.GetHerHis] [realm|E], which leaves little time for distractions.\n\nThis [tamska|E] was found by the council of elders, and trained to become the ideal ruler of [ROOT.GetCharacter.GetHerHis] realm."
+
+ trait_former_tamska: "$former_tamska$"
+ former_tamska: "Former Tamska"
+ former_tamska_desc: "This character is a former [tamska|E]. For one reason or another, she was deposed and no longer considered the rightful Tamska. However, her word still holds more weight than the average faithfuls."
+ former_tamska_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a former [tamska|E]. For one reason or another, [ROOT.GetCharacter.GetSheHe] was deposed and no longer considered the rightful Tamska. However, [ROOT.GetCharacter.GetHerHis] word still holds more weight than the average faithfuls."
+
+ trait_tamska_heir: "Tamskangi" #Little Tamska
+ tamska_heir_desc: "This character is the Tamskangi, or "Little Tamska", the [heir|E] to the current [tamska|E], and holds the divine essence of a daughter of [namur|E], though it has not yet blossomed.\n\nShe was confirmed by the council of elders, and is being tutored extensively."
+ tamska_born_heir_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is the Tamskangi, or "Little Tamska", the [heir|E] to the current [tamska|E], and holds the divine essence of a daughter of [namur|E], though it has not yet blossomed.\n\n[ROOT.GetCharacter.GetSheHe|U] was born to a previous Tamska and confirmed by the council of elders, a rare honor, and is being tutored extensively."
+ tamska_heir_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is the Tamskangi, or "Little Tamska", the [heir|E] to the current [tamska|E], and holds the divine essence of a daughter of [namur|E], though it has not yet blossomed.\n\n[ROOT.GetCharacter.GetSheHe|U] was found and confirmed by the council of elders, and is being tutored extensively."
+
+ trait_former_tamska_heir: "Former Tamskangi"
+ former_tamska_heir_desc: "This character was once thought to be the Tamskangi, or 'Little Tamska,' chosen by the council of elders as the future vessel of [namur|E]'s divine essence and [heir|E] to the current [tamska|E]. However, as time has passed, the elders have come to believe their original judgment was mistaken, and that she was never truly destined to embody the spirit of the Tamska.\n\nDespite this, her time spent with the elders and her close proximity to the divine still grant her a measure of reverence and a unique place within society."
+ former_tamska_heir_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] was once thought to be the Tamskangi, or 'Little Tamska,' chosen by the council of elders as the future vessel of [namur|E]'s divine essence and [heir|E] to the current [tamska|E]. However, as time has passed, the elders have come to believe their original judgment was mistaken, and that [ROOT.GetCharacter.GetSheHe] was never truly destined to embody the spirit of the Tamska.\n\nDespite this, [ROOT.GetCharacter.GetHerHis] time spent with the elders and her close proximity to the divine still grant [ROOT.GetCharacter.GetHerHis] a measure of reverence and a unique place within society."
+
+ trait_child_of_tamska: "Child of Tamska"
+ child_of_tamska_desc: "This character was born of a [tamska|E] after her ascension."
+ child_of_tamska_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] was born of a [tamska|E] after her ascension."
+
+ trait_avatar: "Avatar"
+ trait_avatar_of_god: "Avatar of [ROOT.GetCharacter.GetFaith.HighGodName]"
+ trait_avatar_desc: "This character is believed to be the embodiment of their deity."
+ trait_avatar_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is believed to be the embodiment of [ROOT.Char.GetFaith.HighGodName2]."
+
+ ### Historical Reincarnations ###
+
+ havril_desc_ancestor: "[ROOT.Char.GetSheHe|U] is said to be the reincarnation of the legendary heroine, [GetScriptedCharacterByHistoryID( 'lineofovatha_hero_maiden' ).GetFirstNameNicknamed]."
+
+ ### COMBAT TRAITS ###
+ trait_track_cavalry_leader: "Mounted Combat Master"
+ trait_track_cavalry_leader_desc: "To this character, mounted combat has become second nature."
+ trait_cavalry_leader: "Cavalry Leader"
+ trait_cavalry_leader_1: "Squadron Commander"
+ trait_cavalry_leader_2: "Mounted Combat Expert"
+ trait_cavalry_leader_3: "Horse Master"
+ trait_cavalry_leader_orc: "Master of Wargs"
+ trait_cavalry_leader_orc_1: "Pack Leader"
+ trait_cavalry_leader_orc_2: "Caragor Wrangler"
+ trait_cavalry_leader_orc_3: "Bestial Expert"
+ trait_cavalry_leader_desc: "This character is a great rider, and excels at leading large groups of cavalry into battle."
+ trait_cavalry_leader_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a great rider, and excels at leading large groups of cavalry into battle."
+ trait_cavalry_leader_orc_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a Warg rider, and excels at leading large groups of beasts into battle."
+
+ trait_cavern_commander: "Cavern Commander"
+ trait_cavern_commander_1: "Cave Fighter"
+ trait_cavern_commander_2: "Hall General"
+ trait_cavern_commander_3: "Subterranean Menace"
+ trait_cavern_commander_desc: "Leading armies underground comes naturally to this character."
+ trait_cavern_commander_character_desc: "The darkness beneath the mountains cannot shake [ROOT.GetCharacter.GetFirstNameNoTooltip]."
+ trait_track_cavern_commander: "Underground Specialist"
+ trait_track_cavern_commander_desc: "Fighting beneath the ground comes naturally to those akin to the deeps."
+
+ trait_urukhai_berserker: "Orc Berserker"
+ trait_urukhai_berserker_desc: "Life matters not to this wrathful Uruk, who would gladly give his life in the name of blood and malice."
+ trait_mundburgian: "Mundburgian"
+ trait_mundburgian_desc: "This character has served in the [gondorian|E] Army as part of the Mundburgian Éored."
+ trait_mundburgian_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has served in the [gondorian|E] Army as part of the Mundburgian Éored."
+
+ trait_kidnapper: "Kidnapper"
+ trait_kidnapper_desc: "This character has successfully abducted someone."
+
+ ### LIFESTYLE TRAITS ###
+ trait_widowed: "Widowed"
+ trait_widowed_desc: "This character has suffered the irrevocable loss of their spouse, and as such does not wish to marry another for fear of losing the memory of their departed love."
+ trait_cannot_marry: "Cannot Marry"
+ trait_cannot_marry_desc: "Whether by choice or by fate, this character is forbidden to marry for the time being."
+ trait_cannot_marry_dwarf_name: "Shuns Marriage"
+ trait_cannot_marry_dwarf_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has opted to shun romance and marriage, opting to focus on [ROOT.GetCharacter.GetHerHis] craft or other interests."
+
+ trait_lifestyle_mariner: "Mariner"
+ trait_track_lifestyle_mariner: "Mariner"
+ trait_track_lifestyle_mariner_desc: "The Sea is always right!"
+ trait_mariner_1: "Sailor"
+ trait_mariner_1_desc: "An amateur naval enthusiast, the Sailor loves to spend their time learning to sail and manage a ship."
+ trait_mariner_1_character_desc: "An amateur naval enthusiast, [ROOT.GetCharacter.GetFirstNameNoTooltip] loves to spend [ROOT.GetCharacter.GetHerHis] time learning to sail and manage a ship."
+ trait_mariner_2: "Mariner"
+ trait_mariner_2_desc: "A well-travelled sailor, the Mariner knows more than a little about the ways of the sea, the ship, and those who sail both."
+ trait_mariner_2_character_desc: "A well-travelled sailor, [ROOT.GetCharacter.GetFirstNameNoTooltip] knows more than a little about the ways of the sea, the ship, and those who sail both."
+ trait_mariner_3: "Master Mariner"
+ trait_mariner_3_desc: "A veteran of a hundred voyages, the Master Mariner is unparalleled in their mastery of both ship and crew, deftly braving storms that would dash lesser sailors."
+ trait_mariner_3_character_desc: "A veteran of a hundred voyages, [ROOT.GetCharacter.GetFirstNameNoTooltip] is unparalleled in [ROOT.GetCharacter.GetHerHis] mastery of both ship and crew, deftly braving storms that would dash lesser sailors."
+
+ trait_lifestyle_archivist: "Archivist"
+ trait_lifestyle_archivist_desc: "This character has spent some time delving into ancient texts."
+ trait_lifestyle_archivist_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has spent some time delving into ancient texts."
+ trait_track_historian: "Historian"
+ trait_track_historian_desc: "Look for the hidden truth in ancient texts and poems."
+ trait_track_propagandist: "Propagandist"
+ trait_track_propagandist_desc: "Don't believe in any history you haven't written yourself."
+
+ trait_lifestyle_miner: "Miner"
+ trait_lifestyle_miner_desc: "Descending into the depths, this character seeks treasures from the heart of the earth."
+ trait_lifestyle_miner_character_desc: "Descending into the depths, [ROOT.GetCharacter.GetFirstNameNoTooltip] seeks treasures from the heart of the earth."
+ trait_track_hewer: "Hewer"
+ trait_track_hewer_desc: "With pickaxe in hand and song in throat, the riches of the earth are laid bare."
+ trait_track_prospector: "Prospector"
+ trait_track_prospector_desc: "Surveying new caverns and tunnels, this character has a talent for finding new gems and ores."
+ trait_track_prospector_character_desc: "Surveying new caverns and tunnels, [ROOT.GetCharacter.GetFirstNameNoTooltip] has a talent for finding new gems and ores."
+
+ trait_artificer: "Artificer"
+ trait_artificer_desc: "To this character, craft is more than a hobby - it is a way of life, and they can often be found in their personal forge, whiling away the hours making trinkets, weapons, and armor."
+ trait_artificer_character_desc: "To [ROOT.GetCharacter.GetFirstNameNoTooltip], craft is more than a hobby - it is a way of life, and [ROOT.GetCharacter.GetSheHe] can often be found in [ROOT.GetCharacter.GetHerHis] personal forge, whiling away the hours making trinkets, weapons, and armor."
+
+ trait_enchanter: "Enchanter"
+ trait_enchanter_desc: "This character has spent innumerable hours studying the arcane and subtle art of strengthening and enhancement, giving them a deft hand at the art."
+ trait_enchanter_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has spent innumerable hours studying the arcane and subtle art of strengthening and enhancement, giving [ROOT.GetCharacter.GetHerHim] a deft hand at the art."
+
+ trait_excavator: "Excavator"
+ trait_excavator_desc: "This character doesn't fear getting their hands dirty, and has learned all the dirty tricks to maximize the return on their investment."
+ trait_excavator_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] doesn't fear getting [ROOT.GetCharacter.GetHerHis] hands dirty, and has learned all the dirty tricks to maximize the return on [ROOT.GetCharacter.GetHerHis] investment."
+
+ trait_lifestyle_trans_haradric_merchant: "Trans-Haradric Merchant"
+ trait_lifestyle_trans_haradric_merchant_desc: "This character is a [trans_haradric_merchant|E] along the Dune Sea trade routes criss-crossing [harad|E]. They have experience in the arts of trade, travel, and negotiation."
+ trait_lifestyle_trans_haradric_merchant_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a [trans_haradric_merchant|E] along the Dune Sea trade routes criss-crossing [harad|E]. [ROOT.GetCharacter.GetSheHe|U] has experience in the arts of trade, travel, and negotiation."
+ trait_lifestyle_trans_haradric_merchant_2: "Accomplished Trans-Haradric Merchant"
+ trait_lifestyle_trans_haradric_merchant_2_desc: "This character is a prominent [trans_haradric_merchant|E] leading caravans along the Dune Sea trade routes of [harad|E]. Capable in business, they have earned themselves quite a bit of gold."
+ trait_lifestyle_trans_haradric_merchant_2_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a prominent [trans_haradric_merchant|E] leading caravans along the Dune Sea trade routes of [harad|E]. Capable in business, [ROOT.GetCharacter.GetSheHe] has earned [ROOT.GetCharacter.GetHerselfHimself] quite a bit of gold."
+ trait_lifestyle_trans_haradric_merchant_3: "Renowned Trans-Haradric Merchant"
+ trait_lifestyle_trans_haradric_merchant_3_desc: "This character is a renowned [trans_haradric_merchant|E] leading caravans along the Dune Sea trade routes of [harad|E]. Considered one of the great traders of the day, they have made quite a fortune."
+ trait_lifestyle_trans_haradric_merchant_3_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a renowned [trans_haradric_merchant|E] leading caravans along the Dune Sea trade routes of [harad|E]. Considered one of the great traders of the day, [ROOT.GetCharacter.GetSheHe] has made quite a fortune."
+ trait_track_lifestyle_trans_haradric_merchant: "$trait_lifestyle_trans_haradric_merchant$"
+ trait_track_lifestyle_trans_haradric_merchant_desc: "From savannas to deserts and forests, [harad|E] is a bountiful land, with many opportunities for the wise and cunning, who know its peoples, kingdoms, and markets well."
+
+ ### SAURON TRAITS ###
+ trait_sauron_ringless: "Loss of the One Ring"
+ trait_sauron_ringless_desc: "#N Unable to lead troops into battle.#!\n\nThough [sauroncharacter|E] has regained much of his potency in the long years since his defeat at the hands of the [lastallianceshort|E], while the [onering|E] remains lost he shall never truly recover his former might.\n\nFor now, the Dark Lord remains enshrouded within his fortress, plotting his vengeance and the recovery of the [rulingring|E]."
+ trait_sauron_ringless_character_desc: "Stripped of the [onering|E], [ROOT.GetCharacter.GetFirstNameNoTooltip] has but a fraction of his former power."
+
+ trait_lord_of_the_rings: "Lord of the Rings"
+ trait_lord_of_the_rings_desc: "With the [onering|E] at last in his grasp once more, [sauroncharacter|E] has risen anew, more fell and terrible than before. The long years and his previous humiliation have only made his fury and desire for dominion greater, and with the [oneringshort|E] once more upon his hand, his victory seems all but inevitable..."
+ trait_lord_of_the_rings_character_desc: "With the [onering|E] once more on his finger, the pure terror of [ROOT.GetCharacter.GetFirstNameNoTooltip] is sure to be unleashed."
+
+ ### SORCERER TRAITS ###
+ trait_sorcerer: "Sorcerer"
+ trait_sorcerer_3: "Master Sorcerer"
+ trait_sorcerer_3_desc: "Profane ritual and dark rite - the Master [sorcerer|E] stands unparalleled in the Morgul-arts, renouncing their humanity in the pursuit of power."
+ trait_sorcerer_2: "Renowned Sorcerer"
+ trait_sorcerer_2_desc: "With spells of ruin and a dark zeal, the Renowned [sorcerer|E] wields the Morgul-arts as a potent weapon of the [darklord|E]."
+ trait_sorcerer_1: "Novice Sorcerer"
+ trait_sorcerer_1_desc: "Though but a student in the Morgul-arts, the Novice [sorcerer|E] is still a foe to be dreaded, bearing unnatural power."
+
+ ### MISCELLANEOUS ###
+ trait_doom_sundered: "Doom Sundered"
+ trait_doom_sundered_desc: "This character's Doom has been sundered from their kindred by decree of [iluvatar|E] himself. They now have a fate set apart, joined with the [eldar|E]."
+
+ trait_black_breath: "Black Breath"
+ trait_black_breath_desc: "Black Breath is spreading over this character's body, draining the life out of them until they slip into a dark cold sleep and never recover."
+ trait_black_breath_character_desc: "Black Breath is spreading over [ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] body, draining the life out of [ROOT.GetCharacter.GetHerHim] until [ROOT.GetCharacter.GetSheHe] slips into a dark cold sleep and never recovers."
+
+ trait_balan_lai_leader: "Leader of the Balân-Lâi"
+ trait_balan_lai_member: "Member of the Balân-Lâi"
+ trait_balan_lai_member_desc: "This character is a member of the [balan_lai|E], the council of rulers in [thanihazad|E] that maintain the balance of power in the region."
+ trait_balan_lai_leader_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is the leader of the [balan_lai|E], the council of rulers in [thanihazad|E] that maintain the balance of power in the region."
+ trait_balan_lai_member_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a member of the [balan_lai|E], the council of rulers in [thanihazad|E] that maintain the balance of power in the region."
+
+ trait_bountig_story_trait: "Foreign Inspiration"
+ trait_bountig_story_trait_desc: "You have journeyed beyond Rhûn, and now seek to behold the wonders of the West"
+ trait_track_gondor_cities: "Gondorian Cities Visited"
+ trait_track_gondor_cities_desc: ""
+ trait_track_umbar_cities: "Umbarean Cities Visited"
+ trait_track_umbar_cities_desc: ""
+ trait_track_haruzan_cities: "Haruzan Cities Visited"
+ trait_track_haruzan_cities_desc: ""
+
+ trait_expeditionary: "Expeditionary"
+ trait_expeditionary_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has set out to find riches in a foreign land. The native population is not happy about this, but [ROOT.GetCharacter.GetSheHe] may yet tame the land and build [ROOT.GetCharacter.GetHerHim]self a new realm."
+
+ ### WASTELANDS ###
+ trait_wastelands: "Wilderness"
+ trait_wastelands_desc: "Wild Lands of Middle-earth"
+
+ ### Crafting Mechanic ###
+ trait_lifestyle_artifact_crafting: "Smith"
+ trait_lifestyle_artifact_crafting_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has decided to dedicate themselves to the ancient craft of smithing."
+ trait_track_weapon_smith: "Weaponsmith"
+ trait_track_weapon_smith_desc: "Weapons are the hands of the warrior. Without them they can do little - with them, they may remake the world."
+ trait_track_armour_smith: "Armorsmith"
+ trait_track_armour_smith_desc: "Armor is the body of the warrior - if it fails, so too shall the warrior."
+ trait_track_jewel_smith: "Jewelsmith"
+ trait_track_jewel_smith_desc: "Beauty is an ideal ever shifting, but ever sought regardless."
+ trait_track_enchanting_smith: "Enchanting"
+ trait_track_enchanting_smith_desc: "There are secrets hidden in metal which only fire may reveal."
+
+ #Player customizer traits
+ trait_house_customizer: "House Customizer"
+ trait_house_customizer_desc: "You can use this trait to enable your designed character to assume the name and arms of any existing house, or from a selection of extinct houses."
+ trait_house_customizer_character_desc: "You can use this trait to enable your designed character to assume the name and arms of any existing house, or from a selection of extinct houses."
+
+ trait_dwarf_father_killer: "Dwarf-father's Bane"
+ trait_dwarf_father_killer_desc: "This character's actions have led to the death of one of the [dwarffathers|E], earning them the eternal scorn of all Dwarfkind."
+ trait_dwarf_father_killer_desc_skorgrim: "Skorgrím Dourhand - the [dwarf|E] who betrayed his kin, his people, and his [dwarffather|E] when he slew [GetScriptedCharacterByHistoryID('lineofdwalinV').GetFirstNameRegnal] and delivered the [Concept('sevenringsofdwarves', 'Ring of the Broadbeams')|E] into the hands of [GetScriptedCharacterByHistoryID('nazgul1').GetFirstNameNicknamed].\n\nHis treachery earned him the everlasting hatred of the [broadbeam|E] folk and brought the execution of every last member of the [GetScriptedCharacterByHistoryID('lineofdourhand17').GetDynasty.GetName] house."
+
+ trait_hidden: ""
+ trait_hidden_desc: ""
+
+ #AGOT
+ trait_half_blind: "Half-Blind"
+ trait_half_blind_desc: "This character is blind in one eye."
+ trait_half_blind_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] is blind in one eye."
+
+ #AGOT
+ trait_burned: "Burned"
+ trait_burned_2: "Badly Burned"
+ trait_burned_3: "Severely Burned"
+ trait_burned_desc: "This character has been burned, and now bears the lifelong scars of their scorched flesh."
+ trait_burned_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has been burned, and now bears the lifelong scars of [ROOT.GetCharacter.GetHerHis] scorched flesh."
+ trait_track_burned: "Burned"
+ trait_track_burned_desc: "A burn is a horrid thing to look at. Of course, that need not always be to your disadvantage..."
+ 
+ trait_lotr_disinherited_historical_character: "$trait_historical_character$"
+ lotr_historical_character.elros: "[ROOT.GetCharacter.GetFirstNameNoTooltip] has chosen the Gift of Men and become sundered from those of the [Concept('elves','Elder Race')|E]."
+ lotr_historical_character.atanamir: "[ROOT.GetCharacter.GetFirstNameNoTooltip] refused to accept the Gift of Men and clung to life until it was taken from him."
+ lotr_historical_character: "This character is of importance and has renounced all claims."

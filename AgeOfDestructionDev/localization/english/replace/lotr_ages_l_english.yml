@@ -1,0 +1,17 @@
+﻿l_english:
+
+ AGE_YEAR_OF_LAMPS: "Year of the Lamps"
+ AGE_YEAR_OF_TREES: "Year of the Trees"
+ AGE_FIRST_AGE: "First Age"
+
+ era_year_of_lamps: "YL"
+ era_year_of_trees: "YT"
+ era_first_age: "FA"
+
+ era_year_of_lamps_full: "Year of the Lamps"
+ era_year_of_trees_full: "Year of the Trees"
+ era_first_age_full: "First Age of Arda"
+
+ date_year_year_of_lamps: "YL $YEAR$"
+ date_year_year_of_trees: "YT $YEAR$"
+ date_year_first_age: "FA $YEAR$"
