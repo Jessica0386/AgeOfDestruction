@@ -1,0 +1,43 @@
+﻿########################################
+###### FIRST AGE BOOKMARK GROUPS #######
+########################################
+
+# The Flight of the Noldor - Primary
+bm_group_1495YT = {
+	default_start_date = 1495.1.1
+}
+
+# The Coming of Men - Primary
+bm_group_309FA = {
+	default_start_date = 1811.1.1
+}
+
+# The Dagor Bragollach - Secondary
+bm_group_451FA = {
+	default_start_date = 1953.1.1
+}
+
+# Of Beren and Lúthien - Secondary
+bm_group_460FA = {
+	default_start_date = 1962.1.1
+}
+
+# The Nirnaeth Arnoediad - Primary
+bm_group_468FA = {
+	default_start_date = 1970.1.1
+}
+
+# Narn i Chîn Húrin - Secondary
+bm_group_473FA = {
+	default_start_date = 1975.1.1
+}
+
+# The Fall of Gondolin - Tertiary
+bm_group_495FA = {
+	default_start_date = 1997.1.1
+}
+
+# The Song of Eärendil - Tertiary
+bm_group_525FA = {
+	default_start_date = 2027.1.1
+}

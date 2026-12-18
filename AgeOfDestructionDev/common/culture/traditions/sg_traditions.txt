@@ -1,0 +1,207 @@
+####################################
+####  LotR Societal Traditions  ####
+####################################
+
+tradition_powers_of_arda = {
+   category = realm
+    
+    layers = {
+		0 = steward
+		1 = western
+		4 = lotr_ainurconcept.dds
+	}
+
+    is_shown = {
+		OR = {
+            has_cultural_pillar = heritage_ainur
+        }
+	}
+
+    can_pick = { #LotR
+		trigger_if = { #LotR
+            limit = {
+                scope:replacing ?= culture_tradition:tradition_variag_succession
+            }
+            custom_tooltip = {
+                text = cannot_replace_variag_succession
+                NOT = { has_cultural_tradition = tradition_variag_succession } #To prevent stacking after hybridization
+            }
+        }
+	}
+
+    character_modifier = {
+		monthly_piety_gain_mult = 0.20
+		monthly_prestige_gain_mult = 0.15
+		cultural_head_fascination_mult = -0.50
+		controlled_province_advantage = 15
+		diplomatic_range_mult = 0.25
+		diplomacy = 5
+		learning = 5
+
+		ai_greed = -100
+		ai_honor = 100
+		ai_boldness = -30
+		ai_energy = -30
+	}
+
+    parameters = {
+        less_likely_to_force_conversion = yes
+        high_prowess_ignores_knight_restrictions = yes
+        just_trait_more_common = yes
+        just_trait_gives_bonuses = yes
+        same_faith_inheritance_only = yes
+	}
+
+    ai_will_do = {
+		value = 0
+	}
+}
+
+tradition_memory_of_the_music = {
+	category = societal
+
+	layers = {
+		0 = learning
+		1 = western
+		4 = lotr_musicoftheainur.dds
+	}
+
+	is_shown = {
+		has_cultural_pillar = heritage_ainur
+	}
+
+    can_pick = { #LotR
+		trigger_if = { #LotR
+            limit = {
+                scope:replacing ?= culture_tradition:tradition_variag_succession
+            }
+            custom_tooltip = {
+                text = cannot_replace_variag_succession
+                NOT = { has_cultural_tradition = tradition_variag_succession } #To prevent stacking after hybridization
+            }
+        }
+	}
+
+	parameters = {
+        characters_are_better_court_musicians = yes
+		characters_are_better_court_poets = yes
+        poet_trait_gives_bonuses = yes
+		poet_trait_more_common = yes
+        patient_trait_more_common = yes
+		calm_trait_more_common = yes
+	}
+
+	character_modifier = {
+		learning = 5
+		monthly_learning_lifestyle_xp_gain_mult = 0.20
+		monthly_piety_gain_mult = 0.10
+		stress_gain_mult = -0.20
+
+		same_faith_opinion = 15
+		same_culture_opinion = 15
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+tradition_stewards_of_the_world = {
+	category = societal
+
+	layers = {
+		0 = steward
+		1 = western
+		4 = diplomacy.dds
+	}
+
+	is_shown = {
+		has_cultural_pillar = heritage_ainur
+	}
+
+	parameters = {
+		just_trait_more_common = yes
+		just_trait_gives_bonuses = yes
+        temperate_trait_more_common = yes
+		humble_trait_more_common = yes
+	}
+
+	character_modifier = {
+		monthly_piety_gain_mult = 0.10
+		development_growth_factor = 0.05
+    	county_opinion_add = 15
+		stewardship = 5
+
+		ai_war_chance = -0.25
+		ai_war_cooldown = 2
+		ai_boldness = -10
+		ai_compassion = 15
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+tradition_council_of_the_west = {
+	category = realm
+
+	layers = {
+		0 = diplo
+		1 = western
+		4 = council.dds
+	}
+
+	is_shown = {
+		has_cultural_pillar = heritage_ainur
+	}
+
+	parameters = {
+		better_spouses = yes
+		gender_equal_inheritance = yes
+		better_ward_education = yes
+		vassals_more_likely_accept_punishments = yes
+		pardoning_gives_loyalty = yes
+		loyal_trait_more_valued = yes
+	}
+
+	character_modifier = {
+		diplomacy = 5
+		same_culture_opinion = 10
+		ai_honor = 25
+		ai_compassion = 10
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+tradition_divine_artisanship = {
+	category = societal
+
+	layers = {
+		0 = steward
+		1 = western
+		4 = artisan.dds
+	}
+
+	is_shown = {
+		has_cultural_pillar = heritage_ainur
+	}
+
+	parameters = {
+        diligent_trait_more_common = yes
+		legendary_inspiration = yes
+	}
+
+	character_modifier = {
+    	monthly_crafting_lifestyle_xp_gain_mult = 0.25
+    	artifact_decay_reduction_mult = -0.60
+    	knight_effectiveness_mult = 0.15
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}

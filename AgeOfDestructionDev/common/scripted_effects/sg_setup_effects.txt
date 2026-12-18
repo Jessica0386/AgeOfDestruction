@@ -1,0 +1,174 @@
+sg_dnas_effect = {
+	if = {
+		limit = {
+			has_game_rule = sg_dnas_rule_on
+		}
+#Nos IMIN
+		character:lineofimin1 = { copy_inheritable_appearance_from = character:sg_imin_1 }
+		character:lineofimin2 = { copy_inheritable_appearance_from = character:sg_imin_2 }
+		character:lineofimin3 = { copy_inheritable_appearance_from = character:sg_imin_3 }
+		character:lineofimin4 = { copy_inheritable_appearance_from = character:sg_imin_4 }
+		character:lineofimin5 = { copy_inheritable_appearance_from = character:sg_imin_5 }
+		character:lineofimin6 = { copy_inheritable_appearance_from = character:sg_imin_6 }
+		character:lineofimin7 = { copy_inheritable_appearance_from = character:sg_imin_7 }
+		character:lineofimin8 = { copy_inheritable_appearance_from = character:sg_imin_8 }
+		character:lineofimin9 = { copy_inheritable_appearance_from = character:sg_imin_9 }
+		character:lineofimin10 = { copy_inheritable_appearance_from = character:sg_imin_10 }
+#Nos GILMANDUR
+		character:lineofgilmandur1 = { copy_inheritable_appearance_from = character:sg_gilmandur_1 }
+		character:lineofgilmandur2 = { copy_inheritable_appearance_from = character:sg_gilmandur_2 }
+		character:lineofgilmandur3 = { copy_inheritable_appearance_from = character:sg_gilmandur_3 }
+#Nos INGWE
+		character:lineofingwe1 = { copy_inheritable_appearance_from = character:sg_ingwe_1 }
+		character:lineofingwe2 = { copy_inheritable_appearance_from = character:sg_ingwe_2 }
+		character:lineofingwe3 = { copy_inheritable_appearance_from = character:sg_ingwe_3 }
+		character:lineofingwe4 = { copy_inheritable_appearance_from = character:sg_ingwe_4 }
+		character:lineofingwe5 = { copy_inheritable_appearance_from = character:sg_ingwe_5 }
+		character:lineofingwe6 = { copy_inheritable_appearance_from = character:sg_ingwe_6 }
+		character:lineofingwe7 = { copy_inheritable_appearance_from = character:sg_ingwe_7 }
+		character:lineofingwe8 = { copy_inheritable_appearance_from = character:sg_ingwe_8 }
+#Nos Incanus
+		character:lineofincanus1 = { copy_inheritable_appearance_from = character:sg_incanus_1 }
+		character:lineofincanus2 = { copy_inheritable_appearance_from = character:sg_incanus_2 }
+		character:lineofincanus3 = { copy_inheritable_appearance_from = character:sg_incanus_3 }
+#Nos Malantur
+		character:lineofmalantur1 = { copy_inheritable_appearance_from = character:sg_malantur_1 }
+		character:lineofmalantur2 = { copy_inheritable_appearance_from = character:sg_malantur_2 }
+		character:lineofmalantur3 = { copy_inheritable_appearance_from = character:sg_malantur_3 }
+		character:lineofmalantur4 = { copy_inheritable_appearance_from = character:sg_malantur_4 }
+		character:lineofmalantur5 = { copy_inheritable_appearance_from = character:sg_malantur_5 }
+		character:lineofmalantur6 = { copy_inheritable_appearance_from = character:sg_malantur_6 }
+		character:lineofmalantur7 = { copy_inheritable_appearance_from = character:sg_malantur_7 }
+		character:lineofmalantur8 = { copy_inheritable_appearance_from = character:sg_malantur_8 }
+		character:lineofmalantur9 = { copy_inheritable_appearance_from = character:sg_malantur_9 }
+		character:lineofmalantur10 = { copy_inheritable_appearance_from = character:sg_malantur_10 }
+		character:lineofmalantur11 = { copy_inheritable_appearance_from = character:sg_malantur_11 }
+#Amarie
+		character:lineofamarie = { copy_inheritable_appearance_from = character:sg_amarie }
+#Nos TATA
+		character:lineoftata1 = { copy_inheritable_appearance_from = character:sg_tata_1 }
+		character:lineoftata2 = { copy_inheritable_appearance_from = character:sg_tata_2 }
+		character:lineoftata3 = { copy_inheritable_appearance_from = character:sg_tata_3 }
+		character:lineoftata4 = { copy_inheritable_appearance_from = character:sg_tata_4 }
+		character:lineoftata5 = { copy_inheritable_appearance_from = character:sg_tata_5 }
+		character:lineoftata6 = { copy_inheritable_appearance_from = character:sg_tata_6 }
+		character:lineoftata7 = { copy_inheritable_appearance_from = character:sg_tata_7 }
+		character:lineoftata8 = { copy_inheritable_appearance_from = character:sg_tata_8 }
+		character:lineoftata9 = { copy_inheritable_appearance_from = character:sg_tata_9 }
+		character:lineoftata10 = { copy_inheritable_appearance_from = character:sg_tata_10 }
+		character:lineoftata11 = { copy_inheritable_appearance_from = character:sg_tata_11 }
+		character:lineoftata12 = { copy_inheritable_appearance_from = character:sg_tata_12 }
+#Nos Nurwë
+		character:lineofnurwe1 = { copy_inheritable_appearance_from = character:sg_nurwe_1 }
+		character:lineofnurwe2 = { copy_inheritable_appearance_from = character:sg_nurwe_2 }
+		character:lineofnurwe3 = { copy_inheritable_appearance_from = character:sg_nurwe_3 }
+#Nos ENEL
+		character:lineofenel1 = { copy_inheritable_appearance_from = character:sg_enel_1 }
+		character:lineofenel2 = { copy_inheritable_appearance_from = character:sg_enel_2 }
+		character:lineofenel3 = { copy_inheritable_appearance_from = character:sg_enel_3 }
+		character:lineofenel4 = { copy_inheritable_appearance_from = character:sg_enel_4 }
+		character:lineofenel5 = { copy_inheritable_appearance_from = character:sg_enel_5 }
+		character:lineofenel6 = { copy_inheritable_appearance_from = character:sg_enel_6 }
+		character:lineofenel7 = { copy_inheritable_appearance_from = character:sg_enel_7 }
+		character:lineofenel8 = { copy_inheritable_appearance_from = character:sg_enel_8 }
+		character:lineofenel9 = { copy_inheritable_appearance_from = character:sg_enel_9 }
+		character:lineofenel10 = { copy_inheritable_appearance_from = character:sg_enel_10 }
+		character:lineofenel11 = { copy_inheritable_appearance_from = character:sg_enel_11 }
+		character:lineofenel12 = { copy_inheritable_appearance_from = character:sg_enel_12 }
+		character:lineofenel13 = { copy_inheritable_appearance_from = character:sg_enel_13 }
+		character:lineofcirdan = { copy_inheritable_appearance_from = character:sg_cirdan }
+		character:lineofmorwe1 = { copy_inheritable_appearance_from = character:sg_morwe_1 }
+		character:lineofenel14 = { copy_inheritable_appearance_from = character:sg_enel_14 }
+		character:lineofenel15 = { copy_inheritable_appearance_from = character:sg_enel_15 }
+#Nos Elwe
+		character:lineofelwe1 = { copy_inheritable_appearance_from = character:sg_elwe_1 }
+		character:lineofmelian = { copy_inheritable_appearance_from = character:sg_melian }
+		character:lineofelwe2 = { copy_inheritable_appearance_from = character:sg_elwe_2 }
+		character:lineofbeor32 = { copy_inheritable_appearance_from = character:sg_beren }
+		character:lineofelwe3 = { copy_inheritable_appearance_from = character:sg_elwe_3 }
+		character:lineofelwe4 = { copy_inheritable_appearance_from = character:sg_elwe_4 }
+		character:lineofelwe5 = { copy_inheritable_appearance_from = character:sg_elwe_5 }
+		character:lineofelwe6 = { copy_inheritable_appearance_from = character:sg_elwe_6 }
+#Nos Olwe
+		character:lineofolwe1 = { copy_inheritable_appearance_from = character:sg_olwe_1 }
+		character:lineofolwe2 = { copy_inheritable_appearance_from = character:sg_olwe_2 }
+		character:lineofolwe3 = { copy_inheritable_appearance_from = character:sg_olwe_3 }
+		character:lineofolwe4 = { copy_inheritable_appearance_from = character:sg_olwe_4 }
+		character:lineofolwe5 = { copy_inheritable_appearance_from = character:sg_olwe_5 }
+#Nos Elmo
+		character:lineofelmo1 = { copy_inheritable_appearance_from = character:sg_elmo_1 }
+		character:lineofelmo2 = { copy_inheritable_appearance_from = character:sg_elmo_2 }
+		character:lineofelmo3 = { copy_inheritable_appearance_from = character:sg_elmo_3 }
+		character:lineofelmo4 = { copy_inheritable_appearance_from = character:sg_elmo_4 }
+		character:lineofelmo5 = { copy_inheritable_appearance_from = character:sg_elmo_5 }
+		character:lineofelmo6 = { copy_inheritable_appearance_from = character:sg_elmo_6 }
+		character:lineofelmo7 = { copy_inheritable_appearance_from = character:sg_elmo_7 }
+		character:lineofelmo8 = { copy_inheritable_appearance_from = character:sg_elmo_8 }
+#Nos Finwe
+		character:lineoffinwe1 = { copy_inheritable_appearance_from = character:sg_finwe_1 }
+		character:lineoffinwe2 = { copy_inheritable_appearance_from = character:sg_finwe_2 }
+		character:lineoffinwe3 = { copy_inheritable_appearance_from = character:sg_finwe_3 }
+		character:lineoffinwe4 = { copy_inheritable_appearance_from = character:sg_finwe_4 }
+		character:lineoffinwe5 = { copy_inheritable_appearance_from = character:sg_finwe_5 }
+		character:lineoffinwe6 = { copy_inheritable_appearance_from = character:sg_finwe_6 }
+		character:lineoffinwe7 = { copy_inheritable_appearance_from = character:sg_finwe_7 }
+		character:lineoffinwe8 = { copy_inheritable_appearance_from = character:sg_finwe_8 }
+#Nos Elrond
+		character:lineofelrond1 = { copy_inheritable_appearance_from = character:sg_elrond_1 }
+		character:lineofelrond2 = { copy_inheritable_appearance_from = character:sg_elrond_2 }
+		character:lineofelrond3 = { copy_inheritable_appearance_from = character:sg_elrond_3 }
+		character:lineofelrond4 = { copy_inheritable_appearance_from = character:sg_elrond_4 }
+#Elros 
+		character:lineofelros1 = { copy_inheritable_appearance_from = character:sg_elros_1 }
+#Nos Rumil
+		character:lineofrumil1 = { copy_inheritable_appearance_from = character:sg_rumil_1 }
+		character:lineofrumil2 = { copy_inheritable_appearance_from = character:sg_rumil_2 }
+		character:lineofrumil3 = { copy_inheritable_appearance_from = character:sg_rumil_3 }
+#Nos Mahtan
+		character:lineofmahtan1 = { copy_inheritable_appearance_from = character:sg_mahtan_1 }
+		character:lineofmahtan2 = { copy_inheritable_appearance_from = character:sg_mahtan_2 }
+		character:lineofmahtan3 = { copy_inheritable_appearance_from = character:sg_mahtan_3 }
+#Nos Feanor
+		character:lineoffeanor1 = { copy_inheritable_appearance_from = character:sg_feanor_1 }
+		character:lineoffeanor2 = { copy_inheritable_appearance_from = character:sg_feanor_2 }
+		character:lineoffeanor3 = { copy_inheritable_appearance_from = character:sg_feanor_3 }
+		character:lineoffeanor4 = { copy_inheritable_appearance_from = character:sg_feanor_4 }
+		character:lineoffeanor5 = { copy_inheritable_appearance_from = character:sg_feanor_5 }
+		character:lineoffeanor6 = { copy_inheritable_appearance_from = character:sg_feanor_6 }
+		character:lineoffeanor7 = { copy_inheritable_appearance_from = character:sg_feanor_7 }
+		character:lineoffeanor8 = { copy_inheritable_appearance_from = character:sg_feanor_8 }
+		character:lineoffeanor9 = { copy_inheritable_appearance_from = character:sg_feanor_9 }
+		character:lineoffeanor10 = { copy_inheritable_appearance_from = character:sg_feanor_10 }
+#Nos Fingolfin
+		character:lineoffingolfin1 = { copy_inheritable_appearance_from = character:sg_fingolfin_1 }
+		character:lineoffingolfin2 = { copy_inheritable_appearance_from = character:sg_fingolfin_2 }
+		character:lineoffingolfin3 = { copy_inheritable_appearance_from = character:sg_fingolfin_3 }
+		character:lineofeol = { copy_inheritable_appearance_from = character:sg_eol }
+		character:lineoffingolfin4 = { copy_inheritable_appearance_from = character:sg_fingolfin_4 }
+		character:lineoffingolfin5 = { copy_inheritable_appearance_from = character:sg_fingolfin_5 }
+		character:lineofhador10 = { copy_inheritable_appearance_from = character:sg_tuor }
+		character:lineoffingolfin6 = { copy_inheritable_appearance_from = character:sg_fingolfin_6 }
+		character:lineoffingolfin7 = { copy_inheritable_appearance_from = character:sg_fingolfin_7 }
+#Nos Finarfin
+		character:lineoffinarfin1 = { copy_inheritable_appearance_from = character:sg_finarfin_1 }
+		character:lineoffinarfin2 = { copy_inheritable_appearance_from = character:sg_finarfin_2 }
+		character:lineoffinarfin3 = { copy_inheritable_appearance_from = character:sg_finarfin_3 }
+		character:lineoffinarfin4 = { copy_inheritable_appearance_from = character:sg_finarfin_4 }
+		character:lineoffinarfin5 = { copy_inheritable_appearance_from = character:sg_finarfin_5 }
+		character:lineoffinarfin6 = { copy_inheritable_appearance_from = character:sg_finarfin_6 }
+#Nos Orodreth
+		character:lineoforodreth1 = { copy_inheritable_appearance_from = character:sg_orodreth_1 }
+		character:lineoforodreth2 = { copy_inheritable_appearance_from = character:sg_orodreth_2 }
+		character:lineoforodreth3 = { copy_inheritable_appearance_from = character:sg_orodreth_3 }
+		character:lineoforodreth4 = { copy_inheritable_appearance_from = character:sg_orodreth_4 }
+#Nos Mornafindor (Glorfindel's Family)
+		character:lineofglorfindel = { copy_inheritable_appearance_from = character:sg_glorfindel }
+		character:lineofmornafindor1 = { copy_inheritable_appearance_from = character:sg_mornafindor_1 }
+		character:lineofmornafindorwife = { copy_inheritable_appearance_from = character:sg_mornafindor_wife }
+		character:lineofmornafindor2 = { copy_inheritable_appearance_from = character:sg_mornafindor_2 }
+		character:lineofmornafindor3 = { copy_inheritable_appearance_from = character:sg_mornafindor_3 }
+		character:lineofmornafindor4 = { copy_inheritable_appearance_from = character:sg_mornafindor_4 }
+#Nos Eithel
+		character:lineofecthelion = { copy_inheritable_appearance_from = character:sg_ecthelion }
+	}
+}

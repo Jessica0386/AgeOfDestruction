@@ -1,0 +1,122 @@
+﻿########################################
+# FIRST AGE BOOKMARKS
+########################################
+
+### 525 FA - The Song of Eärendil ###
+# Tertiary Bookmark
+# Departure of Tuor and Idril
+
+bm_525_FA = {
+	start_date = 2027.1.1
+	is_playable = yes
+	group = bm_group_525FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 495 FA - The Fall of Gondolin ###
+# Tertiary Bookmark
+# Tuor comes to Vinyamar
+
+bm_495_FA = {
+	start_date = 1997.1.1
+	is_playable = yes
+	group = bm_group_495FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 473 FA - Narn i Chîn Húrin ###
+# Secondary Bookmark
+# Morwen sends Túrin to Doriath
+
+bm_473_FA = {
+	start_date = 1975.1.1
+	is_playable = yes
+	group = bm_group_473FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 468 FA - The Nirnaeth Arnoediad ###
+# Primary Bookmark
+# Foundation of the Union of Maedhros
+
+bm_468_FA = {
+	start_date = 1970.1.1
+	is_playable = yes
+	group = bm_group_468FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 460 FA - Of Beren and Lúthien ###
+# Secondary Bookmark
+# Massacre at Tarn Aeluin
+
+bm_460_FA = {
+	start_date = 1962.1.1
+	is_playable = yes
+	group = bm_group_460FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 451 FA - The Dagor Bragollach ###
+# Secondary Bookmark
+# Four years before the Battle of Sudden Flame
+
+bm_451_FA = {
+	start_date = 1953.1.1
+	is_playable = yes
+	group = bm_group_451FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 309 FA - The Coming of Men ###
+# Primary Bookmark
+# One year before the Coming of Men
+
+bm_309_FA = {
+	start_date = 1811.1.1
+	is_playable = yes
+	group = bm_group_309FA
+
+	weight = {
+		value = 0
+	}
+}
+
+
+### 1495 YT - The Flight of the Noldor ###
+# Primary Bookmark
+# The Darkening of Valinor
+
+bm_1495_YT = {
+	start_date = 1495.1.1
+	is_playable = yes
+	group = bm_group_1495YT
+
+	weight = {
+		value = 0
+	}
+}

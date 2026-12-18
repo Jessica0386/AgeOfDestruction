@@ -1,0 +1,53 @@
+﻿#Valar
+
+nick_Sulimo = {}
+nick_Bauglir = {}
+nick_Elentari = {}
+nick_Earentur = {}
+nick_Astaldo = {}    
+nick_Mandos = {}
+nick_Nuri = {}
+nick_Feanturi = {}
+nick_Moicamba = {}
+nick_Kementari = {}
+nick_Navatar = {}
+nick_Quentare = {}
+nick_Liltar = {}
+nick_Tuivana = {} 
+nick_Aldaron = {}
+
+#Maiar
+
+#Balrogs
+
+nick_The_Lord_of_Balrogs = {}
+nick_The_Fallen_Lord = {}
+nick_The_Fiery_Wind = {}
+nick_Lord_of_Fire = {}
+nick_The_Foul_Fire = {}
+nick_The_Malformed_Flame = {}
+nick_The_Flame_of_Utumno = {}
+
+#Elves
+
+nick_feanaro = {}
+nick_aracano = {}
+nick_finwiel = {}
+nick_lalwende = {}
+nick_ingoldo2 = {}
+nick_nelyafinwe = {}
+nick_makalaure = {}
+nick_tyelkormo = {}
+nick_morifinwe = {}
+nick_tinuviel2 = {}
+
+#Dwarves
+
+
+#Edain
+
+
+# Placeholders
+
+nick_iluvatar = {}
+

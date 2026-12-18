@@ -1,0 +1,4568 @@
+﻿dynasty_vaire ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 187 97 101 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 189 193 }
+		texture="ce_elven_star_of_feanor_02.dds"
+		instance={
+			scale={ 0.355000 0.355000 }
+			depth=6.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 147 28 28 }
+		color2=rgb { 226 124 124 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=21.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=2.010000
+			rotation=45
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=3.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=4.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=5.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 232 237 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_elven_feanor_1.dds"
+		instance={
+			scale={ 0.430000 0.430000 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 204 147 147 }
+		texture="ce_pattern_islamic_round_02.dds"
+		instance={
+			depth=25.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=15.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 188 78 78 }
+		texture="ce_border_meander_circle.dds"
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=9.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_05.dds"
+		instance={
+			scale={ 0.245000 0.245000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 110 43 46 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=16.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=17.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=18.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=19.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 101 58 58 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			depth=23.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=14.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 180 183 }
+		color2=rgb { 229 135 119 }
+		color3=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_21_b.dds"
+		instance={
+			scale={ 0.830000 0.830000 }
+			depth=24.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 177 137 137 }
+		texture="ce_cc_edain_stars_09.dds"
+		instance={
+			scale={ 0.320000 0.320000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=12.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 227 237 }
+		texture="ce_pattern_islamic_round_06.dds"
+		instance={
+			scale={ 0.580000 0.580000 }
+			depth=10.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		color2=rgb { 255 216 216 }
+		texture="beta_08_aaa.dds"
+		instance={
+			scale={ 0.730000 0.730000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 228 165 176 }
+		texture="ce_pattern_islamic_round_05.dds"
+		instance={
+			scale={ 0.680000 0.680000 }
+			depth=11.010000
+			rotation=20
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 166 166 }
+		color2=rgb { 153 101 92 }
+		texture="ce_elrond_01.dds"
+		instance={
+			scale={ 0.410000 0.410000 }
+			depth=8.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=13.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 156 54 74 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=26.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=20.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+dynasty_nienna ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 169 203 208 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 175 190 195 }
+		color2=rgb { 105 120 150 }
+		texture="ce_column_banner.dds"
+		instance={
+			position={ 0.405000 0.725000 }
+			scale={ 0.300000 0.485000 }
+			depth=16.010000
+		}
+
+		instance={
+			position={ 0.595000 0.725000 }
+			scale={ 0.300000 0.485000 }
+			depth=17.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 105 120 150 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_elven_finarfin_2.dds"
+		instance={
+			scale={ 0.885000 0.885000 }
+			depth=23.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 157 169 189 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=14.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 105 120 150 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=8.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=9.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=10.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=11.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 142 151 168 }
+		color2=rgb { 152 183 213 }
+		texture="ce_dorwinion.dds"
+		instance={
+			scale={ 0.300000 0.300000 }
+			depth=12.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 144 172 198 }
+		color2=rgb { 170 191 211 }
+		texture="ce_edain_waves_02.dds"
+		instance={
+			position={ 0.720000 0.900000 }
+			scale={ 0.580000 0.580000 }
+			depth=18.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=7.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_03.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=1.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=2.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=3.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 105 120 150 }
+		color2=rgb { 156 168 179 }
+		texture="ce_elmo_01.dds"
+		instance={
+			position={ 0.500000 0.235000 }
+			scale={ 0.490000 0.490000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=6.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=4.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_stars_10.dds"
+		instance={
+			position={ 0.500000 0.375000 }
+			scale={ 0.900000 1.000000 }
+			depth=13.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 105 120 150 }
+		color2=rgb { 195 180 180 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=15.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=19.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=20.010000
+			rotation=157
+		}
+
+		instance={
+			scale={ 0.585000 0.585000 }
+			depth=21.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=5.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 129 140 160 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=24.010000
+		}
+
+	}
+
+}
+
+dynasty_yavanna ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 34 114 25 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 100 175 35 }
+		color2=rgb { 58 126 3 }
+		color3=rgb { 168 0 255 }
+		texture="ce_elven_flowerbud_02.dds"
+		instance={
+			scale={ 0.585000 0.585000 }
+			depth=29.010000
+			rotation=158
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 50 138 15 }
+		texture="ce_cc_edain_stars_07.dds"
+		instance={
+			scale={ 0.665000 0.665000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 252 249 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.480000 0.480000 }
+			rotation=22
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=8.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 41 87 9 }
+		color2=rgb { 86 136 12 }
+		color3=rgb { 82 182 27 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			scale={ 0.505000 0.505000 }
+			depth=27.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 100 175 35 }
+		color2=rgb { 58 126 3 }
+		color3=rgb { 255 215 0 }
+		texture="ce_elven_flowerbud_02.dds"
+		instance={
+			scale={ 0.585000 0.585000 }
+			depth=32.010002
+			rotation=112
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_gondor_04.dds"
+		instance={
+			position={ 0.890000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=19.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.890000 }
+			scale={ 0.250000 0.250000 }
+			depth=20.010000
+		}
+
+		instance={
+			position={ 0.110000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=21.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.500000 0.110000 }
+			scale={ 0.250000 0.250000 }
+			depth=22.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 179 0 }
+		color2=rgb { 164 255 242 }
+		texture="ce_two_trees_of_valinor.dds"
+		instance={
+			scale={ 0.300000 0.300000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 24 65 7 }
+		color2=rgb { 3 56 33 }
+		texture="ce_cc_edain_border_33_gradient.dds"
+		instance={
+			scale={ 0.615000 0.615000 }
+			depth=28.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=7.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 25 58 0 }
+		color2=rgb { 100 179 27 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=14.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 38 81 8 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=9.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=10.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=11.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=12.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 19 54 13 }
+		color2=rgb { 0 255 3 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=33.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=5.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_04.dds"
+		instance={
+			scale={ 0.450000 0.450000 }
+			depth=2.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 100 172 35 }
+		color2=rgb { 58 126 3 }
+		color3=rgb { 255 0 172 }
+		texture="ce_elven_flowerbud_02.dds"
+		instance={
+			scale={ 0.585000 0.585000 }
+			depth=31.010000
+			rotation=68
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 65 155 9 }
+		color2=rgb { 8 59 0 }
+		texture="ce_border_stars_06.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=24.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_gondor_02.dds"
+		instance={
+			position={ 0.295000 0.300000 }
+			scale={ 0.250000 0.250000 }
+			depth=15.010000
+			rotation=135
+		}
+
+		instance={
+			position={ 0.700000 0.300000 }
+			scale={ 0.250000 0.250000 }
+			depth=16.010000
+			rotation=225
+		}
+
+		instance={
+			position={ 0.705000 0.700000 }
+			scale={ 0.250000 0.250000 }
+			depth=17.010000
+			rotation=315
+		}
+
+		instance={
+			position={ 0.300000 0.705000 }
+			scale={ 0.250000 0.250000 }
+			depth=18.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 100 175 35 }
+		color2=rgb { 58 126 3 }
+		color3=rgb { 0 78 255 }
+		texture="ce_elven_flowerbud_02.dds"
+		instance={
+			scale={ 0.585000 0.585000 }
+			depth=30.010000
+			rotation=22
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 67 116 27 }
+		color2=rgb { 0 70 6 }
+		color3=rgb { 123 188 80 }
+		texture="ce_elven_finarfin_2.dds"
+		instance={
+			scale={ 0.765000 0.765000 }
+			depth=26.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.480000 0.480000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 65 155 0 }
+		color2=rgb { 0 59 0 }
+		texture="ce_border_stars_06.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=25.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=6.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=13.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 65 155 0 }
+		color2=rgb { 8 59 0 }
+		texture="ce_border_stars_06.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=23.010000
+			rotation=135
+		}
+
+	}
+
+}
+
+dynasty_tulkas ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 255 167 0 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 0 0 0 }
+		texture="cat_grass.dds"
+		instance={
+			position={ 0.500000 0.305000 }
+			scale={ 0.550000 0.550000 }
+			depth=15.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_stars_lindefirion.dds"
+		instance={
+			position={ 0.611000 0.245000 }
+			scale={ -0.125000 0.080000 }
+		}
+
+		instance={
+			position={ 0.395000 0.245000 }
+			scale={ 0.125000 0.080000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		texture="ce_eastern_clouds.dds"
+		instance={
+			position={ 0.320000 0.380000 }
+			scale={ 0.545000 0.545000 }
+			depth=17.010000
+		}
+
+		instance={
+			position={ 0.690000 0.380000 }
+			scale={ -0.545000 0.545000 }
+			depth=18.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 116 107 107 }
+		texture="ce_lotr_triangle.dds"
+		instance={
+			position={ 0.500000 0.000000 }
+			scale={ 0.430000 0.430000 }
+			depth=19.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		texture="ce_harondorsun.dds"
+		instance={
+			position={ 0.500000 0.625000 }
+			scale={ 0.575000 0.575000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=5.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 158 100 0 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=6.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=7.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=8.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=9.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 165 0 }
+		color2=rgb { 230 201 201 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=11.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_jesus_throne.dds"
+		instance={
+			position={ 0.500000 0.225000 }
+			scale={ 0.180000 0.180000 }
+			depth=14.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=4.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_14.dds"
+		instance={
+			position={ 0.500000 0.190000 }
+			scale={ 0.190000 0.190000 }
+			depth=13.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=yellow
+		texture="ce_edain_sun_rays_01.dds"
+		instance={
+			position={ 0.500000 0.380000 }
+			scale={ 1.000000 -1.000000 }
+			depth=24.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 61 97 112 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			position={ 0.500000 0.535000 }
+			depth=25.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=2.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		texture="ce_edain_sun_rays_01.dds"
+		instance={
+			position={ 0.500000 0.620000 }
+			scale={ 0.885000 0.885000 }
+			depth=12.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 160 101 13 }
+		color2=rgb { 255 109 84 }
+		texture="cat_gauntlet.dds"
+		instance={
+			position={ 0.505000 0.505000 }
+			scale={ 0.590000 0.545000 }
+			depth=20.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_sun_01.dds"
+		instance={
+			position={ 0.495000 0.600000 }
+			scale={ 0.475000 0.475000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=3.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=10.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		color2=rgb { 74 70 70 }
+		color3=rgb { 130 123 122 }
+		texture="cat_grass.dds"
+		instance={
+			position={ 0.500000 0.445000 }
+			depth=16.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 153 79 0 }
+		color3=rgb { 255 161 0 }
+		texture="ce_cc_edain_border_21_b.dds"
+		instance={
+			position={ 0.500000 0.610000 }
+			depth=23.010000
+		}
+
+	}
+
+}
+
+dynasty_lorien ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 117 0 170 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 171 83 185 }
+		texture="ce_cc_edain_stars_08.dds"
+		instance={
+			scale={ 0.320000 0.320000 }
+			depth=6.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=2.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=3.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=4.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 155 60 165 }
+		color2=rgb { 115 0 170 }
+		texture="ce_elven_oropher_02.dds"
+		instance={
+			position={ 0.500000 0.250000 }
+			scale={ 0.250000 0.250000 }
+			depth=13.010000
+		}
+
+		instance={
+			position={ 0.250000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=15.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.750000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=16.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 159 12 206 }
+		color2=rgb { 255 255 255 }
+		texture="ce_elrond_01.dds"
+		instance={
+			scale={ 0.390000 0.390000 }
+			depth=8.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=20.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_07.dds"
+		instance={
+			scale={ 0.120000 0.120000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 252 234 255 }
+		texture="ce_sun_08.dds"
+		instance={
+			scale={ 0.165000 0.165000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 185 96 222 }
+		texture="ce_elven_amroth_lothlorien_04.dds"
+		instance={
+			depth=28.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 194 53 239 }
+		color2=rgb { 94 0 143 }
+		texture="ce_elven_amdir_01.dds"
+		instance={
+			scale={ 0.310000 0.310000 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 90 13 121 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			scale={ 0.890000 0.890000 }
+			depth=27.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 95 0 175 }
+		color2=rgb { 85 2 105 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=9.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=19.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 84 17 90 }
+		color2=rgb { 85 0 105 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=10.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 243 222 255 }
+		texture="ce_sun_06.dds"
+		instance={
+			scale={ 0.140000 0.140000 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 218 11 255 }
+		color2=rgb { 85 0 105 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=11.010000
+			rotation=340
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 95 0 150 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=21.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=22.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=23.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=24.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 155 60 165 }
+		color2=rgb { 115 8 170 }
+		texture="ce_elven_oropher_02.dds"
+		instance={
+			position={ 0.500000 0.750000 }
+			scale={ 0.250000 0.250000 }
+			depth=14.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 131 12 174 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=30.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=17.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 140 10 200 }
+		color2=rgb { 224 96 255 }
+		color3=rgb { 107 62 110 }
+		texture="ce_elven_oropher_06.dds"
+		instance={
+			depth=29.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 174 5 88 }
+		color2=rgb { 85 0 105 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=12.010000
+			rotation=20
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=18.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 117 50 156 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=26.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=25.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+dynasty_orome ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 12 96 51 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_crescent_random.dds"
+		instance={
+			position={ 0.500000 0.250000 }
+			scale={ 0.120000 -0.120000 }
+			depth=2.010000
+		}
+
+		instance={
+			position={ 0.500000 0.750000 }
+			scale={ 0.120000 0.120000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=10.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_03.dds"
+		instance={
+			scale={ 0.660000 0.660000 }
+			depth=15.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.660000 0.660000 }
+			depth=16.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.660000 0.660000 }
+			depth=17.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.660000 0.660000 }
+			depth=18.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 41 96 7 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=24.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 55 0 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=11.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=12.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=13.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=14.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=9.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=grey
+		texture="ce_bugle_horn_random.dds"
+		instance={
+			position={ 0.460000 0.465000 }
+			scale={ 0.070000 0.070000 }
+			depth=6.010000
+			rotation=40
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=7.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 59 12 }
+		color2=rgb { 57 129 4 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=32.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		color2=rgb { 255 255 255 }
+		texture="ce_deer_02.dds"
+		instance={
+			position={ 0.500000 0.145000 }
+			scale={ 0.250000 0.250000 }
+			depth=19.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.855000 }
+			scale={ 0.250000 0.250000 }
+			depth=20.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 185 178 174 }
+		color2=rgb { 0 0 0 }
+		color3=rgb { 0 0 0 }
+		texture="ce_saint_george.dds"
+		instance={
+			position={ 0.505000 0.500000 }
+			scale={ 0.350000 0.350000 }
+			depth=25.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_02.dds"
+		instance={
+			position={ 0.500000 0.385000 }
+			scale={ 0.155000 0.155000 }
+			depth=26.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=grey
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="cat_hound6_wappen.dds"
+		instance={
+			position={ 0.200000 0.500000 }
+			scale={ -0.250000 0.250000 }
+			depth=21.010000
+		}
+
+		instance={
+			position={ 0.800000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.600000 0.600000 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 1 79 8 }
+		color2=rgb { 0 47 5 }
+		color3=rgb { 40 82 45 }
+		texture="ce_abrakhan_03.dds"
+		instance={
+			scale={ 0.610000 0.610000 }
+			depth=31.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=8.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 13 98 21 }
+		texture="ce_shire_01.dds"
+		instance={
+			position={ 0.160000 0.500000 }
+			scale={ 0.240000 0.240000 }
+			depth=27.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.840000 0.500000 }
+			scale={ 0.240000 0.240000 }
+			depth=28.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.840000 }
+			scale={ 0.240000 0.240000 }
+			depth=29.010000
+		}
+
+		instance={
+			position={ 0.500000 0.160000 }
+			scale={ 0.240000 0.240000 }
+			depth=30.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=23.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 252 248 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.600000 0.600000 }
+			depth=4.010000
+			rotation=22
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_star_20.dds"
+		instance={
+			position={ 0.500000 0.395000 }
+			scale={ 0.025000 0.025000 }
+		}
+
+		instance={
+			position={ 0.510000 0.395000 }
+			scale={ 0.025000 0.025000 }
+			depth=1.010000
+		}
+
+	}
+
+}
+
+dynasty_mandos ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 69 86 109 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_sun_blades.dds"
+		instance={
+			scale={ 0.105000 0.105000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_elven_fingolfin_2.dds"
+		instance={
+			scale={ 0.390000 0.390000 }
+			depth=6.010000
+			rotation=45
+		}
+
+		instance={
+			scale={ 0.390001 0.390001 }
+			depth=7.010000
+			rotation=1
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 65 75 100 }
+		color2=rgb { 85 97 125 }
+		texture="beta_14_a.dds"
+		instance={
+			scale={ 0.725000 0.725000 }
+			depth=26.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=15.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_03.dds"
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=22.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=23.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=24.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.630000 0.630000 }
+			depth=25.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		color2=grey
+		texture="ce_column_banner.dds"
+		instance={
+			position={ 0.310000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=8.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.680000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=9.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.500000 0.690000 }
+			scale={ 0.250000 0.250000 }
+			depth=10.010000
+		}
+
+		instance={
+			position={ 0.500000 0.310000 }
+			scale={ 0.250000 0.250000 }
+			depth=11.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=14.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=21.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 56 65 88 }
+		color2=rgb { 249 249 249 }
+		color3=yellow_light
+		texture="ce_elven_finarfin_2.dds"
+		instance={
+			depth=27.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=12.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_04.dds"
+		instance={
+			scale={ 0.260000 0.260000 }
+			rotation=70
+		}
+
+		instance={
+			scale={ 0.260000 0.260000 }
+			depth=1.010000
+			rotation=19
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 93 103 128 }
+		texture="ce_jesus_throne.dds"
+		instance={
+			scale={ 0.175000 0.175000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 76 84 105 }
+		color2=rgb { 65 75 100 }
+		color3=rgb { 255 255 255 }
+		texture="ce_elven_flowerbud_03.dds"
+		instance={
+			depth=28.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 78 94 120 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=20.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=white
+		color3=white
+		texture="ce_elven_finarfin_1.dds"
+		instance={
+			scale={ 0.335000 0.335000 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=13.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 65 75 100 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=29.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 78 94 120 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=16.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=17.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=18.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=19.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+dynasty_aule ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 111 13 0 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 90 10 0 }
+		color2=rgb { 121 18 1 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=14.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 90 10 0 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=15.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=16.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=17.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=20.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=21.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=22.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_khuzdul_h.dds"
+		instance={
+			position={ 0.500000 0.275000 }
+			scale={ 0.080000 0.080000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 254 253 }
+		texture="ce_khuzdul_m.dds"
+		instance={
+			position={ 0.275000 0.500000 }
+			scale={ 0.080000 0.080000 }
+			rotation=270
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_dwarven_star_01.dds"
+		instance={
+			position={ 0.820000 0.500000 }
+			scale={ 0.150000 0.150000 }
+			depth=5.010000
+		}
+
+		instance={
+			position={ 0.180000 0.500000 }
+			scale={ 0.150000 0.150000 }
+			depth=6.010000
+		}
+
+		instance={
+			position={ 0.500000 0.820000 }
+			scale={ 0.150000 0.150000 }
+			depth=7.010000
+		}
+
+		instance={
+			position={ 0.500000 0.180000 }
+			scale={ 0.150000 0.150000 }
+			depth=8.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=13.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 48 19 15 }
+		color2=rgb { 139 15 0 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=32.009998
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 246 233 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=23.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 63 1 1 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=19.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 245 239 }
+		color2=rgb { 255 255 255 }
+		texture="frame_dwarf_01.dds"
+		instance={
+			scale={ 0.666000 0.666000 }
+			depth=24.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=12.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_dwarven_star_00.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=29.010000
+			rotation=25
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_khuzdul_a.dds"
+		instance={
+			position={ 0.365000 0.360000 }
+			scale={ 0.080000 0.080000 }
+			depth=1.010000
+			rotation=315
+		}
+
+		instance={
+			position={ 0.635000 0.360000 }
+			scale={ 0.080000 0.080000 }
+			depth=3.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 253 251 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_ThrainSiluet_01.dds"
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=9.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=10.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_khuzdul_l.dds"
+		instance={
+			position={ 0.725000 0.500000 }
+			scale={ 0.080000 0.080000 }
+			depth=4.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_mountains_diag_02.dds"
+		instance={
+			position={ 0.250000 0.500000 }
+			scale={ 0.500000 0.500000 }
+			depth=25.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.750000 0.500000 }
+			scale={ 0.500000 0.500000 }
+			depth=26.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.250000 }
+			scale={ 0.500000 0.500000 }
+			depth=27.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.750000 }
+			scale={ 0.500000 0.500000 }
+			depth=28.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 48 19 15 }
+		color2=red
+		color3=rgb { 176 22 1 }
+		texture="ce_k_erebor.dds"
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=31.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 196 196 196 }
+		color2=rgb { 103 12 0 }
+		color3=rgb { 80 15 6 }
+		texture="ce_dwarven_star_00.dds"
+		instance={
+			scale={ 0.400000 0.400000 }
+			depth=30.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=11.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=18.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+dynasty_Manwe ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 0 64 139 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_star_21.dds"
+		instance={
+			position={ 0.605000 0.710000 }
+			scale={ 0.110000 0.110000 }
+		}
+
+		instance={
+			position={ 0.395000 0.710000 }
+			scale={ 0.110000 0.110000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 101 164 223 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			position={ 0.500000 0.350000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=7.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_wings.dds"
+		instance={
+			position={ 0.500000 0.765000 }
+			scale={ 1.000000 0.660000 }
+			depth=14.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			position={ 0.500000 0.320000 }
+			scale={ 0.365000 0.365000 }
+			depth=20.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=6.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_arnor_01.dds"
+		instance={
+			position={ 0.500000 0.870000 }
+			scale={ 0.170000 0.170000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=13.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=4.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 161 203 242 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ans_scrimshaw_01.dds"
+		instance={
+			position={ 0.500000 0.475000 }
+			scale={ 0.850000 0.850000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 59 115 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=12.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 227 224 222 }
+		color2=rgb { 255 226 226 }
+		color3=rgb { 255 226 226 }
+		texture="cat_mountain.dds"
+		instance={
+			position={ 0.505000 0.350000 }
+			scale={ 0.600000 0.600000 }
+			depth=16.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 45 118 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=8.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=9.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=10.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=11.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			position={ 0.500000 0.320000 }
+			scale={ 0.470000 0.470000 }
+			depth=19.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=5.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="cat_grass.dds"
+		instance={
+			position={ 0.500000 0.565000 }
+			scale={ -1.000000 1.000000 }
+			depth=15.010000
+		}
+
+		instance={
+			position={ 0.315000 0.500000 }
+			depth=17.010000
+			rotation=11
+		}
+
+		instance={
+			position={ 0.680000 0.500000 }
+			depth=18.010000
+			rotation=355
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_star_20.dds"
+		instance={
+			position={ 0.495000 0.315000 }
+			scale={ 0.500000 0.500000 }
+			depth=3.010000
+		}
+
+	}
+
+}
+
+
+dynasty_ulmo ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 0 54 105 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 0 38 89 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=10.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=12.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=13.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 15 92 170 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=8.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 15 92 170 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=7.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 85 149 231 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.625000 0.625000 }
+			depth=4.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.625000 0.625000 }
+			depth=5.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 59 116 }
+		color2=rgb { 37 110 226 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			position={ 0.500000 0.470000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 15 92 170 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=6.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 38 89 }
+		color2=rgb { 38 35 111 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=11.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 38 89 }
+		color2=rgb { 23 64 92 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=14.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 46 90 }
+		texture="ce_rhun_06_a.dds"
+		instance={
+			scale={ 0.675000 0.675000 }
+			depth=19.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=blue
+		texture="ce_rhudaur_03.dds"
+		instance={
+			scale={ 0.205000 0.205000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 49 118 184 }
+		color2=rgb { 5 72 135 }
+		texture="ce_olwe.dds"
+		instance={
+			scale={ 0.335000 0.335000 }
+			depth=20.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 26 76 }
+		texture="ce_rhun_border_01.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=18.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 85 149 231 }
+		texture="ce_winding_road.dds"
+		instance={
+			position={ 0.500000 0.725000 }
+			scale={ 0.155000 0.470000 }
+			depth=17.010000
+			rotation=177
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_02.dds"
+		instance={
+			position={ 0.500000 0.490000 }
+			scale={ 0.250000 0.250000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 15 92 170 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=9.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_star_20.dds"
+		instance={
+			position={ 0.480000 0.510000 }
+			scale={ 0.050000 0.050000 }
+			depth=1.010000
+		}
+
+		instance={
+			position={ 0.520000 0.510000 }
+			scale={ 0.050000 0.050000 }
+			depth=2.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 46 91 }
+		color2=rgb { 85 149 231 }
+		color3=blue_light
+		texture="ans_scrimshaw_02.dds"
+		instance={
+			position={ 0.500000 0.515000 }
+			scale={ 0.940000 0.940000 }
+			depth=16.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 15 92 170 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=15.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+dynasty_vana ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 255 255 255 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 66 169 76 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 152 0 }
+		texture="ce_elven_generic_4.dds"
+		instance={
+			scale={ 0.250000 0.250000 }
+			depth=14.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 189 92 }
+		color2=rgb { 255 152 0 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.640000 0.640000 }
+			depth=32.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 196 110 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 187 86 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			scale={ 0.765000 0.765000 }
+			depth=34.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=21.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 71 199 0 }
+		color2=green_light
+		color3=rgb { 255 102 138 }
+		texture="ce_elven_flowerbud_01.dds"
+		instance={
+			position={ 0.630000 0.360000 }
+			scale={ 0.300000 0.300000 }
+			depth=3.010000
+			rotation=225
+		}
+
+		instance={
+			position={ 0.360000 0.360000 }
+			scale={ 0.300000 0.300000 }
+			depth=4.010000
+			rotation=135
+		}
+
+		instance={
+			position={ 0.640000 0.640000 }
+			scale={ 0.300000 0.300000 }
+			depth=5.010000
+			rotation=315
+		}
+
+		instance={
+			position={ 0.360000 0.640000 }
+			scale={ 0.300000 0.300000 }
+			depth=6.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.690000 0.500000 }
+			scale={ 0.300001 0.300001 }
+			depth=7.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.310000 0.500000 }
+			scale={ 0.300000 0.300000 }
+			depth=8.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.500000 0.310000 }
+			scale={ 0.300000 0.300000 }
+			depth=9.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.690000 }
+			scale={ 0.300000 0.300000 }
+			depth=10.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		color2=rgb { 255 255 255 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.275000 0.275000 }
+			depth=11.010000
+		}
+
+		instance={
+			scale={ 0.275000 0.275000 }
+			depth=12.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 199 116 }
+		texture="ce_numenor_sun_01.dds"
+		instance={
+			scale={ 0.125000 0.125000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=yellow_light
+		color3=rgb { 230 237 124 }
+		texture="ce_vanyar_green.dds"
+		instance={
+			depth=37.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 152 0 }
+		texture="ce_border_stars_06.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=28.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=29.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=30.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=31.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			position={ 0.500000 0.495000 }
+			scale={ 0.760000 0.760000 }
+			depth=36.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		texture="ce_sun_lindefirion.dds"
+		instance={
+			scale={ 0.205000 0.205000 }
+			depth=2.010000
+			rotation=3
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 50 154 60 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 152 0 }
+		texture="ce_elven_generic_4.dds"
+		instance={
+			scale={ 0.250000 0.250000 }
+			depth=13.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_vanyar_green_02.dds"
+		instance={
+			depth=33.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=20.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 152 0 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_poppies_04.dds"
+		instance={
+			scale={ 0.180000 0.180000 }
+			depth=15.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 118 135 20 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=22.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=23.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=24.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=25.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=18.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 76 146 0 }
+		color2=green_light
+		color3=rgb { 255 51 142 }
+		texture="ce_elven_flowerbud_03.dds"
+		instance={
+			scale={ 0.600000 0.600000 }
+			depth=16.010000
+		}
+
+		instance={
+			scale={ 0.640000 0.640000 }
+			depth=17.010000
+			rotation=46
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 173 123 6 }
+		color2=rgb { 137 254 28 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=27.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 155 8 }
+		color2=rgb { 255 249 248 }
+		texture="ce_mena_sun.dds"
+		instance={
+			scale={ 0.095000 0.095000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 172 49 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_elven_finarfin_2_b.dds"
+		instance={
+			scale={ 0.890000 0.890000 }
+			depth=35.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=19.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=26.010000
+			rotation=45
+		}
+
+	}
+
+}
+
+
+dynasty_varda ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 79 0 112 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 45 0 57 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=22.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=23.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=24.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=25.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_stars_02.dds"
+		instance={
+			position={ 0.500000 0.535000 }
+			scale={ 0.500000 0.500000 }
+			depth=8.010000
+			rotation=180
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.635000 0.635000 }
+			depth=28.010000
+			rotation=45
+		}
+
+		instance={
+			scale={ 0.635000 0.635000 }
+			depth=29.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.635000 0.635000 }
+			depth=30.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.635000 0.635000 }
+			depth=31.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_stars_lindefirion.dds"
+		instance={
+			position={ 0.760000 0.400000 }
+			scale={ 0.165000 0.165000 }
+			rotation=11
+		}
+
+		instance={
+			position={ 0.760000 0.590000 }
+			scale={ 0.165000 0.165000 }
+			depth=1.010000
+			rotation=277
+		}
+
+		instance={
+			position={ 0.245000 0.405000 }
+			scale={ 0.165000 0.165000 }
+			depth=2.010000
+			rotation=109
+		}
+
+		instance={
+			position={ 0.405000 0.765000 }
+			scale={ 0.165000 0.165000 }
+			depth=3.010000
+		}
+
+		instance={
+			position={ 0.595000 0.765000 }
+			scale={ 0.165000 0.165000 }
+			depth=4.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.595000 0.260000 }
+			scale={ 0.165000 0.165000 }
+			depth=5.010000
+			rotation=181
+		}
+
+		instance={
+			position={ 0.410000 0.260000 }
+			scale={ 0.165000 0.165000 }
+			depth=6.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.245000 0.590000 }
+			scale={ 0.165000 0.165000 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_arnor_03.dds"
+		instance={
+			position={ 0.500000 0.200000 }
+			scale={ 0.225000 0.225000 }
+			depth=12.010000
+		}
+
+		instance={
+			position={ 0.500000 0.800000 }
+			scale={ 0.225000 0.225000 }
+			depth=13.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.200000 0.500000 }
+			scale={ 0.225000 0.225000 }
+			depth=14.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.800000 0.500000 }
+			scale={ 0.225000 0.225000 }
+			depth=15.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=20.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 122 48 143 }
+		texture="cc_d_tawartelch_e_a.dds"
+		instance={
+			scale={ 0.295000 0.295000 }
+			depth=16.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 76 8 100 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=26.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 30 6 33 }
+		color2=rgb { 202 18 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=32.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=19.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=27.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=17.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_09.dds"
+		instance={
+			scale={ 0.560000 0.560000 }
+			depth=11.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_02.dds"
+		instance={
+			position={ 0.500000 0.465000 }
+			scale={ 0.500000 0.500000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_stars_03.dds"
+		instance={
+			scale={ 0.540000 0.540000 }
+			depth=9.010000
+			rotation=45
+		}
+
+		instance={
+			scale={ 0.335000 0.335000 }
+			depth=10.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=18.010000
+			rotation=315
+		}
+
+	}
+
+}
+
+
+dynasty_este ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 118 129 127 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=1.010000
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=2.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=3.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=4.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 97 126 131 }
+		color2=rgb { 255 255 255 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=37.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 129 144 143 }
+		texture="ce_sun_09.dds"
+		instance={
+			scale={ 0.230000 0.230000 }
+			depth=23.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 157 169 189 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=34.010002
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=29.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 172 201 197 }
+		color2=rgb { 255 255 255 }
+		texture="ce_crescent_bone.dds"
+		instance={
+			position={ 0.500000 0.670000 }
+			scale={ -0.270000 0.270000 }
+			depth=12.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 176 221 209 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 143 208 201 }
+		texture="ce_elven_generic_3.dds"
+		instance={
+			scale={ 0.120000 0.120000 }
+			depth=13.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=28.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 133 157 153 }
+		texture="ce_sun_08.dds"
+		instance={
+			scale={ 0.590000 0.590000 }
+			depth=25.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=26.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 128 174 169 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 255 255 255 }
+		texture="ce_elven_generic_4.dds"
+		instance={
+			scale={ 0.560000 0.560000 }
+			depth=14.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 110 130 135 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=30.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=31.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=32.010002
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=33.010002
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 133 152 146 }
+		color2=rgb { 255 255 255 }
+		color3=rgb { 203 203 203 }
+		texture="ce_pattern_numenorean_detail_03.dds"
+		instance={
+			scale={ 0.445000 0.445000 }
+			depth=24.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 125 175 160 }
+		texture="ce_irminsul.dds"
+		instance={
+			position={ 0.205000 0.500000 }
+			scale={ 0.210000 0.210000 }
+			depth=19.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.795000 }
+			scale={ 0.210000 0.210000 }
+			depth=21.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.205000 }
+			scale={ 0.210000 0.210000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_09.dds"
+		instance={
+			scale={ 0.085000 0.085000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 242 242 243 }
+		color2=rgb { 125 175 160 }
+		texture="ce_irminsul.dds"
+		instance={
+			position={ 0.795000 0.500000 }
+			scale={ 0.210000 0.210000 }
+			depth=20.010000
+			rotation=90
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_arnor_04.dds"
+		instance={
+			position={ 0.230000 0.500000 }
+			scale={ 0.170000 0.170000 }
+			depth=5.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.770000 0.500000 }
+			scale={ 0.170000 0.170000 }
+			depth=6.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.230000 }
+			scale={ 0.170000 0.170000 }
+			depth=7.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.770000 }
+			scale={ 0.170000 0.170000 }
+			depth=8.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 139 172 177 }
+		color2=rgb { 216 219 223 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=35.010002
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=27.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 198 223 216 }
+		color2=rgb { 199 199 199 }
+		texture="ce_elven_oropher_06.dds"
+		instance={
+			scale={ 0.855000 0.855000 }
+			depth=36.010002
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 172 201 197 }
+		texture="ce_crescent_bone.dds"
+		instance={
+			position={ 0.500000 0.335000 }
+			scale={ 0.270000 0.270000 }
+			depth=9.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.330000 0.500000 }
+			scale={ 0.270000 0.270000 }
+			depth=10.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.670000 0.500000 }
+			scale={ 0.270000 0.270000 }
+			depth=11.010000
+			rotation=270
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 125 175 160 }
+		texture="ce_elven_leaf2.dds"
+		instance={
+			position={ 0.500000 0.350000 }
+			scale={ 0.310000 0.310000 }
+			depth=15.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.350000 0.500000 }
+			scale={ 0.310000 0.310000 }
+			depth=16.010000
+			rotation=90
+		}
+
+		instance={
+			position={ 0.650000 0.500000 }
+			scale={ 0.310000 0.310000 }
+			depth=17.010000
+			rotation=270
+		}
+
+		instance={
+			position={ 0.500000 0.650000 }
+			scale={ 0.310000 0.310000 }
+			depth=18.010000
+		}
+
+	}
+
+}
+
+dynasty_nessa ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 35 189 58 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=13.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=23.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 140 82 15 }
+		color2=rgb { 53 72 1 }
+		color3=rgb { 66 100 5 }
+		texture="ce_abrakhan_03.dds"
+		instance={
+			scale={ 0.440000 0.440000 }
+			depth=22.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 207 82 0 }
+		color2=rgb { 152 45 0 }
+		texture="ce_chersonesos.dds"
+		instance={
+			scale={ 0.375000 0.375000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_05.dds"
+		instance={
+			position={ 0.415000 0.460000 }
+			scale={ 0.095000 0.095000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 125 0 }
+		color2=rgb { 34 0 0 }
+		texture="ce_deer_cheruscia.dds"
+		instance={
+			position={ 0.800000 0.500000 }
+			scale={ -0.250000 0.250000 }
+			depth=25.010000
+		}
+
+		instance={
+			position={ 0.200000 0.500000 }
+			scale={ 0.250000 0.250000 }
+			depth=26.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_arnor_01.dds"
+		instance={
+			position={ 0.450000 0.380000 }
+			scale={ 0.030000 0.030000 }
+			depth=2.010000
+		}
+
+		instance={
+			position={ 0.465000 0.380000 }
+			scale={ 0.030000 0.030000 }
+			depth=3.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		texture="ce_border_stars_03.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=6.010000
+			rotation=45
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=7.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=8.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=9.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 125 0 }
+		color2=rgb { 34 0 0 }
+		texture="ce_deer_02.dds"
+		instance={
+			position={ 0.500000 0.190000 }
+			scale={ 0.350000 0.350000 }
+			depth=20.010000
+			rotation=180
+		}
+
+		instance={
+			position={ 0.500000 0.810000 }
+			scale={ 0.350000 0.350000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 17 71 3 }
+		color2=rgb { 184 78 0 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			depth=29.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=11.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=10.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 227 135 0 }
+		color2=rgb { 124 46 4 }
+		texture="ce_dol_tinereb.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=27.010000
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=28.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_02.dds"
+		instance={
+			position={ 0.465000 0.375000 }
+			scale={ 0.125000 0.125000 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		texture="ce_cc_edain_stars_03.dds"
+		instance={
+			scale={ 0.540000 0.540000 }
+			depth=1.010000
+			rotation=24
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 251 148 58 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_07.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=12.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 89 39 0 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=24.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 9 78 0 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=14.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=15.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=16.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=17.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 177 105 0 }
+		color2=rgb { 128 48 0 }
+		texture="ce_elven_oropher_06.dds"
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=18.010000
+		}
+
+		instance={
+			scale={ 0.500000 0.500000 }
+			depth=19.010000
+		}
+
+	}
+
+}
+
+dynasty_morgoth ={
+	pattern="pattern__solid_designer.dds"
+	color1=rgb { 0 0 0 }
+	color2=white
+	color3=red
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		texture="ce_border_stars_02.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			rotation=315
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=1.010000
+			rotation=225
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=2.010000
+			rotation=135
+		}
+
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=3.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 0 0 }
+		texture="ce_angmar_eye_crown.dds"
+		instance={
+			position={ 0.500000 0.390000 }
+			scale={ 0.580000 0.580000 }
+			depth=7.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 59 17 17 }
+		texture="ce_rhun_border_09.dds"
+		instance={
+			scale={ 0.645000 0.645000 }
+			depth=22.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		color2=rgb { 0 45 118 }
+		texture="ce_edain_border_04.dds"
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=11.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		color2=rgb { 230 155 155 }
+		texture="ce_cc_edain_border_09.dds"
+		instance={
+			scale={ 0.910000 0.910000 }
+			depth=16.010000
+			rotation=135
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 0 0 }
+		color2=rgb { 79 6 6 }
+		texture="ce_cc_edain_border_30_gradient.dds"
+		instance={
+			position={ 0.500000 0.525000 }
+			depth=23.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		color2=rgb { 255 255 255 }
+		texture="ce_edain_border_04.dds"
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=10.010000
+			rotation=225
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 180 218 255 }
+		texture="ce_elven_star_of_feanor_02.dds"
+		instance={
+			position={ 0.350000 0.490000 }
+			scale={ 0.090000 0.090000 }
+			depth=5.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 50 0 0 }
+		texture="cc_k_nurn.dds"
+		instance={
+			position={ 0.500000 0.490000 }
+			depth=21.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		color2=rgb { 207 104 86 }
+		texture="ce_edain_border_04.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=8.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 47 44 40 }
+		texture="cat_mountain.dds"
+		instance={
+			position={ 0.510000 0.750000 }
+			scale={ 0.750000 0.750000 }
+			depth=18.010000
+		}
+
+		instance={
+			position={ 0.800000 0.500000 }
+			scale={ 0.750000 0.750000 }
+			depth=19.010000
+		}
+
+		instance={
+			position={ 0.200000 0.500000 }
+			scale={ 0.750000 0.750000 }
+			depth=20.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 68 0 0 }
+		texture="ce_edain_border_04.dds"
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.710000 0.710000 }
+			depth=9.010000
+			rotation=315
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 143 240 }
+		texture="ce_elven_star_of_feanor_02.dds"
+		instance={
+			position={ 0.500000 0.570000 }
+			scale={ 0.100000 0.100000 }
+			depth=4.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 0 0 0 }
+		texture="ce_block_02.dds"
+		instance={
+			position={ 0.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=12.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=13.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 1.000000 1.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=14.010000
+			rotation=45
+		}
+
+		instance={
+			position={ 0.000000 0.000000 }
+			scale={ 0.630000 0.630000 }
+			depth=15.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 46 44 44 }
+		color2=rgb { 255 255 255 }
+		texture="ce_border_simple_square_02.dds"
+		instance={
+			scale={ 0.900000 0.900000 }
+			depth=17.010000
+			rotation=45
+		}
+
+	}
+
+	colored_emblem={
+		color1=rgb { 255 255 255 }
+		color2=rgb { 255 243 150 }
+		texture="ce_elven_star_of_feanor_02.dds"
+		instance={
+			position={ 0.650000 0.490000 }
+			scale={ 0.100000 0.100000 }
+			depth=6.010000
+		}
+
+	}
+
+}

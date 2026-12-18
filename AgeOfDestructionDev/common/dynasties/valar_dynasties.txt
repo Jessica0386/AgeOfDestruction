@@ -1,0 +1,89 @@
+﻿dynasty_Manwe= {
+    name = "dynn_Manwe"
+    culture = "valar"
+    motto = dynasty_manwe_motto
+}
+
+dynasty_varda = { 
+    name = "dynn_varda"
+    culture = "valar"
+    motto = dynasty_varda_motto
+}
+
+dynasty_ulmo = { 
+    name = "dynn_ulmo"
+    culture = "valar"
+    motto = dynasty_ulmo_motto
+}
+
+dynasty_aule = { 
+    name = "dynn_aule"
+    culture = "valar"
+    motto = dynasty_aule_motto
+}
+
+dynasty_yavanna = { 
+    name = "dynn_yavanna"
+    culture = "valar"
+    motto = dynasty_yavanna_motto
+}
+
+dynasty_tulkas = { 
+    name = "dynn_tulkas"
+    culture = "valar"
+    motto = dynasty_tulkas_motto
+}
+
+dynasty_orome = { 
+    name = "dynn_orome"
+    culture = "valar"
+    motto = dynasty_orome_motto
+}
+
+dynasty_nienna = { 
+    name = "dynn_nienna"
+    culture = "valar"
+    motto = dynasty_nienna_motto
+}
+
+dynasty_mandos = { 
+    name = "dynn_mandos"
+    culture = "valar"
+    motto = dynasty_namo_motto
+}
+
+dynasty_lorien = { 
+    name = "dynn_lorien"
+    culture = "valar"
+    motto = dynasty_irmo_motto
+}
+
+dynasty_vana = { 
+    name = "dynn_vana"
+    culture = "valar"
+    motto = dynasty_vana_motto
+}
+
+dynasty_vaire = { 
+    name = "dynn_vaire"
+    culture = "valar"
+    motto = dynasty_vaire_motto
+}
+
+dynasty_este = { 
+    name = "dynn_este"
+    culture = "valar"
+    motto = dynasty_este_motto
+}
+
+dynasty_nessa = { 
+    name = "dynn_nessa"
+    culture = "valar"
+    motto = dynasty_nessa_motto
+}
+
+dynasty_morgoth = { 
+    name = "dynn_morgoth"
+    culture = "valar"
+    motto = dynasty_morgoth_motto
+}

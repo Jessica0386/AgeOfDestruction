@@ -1,0 +1,11 @@
+on_game_start = {
+	on_actions = {
+		sg_dnas
+	}
+}
+
+sg_dnas = {
+	effect = {
+		sg_dnas_effect = yes
+	}
+}

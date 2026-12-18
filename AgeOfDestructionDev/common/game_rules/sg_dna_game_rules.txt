@@ -1,0 +1,10 @@
+sg_dnas_rule = {
+	default = sg_dnas_rule_on
+	
+	sg_dnas_rule_off = {
+		
+	}
+	sg_dnas_rule_on = {
+		
+	}
+}
