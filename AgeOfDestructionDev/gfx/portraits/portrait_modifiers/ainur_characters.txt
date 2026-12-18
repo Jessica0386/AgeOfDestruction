@@ -1,0 +1,762 @@
+ainur_characters_accessories = {
+	usage = game
+	selection_behavior = max
+	priority = 20
+
+### VALAR ###
+lineofmanwe = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = male_hair_custom_08
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    value = 0.0
+                }
+                accessory = {
+				mode = add
+				    gene = headgear
+				    template = elven_high_headgear
+				    accessory = male_headgear_elven_royalty_03
+			    }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = vanyar_high_clothes
+                    accessory = male_clothes_vanyar_nobility_01_high
+                }
+                accessory = {
+				    mode = add
+				    gene = cloaks
+				    template = all_cloaks
+				    accessory = male_cloaks_gondorian_royalty_01
+			    }		
+                  accessory = {
+				    mode = add
+				    gene = legwear
+				    template = all_legwear
+				    accessory = male_legwear_secular_agot_trousers_01
+			    }	
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofmanwe
+                    this = character:lineofmanwe
+                }
+            }
+        }
+lineofvarda = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = female_hair_custom_23
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = arnorian_high_clothes
+                    accessory = female_clothes_secular_rhaenyra_dress_06
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = elven_high_headgear
+                    accessory = female_headgear_elven_nobility_01
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = all_cloaks
+                    accessory = female_cloaks_gondorian_royalty_01
+                    type = female
+                }	
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofvarda
+                    this = character:lineofvarda
+                }
+            }
+        }
+lineofmelkor = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = male_valyrian_loose_hair_01
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    value = 0.0
+                }
+                accessory = {
+				    mode = add
+				    gene = headgear
+				    template = lotr_unique_headgear
+				    accessory = male_headgear_sauron_crown
+			    }
+                accessory = {
+				    mode = add
+				    gene = cloaks
+                    template = all_cloaks
+                    accessory = male_furs_secular_fp1_nobility_03
+			    }		
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofmelkor
+                    this = character:lineofmelkor
+                }
+            }
+        }
+lineofulmo = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = male_hair_fp1_05
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    accessory = male_beard_rtt_01
+                }
+                accessory = {
+				    mode = add
+				    gene = headgear
+				    template = belfalathrim_war_headgear
+				    accessory = male_headgear_secular_winged_helm_02
+			    }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = elven_war_high_clothes
+                    accessory = m_clothes_noldor_war_valinor
+                }
+                accessory = {
+				    mode = add
+				    gene = cloaks
+				    template = barbershop_cloaks_lotr
+				    accessory = male_cloaks_secular_north_high_winter_dynastic_01
+			    }			
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofulmo
+                    this = character:lineofulmo
+                }
+            }
+        }
+lineofaule = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = male_hair_fp1_05
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    accessory = male_beard_western_01
+                }
+                accessory = {
+				    mode = add
+				    gene = headgear
+				    template = dwarf_royalty_headgear
+				    accessory = male_headgear_secular_western_high_nobility_01
+			    }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = religious_clothes_western
+                    accessory = male_clothes_secular_western_nobility_03_high
+                }
+                accessory = {
+				    mode = add
+				    gene = cloaks
+				    template = barbershop_cloaks_lotr
+				    accessory = male_frankish_royal_sagum_01
+			    }			
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofaule
+                    this = character:lineofaule
+                }
+            }
+        }
+lineofyavanna = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = female_hair_western_02
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = silvan_high_clothes
+                    accessory = female_clothes_silvan_nobility_02_high
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = lotr_unique_headgear
+                    accessory = female_headgear_thranduil_01
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = all_cloaks
+                    accessory = female_cloaks_secular_western_royalty_01
+                    type = female
+                }	
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofyavanna
+                    this = character:lineofyavanna
+                }
+            }
+        }
+lineofnessa = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = female_hair_custom_21
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = umbarean_high_clothes
+                    accessory = shiera_dress_01
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = elven_high_headgear
+                    accessory = female_headgear_elven_nobility_03
+                    type = female
+                }
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = no_legwear
+				    value = 0.0
+				    type = female
+			    }
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofnessa
+                    this = character:lineofnessa
+                }
+            }
+        }
+lineofvana = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = female_hair_fp2_iberian_christian_01
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = galadriel_cloak
+                    accessory = f_cloaks_sec_ep2_galadriel_01
+                    type = female 
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = noldor_high_clothes
+                    accessory = female_clothes_secular_crownlands_dress_galadriel
+                    type = female				 
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = wedding_headgear
+                    accessory = f_headgear_spec_ep2_western_wedding
+                    type = female
+                }
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = no_legwear
+				    value = 0.0
+				    type = female
+			    }
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofvana
+                    this = character:lineofvana
+                }
+            }
+        }
+lineofnienna = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = female_hair_custom_27
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = barbershop_cloaks_lotr
+                    accessory = female_cloaks_elven_calaquendi
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = noldor_low_clothes
+                    accessory = female_clothes_secular_crownlands_dress_03
+                    type = female				 
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = elven_high_headgear
+                    accessory = female_headgear_elven_nobility_01
+                    type = female
+                }
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = no_legwear
+				    value = 0.0
+				    type = female
+			    }
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofnienna
+                    this = character:lineofnienna
+                }
+            }
+        }
+lineofmandos = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = male_hair_custom_17
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    value = 0.0
+                }
+                accessory = {
+				mode = add
+				    gene = headgear
+				    template = lotr_unique_headgear
+				    accessory = male_headgear_nazgul
+			    }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = nazgul_clothes
+                    accessory = male_clothes_nazgul
+                }			
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofmandos
+                    this = character:lineofmandos
+                }
+            }
+        }
+lineofvaire = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = female_hair_fp2_iberian_muslim_01_common
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = all_cloaks
+                    accessory = female_northern_fur_coat_01
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = noldor_high_clothes
+                    accessory = female_clothes_secular_crownlands_dress_01
+                    type = female				 
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = elven_high_headgear
+                    accessory = female_headgear_elven_nobility_01
+                    type = female
+                }
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = no_legwear
+				    value = 0.0
+				    type = female
+			    }
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofvaire
+                    this = character:lineofvaire
+                }
+            }
+        }
+lineoflorien = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = m_hair_fp3_iranian_01
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    value = 0.0
+                }
+                accessory = {
+				mode = add
+				    gene = headgear
+				    template = elven_high_headgear
+				    accessory = male_headgear_elven_nobility_02
+			    }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = barbershop_cloaks_sp2
+                    accessory = m_cloaks_sec_sp2_western_imp_01
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = elven_high_clothes
+                    accessory = male_clothes_secular_western_nobility_02_high
+                }			
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineoflorien
+                    this = character:lineoflorien
+                }
+            }
+        }
+lineofeste = {
+		dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = female_hair_custom_41
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = barbershop_cloaks_lotr
+                    accessory = female_cloaks_elven_calaquendi
+                    type = female
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = vanyar_high_clothes
+                    accessory = female_clothes_vanyar_nobility_02_high
+                    type = female				 
+                }
+                accessory = {
+                    mode = add
+                    gene = headgear
+                    template = umbar_low_headgear
+                    accessory = f_headgear_sec_ep3_byzantine_era1_com_01
+                    type = female
+                }
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = no_legwear
+				    value = 0.0
+				    type = female
+			    }
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineofeste
+                    this = character:lineofeste
+                }
+            }
+        }
+lineoforome = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = agot_hairstyles
+                    accessory = male_valyrian_loose_hair_02
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    accessory = m_beard_fp3_iranian_02
+                }
+                accessory = {
+				    mode = add
+				    gene = headgear
+				    template = dunlending_high_headgear
+				    accessory = male_Circlets_Western_Small_Leather_Pearls
+			    }
+                 accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = barbershop_cloaks_lotr
+                    accessory = male_cloaks_secular_dwarven_nobility_01
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = dunedain_high_clothes
+                    accessory = male_clothes_dunedain_ranger_nobility_01_high
+                }	
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = barbershop_legwear_lotr
+                    accessory = male_lasgalendrim_pants_01
+			    }		
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineoforome
+                    this = character:lineoforome
+                }
+            }
+        }
+lineoftulkas = {
+        dna_modifiers = {
+                accessory = {
+                    mode = add
+                    gene = hairstyles
+                    template = all_hairstyles
+                    accessory = male_hair_northern_02
+                }
+                accessory = {
+                    mode = add
+                    gene = beards
+                    template = all_beards
+                    accessory = male_beard_western_01
+                }
+                accessory = {
+				    mode = add
+				    gene = headgear
+				    template = elven_high_headgear
+				    accessory = male_headgear_elven_nobility_03
+			    }
+                 accessory = {
+                    mode = add
+                    gene = cloaks
+                    template = barbershop_cloaks_fp1
+                    accessory = male_furs_secular_fp1_nobility_03
+                }
+                accessory = {
+                    mode = add
+                    gene = clothes
+                    template = northmen_high_clothes
+                    accessory = male_clothes_secular_northern_nobility_02_high
+                }	
+                accessory = {
+				    mode = add
+				    gene = legwear
+				    template = barbershop_legwear_lotr
+                    accessory = male_boots_special_dragon_rider_01
+			    }		
+                accessory = {
+                    mode = modify
+                    gene = eye_accessory
+                    template = ainur_eyes
+                    value = 1.0
+                }
+            }
+            weight = {
+                base = 0
+                modifier = {
+                    add = 999
+                    exists = this
+                    exists = character:lineoftulkas
+                    this = character:lineoftulkas
+                }
+            }
+        }
+}

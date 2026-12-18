@@ -1,0 +1,154 @@
+placeholder_characters_accessories = {
+	usage = game
+	selection_behavior = max
+	priority = 20
+
+lineoferu1 = {
+    dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = all_hairstyles
+                accessory = male_hair_western_07
+            }
+            accessory = {
+                mode = add
+                gene = beards
+                template = all_beards
+                accessory = male_beard_rtt_01
+            }
+            accessory = {
+                mode = add
+                gene = clothes
+                template = maia_saruman_clothes
+                accessory = male_clothes_maia_saruman
+            }	
+            accessory = {
+                mode = modify
+                gene = eye_accessory
+                template = ainur_eyes
+                value = 1.0
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 999
+                exists = this
+                exists = character:lineoferu1
+                this = character:lineoferu1
+            }
+        }
+    }
+    lineoferu2 = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = all_hairstyles
+                accessory = male_hair_western_07
+            }
+            accessory = {
+                mode = add
+                gene = beards
+                template = all_beards
+                accessory = male_beard_rtt_01
+            }
+            accessory = {
+                mode = add
+                gene = clothes
+                template = maia_saruman_clothes
+                accessory = male_clothes_maia_saruman
+            }	
+            accessory = {
+                mode = modify
+                gene = eye_accessory
+                template = ainur_eyes
+                value = 1.0
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 999
+                exists = this
+                exists = character:lineoferu2
+                this = character:lineoferu2
+            }
+        }
+    }
+    lineoferu3 = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = all_hairstyles
+                accessory = male_hair_western_07
+            }
+            accessory = {
+                mode = add
+                gene = beards
+                template = all_beards
+                accessory = male_beard_rtt_01
+            }
+            accessory = {
+                mode = add
+                gene = clothes
+                template = maia_saruman_clothes
+                accessory = male_clothes_maia_saruman
+            }	
+            accessory = {
+                mode = modify
+                gene = eye_accessory
+                template = ainur_eyes
+                value = 1.0
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 999
+                exists = this
+                exists = character:lineoferu3
+                this = character:lineoferu3
+            }
+        }
+    }
+    lineoferu4 = {
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = hairstyles
+                template = all_hairstyles
+                accessory = male_hair_western_07
+            }
+            accessory = {
+                mode = add
+                gene = beards
+                template = all_beards
+                accessory = male_beard_rtt_01
+            }
+            accessory = {
+                mode = add
+                gene = clothes
+                template = maia_saruman_clothes
+                accessory = male_clothes_maia_saruman
+            }	
+            accessory = {
+                mode = modify
+                gene = eye_accessory
+                template = ainur_eyes
+                value = 1.0
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 999
+                exists = this
+                exists = character:lineoferu4
+                this = character:lineoferu4
+            }
+        }
+    }
+}
