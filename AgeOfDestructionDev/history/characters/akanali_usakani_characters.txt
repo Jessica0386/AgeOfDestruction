@@ -1,0 +1,2585 @@
+﻿#############################
+#############################
+########## USAKANI ##########
+#############################
+#############################
+
+#################
+# House Ludajin #
+#################
+# Tribe in eastern Usakan
+
+lineoludajin1 = {
+	name = Ludaji
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = vengeful
+	trait = sadistic
+	trait = generous
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 6
+	intrigue = 4
+	learning = 2
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	8210.2.13 = {
+		birth = yes
+	}
+
+	8227.10.5 = {
+		add_spouse = lineoludajin2
+	}
+
+	8259.2.25 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineoludajin2 = {
+	name = Makawa
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = temperate
+	trait = forgiving
+
+	diplomacy = 6
+	martial = 2
+	stewardship = 3
+	intrigue = 4
+	learning = 3
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	8210.6.19 = {
+		birth = yes
+	}
+
+	8278.8.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin3 = {
+	name = Ojahar
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin1
+	mother = lineoludajin2
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = ambitious
+	trait = diligent
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 4
+	prowess = 10
+
+	trait = education_martial_3
+
+	8231.12.20 = {
+		birth = yes
+	}
+
+	8257.4.22 = {
+		add_spouse = lineoludajin4
+	}
+
+	8284.7.12 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+lineoludajin4 = {
+	name = Kani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = calm
+	trait = content
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 7
+	intrigue = 1
+	learning = 3
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	8233.6.1 = {
+		birth = yes
+	}
+
+	8304.3.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin5 = {
+	name = Diganyad
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin3
+	mother = lineoludajin4
+
+	sexuality = bisexual
+
+	trait = gluttonous
+	trait = cynical
+	trait = just
+
+	diplomacy = 3
+	martial = 9
+	stewardship = 10
+	intrigue = 3
+	learning = 3
+	prowess = 6
+
+	trait = education_martial_4
+
+	8264.1.3 = {
+		birth = yes
+	}
+
+	8297.7.23 = {
+		add_spouse = lineoludajin6
+	}
+
+	8332.10.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin6 = {
+	name = Dowali
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = zealous
+	trait = trusting
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 1
+	intrigue = 6
+	learning = 1
+	prowess = 4
+
+	trait = education_martial_4
+
+	8264.6.14 = {
+		birth = yes
+	}
+
+	8307.7.24 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+lineoludajin7 = {
+	name = Ayo
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin5
+	mother = lineoludajin6
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = forgiving
+	trait = calm
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 3
+	intrigue = 4
+	learning = 4
+	prowess = 2
+
+	trait = education_martial_2
+
+	8302.1.5 = {
+		birth = yes
+	}
+
+	8334.12.11 = {
+		add_spouse = lineoludajin8
+	}
+
+	8373.9.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin8 = {
+	name = Sikawa
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = homosexual
+
+	trait = stubborn
+	trait = compassionate
+	trait = vengeful
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 6
+	intrigue = 7
+	learning = 7
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	8304.5.21 = {
+		birth = yes
+	}
+
+	8382.9.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin9 = {
+	name = Kiwano
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin7
+	mother = lineoludajin8
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = lustful
+	trait = paranoid
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 3
+	intrigue = 8
+	learning = 7
+	prowess = 2
+
+	trait = education_intrigue_2
+
+	8342.4.4 = {
+		birth = yes
+	}
+
+	8375.9.9 = {
+		add_spouse = lineoludajin10
+	}
+
+	8426.11.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin10 = {
+	name = Gewani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = impatient
+	trait = brave
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 8
+	intrigue = 8
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	8343.3.28 = {
+		birth = yes
+	}
+
+	8408.3.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin11 = {
+	name = Ayo
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin9
+	mother = lineoludajin10
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = just
+	trait = impatient
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 3
+	intrigue = 8
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	8382.2.14 = {
+		birth = yes
+	}
+
+	8415.11.22 = {
+		add_spouse = lineoludajin12
+	}
+
+	8450.12.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin12 = {
+	name = Furani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = craven
+	trait = vengeful
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 3
+	intrigue = 7
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	8384.3.8 = {
+		birth = yes
+	}
+
+	8425.12.25 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+lineoludajin13 = {
+	name = Ayamido
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin11
+	mother = lineoludajin12
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = greedy
+	trait = paranoid
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 3
+	intrigue = 7
+	learning = 1
+	prowess = 6
+
+	trait = education_intrigue_1
+
+	8418.2.9 = {
+		birth = yes
+	}
+
+	8447.8.23 = {
+		add_spouse = lineoludajin14
+	}
+
+	8498.9.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin14 = {
+	name = Amadi
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = humble
+	trait = lustful
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 7
+	prowess = 5
+
+	trait = education_stewardship_3
+
+	8415.2.14 = {
+		birth = yes
+	}
+
+	8487.11.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin15 = {
+	name = Kiwano
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin13
+	mother = lineoludajin14
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = ambitious
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 3
+	intrigue = 8
+	learning = 3
+	prowess = 5
+
+	trait = education_martial_1
+
+	8448.6.3 = {
+		birth = yes
+	}
+
+	8475.6.3 = {
+		add_spouse = lineoludajin16
+	}
+
+	8497.9.28 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineoludajin16 = {
+	name = Senari
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = chaste
+	trait = just
+	trait = wrathful
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 3
+	intrigue = 3
+	learning = 7
+	prowess = 5
+
+	trait = education_learning_1
+
+	8448.11.12 = {
+		birth = yes
+	}
+
+	8513.2.28 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+lineoludajin17 = {
+	name = Igo
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin15
+	mother = lineoludajin16
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = patient
+	trait = generous
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 5
+	intrigue = 7
+	learning = 7
+	prowess = 4
+
+	trait = education_intrigue_4
+
+	8480.5.8 = {
+		birth = yes
+	}
+
+	8505.11.8 = {
+		add_spouse = lineoludajin18
+	}
+
+	8532.5.6 = {
+		death = { death_reason = death_crushed }
+	}
+}
+
+lineoludajin18 = {
+	name = Furani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = arrogant
+	trait = brave
+	trait = sadistic
+
+	diplomacy = 2
+	martial = 2
+	stewardship = 4
+	intrigue = 6
+	learning = 5
+	prowess = 3
+
+	trait = education_intrigue_3
+
+	8479.10.12 = {
+		birth = yes
+	}
+
+	8562.2.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin19 = {
+	name = Fumanya
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin17
+	mother = lineoludajin18
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = just
+	trait = greedy
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 6
+	intrigue = 3
+	learning = 1
+	prowess = 2
+
+	trait = education_martial_3
+
+	8506.5.12 = {
+		birth = yes
+	}
+
+	8539.6.10 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+lineoludajin20 = { #WotR ruler
+	name = Kiwano
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin17
+	mother = lineoludajin18
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = patient
+	trait = calm
+
+	diplomacy = 17
+	martial = 3
+	stewardship = 9
+	intrigue = 6
+	learning = 11
+	prowess = 3
+
+	trait = education_diplomacy_4
+
+	8508.8.28 = {
+		birth = yes
+	}
+
+	8531.8.1 = {
+		add_spouse = lineoludajin21
+		give_nickname = nick_the_collector
+		effect = {
+			add_character_flag = had_nickname_event
+		}
+	}
+
+	8573.5.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin21 = {
+	name = Fumanya
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = chaste
+	trait = craven
+	trait = paranoid
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 4
+	intrigue = 4
+	learning = 5
+	prowess = 5
+
+	trait = education_martial_3
+
+	8509.4.13 = {
+		birth = yes
+	}
+
+	8573.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin22 = {
+	name = Adebayo
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin17
+	mother = lineoludajin18
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = ambitious
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 2
+	intrigue = 7
+	learning = 5
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	8511.8.20 = {
+		birth = yes
+	}
+
+	8538.7.1 = {
+		add_spouse = lineoludajin23
+	}
+
+	8589.8.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin23 = {
+	name = Yoside
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = stubborn
+	trait = zealous
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 5
+	intrigue = 6
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_3
+
+	8512.6.15 = {
+		birth = yes
+	}
+
+	8592.9.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin24 = {
+	name = Adanaya
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin17
+	mother = lineoludajin18
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = compassionate
+	trait = calm
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 5
+	intrigue = 4
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_3
+
+	8512.5.24 = {
+		birth = yes
+	}
+
+	8588.7.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin25 = {
+	name = Jolen
+
+	dynasty = dynasty_ludajin
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineoludajin17
+	mother = lineoludajin18
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = shy
+	trait = patient
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 5
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_2
+
+	8514.4.6 = {
+		birth = yes
+	}
+
+	8540.7.25 = {
+		add_spouse = lineoludajin26
+	}
+
+	8581.11.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineoludajin26 = {
+	name = Adana
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = calm
+	trait = lazy
+
+	diplomacy = 3
+	martial = 11
+	stewardship = 3
+	intrigue = 3
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	8511.2.25 = {
+		birth = yes
+	}
+
+	8593.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+######################
+# Line of Kulakamuul #
+######################
+#Tribe in northeastern Usakan
+
+linekulakamuui1 = {
+	name = Kulakamuul
+
+	dynasty = dynasty_kulakamuuli
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = temperate
+	trait = arrogant
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 5
+	intrigue = 3
+	learning = 7
+	prowess = 4
+
+	trait = education_learning_3
+
+	8353.12.12 = {
+		birth = yes
+	}
+
+	8379.3.23 = {
+		add_spouse = linekulakamuui2
+	}
+
+	8413.4.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui2 = {
+	name = Senari
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = temperate
+	trait = lazy
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 4
+	intrigue = 4
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_4
+
+	8362.2.14 = {
+		birth = yes
+	}
+
+	8440.9.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui3 = {
+	name = Ade
+
+	dynasty = dynasty_kulakamuuli
+	religion = faith_duraki
+	culture = usakani
+
+	father = linekulakamuui1
+	mother = linekulakamuui2
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = vengeful
+	trait = chaste
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 4
+	intrigue = 3
+	learning = 5
+	prowess = 6
+
+	trait = education_learning_2
+
+	8397.5.15 = {
+		birth = yes
+	}
+
+	8426.12.14 = {
+		add_spouse = linekulakamuui4
+	}
+
+	8458.2.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui4 = {
+	name = Dowali
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = craven
+	trait = cynical
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 5
+	intrigue = 6
+	learning = 6
+	prowess = 3
+
+	trait = education_intrigue_2
+
+	8397.11.21 = {
+		birth = yes
+	}
+
+	8471.3.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui5 = {
+	name = Ojahar
+
+	dynasty = dynasty_kulakamuuli
+	religion = faith_duraki
+	culture = usakani
+
+	father = linekulakamuui3
+	mother = linekulakamuui4
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = forgiving
+	trait = diligent
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 5
+	intrigue = 2
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_1
+
+	8435.12.18 = {
+		birth = yes
+	}
+
+	8452.9.14 = {
+		add_spouse = linekulakamuui6
+	}
+
+	8516.2.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui6 = {
+	name = Adanaya
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = forgiving
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 4
+	intrigue = 6
+	learning = 3
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	8433.1.5 = {
+		birth = yes
+	}
+
+	8505.10.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui7 = {
+	name = Igo
+
+	dynasty = dynasty_kulakamuuli
+	religion = faith_duraki
+	culture = usakani
+
+	father = linekulakamuui5
+	mother = linekulakamuui6
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = vengeful
+	trait = humble
+
+	diplomacy = 6
+	martial = 8
+	stewardship = 4
+	intrigue = 4
+	learning = 1
+	prowess = 4
+
+	trait = education_martial_1
+
+	8468.8.7 = {
+		birth = yes
+	}
+
+	8494.9.26 = {
+		add_spouse = linekulakamuui8
+	}
+
+	8544.8.13 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linekulakamuui8 = {
+	name = Alagire
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = zealous
+	trait = chaste
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 5
+	intrigue = 6
+	learning = 6
+	prowess = 3
+
+	trait = education_martial_2
+
+	8465.4.22 = {
+		birth = yes
+	}
+
+	8528.8.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui9 = {
+	name = Enitaan
+
+	dynasty = dynasty_kulakamuuli
+	religion = faith_duraki
+	culture = usakani
+
+	father = linekulakamuui7
+	mother = linekulakamuui8
+
+	sexuality = heterosexual
+
+	trait = vengeful
+	trait = paranoid
+	trait = greedy
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 7
+	intrigue = 4
+	learning = 9
+	prowess = 9
+
+	trait = education_learning_4
+
+	8505.10.9 = {
+		birth = yes
+	}
+
+	8522.2.3 = {
+		add_spouse = linekulakamuui10
+	}
+
+	8582.2.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui10 = {
+	name = Furani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = just
+	trait = arrogant
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 1
+	intrigue = 5
+	learning = 1
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	8505.3.25 = {
+		birth = yes
+	}
+
+	8566.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linekulakamuui11 = {
+	name = Dowali
+	female = yes
+	dynasty = dynasty_kulakamuuli
+
+	religion = faith_duraki
+	culture = usakani
+
+	father = linekulakamuui9
+	mother = linekulakamuui10
+
+	sexuality = heterosexual
+
+	8523.10.19 = {
+		birth = yes
+	}
+
+	8583.10.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+###################
+#Line of Diganjad #
+###################
+#Tribe in central Usakan
+
+linediganyadi1 = {
+	name = Diganyad
+
+	dynasty = dynasty_diganyadi
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	8344.1.12 = {
+		birth = yes
+	}
+
+	8369.1.10 = {
+		add_spouse = linediganyadi2
+	}
+
+	8406.8.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi2 = {
+	name = Kani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 1
+	intrigue = 6
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_3
+
+	8352.8.23 = {
+		birth = yes
+	}
+
+	8430.10.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi3 = {
+	name = Ayamido
+
+	dynasty = dynasty_diganyadi
+	religion = faith_duraki
+	culture = usakani
+
+	father = linediganyadi1
+	mother = linediganyadi2
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = humble
+	trait = sadistic
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 9
+	intrigue = 4
+	learning = 4
+	prowess = 3
+
+	trait = education_stewardship_4
+
+	8388.2.5 = {
+		birth = yes
+	}
+
+	8413.9.18 = {
+		add_spouse = linediganyadi4
+	}
+
+	8450.10.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi4 = {
+	name = Alagire
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = lazy
+
+	diplomacy = 1
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 8
+	prowess = 9
+
+	trait = education_learning_2
+
+	8391.6.1 = {
+		birth = yes
+	}
+
+	8424.6.26 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+linediganyadi5 = {
+	name = Gumahar
+
+	dynasty = dynasty_diganyadi
+	religion = faith_duraki
+	culture = usakani
+
+	father = linediganyadi3
+	mother = linediganyadi4
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = patient
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	8414.11.8 = {
+		birth = yes
+	}
+
+	8430.9.16 = {
+		add_spouse = linediganyadi6
+	}
+
+	8453.1.6 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+linediganyadi6 = {
+	name = Alagire
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = compassionate
+	trait = just
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 4
+	intrigue = 6
+	learning = 7
+	prowess = 7
+
+	trait = education_learning_1
+
+	8413.1.19 = {
+		birth = yes
+	}
+
+	8473.6.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi7 = {
+	name = Jolen
+
+	dynasty = dynasty_diganyadi
+	religion = faith_duraki
+	culture = usakani
+
+	father = linediganyadi5
+	mother = linediganyadi6
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = shy
+	trait = forgiving
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 3
+	intrigue = 9
+	learning = 1
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	8451.2.12 = {
+		birth = yes
+	}
+
+	8478.11.12 = {
+		add_spouse = linediganyadi8
+	}
+
+	8511.10.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi8 = {
+	name = Tenise
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = just
+	trait = honest
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	8450.4.13 = {
+		birth = yes
+	}
+
+	8529.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi9 = {
+	name = Ludaji
+
+	dynasty = dynasty_diganyadi
+	religion = faith_duraki
+	culture = usakani
+
+	father = linediganyadi7
+	mother = linediganyadi8
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = brave
+	trait = just
+	trait = physique_good_1
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 2
+	intrigue = 1
+	learning = 4
+	prowess = 6
+
+	trait = education_martial_3
+
+	8481.10.14 = {
+		birth = yes
+	}
+
+	8512.9.2 = {
+		add_spouse = linediganyadi10
+	}
+
+	8559.1.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linediganyadi10 = {
+	name = Ifema
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = forgiving
+	trait = lustful
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 4
+	intrigue = 2
+	learning = 5
+	prowess = 5
+
+	trait = education_martial_2
+
+	8479.6.27 = {
+		birth = yes
+	}
+
+	8546.1.14 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+linediganyadi11 = {
+	name = Ifema
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+	dynasty = dynasty_diganyadi
+
+	father = linediganyadi9
+	mother = linediganyadi10
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = humble
+	trait = lustful
+
+	diplomacy = 7
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 6
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	8512.8.18 = {
+		birth = yes
+	}
+
+	8589.12.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+#####################
+#Tribe of Eguundayo #
+#####################
+#Tribe in central Usakan
+
+lineeguundayo1 = {
+	name = Eguundayo
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	8333.3.24 = {
+		birth = yes
+	}
+
+	8361.8.10 = {
+		add_spouse = lineeguundayo2
+	}
+
+	8404.8.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo2 = {
+	name = Gelesi
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 1
+	intrigue = 6
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_3
+
+	8344.11.26 = {
+		birth = yes
+	}
+
+	8411.5.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo3 = {
+	name = Diganyad
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo1
+	mother = lineeguundayo2
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = humble
+	trait = sadistic
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 9
+	intrigue = 4
+	learning = 4
+	prowess = 3
+
+	trait = education_stewardship_4
+
+	8375.11.11 = {
+		birth = yes
+	}
+
+	8406.9.2 = {
+		add_spouse = lineeguundayo4
+	}
+
+	8452.2.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo4 = {
+	name = Gelesi
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = lazy
+
+	diplomacy = 1
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 8
+	prowess = 9
+
+	trait = education_learning_2
+
+	8375.4.17 = {
+		birth = yes
+	}
+
+	8428.10.2 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+lineeguundayo5 = {
+	name = Kulakamuul
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo3
+	mother = lineeguundayo4
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = patient
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	8415.4.7 = {
+		birth = yes
+	}
+
+	8432.6.1 = {
+		add_spouse = lineeguundayo6
+	}
+
+	8459.4.14 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+lineeguundayo6 = {
+	name = Samure
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = compassionate
+	trait = just
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 4
+	intrigue = 6
+	learning = 7
+	prowess = 7
+
+	trait = education_learning_1
+
+	8415.7.26 = {
+		birth = yes
+	}
+
+	8496.5.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo7 = {
+	name = Eguundayo
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo5
+	mother = lineeguundayo6
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = shy
+	trait = forgiving
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 3
+	intrigue = 9
+	learning = 1
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	8445.5.28 = {
+		birth = yes
+	}
+
+	8480.10.13 = {
+		add_spouse = lineeguundayo8
+	}
+
+	8506.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo8 = {
+	name = Ayadele
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = just
+	trait = honest
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	8447.6.5 = {
+		birth = yes
+	}
+
+	8515.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo9 = {
+	name = Rugani
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo7
+	mother = lineeguundayo8
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = brave
+	trait = ambitious
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 2
+	intrigue = 1
+	learning = 4
+	prowess = 6
+
+	trait = education_martial_2
+
+	8487.4.5 = {
+		birth = yes
+	}
+
+	8510.9.1 = {
+		add_spouse = lineeguundayo10
+	}
+
+	8567.4.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo10 = {
+	name = Folami
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = forgiving
+	trait = lustful
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 4
+	intrigue = 2
+	learning = 5
+	prowess = 5
+
+	trait = education_martial_2
+
+	8484.1.21 = {
+		birth = yes
+	}
+
+	8553.10.23 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+lineeguundayo11 = {
+	name = Furani
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo9
+	mother = lineeguundayo10
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = humble
+	trait = lustful
+
+	diplomacy = 7
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 6
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	8516.11.9 = {
+		birth = yes
+	}
+
+	8586.11.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo12 = {
+	name = Idowu
+
+	dynasty = dynasty_eguundayo
+	religion = faith_duraki
+	culture = usakani
+
+	father = lineeguundayo9
+	mother = lineeguundayo10
+
+	sexuality = heterosexual
+
+	8520.8.6 = {
+		birth = yes
+	}
+
+	8540.6.7 = {
+		add_spouse = lineeguundayo13
+	}
+
+	8605.10.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineeguundayo13 = {
+	name = Haware
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	8520.11.5 = {
+		birth = yes
+	}
+
+	8591.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+#Mûsanes Bandit-Tribe
+linemusanes1 = {
+	name = Farisi
+	female = yes
+
+	dynasty = dynasty_musanes
+	religion = faith_indur
+	culture = usakani
+
+	sexuality = homosexual
+
+	trait = arrogant
+	trait = stubborn
+	trait = greedy
+	trait = gallowsbait
+	trait = adventurer
+
+	diplomacy = 8
+	martial = 7
+	stewardship = 9
+	intrigue = 4
+	learning = 2
+	prowess = 12
+
+	trait = education_stewardship_3
+
+	8263.1.4 = {
+		birth = yes
+	}
+	8283.2.5 = {
+		effect = {
+			set_relation_lover = { reason = lover_history target = character:linemusanes2 }
+		}
+	}
+	8284.6.6 = {
+		give_nickname = nick_the_Queen_of_Thieves
+		effect = {
+			add_trait_xp = {
+				trait = gallowsbait
+				track = bandit
+				value = {
+					integer_range = {
+						min = medium_lifestyle_random_xp_low
+						max = medium_lifestyle_random_xp_high
+					}
+				}
+			}
+		}
+	}
+
+	8304.12.2 = {
+		death = { death_reason = death_execution }
+	}
+}
+
+linemusanes2 = {
+	name = Ayoa
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = bisexual
+
+	trait = compassionate
+	trait = trusting
+	trait = arbitrary
+	trait = beauty_good_2
+	trait = seducer
+
+	diplomacy = 8
+	martial = 2
+	stewardship = 4
+	intrigue = 7
+	learning = 3
+	prowess = 3
+
+	trait = education_intrigue_2
+
+	8264.9.2 = {
+		birth = yes
+	}
+
+	8283.6.7 = {
+		employer = linemusanes1
+	}
+
+	8292.1.11 = {
+		death = { death_reason = death_consumption }
+	}
+}
+### LIBERATOR OF THE USAKANI ###
+
+tanturakliberator1 = {
+	name = Eguundayo
+	religion = faith_duraki
+	dynasty = dynasty_tanturakliberator
+	culture = usakani
+
+	trait = strong
+	trait = populist_leader
+	trait = brave
+	trait = ambitious
+	trait = wrathful
+	trait = vengeful
+	trait = scarred
+	trait = giant
+
+	6861.11.18 = {
+		birth = yes
+	}
+	6908.2.6 = {
+		give_nickname = nick_the_liberator_tanturak
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	6947.12.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+########################
+## Tribe of Masamavin ##
+########################
+
+linemasamavin1 = { #LW Conqueror
+	name = Vimana #Radova_a_n
+
+	dynasty = dynasty_masamavin
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = ambitious
+	trait = zealous
+	trait = lifestyle_mystic
+	trait = intellect_good_1
+
+	diplomacy = 8
+	martial = 9
+	stewardship = 9
+	intrigue = 4
+	learning = 9
+	prowess = 10
+
+	trait = education_learning_4
+
+	8251.11.5 = {
+		birth = yes
+	}
+
+	8268.1.1 = {
+		add_spouse = linemasamavin2
+		effect = {
+			add_trait_xp = {
+				trait = lifestyle_mystic
+				value = {
+					integer_range = {
+						min = medium_lifestyle_random_xp_low
+						max = medium_lifestyle_random_xp_high
+					}
+				}
+			}
+		}
+	}
+
+	8333.12.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemasamavin2 = {
+	name = Qa_a_ma_a_riya
+	female = yes
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = diligent
+	trait = calm
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 9
+	intrigue = 6
+	learning = 8
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	8250.10.12 = {
+		birth = yes
+	}
+
+	8333.12.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemasamavin3 = {
+	name = Da_a_rtoyir
+
+	dynasty = dynasty_masamavin
+	religion = faith_duraki
+	culture = usakani
+
+	father = linemasamavin1
+	mother = linemasamavin2
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = honest
+	trait = stubborn
+	trait = intellect_good_1
+
+	diplomacy = 8
+	martial = 3
+	stewardship = 6
+	intrigue = 4
+	learning = 4
+	prowess = 2
+
+	trait = education_diplomacy_2
+
+	8270.3.4 = {
+		birth = yes
+	}
+
+
+	8347.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+#########################
+# Tribe of Dirsakoûnikä #
+#########################
+
+linedirsakounika1 = { #LW
+	name = Veyo_o_no_o_mor
+
+	dynasty = dynasty_dirsakounika
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = temperate
+	trait = lustful
+	trait = irritable
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 6
+	intrigue = 4
+	learning = 5
+	prowess = 3
+
+	trait = education_stewardship_2
+
+	8227.8.5 = {
+		birth = yes
+	}
+
+	8250.1.1 = {
+		add_spouse = linedirsakounika2
+	}
+
+	8303.12.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedirsakounika2 = {
+	name = Ha_a_li_i_ma
+	female = yes
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = compassionate
+	trait = trusting
+
+	diplomacy = 6
+	martial = 8
+	stewardship = 6
+	intrigue = 7
+	learning = 9
+	prowess = 3
+
+	trait = education_learning_3
+
+	8233.11.5 = {
+		birth = yes
+	}
+
+
+	8277.3.22 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+linedirsakounika3 = {
+	name = Vise_e_lak
+
+	dynasty = dynasty_dirsakounika
+	religion = faith_duraki
+	culture = usakani
+
+	father = linedirsakounika1
+	mother = linedirsakounika2
+
+	sexuality = homosexual
+
+	trait = gluttonous
+	trait = wrathful
+	trait = brave
+	trait = strong
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 7
+	intrigue = 8
+	learning = 3
+	prowess = 10
+
+	trait = education_martial_3
+
+	8252.7.24 = {
+		birth = yes
+	}
+
+	8323.12.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedirsakounika4 = {
+	name = Qa_a_li_i_na_a_r
+
+	dynasty = dynasty_dirsakounika
+	religion = faith_duraki
+	culture = usakani
+
+	father = linedirsakounika1
+	mother = linedirsakounika2
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = arbitrary
+	trait = lustful
+	trait = rakish
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 5
+	intrigue = 6
+	learning = 5
+	prowess = 3
+
+	trait = education_intrigue_1
+
+	8260.1.5 = {
+		birth = yes
+	}
+
+
+	8295.12.1 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+### Assortment of Randos ###
+
+randomusakani1 = {
+	name = Zora_a_n
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	8500.1.1 = {
+		birth = yes
+	}
+
+	8562.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+randomusakani2 = {
+	name = Sa_a_lave_e_n
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	8500.1.1 = {
+		birth = yes
+	}
+
+	8562.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+randomusakani3 = {
+	name = Biyorna
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	8500.1.1 = {
+		birth = yes
+	}
+
+	8562.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+randomusakani4 = {
+	name = Da_a_rtoyir
+
+	religion = faith_duraki
+	culture = usakani
+
+	sexuality = heterosexual
+
+	8500.1.1 = {
+		birth = yes
+	}
+
+	8562.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Adewale the Pirate ###
+lineofadewale1 = {
+	name = Adewale
+
+	religion = faith_ormal_pirate
+	culture = usakani
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = just
+	trait = diligent
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 5
+	intrigue = 9
+	learning = 5
+	prowess = 10
+
+	trait = education_intrigue_4
+	trait = lifestyle_mariner
+	trait = lifestyle_blademaster
+
+	6852.5.19 = {
+		birth = yes
+	}
+	
+	6881.3.1 = {
+		effect = {
+			add_trait_xp = {
+				trait = lifestyle_mariner
+				value = 35
+			}
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 80
+			}
+		}
+		employer = linekenway1
+	}
+
+	6949.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}

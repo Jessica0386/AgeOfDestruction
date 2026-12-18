@@ -1,0 +1,927 @@
+﻿###########################
+###########################
+########## VALAR ##########
+###########################
+###########################
+
+lineofmanwe = { # Manwë, Elder King of Arda, Viceregent of Eru, Lord of the Breath of Arda, and King of the Valar, One of the Aratar, and the greatest of the Valar after the fall of Melkor
+	name = Manw_e_e
+	dna = manwe_dna
+
+	dynasty = dynasty_Manwe
+	religion = faith_ainur			
+	culture = valar
+	
+	father = lineoferu1
+
+	sexuality = heterosexual				
+	
+	trait = compassionate
+	trait = just
+	trait = content
+	trait = forgiving
+	
+	disallow_random_traits = yes	
+
+	diplomacy = 100
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 100
+	prowess = 100
+	
+	trait = education_diplomacy_5
+	trait = education_learning_5	
+	trait = beauty_good_3
+	trait = physique_good_3
+	trait = intellect_good_2
+	trait = lifestyle_archivist
+	trait = lifestyle_hunter
+	trait = scholar
+	trait = diplomat
+	trait = theologian
+	trait = valar
+	trait = lifestyle_poet # Manwe is a lover of poetry
+	trait = family_first
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Sulimo
+		effect = {
+			learn_language = language_quenya
+			add_trait_xp = {
+				trait = lifestyle_hunter
+				track = falconer
+				value = 100
+			}
+			add_trait_xp = {
+				trait = lifestyle_archivist
+				track = historian
+				value = 100
+			}
+			add_trait_xp = {
+				trait = lifestyle_poet
+				value = 100
+			}
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:sword }
+		}
+	}
+
+	1.2.1 = {
+		add_spouse = lineofvarda
+		set_relation_soulmate = character:lineofvarda
+		set_relation_friend = {
+			target = character:lineofulmo
+			reason = manwe_ulmo_friends
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofvarda = { # Varda Elentári, Queen of the Stars, one of the Aratar, greatest of the Valier and most revered of Valar amoung the Elves 
+	name = Varda
+	dna = varda_dna
+
+	dynasty = dynasty_varda
+	religion = faith_ainur			
+	culture = valar
+	female = yes		
+
+	sexuality = heterosexual		
+	
+	trait = zealous
+	trait = just
+	trait = diligent
+	trait = compassionate
+
+	disallow_random_traits = yes
+
+	diplomacy = 100
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 100
+	prowess = 70
+	
+	trait = education_diplomacy_5
+	trait = education_learning_5	
+	trait = beauty_good_3
+	trait = intellect_good_3
+	trait = shrewd
+   	trait = valar
+	trait = diplomat
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Elentari
+		effect = {
+			learn_language = language_quenya
+		}		
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofulmo = { # Ulmo, King of the Sea and Lord of the Deep, One of the Aratar, Ally to Manwe and the friend of Elves and Men
+	name = Ulmo
+	dna = ulmo_dna
+
+	dynasty = dynasty_ulmo
+	religion = faith_ainur			
+	culture = valar						
+	
+	sexuality = asexual
+	
+	trait = compassionate
+	trait = just
+	trait = patient
+	trait = diligent
+	
+	disallow_random_traits = yes
+
+	diplomacy = 100
+	martial = 100
+	stewardship = 50
+	intrigue = 50
+	learning = 50
+	prowess = 80
+	
+	trait = education_diplomacy_5
+	trait = education_martial_5	
+	trait = intellect_good_3
+	trait = physique_good_3
+	trait = shrewd
+	trait = valar
+	trait = lifestyle_mariner 
+	trait = diplomat
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes		
+			
+		give_nickname = nick_Earentur
+			effect = {
+				learn_language = language_quenya
+				add_trait_xp = {
+					trait = lifestyle_mariner
+					value = 100
+				}	
+			}
+		}
+
+	1.2.1 = {
+		set_relation_friend = {
+			target = character:lineofmanwe
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofaule = { # Aulë the Smith, also known as Mahal. One of the Aratar, and the master of crafts and all the substances of which Arda is made. He is also the creator of the Dwarves, whom he made in secret without Eru's permission, and thus was punished by being put to sleep until the end of the world.
+	name = Aul_e_e
+	dna = aule_dna
+
+	dynasty = dynasty_aule
+	religion = faith_ainur			
+	culture = valar					
+
+	sexuality = heterosexual
+	
+	trait = compassionate
+	trait = generous
+	trait = impatient
+	trait = diligent
+	
+	disallow_random_traits = yes
+	
+	diplomacy = 50
+	martial = 50
+	stewardship = 100
+	intrigue = 50
+	learning = 100
+	prowess = 70
+	
+	trait = education_learning_4
+	trait = education_stewardship_5	
+	trait = physique_good_3
+	trait = intellect_good_1
+	trait = strong
+	trait = valar
+	trait = lifestyle_miner
+	trait = lifestyle_artifact_crafting
+	trait = enchanter
+	trait = excavator
+	trait = artificer
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes		
+		
+		give_nickname = nick_Navatar
+			effect = {
+			learn_language = language_quenya
+				add_trait_xp = {
+					trait = lifestyle_artifact_crafting
+					track = weapon_smith
+					value = 100
+					}
+				add_trait_xp = {
+					trait = lifestyle_artifact_crafting
+					track = armour_smith
+					value = 100
+					}
+				add_trait_xp = {
+					trait = lifestyle_artifact_crafting
+					track = enchanting_smith
+					value = 100
+					}
+				add_trait_xp = {
+					trait = lifestyle_artifact_crafting
+					track = jewel_smith
+					value = 100
+					}
+				add_trait_xp = {
+					trait = lifestyle_miner
+					track = hewer
+					value = 100
+					}
+				add_trait_xp = {
+					trait = lifestyle_miner
+					track = prospector
+					value = 100
+				}
+			}
+		}
+		
+	1.2.1 = {
+		add_spouse = lineofyavanna
+		set_relation_soulmate = character:lineofyavanna
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofyavanna = { # Yavanna Kementári, Queen of the Earth, Giver of Fruits, and one of the Aratar
+	name = Yavanna
+	dna = yavanna_dna_a
+
+	dynasty = dynasty_yavanna
+	religion = faith_ainur			
+	culture = valar
+	female = yes				
+
+	father = lineoferu3
+	
+	sexuality = heterosexual
+	
+	trait = compassionate
+	trait = temperate
+	trait = fickle
+	trait = brave
+	
+	disallow_random_traits = yes	
+
+	diplomacy = 100
+	martial = 50
+	stewardship = 100
+	intrigue = 50
+	learning = 50
+	prowess = 70
+	
+	trait = education_diplomacy_4
+	trait = education_stewardship_5
+	trait = beauty_good_2
+	trait = intellect_good_3
+	trait = valar
+	trait = lifestyle_gardener
+	trait = shrewd 
+	trait = lifestyle_herbalist
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Kementari
+		effect = {
+			learn_language = language_quenya
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofnienna = { # Nienna Núri, Lady of Mercy, Sorrow and Mourning, One of the Aratar
+	name = Nienna
+	dna = nienna_dna_a
+
+	dynasty = dynasty_nienna
+	religion = faith_ainur			
+	culture = valar
+	female = yes				
+
+	father = lineoferu2
+	
+	sexuality = asexual
+	
+	trait = compassionate
+	trait = generous
+	trait = trusting
+	trait = content
+
+	disallow_random_traits = yes
+
+	diplomacy = 100
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 75
+	prowess = 50
+	
+	trait = education_diplomacy_5
+	trait = education_learning_4	
+	trait = beauty_good_2
+	trait = intellect_good_2
+	trait = valar
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Nuri	
+		effect = {
+			learn_language = language_quenya
+		}	
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineoforome = { # Oromë Aldaron, the Hunter, known to the Sindar as Tauron, and to the Rohirrim as Béma, One of the Aratar, and the greatest hunter in all of Arda. He is also the master of horses and hounds, and is said to have been the first to ride a horse, Nahar, in Arda.
+	name = Orom_e_e
+	dna = orome_dna_a
+
+	dynasty = dynasty_orome
+	religion = faith_ainur			
+	culture = valar
+
+	father = lineoferu4
+	
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = stubborn
+	trait = gregarious
+	trait = brave
+	
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 100
+	stewardship = 50
+	intrigue = 50
+	learning = 50
+	prowess = 70
+	
+	trait = education_martial_5	
+	trait = education_martial_prowess_4
+	trait = physique_good_2
+	trait = beauty_good_2
+	trait = strong
+	trait = athletic
+	trait = valar
+	trait = lifestyle_hunter
+	trait = lifestyle_blademaster
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes		
+		
+		give_nickname = nick_Aldaron
+			effect = {
+				learn_language = language_quenya
+				add_trait_xp = {
+					trait = lifestyle_hunter
+					track = hunter
+					value = 100
+				}
+				add_trait_xp = {
+					trait = lifestyle_blademaster
+					value = 100
+				}
+			}
+		}
+
+	1.2.1 = {
+		add_spouse = lineofvana
+		set_relation_soulmate = {
+			target = character:lineofvana
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofvana = { # Vána the Ever-young, Sister of Yavanna, and the Queen of Flowers, One of the Aratar, amoung the fairest of the Valier. She is also the spouse of Oromë, and is said to reside in Valimar, and where she walks flowers bloom.
+	name = V_ana
+	dna = vana_dna_a
+
+	dynasty = dynasty_vana
+	religion = faith_ainur			
+	culture = valar
+	female = yes		
+
+	father = lineoferu3		
+	
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = generous
+	trait = honest
+	trait = compassionate
+	
+	disallow_random_traits = yes
+
+	diplomacy = 75
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 50
+	prowess = 50
+	
+	trait = education_diplomacy_4	
+	trait = beauty_good_3
+	trait = valar
+	trait = lifestyle_reveler
+	trait = lifestyle_gardener
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes
+			
+		give_nickname = nick_Tuivana	
+		effect = {
+			learn_language = language_quenya
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			add_trait_xp = {
+				trait = lifestyle_reveler
+				value = 100
+			}
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofmandos = { # Námo Fëanturi, Doomsmen of the Valar, Master of the Halls of Mandos where the spirits of the dead dwell until they are reincarnated, and one of the Aratar
+	name = N_amo
+	dna = mandos_dna_a
+
+	dynasty = dynasty_mandos
+	religion = faith_ainur			
+	culture = valar			
+
+	father = lineoferu2
+	
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = stubborn
+	trait = calm
+	trait = just
+
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 50
+	stewardship = 50
+	intrigue = 100
+	learning = 100
+	prowess = 70
+	
+	trait = education_learning_5
+	trait = education_intrigue_5
+	trait = beauty_good_3
+	trait = intellect_good_3
+	trait = scholar
+	trait = theologian
+	trait = valar
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Mandos	
+		effect = {
+			learn_language = language_quenya
+		}	
+	}
+
+	1.2.1 = {
+		add_spouse = lineofvaire
+		set_relation_soulmate = character:lineofvaire 
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofvaire = { # Vairë the Weaver, the spouse of Mandos, and the weaver of the tapestry of all of Arda, where she weaves the deeds of all living things in Arda.
+	name = Vair_e_e
+	dna = vaire_dna_a
+
+	dynasty = dynasty_vaire
+	religion = faith_ainur			
+	culture = valar
+	female = yes				
+	
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = honest
+	trait = calm
+	trait = compassionate
+	
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 75
+	prowess = 50
+	
+	trait = education_learning_3
+	trait = beauty_good_2
+	trait = lifestyle_archivist
+	trait = valar
+		
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Quentare
+		effect = {
+			learn_language = language_quenya
+			add_trait_xp = {
+				trait = lifestyle_archivist
+				track = historian
+				value = 100
+			}
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineoflorien = { # Irmo Fëanturi, Master of Dreams. He dwells in the gardens of Lórien, where he is said to be the master of visions and dreams, and he is one of the Aratar
+	name = Irmo
+	dna = irmo_dna
+
+	dynasty = dynasty_lorien
+	religion = faith_ainur			
+	culture = valar		
+
+	father = lineoferu2
+
+	sexuality = heterosexual
+	
+	trait = generous
+	trait = content
+	trait = calm
+	trait = humble
+
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 100
+	prowess = 50
+	
+	trait = education_learning_4
+	trait = valar
+	trait = lifestyle_mystic
+	trait = loyal 
+	trait = intellect_good_2
+	trait = beauty_good_1
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes	
+		
+		give_nickname = nick_Feanturi
+		effect = {
+			learn_language = language_quenya
+			add_trait_xp = {
+				trait = lifestyle_mystic
+				value = 100
+			}
+		}		
+	}
+
+	1.2.1 = {
+		add_spouse = lineofeste
+		set_relation_soulmate = character:lineofeste
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofeste = { # Estë the Healer, the spouse of Irmo, and the gentle healer of hurts and weariness.
+	name = Est_e_e
+	dna = este_dna_a
+
+	dynasty = dynasty_este
+	religion = faith_ainur			
+	culture = valar
+	female = yes				
+	
+	sexuality = heterosexual
+
+	trait = patient
+	trait = humble
+	trait = compassionate
+	trait = calm
+
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 75
+	prowess = 50
+	
+	trait = education_learning_3
+	trait = beauty_good_2
+	trait = valar
+	trait = lifestyle_physician
+	trait = loyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes
+			
+		give_nickname = nick_Moicamba		
+		effect = {
+			learn_language = language_quenya
+			add_trait_xp = {
+				trait = lifestyle_physician
+				value = 100
+			}
+		}
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineoftulkas = { # Tulkas Astoldo, The Champion of Valinor, strongest in might and the most valiant of the Valar, and the last of the Valar to enter into Arda. He is also the greatest warrior in all of Arda, and is said to be the only one of the Valar who could rival Melkor in combat. And ever were they enemies.
+	name = Tulkas
+	dna = tulkas_dna_b
+
+	dynasty = dynasty_tulkas
+	religion = faith_ainur			
+	culture = valar		
+
+	sexuality = heterosexual
+	
+	trait = gregarious
+	trait = trusting
+	trait = wrathful
+	trait = brave
+
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 100
+	stewardship = 50
+	intrigue = 50
+	learning = 50
+	prowess = 100
+	
+	trait = education_martial_5
+	trait = education_martial_prowess_5
+	trait = physique_good_3
+	trait = whole_of_body
+	trait = strong
+	trait = athletic
+	trait = valar
+	trait = lifestyle_blademaster
+	trait = lifestyle_reveler
+	trait = gallant 
+	trait = loyal
+	trait = holy_warrior
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes
+			
+		give_nickname = nick_Astaldo
+		effect = {
+			learn_language = language_quenya
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 100
+			}
+			add_trait_xp = {
+				trait = holy_warrior
+				value = 100
+			}
+			add_trait_xp = {
+				trait = lifestyle_reveler
+				value = 100
+			}
+		}
+	}
+
+	1.2.1 = {
+		add_spouse = lineofnessa
+		set_relation_soulmate = character:lineofnessa
+	}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+lineofnessa = { # Nessa the Dancer, the spouse of Tulkas, and the swiftest of the Valar, and the most agile. She is said to be the most graceful of all the Valier, and is also a great lover of dancing and running. And where she runs deer's run with her, yet she can outrun them all.
+	name = Nessa
+	dna = nessa_dna_a
+
+	dynasty = dynasty_nessa
+	religion = faith_ainur			
+	culture = valar
+	female = yes		
+
+	father = lineoferu4		
+	
+	sexuality = heterosexual
+
+	trait = patient
+	trait = humble
+	trait = compassionate
+	trait = eccentric
+	
+	disallow_random_traits = yes
+
+	diplomacy = 50
+	martial = 50
+	stewardship = 50
+	intrigue = 50
+	learning = 75
+	prowess = 50
+	
+	trait = education_learning_3
+	trait = physique_good_2
+	trait = beauty_good_3
+	trait = valar
+	trait = lifestyle_reveler
+	trait = loyal
+	trait = athletic
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes		
+		
+		give_nickname = nick_Liltar
+			effect = {
+				learn_language = language_quenya
+				add_trait_xp = {
+					trait = lifestyle_reveler
+					value = 100
+				}
+			}	
+		}
+	
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+}
+
+### UVALAR ###
+
+lineofmelkor = { # Morgoth Bauglir, The First Dark Lord of Arda, brother of Manwe, and the greatest of the Valar before his fall. He is also the master of all evil in Arda, and the greatest enemy of all the Children of Eru, and the most powerful being in all of Arda, and is said that he knew in greatest amount the mind of Eru.
+	name = Melkor
+	dna = melkor_dna
+	
+	dynasty = dynasty_morgoth
+	religion = dark_worship		
+	culture = valar_fallen		
+
+	father = lineoferu1
+
+	sexuality = bisexual
+	
+	trait = sadistic
+	trait = arrogant
+	trait = wrathful
+	trait = ambitious
+
+	disallow_random_traits = yes
+
+	diplomacy = 35
+	martial = 100
+	stewardship = 50
+	intrigue = 75
+	learning = 50
+	prowess = 100
+	
+	trait = education_martial_5
+	trait = education_martial_prowess_5
+	trait = education_intrigue_3
+	trait = physique_good_3
+	trait = beauty_good_3
+	trait = intellect_good_2
+	trait = valar
+	trait = torturer
+	trait = schemer
+	trait = disloyal
+			
+	1.1.1 = { # Enters into Arda	
+		birth = yes
+		
+		effect = {
+			learn_language = language_quenya
+			learn_language = language_sindarin
+			add_character_flag = has_scripted_appearance
+			add_character_flag = ai_immune_to_mental_breaks
+			add_character_flag = no_auto_family	
+			}
+			give_nickname = nick_Bauglir
+		}
+
+	1.3.1 = {
+		effect = {
+			dynasty = { add_dynasty_prestige_level = 10 }
+		}
+	}
+
+	1495.1.1 = {
+		create_character_memory = {
+				type = nemesis_killed_by_me			
+				participants = {
+					dead_relation = character:lineoffinwe1
+				}
+			}
+		}
+	
+	1495.1.2 = {
+		name = "Morgoth"
+	}
+	
+	2090.12.12 = {
+		death = {death_reason = death_sauron}
+	}
+}

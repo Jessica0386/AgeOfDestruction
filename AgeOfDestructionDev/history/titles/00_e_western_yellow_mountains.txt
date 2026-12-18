@@ -1,0 +1,970 @@
+
+##################################
+## THE WESTERN YELLOW MOUNTAINS ##
+##################################
+
+#### Empire of the Western Yellow Mountains ####
+#e_western_yellow_mountains = {}
+
+### Kingdom of Blackflame (k_blackflame) ###
+# k_blackflame = {}
+
+## Duchy of Kurdurasi (d_kurdurasi) ##
+d_kurdurasi = {
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni3 #Gimla_a_n
+	}
+	8426.1.10 = {
+		holder = lineofbruni5a #Aglara_a_n
+	}
+	8521.2.23 = {
+		holder = lineofbruni9 #Be_e_lzagar
+	}
+	8583.4.28 = {
+		holder = lineofbruni11 #Arnuzi_i_r
+	}
+}
+c_kurdurasi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 10
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni3 #Gimla_a_n
+	}
+	8426.1.10 = {
+		holder = lineofbruni5a #Aglara_a_n
+	}
+	8521.2.23 = {
+		holder = lineofbruni9 #Be_e_lzagar
+		liege = d_kurdurasi
+	}
+	8583.4.28 = {
+		holder = lineofbruni11 #Arnuzi_i_r
+	}
+}
+c_khebabarsa = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 7
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni3 #Gimla_a_n
+	}
+	8426.1.10 = {
+		holder = lineofbruni5a #Aglara_a_n
+	}
+	8521.2.23 = {
+		holder = lineofbruni9 #Be_e_lzagar
+		liege = d_kurdurasi
+	}
+	8583.4.28 = {
+		holder = lineofbruni11 #Arnuzi_i_r
+	}
+}
+c_nudmekhem = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 8
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni3 #Gimla_a_n
+	}
+	8426.1.10 = {
+		holder = lineofbruni5a #Aglara_a_n
+	}
+	8521.2.23 = {
+		holder = lineofbruni13 #Pharazo_o_n
+		liege = d_kurdurasi
+	}
+	8595.11.3 = {
+		holder = lineofbruni16 #Ta_a_rikmaga_a_n
+	}
+}
+c_buzraminam = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 7
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni5 #Khodu_u_l
+		liege = d_kurdurasi
+	}
+	8426.1.10 = {
+		holder = lineofbruni21 #Nimrukha_a_z
+
+	}
+	8527.11.3 = {
+		holder = lineofbruni23 #Sapazi_i_r
+	}
+	8628.7.4 = {
+		holder = lineofbruni24 #Zimrazu_u_l
+	}
+}
+c_zelemekhem = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 6
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni5 #Khodu_u_l
+	}
+	8426.1.10 = {
+		holder = lineofbruni21 #Nimrukha_a_z
+		liege = d_kurdurasi
+	}
+	8527.11.3 = {
+		holder = lineofbruni24 #Zimrazu_u_l
+	}
+	8648.3.21 = {
+		holder = lineofbruni26 #Inzilurud
+	}
+}
+c_hailin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7979.10.8 = {
+		holder = lineofbruni0 #Br_uni
+		change_development_level = 6
+		government = feudal_government
+	}
+	8134.3.8 = {
+		holder = lineofbruni1 #Bhormu_u_
+	}
+	8244.4.21 = {
+		holder = lineofbruni3 #Gimla_a_n
+	}
+	8426.1.10 = {
+		holder = lineofbruni5a #Aglara_a_n
+	}
+	8521.2.23 = {
+		holder = lineofbruni13 #Pharazo_o_n
+		liege = d_kurdurasi
+	}
+	8610.2.28 = {
+		holder = lineofbruni24 #Do_o_lguzagar
+	}
+}
+
+## Duchy of Naradumu (d_naradumu) ##
+# d_naradumu = {}
+c_azaghazahar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_amdaruadad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_libokhafush = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_lubrugarith = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6578.02.16 = {
+		holder = lineoftokkal1
+		change_development_level = 4
+		government = orcish_government
+	}
+	6663.08.23 = {
+		holder = lineoftokkal3
+	}
+	6698.03.17 = {
+		holder = lineoftokkal5
+	}
+	6720.08.10 = {
+		holder = lineoftokkal6
+	}
+	6725.04.26 = {
+		holder = lineoftokkal8
+	}
+	6783.12.25 = {
+		holder = lineoftokkal13
+	}
+	6822.09.28 = {
+		holder = lineoftokkal17
+	}
+	6869.04.15 = {
+		holder = lineoftokkal19
+	}
+	6897.07.17 = {
+		holder = lineoftokkal23
+	}
+	6944.11.21 = {
+		holder = lineoftokkal26
+	}
+	6951.03.23 = {
+		holder = lineoftokkal29
+	}
+	7011.04.16 = {
+		holder = lineoftokkal30
+	}
+	7047.12.03 = {
+		holder = lineoftokkal33
+	}
+	8000.1.1 = { #Axes of Nargubraz destroy the goblins
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nulumiriz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+### Kingdom of Shulkâbbad (k_shulkabbad) ###
+# k_shulkabbad = {}
+
+## Duchy of Khairîn (d_khairin) ##
+c_narabbad_dum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nudmakhmith = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_tahfamut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_siginalith = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_kifanin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_imganmazal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Dûminudul (d_duminudul) ##
+# d_duminudul = {}
+c_athrur_khatda = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8239.5.12 = {
+		holder = lineukkri1
+		change_development_level = 4
+		government = orcish_government
+	}
+
+	8284.7.15 = {
+		holder = lineukkri3
+		change_development_level = 4
+		government = orcish_government
+	}
+
+	8285.9.15 = {
+		holder = lineukkri4
+		change_development_level = 4
+		government = orcish_government
+	}
+	8342.7.15 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zudkhashmur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	8239.5.12 = {
+		holder = lineukkri1
+		change_development_level = 4
+		government = orcish_government
+	}
+
+	8284.7.15 = {
+		holder = lineukkri3
+		change_development_level = 4
+		government = orcish_government
+	}
+
+	8285.9.15 = {
+		holder = lineukkri4
+		change_development_level = 4
+		government = orcish_government
+	}
+	8342.7.15 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Rukshul-dîm (d_rukshul_dim) ##
+# d_rukshul_dim = {}
+c_agar_binakmath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_sigarin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6536.12.15 = {
+		holder = lineofkarakka1
+		change_development_level = 4
+		government = orcish_government
+	}
+	6622.01.19 = {
+		holder = lineofkarakka4
+	}
+	6647.05.10 = {
+		holder = lineofkarakka7
+	}
+	6700.03.23 = {
+		holder = lineofkarakka8
+	}
+	6723.12.08 = {
+		holder = lineofkarakka10
+	}
+	6768.05.05 = {
+		holder = lineofkarakka21
+	}
+	6807.02.28 = {
+		holder = lineofkarakka28
+	}
+	6847.09.27 = {
+		holder = lineofkarakka36
+	}
+	6894.11.22 = {
+		holder = lineofkarakka39
+	}
+	6897.07.15 = {
+		holder = lineofkarakka45
+	}
+	6942.01.16 = {
+		holder = lineofkarakka52
+	}
+	6966.05.20 = {
+		holder = lineofkarakka67
+	}
+	6973.07.26 = {
+		holder = lineofkarakka71
+	}
+	7041.06.24 = {
+		holder = lineofkarakka69
+	}
+	7045.01.09 = {
+		holder = lineofkarakka78
+	}
+	7062.05.21 = {
+		holder = lineofrukorak62
+	}
+	7063.02.08 = {
+		holder = lineoftokkal33
+	}
+	8000.1.1 = { #Axes of Nargubraz destroy the goblins
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_tinazun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_ithrarakht = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6635.04.14 = {
+		holder = lineofrukorak1
+		change_development_level = 3
+		government = orcish_government
+	}
+	6717.12.12 = {
+		holder = lineofrukorak5
+	}
+	6749.02.11 = {
+		holder = lineofrukorak7
+	}
+	6789.12.15 = {
+		holder = lineofrukorak9
+	}
+	6834.06.10 = {
+		holder = lineofrukorak12
+	}
+	6854.02.06 = {
+		holder = lineofrukorak19
+	}
+	6867.08.27 = {
+		holder = lineofrukorak20
+	}
+	6915.09.08 = {
+		holder = lineofrukorak27
+	}
+	6939.06.21 = {
+		holder = lineofrukorak39
+	}
+	6970.10.10 = {
+		holder = lineofrukorak37
+	}
+	6976.09.15 = {
+		holder = lineofrukorak45
+	}
+	6986.06.10 = {
+		holder = lineofrukorak54
+	}
+	7021.02.18 = {
+		holder = lineofrukorak65
+	}
+	7044.12.02 = {
+		holder = lineofrukorak62
+	}
+	7063.02.08 = {
+		holder = lineoftokkal33
+	}
+	8000.1.1 = { #Axes of Nargubraz destroy the goblins
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Azrinâl (d_azrinal) ##
+# d_azrinal = {}
+c_ufulnai = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6501.05.17 = {
+		holder = lineofgrigak1
+		change_development_level = 3
+		government = orcish_government
+	}
+	6586.06.02 = {
+		holder = lineofgrigak3
+	}
+	6604.01.13 = {
+		holder = lineofgrigak5
+	}
+	6652.08.08 = {
+		holder = lineofgrigak10
+	}
+	6695.02.04 = {
+		holder = lineofgrigak14
+	}
+	6718.08.05 = {
+		holder = lineofgrigak22
+	}
+	6770.01.19 = {
+		holder = lineofgrigak24
+	}
+	6775.11.17 = {
+		holder = lineofgrigak25
+	}
+	6942.01.16 = {
+		holder = lineofkarakka52
+	}
+	6966.05.20 = {
+		holder = lineofkarakka67
+	}
+	6973.07.26 = {
+		holder = lineofkarakka71
+	}
+	7041.06.24 = {
+		holder = lineofkarakka69
+	}
+	7045.01.09 = {
+		holder = lineofkarakka78
+	}
+	7062.05.21 = {
+		holder = lineofrukorak62
+	}
+	7063.02.08 = {
+		holder = lineoftokkal33
+	}
+	8000.1.1 = { #Axes of Nargubraz destroy the goblins
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zaznur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_imgerul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+
+### Kingdom of Gunduzandâ (k_gunduzanda) ###
+# k_gunduzanda = {}
+
+## Duchy of Kutnarsur (d_kutnarsur) ##
+# d_kutnarsur = {}
+c_zaramgathol = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_mekhemim = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zabadmirdin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_gal_ifnat = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_mudtazhar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Zukhadrêl (d_zukhadrel) ##
+# d_zukhadrel = {}
+c_hubukbarkin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6620.09.02 = {
+		holder = lineofjikirik1
+		change_development_level = 3
+		government = orcish_government
+	}
+	6705.09.25 = {
+		holder = lineofjikirik3
+	}
+	6743.12.16 = {
+		holder = lineofjikirik6
+	}
+	6776.06.21 = {
+		holder = lineofjikirik8
+	}
+	6829.05.13 = {
+		holder = lineofjikirik10
+	}
+	8000.1.1 = { #Axes of Nargubraz destroy the goblins
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8488.11.7 = {
+		holder = linemekkrri1
+		change_development_level = 5
+		government = orcish_government
+	}
+}
+c_sigin_absun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_alfatarsa = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nuluzarum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Uznîm (d_uznim) ##
+# d_uznim = {}
+c_marad_dum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_akrazokriz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_khiminbar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}

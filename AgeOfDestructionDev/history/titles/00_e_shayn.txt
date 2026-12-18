@@ -1,0 +1,4193 @@
+#### Empire of Shayn ####
+
+# e_shayn = {
+# }
+
+### Kingdom of Lyneria ###
+
+k_lyneria = {
+	8532.12.20 = {
+		holder = 0
+	}
+}
+
+## Lynerian League City State Titulars ##
+
+#d_lyneria = {
+#	6711.05.20 = {
+#		holder = lineofcalynor1
+#		de_jure_liege = k_lyneria
+#		government = oligarchy_government
+#	}
+#	6796.04.06 = {
+#		holder = lineofcalynor4
+#	}
+#	6823.01.21 = {
+#		holder = lineofcalynor7
+#	}
+#	6877.10.04 = {
+#		holder = lineofcalynor8
+#	}
+#	6894.03.12 = {
+#		holder = lineofcalynor13
+#	}
+#	6917.04.04 = {
+#		holder = lineofcalynor18
+#	}
+#	6961.09.28 = {
+#		holder = lineofcalynor29
+#	}
+#	6967.10.14 = {
+#		holder = lineofcalynor42
+#	}
+#	7009.09.14 = {
+#		holder = lineofcalynor55
+#	}
+# }
+
+#d_twincities = {
+#	6500.1.1 = {
+#		de_jure_liege = k_lyneria
+#		government = oligarchy_government
+#	}
+#	6726.11.24 = {
+#		holder = lineofnymara1
+#	}
+#	6793.02.15 = {
+#		holder = lineofnymara3
+#	}
+#	6827.06.12 = {
+#		holder = lineofnymara8
+#	}
+#	6836.01.26 = {
+#		holder = lineofnymara11
+#	}
+#	6865.01.21 = {
+#		holder = lineofnymara13
+#	}
+#	6872.01.02 = {
+#		holder = lineofnymara24
+#	}
+#	6923.11.11 = {
+#		holder = lineofnymara34
+#	}
+#	6966.03.19 = {
+#		holder = lineofnymara45
+#	}
+#	6979.02.14 = {
+#		holder = lineofnymara53
+#	}
+#	7013.08.11 = {
+#		holder = lineofnymara63
+#	}
+# }
+
+#d_nymara = {
+#	6500.1.1 = {
+#		de_jure_liege = k_lyneria
+#		government = oligarchy_government
+#	}
+#	6691.01.01 = {
+#		holder = lineofsharynor1
+#	}
+#	6771.07.24 = {
+#		holder = lineofsharynor5
+#	}
+#	6800.05.09 = {
+#		holder = lineofsharynor8
+#	}
+#	6843.03.09 = {
+#		holder = lineofsharynor9
+#	}
+#	6850.06.02 = {
+#		holder = lineofsharynor14
+#	}
+#	6897.05.04 = {
+#		holder = lineofsharynor18
+#	}
+#	6920.06.02 = {
+#		holder = lineofsharynor33
+#	}
+#	6969.06.15 = {
+#		holder = lineofsharynor45
+#	}
+#	6990.09.08 = {
+#		holder = lineofsharynor67
+#	}
+#	7030.10.06 = {
+#		holder = lineofsharynor84
+#	}
+# }
+
+#d_murnak = {
+#	6500.1.1 = {
+#		de_jure_liege = k_lyneria
+#		government = oligarchy_government
+#	}
+#	6731.07.01 = {
+#		holder = lineoflyvara1
+#	}
+#	6797.01.28 = {
+#		holder = lineoflyvara3
+#	}
+#	6832.05.25 = {
+#		holder = lineoflyvara7
+#	}
+#	6875.09.14 = {
+#		holder = lineoflyvara9
+#	}
+#	6909.06.22 = {
+#		holder = lineoflyvara18
+#	}
+#	6954.02.12 = {
+#		holder = lineoflyvara34
+#	}
+#	6996.01.24 = {
+#		holder = lineoflyvara45
+#	}
+#	7027.04.11 = {
+#		holder = lineoflyvara56
+#	}
+# }
+
+## Duchy of Meloria ##
+
+d_meloria = {
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		holder = lineofprenymara5
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8272.12.5 = {
+		holder = lineofnymara1
+	}
+	8293.02.15 = {
+		holder = lineofnymara3
+	}
+	8324.11.21 = { # Lyneria revolts again against Codya, this time sucessfully
+		holder = 0
+	}
+}
+
+c_lyneria = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 26
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6817.9.4 = {
+		holder = lineofrymara1 #Elyaar
+		government = feudal_government
+	}
+	6898.8.10 = {
+		holder = lineofrymara3 #Kal_krii
+	}
+	6902.5.23 = {
+		holder = lineofrymara5 #Vetheove
+	}
+	6948.11.18 = {
+		holder = lineofrymara8 #Amaar
+	}
+	6989.5.7 = {
+		holder = lineofrymara10 #Myrove
+	}
+
+	8211.05.20 = {
+		holder = lineofcalynor1
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		liege = d_meloria
+	}
+	8296.04.06 = {
+		holder = lineofcalynor4
+	}
+	8323.01.21 = {
+		holder = lineofcalynor7
+	}
+	8377.10.04 = {
+		holder = lineofcalynor8
+	}
+	8394.03.12 = {
+		holder = lineofcalynor13
+	}
+	8417.04.04 = {
+		holder = lineofcalynor18
+	}
+	8461.09.28 = {
+		holder = lineofcalynor29
+	}
+	8467.10.14 = {
+		holder = lineofcalynor42
+	}
+	8509.09.14 = {
+		holder = lineofcalynor55
+	}
+}
+
+c_talpharis = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 20
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6865.8.25 = {
+		holder = lineofthalyna1 #Lootima
+		government = feudal_government
+	}
+	6885.2.14 = {
+		holder = lineofthalyna3 #Shaymbam
+	}
+	6944.1.25 = {
+		holder = lineofthalyna6 #Zantara
+	}
+	6962.10.6 = {
+		holder = lineofthalyna9 #Pharambam
+	}
+
+	8200.01.25 = {
+		holder = lineofemayna1
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		liege = d_meloria
+	}
+	8282.09.01 = {
+		holder = lineofemayna3
+	}
+	8302.10.14 = {
+		holder = lineofemayna8
+	}
+	8336.08.11 = {
+		holder = lineofemayna13
+	}
+	8374.01.01 = {
+		holder = lineofemayna16
+	}
+	8384.05.18 = {
+		holder = lineofemayna21
+	}
+	8438.05.16 = {
+		holder = lineofemayna26
+	}
+	8478.09.03 = {
+		holder = lineofemayna39
+	}
+	8502.04.20 = {
+		holder = lineofemayna66
+	}
+	8530.09.16 = {
+		holder = lineofemayna84
+	}
+}
+
+c_lynhar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 25
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6782.8.28 = {
+		holder = lineofelysar1 #Myrove
+		government = feudal_government
+	}
+	6846.10.17 = {
+		holder = lineofelysar3 #Orzandar
+	}
+	6901.9.26 = {
+		holder = lineofelysar5 #Ndaraa
+	}
+	6916.3.4 = {
+		holder = lineofelysar9 #Kaloyaar
+	}
+	6955.2.19 = {
+		holder = lineofelysar11 #Uyarenaar
+	}
+	6995.4.13 = {
+		holder = lineofelysar14 #Thaar
+	}
+
+	8180.1.1 = {
+		holder = lineofprenymara1
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8223.02.15 = {
+		holder = lineofprenymara5
+	}
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		liege = d_meloria
+	}
+	8272.12.5 = {
+		holder = lineofnymara1
+	}
+	8293.02.15 = {
+		holder = lineofnymara3
+	}
+	8327.06.12 = {
+		holder = lineofnymara8
+	}
+	8336.01.26 = {
+		holder = lineofnymara11
+	}
+	8365.01.21 = {
+		holder = lineofnymara13
+	}
+	8372.01.02 = {
+		holder = lineofnymara24
+	}
+	8423.11.11 = {
+		holder = lineofnymara34
+	}
+	8466.03.19 = {
+		holder = lineofnymara45
+	}
+	8479.02.14 = {
+		holder = lineofnymara53
+	}
+	8513.08.11 = {
+		holder = lineofnymara63
+	}
+}
+
+c_lharan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 22
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6726.11.9 = {
+		holder = lineofsylayna1 #Uyiihaym
+		government = feudal_government
+	}
+	6811.1.20 = {
+		holder = lineofsylayna3 #Haruunu
+	}
+	6847.7.2 = {
+		holder = lineofsylayna5 #Nylove
+	}
+	6891.2.12 = {
+		holder = lineofsylayna7 #Taalikaphar
+	}
+	6911.5.3 = {
+		holder = lineofsylayna10 #Lysiimbam
+	}
+	6943.9.11 = {
+		holder = lineofsylayna14 #Naktara
+	}
+	6979.4.9 = {
+		holder = lineofsylayna17 #Pharahaym
+	}
+
+	8209.06.16 = {
+		holder = lineofpharala1
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		liege = d_meloria
+	}
+	8293.10.11 = {
+		holder = lineofpharala3
+	}
+	8316.07.09 = {
+		holder = lineofpharala5
+	}
+	8331.07.21 = {
+		holder = lineofpharala7
+	}
+	8371.05.19 = {
+		holder = lineofpharala11
+	}
+	8383.05.26 = {
+		holder = lineofpharala18
+	}
+	8438.02.11 = {
+		holder = lineofpharala40
+	}
+	8486.07.07 = {
+		holder = lineofpharala42
+	}
+	8498.07.24 = {
+		holder = lineofpharala44
+	}
+	8510.03.11 = {
+		holder = lineofnymara55
+	}
+	8526.03.27 = {
+		holder = lineofsharynor60
+	}
+	8527.11.05 = {
+		holder = lineofnymara71
+	}
+}
+
+c_nymara = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 24
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6732.9.5 = {
+		holder = lineofbelara1 #Haayaar
+		government = feudal_government
+	}
+	6793.11.12 = {
+		holder = lineofbelara3 #Enaama
+	}
+	6855.1.23 = {
+		holder = lineofbelara5 #Zaranataar
+	}
+	6892.11.10 = {
+		holder = lineofbelara7 #Taalikaphar
+	}
+	6936.7.21 = {
+		holder = lineofbelara9 #Elyaar
+	}
+	6947.2.26 = {
+		holder = lineofbelara11 #Uyiihaym
+	}
+	6979.5.17 = {
+		holder = lineofbelara15 #Zantara
+	}
+
+	8191.01.01 = {
+		holder = lineofsharynor1
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8230.9.4 = { # Established as the puppet regime after the Lynerian revolt of 2697
+		liege = d_meloria
+	}
+	8271.07.24 = {
+		holder = lineofsharynor5
+	}
+	8300.05.09 = {
+		holder = lineofsharynor8
+	}
+	8343.03.09 = {
+		holder = lineofsharynor9
+	}
+	8350.06.02 = {
+		holder = lineofsharynor14
+	}
+	8397.05.04 = {
+		holder = lineofsharynor18
+	}
+	8420.06.02 = {
+		holder = lineofsharynor33
+	}
+	8469.06.15 = {
+		holder = lineofsharynor45
+	}
+	8490.09.08 = {
+		holder = lineofsharynor67
+	}
+	8530.10.06 = {
+		holder = lineofsharynor84
+	}
+}
+
+## Duchy of Sylara ##
+
+d_sylara = {
+	8532.12.20 = {
+		holder = 0
+	}
+}
+
+c_pelorna = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 16
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6844.8.5 = {
+		holder = lineofcalisra1 #Naktara
+		government = feudal_government
+	}
+	6912.5.16 = {
+		holder = lineofcalisra3 #Eelchini
+	}
+	6944.3.13 = {
+		holder = lineofcalisra6 #Thatahaym
+	}
+	6997.9.23 = {
+		holder = lineofcalisra8 #Shiiba
+	}
+
+	8220.06.25 = {
+		holder = lineofsylara1
+		government = oligarchy_government
+		liege = e_codya
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8304.07.17 = {
+		holder = lineofsylara3
+	}
+	8312.07.08 = {
+		holder = lineofsylara4
+	}
+	8325.08.20 = {
+		holder = lineofsylara7
+	}
+	8372.03.01 = {
+		holder = lineofsylara12
+	}
+	8431.02.26 = {
+		holder = lineofsylara20
+	}
+	8452.08.06 = {
+		holder = lineofsylara26
+	}
+	8459.04.22 = {
+		holder = lineofsylara33
+	}
+	8470.03.08 = {
+		holder = lineofsylara43
+	}
+	8511.03.14 = {
+		holder = lineofsylara53
+	}
+	8526.11.14 = {
+		holder = lineofsylara59
+	}
+	8532.12.29 = { # Zatanka Coup
+		holder = lineofzantaka1
+	}
+}
+
+c_emelcyn = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 20
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6744.9.1 = {
+		holder = lineofolenor1 #Uyiihaym
+		government = feudal_government
+	}
+	6811.7.24 = {
+		holder = lineofolenor3 #Veshamba
+	}
+	6872.3.5 = {
+		holder = lineofolenor5 #Chaasiyand
+	}
+	6894.11.7 = {
+		holder = lineofolenor7 #Lynnyra
+	}
+	6899.10.28 = {
+		holder = lineofolenor9 #Taalambam
+	}
+	6944.8.16 = {
+		holder = lineofolenor11 #Avarynam
+	}
+	7002.8.27 = {
+		holder = lineofolenor14 #Mbuguumar
+	}
+
+	8212.12.14 = {
+		holder = lineofmurnakor1
+		government = oligarchy_government
+		liege = e_codya
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8290.05.23 = {
+		holder = lineofmurnakor3
+	}
+	8314.08.23 = {
+		holder = lineofmurnakor9
+	}
+	8357.09.07 = {
+		holder = lineofmurnakor15
+	}
+	8382.12.15 = {
+		holder = lineofnymara12
+	}
+	8383.06.03 = {
+		holder = lineofnymara14
+	}
+	8401.01.23 = {
+		holder = lineofsylara13
+	}
+	8413.06.14 = {
+		holder = lineofsylara21
+	}
+	8447.10.11 = {
+		holder = lineofsylara32
+	}
+	8484.01.28 = {
+		holder = lineofsylara48
+	}
+	8513.09.28 = {
+		holder = lineofsylara47
+	}
+	8521.09.22 = {
+		holder = lineofpharala57
+	}
+}
+
+c_murnak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 14
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6722.11.5 = {
+		holder = lineofvylara1 #Vaariiyar
+		government = feudal_government
+	}
+	6798.7.18 = {
+		holder = lineofvylara3 #Aykaafahaym
+	}
+	6831.9.17 = {
+		holder = lineofvylara5 #Ndakar
+	}
+	6858.6.19 = {
+		holder = lineofvylara7 #Zaranataar
+	}
+	6880.8.4 = {
+		holder = lineofvylara9 #Uyiihaym
+	}
+	6920.6.27 = {
+		holder = lineofvylara13 #Enakyn
+	}
+	6971.6.14 = {
+		holder = lineofvylara15 #Veshamba
+	}
+
+	8231.07.01 = {
+		holder = lineoflyvara1
+		government = oligarchy_government
+		liege = e_codya
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8297.01.28 = {
+		holder = lineoflyvara3
+	}
+	8332.05.25 = {
+		holder = lineoflyvara7
+	}
+	8375.09.14 = {
+		holder = lineoflyvara9
+	}
+	8409.06.22 = {
+		holder = lineoflyvara18
+	}
+	8454.02.12 = {
+		holder = lineoflyvara34
+	}
+	8496.01.24 = {
+		holder = lineoflyvara45
+	}
+	8527.04.11 = {
+		holder = lineoflyvara56
+	}
+}
+
+c_calora = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_caryalon = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 12
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6757.7.11 = {
+		holder = lineofthalasor1 #Andazandam
+		government = feudal_government
+	}
+	6823.8.1 = {
+		holder = lineofthalasor3 #Cod_krii
+	}
+	6859.9.25 = {
+		holder = lineofthalasor5 #Faazantar
+	}
+	6898.9.21 = {
+		holder = lineofthalasor7 #Lootima
+	}
+	6931.5.20 = {
+		holder = lineofthalasor9 #Myraolyar
+	}
+	6985.10.26 = {
+		holder = lineofthalasor11 #Thayanar
+	}
+
+
+	8212.12.14 = {
+		holder = lineofmurnakor1
+		liege = e_codya
+	}
+	8290.05.23 = {
+		holder = lineofmurnakor3
+	}
+	8314.08.23 = {
+		holder = lineofmurnakor9
+	}
+	8357.09.07 = {
+		holder = lineofmurnakor15
+	}
+	8382.12.15 = {
+		holder = lineofnymara12
+	}
+	8383.06.03 = {
+		holder = lineofnymara14
+	}
+	8401.01.23 = {
+		holder = lineofsylara13
+	}
+	8413.06.14 = {
+		holder = lineofsylara21
+	}
+	8447.10.11 = {
+		holder = lineofsylara32
+	}
+	8484.01.28 = {
+		holder = lineofsylara48
+	}
+	8513.09.28 = {
+		holder = lineofsylara47
+	}
+	8521.09.22 = {
+		holder = lineofpharala57
+	}
+}
+
+c_nymia = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+b_melynar = {
+	8520.1.1 = {
+		holder = lineofmelynar1
+	}
+}
+
+b_phariel = {
+	8520.1.1 = {
+		holder = lineofelynda92
+	}
+}
+
+## Duchy of Bhal Ghur ##
+
+d_bhal_ghur = {
+	6033.10.10 = {
+		holder = lineoftighan1 #
+	}
+	6094.3.17 = {
+		holder = lineoftighan3 #
+	}
+	6115.11.15 = {
+		holder = lineoftighan5 #
+	}
+	6164.3.10 = {
+		holder = lineoftighan7 #
+	}
+	6195.6.3 = {
+		holder = lineoftighan9 #
+	}
+	6218.11.18 = {
+		holder = lineoftighan11 #
+	}
+	6245.6.24 = {
+		holder = lineoftighan13 #
+	}
+	6257.8.1 = {
+		holder = lineoftighan15 #
+	}
+	6308.3.15 = {
+		holder = lineoftighan17 #
+	}
+	6348.6.7 = {
+		holder = lineoftighan19 #
+	}
+	6387.12.7 = {
+		holder = lineoftighan21 #
+	}
+	6419.4.26 = {
+		holder = lineoftighan23 #
+	}
+	6435.9.25 = {
+		holder = lineoftighan25 #
+	}
+	6473.5.9 = {
+		holder = lineoftighan27 #
+	}
+	6522.11.14 = {
+		holder = lineoftighan29 #
+	}
+	6548.6.18 = {
+		holder = lineoftighan31 #
+	}
+	6579.5.15 = {
+		holder = lineoftighan33 #
+	}
+	6610.7.25 = {
+		holder = lineoftighan35 #
+	}
+	6661.3.2 = {
+		holder = lineoftighan37 #
+	}
+	6679.10.19 = {
+		holder = lineoftighan39 #
+	}
+	6699.8.18 = {
+		holder = lineoftighan41 #
+	}
+	6745.6.19 = {
+		holder = lineoftighan43 #
+	}
+	6767.10.20 = {
+		holder = lineoftighan45 #
+	}
+	6813.9.4 = {
+		holder = lineoftighan47 #
+	}
+	6838.1.1 = {
+		holder = lineoftighan49 #
+	}
+	6845.1.19 = {
+		holder = lineoftighan51 #
+	}
+	6891.5.16 = {
+		holder = lineoftighan53 #
+	}
+	6934.10.8 = {
+		holder = lineoftighan55 #
+	}
+	7300.1.1 = {
+		holder = 0
+	}
+}
+
+c_dru_buta = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6033.10.10 = {
+		holder = lineoftighan1 #
+		change_development_level = 5
+		government = tribal_government
+	}
+	6094.3.17 = {
+		holder = lineoftighan3 #
+	}
+	6115.11.15 = {
+		holder = lineoftighan5 #
+	}
+	6164.3.10 = {
+		holder = lineoftighan7 #
+	}
+	6195.6.3 = {
+		holder = lineoftighan9 #
+	}
+	6218.11.18 = {
+		holder = lineoftighan11 #
+	}
+	6245.6.24 = {
+		holder = lineoftighan13 #
+	}
+	6257.8.1 = {
+		holder = lineoftighan15 #
+	}
+	6308.3.15 = {
+		holder = lineoftighan17 #
+	}
+	6348.6.7 = {
+		holder = lineoftighan19 #
+	}
+	6387.12.7 = {
+		holder = lineoftighan21 #
+	}
+	6419.4.26 = {
+		holder = lineoftighan23 #
+	}
+	6435.9.25 = {
+		holder = lineoftighan25 #
+	}
+	6473.5.9 = {
+		holder = lineoftighan27 #
+	}
+	6522.11.14 = {
+		holder = lineoftighan29 #
+	}
+	6548.6.18 = {
+		holder = lineoftighan31 #
+	}
+	6579.5.15 = {
+		holder = lineoftighan33 #
+	}
+	6610.7.25 = {
+		holder = lineoftighan35 #
+	}
+	6661.3.2 = {
+		holder = lineoftighan37 #
+	}
+	6679.10.19 = {
+		holder = lineoftighan39 #
+	}
+	6699.8.18 = {
+		holder = lineoftighan41 #
+	}
+	6745.6.19 = {
+		holder = lineoftighan43 #
+	}
+	6767.10.20 = {
+		holder = lineoftighan45 #
+	}
+	6813.9.4 = {
+		holder = lineoftighan47 #
+	}
+	6838.1.1 = {
+		holder = lineoftighan49 #
+	}
+	6845.1.19 = {
+		holder = lineoftighan51 #
+	}
+	6891.5.16 = {
+		holder = lineoftighan53 #
+	}
+	6934.10.8 = {
+		holder = lineoftighan55 #
+	}
+	7300.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_bhu_rha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_bru_kha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6033.10.10 = {
+		holder = lineoftighan1 #
+		change_development_level = 7
+		government = tribal_government
+	}
+	6094.3.17 = {
+		holder = lineoftighan3 #
+	}
+	6115.11.15 = {
+		holder = lineoftighan5 #
+	}
+	6164.3.10 = {
+		holder = lineoftighan7 #
+	}
+	6195.6.3 = {
+		holder = lineoftighan9 #
+	}
+	6218.11.18 = {
+		holder = lineoftighan11 #
+	}
+	6245.6.24 = {
+		holder = lineoftighan13 #
+	}
+	6257.8.1 = {
+		holder = lineoftighan15 #
+	}
+	6308.3.15 = {
+		holder = lineoftighan17 #
+	}
+	6348.6.7 = {
+		holder = lineoftighan19 #
+	}
+	6387.12.7 = {
+		holder = lineoftighan21 #
+	}
+	6419.4.26 = {
+		holder = lineoftighan23 #
+	}
+	6435.9.25 = {
+		holder = lineoftighan25 #
+	}
+	6473.5.9 = {
+		holder = lineoftighan27 #
+	}
+	6522.11.14 = {
+		holder = lineoftighan29 #
+	}
+	6548.6.18 = {
+		holder = lineoftighan31 #
+	}
+	6579.5.15 = {
+		holder = lineoftighan33 #
+	}
+	6610.7.25 = {
+		holder = lineoftighan35 #
+	}
+	6661.3.2 = {
+		holder = lineoftighan37 #
+	}
+	6679.10.19 = {
+		holder = lineoftighan39 #
+	}
+	6699.8.18 = {
+		holder = lineoftighan41 #
+	}
+	6745.6.19 = {
+		holder = lineoftighan43 #
+	}
+	6767.10.20 = {
+		holder = lineoftighan45 #
+	}
+	6813.9.4 = {
+		holder = lineoftighan47 #
+	}
+	6838.1.1 = {
+		holder = lineoftighan49 #
+	}
+	6845.1.19 = {
+		holder = lineoftighan51 #
+	}
+	6891.5.16 = {
+		holder = lineoftighan53 #
+	}
+	6934.10.8 = {
+		holder = lineoftighan55 #
+	}
+	7633.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_gal_zu = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_tu_tha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_tha_gan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+	1503.1.1 = {
+		holder = fa_settlement_c_tha_gan_yatali_gan_33
+		government = tribal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1811.1.1 = {
+		holder = fa_settlement_c_tha_gan_yatali_gan_40
+		government = tribal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = fa_settlement_c_tha_gan_yatali_gan_43
+		government = tribal_government
+		liege = 0
+	}
+	1997.1.1 = {
+		holder = fa_settlement_c_tha_gan_yatali_gan_44
+		government = tribal_government
+		liege = 0
+	}
+}
+
+### Kingdom of Gan ###
+
+k_gan = {
+	6871.9.12 = {
+		holder = lineofganaseeyim1 #Enaama # Unites the tribes of Gân into one solid block against the Nazgul threats
+	}
+	6897.4.5 = {
+		holder = lineofganaseeyim4 #Elyaar
+	}
+	6931.2.28 = {
+		holder = lineofganaseeyim8 #Shayag
+	}
+	6958.1.6 = {
+		holder = lineofganaseeyim10 #Thayanag
+	}
+	6962.8.20 = { # Kingdom of Gân collapses
+		holder = 0
+	}
+}
+
+## Duchy of Gan ##
+
+d_gan = {
+	6811.6.21 = {
+		holder = lineofganaseeyim0 #Araaraam # Father of Enaama, a weak ruler, prone to heavy drinking and violent outbursts
+	}
+	6850.6.19 = {
+		holder = lineofganaseeyim1 #Enaama # Unites the tribes of Gân into one solid block against the Nazgul threats
+	}
+	6897.4.5 = {
+		holder = lineofganaseeyim4 #Elyaar
+	}
+	6931.2.28 = {
+		holder = lineofganaseeyim8 #Shayag
+	}
+	6958.1.6 = {
+		holder = lineofganaseeyim10 #Thayanag
+	}
+	6998.1.27 = {
+		holder = 0
+	}
+
+	8427.05.28 = {
+		holder = lineofzaandaoveim8
+	}
+	8469.08.05 = {
+		holder = lineofzaandaoveim16
+	}
+	8496.08.05 = {
+		holder = lineofzaandaoveim20
+	}
+	8525.10.27 = {
+		holder = lineofzaandaoveim22
+	}
+	8537.08.06 = {
+		holder = lineofzaandaoveim26
+	}
+}
+
+c_sengan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+	}
+	6811.6.21 = {
+		holder = lineofganaseeyim0 #Araaraam # Father of Enaama, a weak ruler, prone to heavy drinking and violent outbursts
+		government = tribal_government
+	}
+	6850.6.19 = {
+		holder = lineofganaseeyim1 #Enaama # Unites the tribes of Gân into one solid block against the Nazgul threats
+	}
+	6897.4.5 = {
+		holder = lineofganaseeyim4 #Elyaar
+	}
+	6931.2.28 = {
+		holder = lineofganaseeyim8 #Shayag
+	}
+	6958.1.6 = {
+		holder = lineofganaseeyim10 #Thayanag
+	}
+
+	8150.06.21 = {
+		holder = lineofnginaraaim1
+	}
+	8205.11.27 = {
+		holder = lineofnginaraaim3
+	}
+	8222.08.13 = {
+		holder = lineofnginaraaim11
+	}
+	8281.08.20 = {
+		holder = lineoftalooyazandim10
+	}
+	8297.06.18 = {
+		holder = lineoftalooyazandim18
+	}
+	8311.07.25 = {
+		holder = lineoftalooyazandim24
+	}
+	8320.05.07 = {
+		holder = lineoftalooyazandim25
+	}
+	8350.10.01 = {
+		holder = lineofvetheoveim1
+	}
+	8426.01.10 = {
+		holder = lineofvetheoveim3
+	}
+	8453.03.19 = {
+		holder = lineofvetheoveim8
+	}
+	8468.05.10 = {
+		holder = lineofvetheoveim13
+	}
+	8496.08.05 = {
+		liege = d_gan
+	}
+	8513.04.15 = {
+		holder = lineofvetheoveim21
+	}
+	8526.09.09 = {
+		holder = lineofvetheoveim28
+	}
+	8582.03.26 = {
+		holder = lineofvetheoveim35
+	}
+	8592.09.07 = {
+		holder = lineofvetheoveim36
+	}
+	8594.06.01 = {
+		holder = lineofvetheoveim38
+	}
+}
+
+c_logan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_neruaka = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6811.6.21 = {
+		holder = lineofganaseeyim0 #Araaraam # Father of Enaama, a weak ruler, prone to heavy drinking and violent outbursts
+		government = tribal_government
+	}
+	6850.6.19 = {
+		holder = lineofganaseeyim1 #Enaama # Unites the tribes of Gân into one solid block against the Nazgul threats
+	}
+	6897.4.5 = {
+		holder = lineofganaseeyim4 #Elyaar
+	}
+	6931.2.28 = {
+		holder = lineofganaseeyim8 #Shayag
+	}
+	6958.1.6 = {
+		holder = lineofganaseeyim10 #Thayanag
+	}
+
+	8150.07.02 = {
+		holder = lineoftalooyazandim1
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8216.08.01 = {
+		holder = lineoftalooyazandim3
+	}
+	8230.07.27 = {
+		holder = lineoftalooyazandim5
+	}
+	8251.06.22 = {
+		holder = lineoftalooyazandim12
+	}
+	8281.08.20 = {
+		holder = lineoftalooyazandim10
+	}
+	8297.06.18 = {
+		holder = lineoftalooyazandim18
+	}
+	8311.07.25 = {
+		holder = lineoftalooyazandim24
+	}
+	8320.05.07 = {
+		holder = lineoftalooyazandim25
+	}
+	8350.03.19 = {
+		holder = lineofzaandaoveim1
+	}
+	8407.02.02 = {
+		holder = lineofzaandaoveim3
+	}
+	8427.05.28 = {
+		holder = lineofzaandaoveim8
+	}
+	8469.08.05 = {
+		holder = lineofzaandaoveim16
+	}
+	8496.08.05 = {
+		holder = lineofzaandaoveim20
+	}
+	8525.10.27 = {
+		holder = lineofzaandaoveim22
+	}
+	8537.08.06 = {
+		holder = lineofzaandaoveim26
+	}
+}
+
+c_thathase = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 3
+	}
+	6811.6.21 = {
+		holder = lineofganaseeyim0 #Araaraam # Father of Enaama, a weak ruler, prone to heavy drinking and violent outbursts
+		government = tribal_government
+	}
+	6850.6.19 = {
+		holder = lineofganaseeyim1 #Enaama # Unites the tribes of Gân into one solid block against the Nazgul threats
+	}
+	6897.4.5 = {
+		holder = lineofganaseeyim4 #Elyaar
+	}
+	6931.2.28 = {
+		holder = lineofganaseeyim8 #Shayag
+	}
+	6958.1.6 = {
+		holder = lineofganaseeyim10 #Thayanag
+	}
+
+	8150.07.01 = {
+		holder = lineofuyaruyiraim1
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8204.11.19 = {
+		holder = lineofuyaruyiraim4
+	}
+	8226.01.15 = {
+		holder = lineofuyaruyiraim6
+	}
+	8276.09.08 = {
+		holder = lineofuyaruyiraim9
+	}
+	8308.10.23 = {
+		holder = lineofuyaruyiraim18
+	}
+	8350.03.19 = {
+		holder = lineofzaandaoveim1
+	}
+	8407.02.02 = {
+		holder = lineofzaandaoveim3
+	}
+	8427.05.28 = {
+		holder = lineofzaandaoveim8
+	}
+	8469.08.05 = {
+		holder = lineofzaandaoveim16
+	}
+	8496.08.05 = {
+		holder = lineofzaandaoveim20
+	}
+	8525.10.27 = {
+		holder = lineofzaandaoveim22
+	}
+	8537.08.06 = {
+		holder = lineofzaandaoveim26
+	}
+}
+
+c_andaham = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+	}
+	6778.7.27 = {
+		holder = lineofvetheozandim1 #Lhavetheve
+		government = tribal_government
+	}
+	6855.7.28 = {
+		holder = lineofvetheozandim3 #Ndeenar
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6905.11.21 = {
+		holder = lineofvetheozandim5 #Haayaarma
+	}
+	6935.1.21 = {
+		holder = lineofvetheozandim7 #Zaandaove
+	}
+	6962.8.20 = { # Kingdom of Gân collapses
+		liege = 0
+	}
+	6971.4.27 = {
+		holder = lineofvetheozandim11 #Zantara
+	}
+
+	8150.08.06 = {
+		holder = lineoflysiihaykim1
+		liege = 0
+	}
+	8285.01.01 = {
+		liege = e_mumakan
+	}
+	8227.12.04 = {
+		holder = lineoflysiihaykim3
+	}
+	8252.07.14 = {
+		holder = lineoflysiihaykim14
+	}
+	8273.01.16 = {
+		holder = lineoflysiihaykim15
+	}
+	8298.02.06 = {
+		holder = lineoflysiihaykim31
+	}
+	8306.08.06 = {
+		holder = lineoflysiihaykim55
+	}
+	8327.1.1 = { # Tributaries break away after coup
+		liege = 0
+	}
+	8344.12.13 = {
+		holder = lineoflysiihaykim41
+	}
+	8350.02.24 = {
+		holder = lineofusaraetheim1
+	}
+	8436.07.05 = {
+		holder = lineofusaraetheim3
+	}
+	8442.07.09 = {
+		holder = lineofusaraetheim7
+	}
+	8453.07.06 = {
+		holder = lineofusaraetheim11
+	}
+	8494.11.05 = {
+		holder = lineofusaraetheim22
+	}
+	8496.08.05 = {
+		liege = d_gan
+	}
+	8517.04.26 = {
+		holder = lineofusaraetheim27
+	}
+}
+
+c_mocharak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 3
+	}
+	6724.1.9 = {
+		holder = lineofnginaveovim1 #Marak_mbam
+		government = tribal_government
+	}
+	6787.8.16 = {
+		holder = lineofnginaveovim3 #Orzandar
+	}
+	6837.10.28 = {
+		holder = lineofnginaveovim5 #Myrove
+	}
+	6869.12.11 = {
+		holder = lineofnginaveovim7 #Aavoyr_mbam
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6914.3.15 = {
+		holder = lineofnginaveovim9 #Kallyram
+	}
+	6962.8.20 = { # Kingdom of Gân collapses
+		liege = 0
+	}
+	6978.9.7 = {
+		holder = lineofnginaveovim13 #Kantir
+	}
+	7015.2.19 = {
+		holder = lineofnginaveovim15 #Kal_eel
+	}
+
+	8150.01.08 = {
+		holder = lineofaykaafahaymim1
+		liege = 0
+	}
+	8222.08.06 = {
+		holder = lineofaykaafahaymim3
+	}
+	8248.10.27 = {
+		holder = lineofaykaafahaymim9
+	}
+	8266.08.03 = {
+		holder = lineofaykaafahaymim21
+	}
+	8277.09.11 = {
+		holder = lineofaykaafahaymim39
+	}
+	8325.12.16 = {
+		holder = lineofaykaafahaymim44
+	}
+	8333.12.11 = {
+		holder = lineofaykaafahaymim57
+	}
+	8335.01.06 = {
+		holder = lineofaykaafahaymim51
+	}
+	8350.01.22 = {
+		holder = lineoftahmoyaaim1
+	}
+	8424.12.22 = {
+		holder = lineoftahmoyaaim3
+	}
+	8447.05.13 = {
+		holder = lineoftahmoyaaim9
+	}
+	8468.11.12 = {
+		holder = lineoftahmoyaaim28
+	}
+	8513.01.20 = {
+		holder = lineoftahmoyaaim31
+	}
+	8531.12.20 = {
+		holder = lineoftahmoyaaim36
+	}
+	8550.10.13 = {
+		holder = lineoftahmoyaaim44
+	}
+	8563.12.05 = {
+		holder = lineoftahmoyaaim51
+	}
+	8590.01.19 = {
+		holder = lineoftahmoyaaim54
+	}
+}
+
+## Duchy of Drenikan ##
+
+d_drenikan = {
+	6746.4.20 = {
+		holder = lineofmyrohaymim1 #Aykaafar
+	}
+	6814.1.18 = {
+		holder = lineofmyrohaymim3 #Haruunu
+	}
+	6832.7.23 = {
+		holder = lineofmyrohaymim5 #Lootima
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6895.7.14 = {
+		holder = lineofmyrohaymim7 #Mbuan
+	}
+	6901.5.20 = {
+		holder = lineofmyrohaymim10 #Loovyrkrii
+	}
+	6916.3.9 = {
+		liege = 0 # Gân ruler fails to consolidate his inherited realm
+	}
+	6980.11.16 = {
+		holder = lineofmyrohaymim13 #Aykaafahaym
+	}
+	7001.7.2 = {
+		holder = 0
+	}
+}
+
+c_taru_makar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6746.4.20 = {
+		holder = lineofmyrohaymim1 #Aykaafar
+		government = tribal_government
+	}
+	6814.1.18 = {
+		holder = lineofmyrohaymim3 #Haruunu
+	}
+	6832.7.23 = {
+		holder = lineofmyrohaymim5 #Lootima
+	}
+	6895.7.14 = {
+		holder = lineofmyrohaymim7 #Mbuan
+	}
+	6901.5.20 = {
+		holder = lineofmyrohaymim10 #Loovyrkrii
+	}
+	6980.11.16 = {
+		holder = lineofmyrohaymim13 #Aykaafahaym
+	}
+
+	8150.08.21 = {
+		holder = lineofelyaarim1
+		liege = e_mumakan
+	}
+	8203.03.22 = {
+		holder = lineofelyaarim4
+	}
+	8249.08.14 = {
+		holder = lineofelyaarim8
+	}
+	8275.12.13 = {
+		holder = lineofelyaarim15
+	}
+	8294.07.20 = {
+		holder = lineofelyaarim17
+	}
+	8304.04.12 = {
+		holder = lineofelyaarim24
+	}
+	8309.10.25 = {
+		holder = lineofelyaarim33
+	}
+	8327.1.1 = { # Tributaries break away after coup
+		liege = 0
+	}
+	8346.01.15 = {
+		holder = lineofelyaarim35
+	}
+	8350.12.10 = {
+		holder = lineofuyarazandim1
+	}
+	8430.04.16 = {
+		holder = lineofuyarazandim3
+	}
+	8443.11.12 = {
+		holder = lineofuyarazandim8
+	}
+	8457.11.21 = {
+		holder = lineofuyarazandim13
+	}
+	8511.05.11 = {
+		holder = lineofuyarazandim25
+	}
+	8525.1.1 = { # Nafarati sack the city
+		liege = d_sara
+		holder = lineofyuugertenes9
+		effect = {
+			add_county_modifier = {
+				modifier = sack_of_taru_makar
+				years = 50
+			}
+		}
+	}
+	8531.01.05 = {
+		holder = lineofyuugertenes13
+	}
+	8547.11.19 = {
+		holder = lineofyuugertenes23
+	}
+	8554.08.06 = {
+		holder = lineofyuugertenes27
+	}
+	8573.10.06 = {
+		holder = lineofyuugertenes34
+	}
+	8597.02.05 = {
+		holder = lineofyuugertenes32
+	}
+	8600.08.01 = {
+		holder = lineofyuugertenes36
+	}
+
+}
+
+c_ethekanim = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 4
+	}
+	6746.4.20 = {
+		holder = lineofmyrohaymim1 #Aykaafar
+		government = tribal_government
+	}
+	6814.1.18 = {
+		holder = lineofmyrohaymim3 #Haruunu
+	}
+	6832.7.23 = {
+		holder = lineofmyrohaymim5 #Lootima
+	}
+	6895.7.14 = {
+		holder = lineofmyrohaymim7 #Mbuan
+	}
+	6901.5.20 = {
+		holder = lineofmyrohaymim10 #Loovyrkrii
+	}
+	6980.11.16 = {
+		holder = lineofmyrohaymim13 #Aykaafahaym
+	}
+
+	8150.07.03 = {
+		holder = lineofkihauraymim1
+		liege = 0
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8222.07.19 = {
+		holder = lineofkihauraymim5
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8247.09.11 = {
+		holder = lineofkihauraymim10
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8268.04.16 = {
+		holder = lineofkihauraymim13
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8305.11.28 = {
+		holder = lineofkihauraymim34
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8327.1.1 = { # Tributaries break away after coup
+		# liege = 0
+	}
+	8340.01.04 = {
+		holder = lineofkihauraymim38
+	}
+	8350.09.14 = {
+		holder = lineoflokalim1
+	}
+	8427.10.17 = {
+		holder = lineoflokalim6
+	}
+	8462.02.03 = {
+		holder = lineoflokalim9
+	}
+	8477.07.26 = {
+		holder = lineoflokalim11
+	}
+	8512.04.02 = {
+		holder = lineoflokalim13
+	}
+	8514.02.02 = {
+		holder = lineoflokalim23
+	}
+	8525.1.1 = { # Nafarati sack Taru Makar and sieze the surrounding lands
+		liege = d_sara
+	}
+	8580.09.16 = {
+		holder = lineoflokalim25
+	}
+	8591.07.06 = {
+		holder = lineoflokalim26
+	}
+}
+
+c_drekal_tal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6746.4.20 = {
+		holder = lineofmyrohaymim1 #Aykaafar
+		government = tribal_government
+	}
+	6814.1.18 = {
+		holder = lineofmyrohaymim3 #Haruunu
+	}
+	6832.7.23 = {
+		holder = lineofmyrohaymim5 #Lootima
+	}
+	6895.7.14 = {
+		holder = lineofmyrohaymim7 #Mbuan
+	}
+	6901.5.20 = {
+		holder = lineofmyrohaymim10 #Loovyrkrii
+	}
+	6980.11.16 = {
+		holder = lineofmyrohaymim13 #Aykaafahaym
+	}
+
+	8150.08.26 = {
+		holder = lineofchichiromim1
+		liege = e_mumakan
+	}
+	8230.03.24 = {
+		holder = lineofchichiromim12
+	}
+	8245.09.03 = {
+		holder = lineofchichiromim19
+	}
+	8262.06.08 = {
+		holder = lineofchichiromim18
+	}
+	8295.04.19 = {
+		holder = lineofchichiromim21
+	}
+	8323.08.14 = {
+		holder = lineofchichiromim23
+	}
+	8327.1.1 = { # Tributaries break away after coup
+		liege = 0
+	}
+	8345.02.27 = {
+		holder = lineofchichiromim25
+	}
+	# 6847.10.08 = {
+	#	holder = 0
+	# }
+
+	8400.07.08 = { # Drenim expand slightly
+		holder = lineofmuumaim1
+	}
+	8428.01.03 = {
+		holder = lineofmuumaim3
+	}
+	8431.12.24 = {
+		holder = lineofmuumaim13
+	}
+	8471.07.04 = {
+		holder = lineofmuumaim23
+	}
+	8494.06.08 = {
+		holder = lineofmuumaim33
+	}
+	8521.11.09 = {
+		holder = lineofmuumaim45
+	}
+	8555.06.20 = {
+		holder = lineofmuumaim55
+	}
+	8567.02.02 = {
+		holder = lineofmuumaim67
+	}
+}
+
+c_ru_ena = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 4
+	}
+	6801.12.21 = {
+		holder = lineofsylatharaim1 #Ndakal
+		government = tribal_government
+	}
+	6867.4.11 = {
+		holder = lineofsylatharaim3 #Ovenuukal
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6927.9.25 = {
+		holder = lineofsylatharaim7 #Haayaarma
+	}
+	6962.8.20 = { # Kingdom of Gân collapses
+		liege = 0
+	}
+	6946.3.18 = {
+		holder = lineofsylatharaim10 #Kriima
+	}
+
+	8150.06.11 = {
+		holder = lineofarazaandarim1
+		liege = 0
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8210.02.10 = {
+		holder = lineofarazaandarim3
+	}
+	8225.02.03 = {
+		holder = lineofarazaandarim6
+	}
+	8255.10.25 = {
+		holder = lineofarazaandarim15
+	}
+	8280.07.14 = {
+		holder = lineofarazaandarim17
+	}
+	8281.02.27 = {
+		holder = lineofarazaandarim54
+	}
+	8350.02.15 = {
+		holder = lineofenakynim1
+	}
+	8426.05.07 = {
+		holder = lineofenakynim3
+	}
+	8443.06.09 = {
+		holder = lineofenakynim4
+	}
+	8449.10.03 = {
+		holder = lineofenakynim9
+	}
+	8481.05.11 = {
+		holder = lineofenakynim14
+	}
+	8521.02.05 = {
+		holder = lineofenakynim21
+	}
+	8549.03.28 = {
+		holder = lineofenakynim26
+	}
+	8550.04.08 = {
+		holder = lineofenakynim34
+	}
+	8567.08.26 = {
+		holder = lineofenakynim43
+	}
+}
+
+c_nungidisa = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 3
+	}
+	6645.8.16 = {
+		holder = lineoftahmelyaarim1 #Usaraethe
+		government = tribal_government
+	}
+	6673.11.27 = {
+		holder = lineoftahmelyaarim3 #Marak_mbam
+	}
+	6723.7.15 = {
+		holder = lineoftahmelyaarim5 #Aneimbam
+	}
+	6772.11.24 = {
+		holder = lineoftahmelyaarim7 #Lynnyra
+	}
+	6809.10.6 = {
+		holder = lineoftahmelyaarim9 #Mbuan
+	}
+	6811.1.10 = {
+		holder = lineoftahmelyaarim11 #Melzandar
+	}
+	6872.4.13 = {
+		holder = lineoftahmelyaarim14 #Myraayaar
+	}
+	6893.12.26 = {
+		holder = lineoftahmelyaarim16 #Ovenar
+	}
+	6896.2.1 = {
+		holder = lineoftahmelyaarim19 #Zantara
+	}
+	6951.7.9 = {
+		holder = lineoftahmelyaarim22 #Thatahaym
+	}
+	6990.5.24 = {
+		holder = lineoftahmelyaarim24 #Taahamataal
+	}
+
+	8150.01.05 = {
+		holder = lineoftarasari1
+		liege = e_mumakan
+	}
+	8228.10.18 = {
+		holder = lineoftarasari3
+	}
+	8242.05.21 = {
+		holder = lineoftarasari6
+	}
+	8268.09.12 = {
+		holder = lineoftarasari9
+	}
+	8295.07.25 = {
+		holder = lineoftarasari12
+	}
+	8319.04.07 = {
+		holder = lineoftarasari16
+	}
+	8327.1.1 = { # Tributaries break away after coup
+		liege = 0
+	}
+	8328.10.17 = {
+		holder = lineoftarasari15
+	}
+	8350.01.22 = {
+		holder = lineofhaayaarim1
+	}
+	8406.10.09 = {
+		holder = lineofhaayaarim3
+	}
+	8452.12.15 = {
+		holder = lineofhaayaarim11
+	}
+	8484.11.11 = {
+		holder = lineofhaayaarim28
+	}
+	8504.02.14 = {
+		holder = lineofhaayaarim39
+	}
+	8505.1.1 = { # Nafarati campaign northwards
+		liege = d_sara
+		holder = lineofghuumeres13
+	}
+	8548.02.21 = {
+		holder = lineofghuumeres19
+	}
+	8552.07.12 = {
+		holder = lineofghuumeres26
+	}
+	8581.10.24 = {
+		holder = lineofghuumeres45
+	}
+	8601.03.19 = {
+		holder = lineofghuumeres41
+	}
+}
+
+## Duchy of Kurulin
+
+d_kurulin = {
+	6766.5.2 = {
+		holder = lineofzaandaetheim1 #Shayar
+	}
+	6845.3.10 = {
+		holder = lineofzaandaetheim3 #Naktara
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6875.5.23 = {
+		holder = lineofzaandaetheim5 #Talooyazand
+	}
+	6916.3.9 = {
+		holder = lineofzaandaetheim7 #Krifaarazand
+		liege = 0 # Gân ruler fails to consolidate his inherited realm
+	}
+	6960.12.19 = {
+		holder = lineofzaandaetheim9 #Maakantar
+	}
+	6981.10.23 = {
+		holder = lineofzaandaetheim13 #Tahmoyaa
+	}
+	7027.10.7 = {
+		holder = 0
+	}
+}
+
+c_seka_kuru = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6766.5.2 = {
+		holder = lineofzaandaetheim1 #Shayar
+		government = tribal_government
+	}
+	6845.3.10 = {
+		holder = lineofzaandaetheim3 #Naktara
+	}
+	6875.5.23 = {
+		holder = lineofzaandaetheim5 #Talooyazand
+	}
+	6916.3.9 = {
+		holder = lineofzaandaetheim7 #Krifaarazand
+	}
+	6960.12.19 = {
+		holder = lineofzaandaetheim9 #Maakantar
+	}
+	6981.10.23 = {
+		holder = lineofzaandaetheim13 #Tahmoyaa
+	}
+
+	8150.10.11 = {
+		holder = lineofmaakantarim1
+		liege = 0
+	}
+	8209.12.17 = {
+		holder = lineofmaakantarim3
+	}
+	8258.12.03 = {
+		holder = lineofmaakantarim11
+	}
+	8276.02.23 = {
+		holder = lineofmaakantarim29
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8321.07.01 = {
+		holder = lineofmaakantarim42
+	}
+	8325.06.21 = {
+		holder = lineofmaakantarim34
+	}
+	8331.04.22 = {
+		holder = lineofmaakantarim38
+	}
+	8378.04.05 = {
+		holder = lineofshiibaim1
+	}
+	8448.04.06 = {
+		holder = lineofshiibaim6
+	}
+	8482.04.24 = {
+		holder = lineofshiibaim8
+	}
+	8500.01.02 = {
+		holder = lineofshiibaim20
+	}
+	8524.01.18 = {
+		holder = lineofshiibaim31
+	}
+	8547.12.11 = {
+		holder = lineofshiibaim49
+	}
+	8574.11.25 = {
+		holder = lineofshiibaim51
+	}
+	8581.01.22 = {
+		holder = lineofshiibaim67
+	}
+	8592.04.19 = {
+		holder = lineofshiibaim63
+	}
+}
+
+c_ora_orna = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_zantaeri = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 4
+	}
+	6766.5.2 = {
+		holder = lineofzaandaetheim1 #Shayar
+		government = tribal_government
+	}
+	6845.3.10 = {
+		holder = lineofzaandaetheim3 #Naktara
+	}
+	6875.5.23 = {
+		holder = lineofzaandaetheim5 #Talooyazand
+	}
+	6916.3.9 = {
+		holder = lineofzaandaetheim7 #Krifaarazand
+	}
+	6960.12.19 = {
+		holder = lineofzaandaetheim9 #Maakantar
+	}
+	6981.10.23 = {
+		holder = lineofzaandaetheim13 #Tahmoyaa
+	}
+
+	8150.09.02 = {
+		holder = lineofemeviiyarim1
+		liege = 0
+	}
+	8211.03.20 = {
+		holder = lineofemeviiyarim3
+	}
+	8224.03.19 = {
+		holder = lineofemeviiyarim6
+	}
+	8257.10.12 = {
+		holder = lineofemeviiyarim9
+	}
+	8269.09.15 = {
+		holder = lineofemeviiyarim15
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8313.02.17 = {
+		holder = lineofemeviiyarim16
+	}
+	8316.05.21 = {
+		holder = lineofemeviiyarim18
+	}
+
+	8378.04.05 = {
+		holder = lineofshiibaim1
+	}
+	8448.04.06 = {
+		holder = lineofshiibaim6
+	}
+	8482.04.24 = {
+		holder = lineofshiibaim8
+	}
+	8500.01.02 = {
+		holder = lineofshiibaim20
+	}
+	8524.01.18 = {
+		holder = lineofshiibaim31
+	}
+	8547.12.11 = {
+		holder = lineofshiibaim49
+	}
+	8574.11.25 = {
+		holder = lineofshiibaim51
+	}
+	8581.01.22 = {
+		holder = lineofshiibaim67
+	}
+	8592.04.19 = {
+		holder = lineofshiibaim63
+	}
+}
+
+c_mutakak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 3
+	}
+	6766.5.2 = {
+		holder = lineofzaandaetheim1 #Shayar
+		government = tribal_government
+	}
+	6845.3.10 = {
+		holder = lineofzaandaetheim3 #Naktara
+	}
+	6875.5.23 = {
+		holder = lineofzaandaetheim5 #Talooyazand
+	}
+	6916.3.9 = {
+		holder = lineofzaandaetheim7 #Krifaarazand
+	}
+	6960.12.19 = {
+		holder = lineofzaandaetheim9 #Maakantar
+	}
+	6981.10.23 = {
+		holder = lineofzaandaetheim13 #Tahmoyaa
+	}
+
+	8150.09.02 = {
+		holder = lineofemeviiyarim1
+		liege = 0
+	}
+	8211.03.20 = {
+		holder = lineofemeviiyarim3
+	}
+	8224.03.19 = {
+		holder = lineofemeviiyarim6
+	}
+	8257.10.12 = {
+		holder = lineofemeviiyarim9
+	}
+	8269.09.15 = {
+		holder = lineofemeviiyarim15
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8313.02.17 = {
+		holder = lineofemeviiyarim16
+	}
+	8316.05.21 = {
+		holder = lineofemeviiyarim18
+	}
+
+	8378.04.05 = {
+		holder = lineofshiibaim1
+	}
+	8448.04.06 = {
+		holder = lineofshiibaim6
+	}
+	8482.04.24 = {
+		holder = lineofshiibaim8
+	}
+	8500.01.02 = {
+		holder = lineofshiibaim20
+	}
+	8524.01.18 = {
+		holder = lineofshiibaim31
+	}
+	8547.12.11 = {
+		holder = lineofshiibaim49
+	}
+	8574.11.25 = {
+		holder = lineofshiibaim51
+	}
+	8581.01.22 = {
+		holder = lineofshiibaim67
+	}
+	8592.04.19 = {
+		holder = lineofshiibaim63
+	}
+}
+
+## Duchy of Eluakrifar ##
+
+#d_eluakrifar = {
+#}
+
+c_eluakrifar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6567.7.14 = {
+		change_development_level = 6
+		government = theocracy_government
+	}
+	6567.7.14 = {
+		holder = lineofmajaraveovim1 #Nakantima
+		government = tribal_government
+	}
+	6650.10.9 = {
+		holder = lineofmajaraveovim3 #Olyaanam
+	}
+	6674.9.5 = {
+		holder = lineofmajaraveovim5 #Zaandaove
+	}
+	6720.2.17 = {
+		holder = lineofmajaraveovim7 #Muraazand
+	}
+	6757.6.27 = {
+		holder = lineofmajaraveovim9 #Daalahaym
+	}
+	6786.1.1 = {
+		holder = lineofmajaraveovim11 #Lootima
+	}
+	6817.2.26 = {
+		holder = lineofmajaraveovim13 #Eelchini
+	}
+	6878.2.10 = {
+		holder = lineofmajaraveovim15 #Loshayd_aar
+	}
+	6884.7.1 = {
+		holder = lineofmajaraveovim17 #Mbuguumar
+	}
+	6893.7.27 = {
+		holder = lineofmajaraveovim19 #Kriima
+	}
+	6948.7.21 = {
+		holder = lineofmajaraveovim21 #Kihaukar
+	}
+
+	8150.10.18 = {
+		holder = lineofmyroveim1
+	}
+	8214.06.12 = {
+		holder = lineofmyroveim3
+	}
+	8243.04.03 = {
+		holder = lineofmyroveim5
+	}
+	8258.10.21 = {
+		holder = lineofmyroveim12
+	}
+	8276.11.17 = {
+		holder = lineofmyroveim16
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8288.03.28 = {
+		holder = lineofmyroveim17
+	}
+	8300.07.26 = {
+		holder = lineofmyroveim19
+	}
+	8300.09.03 = {
+		holder = lineofmyroveim27
+	}
+	8380.10.08 = {
+		holder = lineofndalynim1
+	}
+	8439.02.21 = {
+		holder = lineofndalynim3
+	}
+	8474.07.21 = {
+		holder = lineofndalynim8
+	}
+	8501.01.05 = {
+		holder = lineofndalynim14
+	}
+	8538.08.14 = {
+		holder = lineofndalynim23
+	}
+	8552.07.10 = {
+		holder = lineofndalynim27
+	}
+	8569.06.09 = {
+		holder = lineofndalynim34
+	}
+	8580.08.16 = {
+		holder = lineofndalynim39
+	}
+}
+
+c_kiyavere = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_mumakris = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_lhaulohar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6567.7.14 = {
+		change_development_level = 6
+		holder = lineofmajaraveovim1 #Nakantima
+		government = theocracy_government
+	}
+	6650.10.9 = {
+		holder = lineofmajaraveovim3 #Olyaanam
+	}
+	6674.9.5 = {
+		holder = lineofmajaraveovim5 #Zaandaove
+	}
+	6720.2.17 = {
+		holder = lineofmajaraveovim7 #Muraazand
+	}
+	6757.6.27 = {
+		holder = lineofmajaraveovim9 #Daalahaym
+	}
+	6786.1.1 = {
+		holder = lineofmajaraveovim11 #Lootima
+	}
+	6817.2.26 = {
+		holder = lineofmajaraveovim13 #Eelchini
+	}
+	6878.2.10 = {
+		holder = lineofmajaraveovim15 #Loshayd_aar
+	}
+	6884.7.1 = {
+		holder = lineofmajaraveovim17 #Mbuguumar
+	}
+	6893.7.27 = {
+		holder = lineofmajaraveovim19 #Kriima
+	}
+	6948.7.21 = {
+		holder = lineofmajaraveovim21 #Kihaukar
+	}
+
+	8150.03.19 = {
+		holder = lineoftaalambamim1
+		government = tribal_government
+		liege = 0
+	}
+	8223.11.20 = {
+		holder = lineoftaalambamim3
+	}
+	8236.03.23 = {
+		holder = lineoftaalambamim9
+	}
+	8267.11.14 = {
+		holder = lineoftaalambamim33
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8295.06.25 = {
+		holder = lineoftaalambamim67
+	}
+	8324.08.18 = {
+		holder = lineoftaalambamim50
+	}
+	8328.07.04 = {
+		holder = lineoftaalambamim72
+	}
+	8331.08.07 = {
+		holder = lineoftaalambamim59
+	}
+	8380.10.09 = {
+		holder = lineofsylalenim1
+	}
+	8453.12.21 = {
+		holder = lineofsylalenim4
+	}
+	8467.12.11 = {
+		holder = lineofsylalenim6
+	}
+	8496.10.14 = {
+		holder = lineofsylalenim9
+	}
+	8537.06.18 = {
+		holder = lineofsylalenim13
+	}
+	8566.10.18 = {
+		holder = lineofsylalenim20
+	}
+	8572.05.13 = {
+		holder = lineofsylalenim28
+	}
+}
+
+## Duchy of Matathayan ##
+
+d_matathayan = {
+	6716.12.17 = {
+		holder = lineofuyaromulaeim1 #Maane
+	}
+	6805.8.21 = {
+		holder = lineofuyaromulaeim3 #Neenyr
+	}
+	6835.10.3 = {
+		holder = lineofuyaromulaeim5 #Thaar
+	}
+	6898.1.28 = {
+		holder = lineofuyaromulaeim7 #Vaariiyar
+	}
+	6912.4.5 = {
+		liege = k_gan
+	}
+	6929.2.18 = {
+		holder = lineofuyaromulaeim9 #Harunyaar
+	}
+	6934.2.10 = {
+		holder = lineofuyaromulaeim13 #Maakantar
+		liege = 0
+	}
+	6969.9.13 = {
+		holder = lineofuyaromulaeim15 #Marak_mbam
+	}
+	6996.6.7 = {
+		holder = 0
+	}
+
+	8150.04.06 = {
+		holder = lineofakaleema1
+	}
+	8227.07.14 = {
+		holder = lineofakaleema3
+	}
+	8248.10.27 = {
+		holder = lineofakaleema7
+	}
+	8251.06.04 = {
+		holder = lineofakaleema10
+	}
+	8253.11.04 = {
+		holder = lineofakaleema21
+	}
+	8293.08.14 = {
+		holder = lineofakaleema28
+	}
+	8329.03.06 = {
+		holder = 0
+	}
+}
+
+c_matathayan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+	}
+	6716.12.17 = {
+		holder = lineofuyaromulaeim1 #Maane
+		government = tribal_government
+	}
+	6805.8.21 = {
+		holder = lineofuyaromulaeim3 #Neenyr
+	}
+	6835.10.3 = {
+		holder = lineofuyaromulaeim5 #Thaar
+	}
+	6898.1.28 = {
+		holder = lineofuyaromulaeim7 #Vaariiyar
+	}
+	6929.2.18 = {
+		holder = lineofuyaromulaeim9 #Harunyaar
+	}
+	6934.2.10 = {
+		holder = lineofuyaromulaeim13 #Maakantar
+	}
+	6969.9.13 = {
+		holder = lineofuyaromulaeim15 #Marak_mbam
+	}
+
+	8150.04.06 = {
+		holder = lineofakaleema1
+	}
+	8227.07.14 = {
+		holder = lineofakaleema3
+	}
+	8248.10.27 = {
+		holder = lineofakaleema7
+	}
+	8251.06.04 = {
+		holder = lineofakaleema10
+	}
+	8253.11.04 = {
+		holder = lineofakaleema21
+	}
+	8293.08.14 = {
+		holder = lineofakaleema28
+	}
+
+	8350.06.10 = {
+		holder = lineofemeeliramim1
+	}
+	8423.07.16 = {
+		holder = lineofemeeliramim3
+	}
+	8447.01.14 = {
+		holder = lineofemeeliramim8
+	}
+	8469.04.20 = {
+		holder = lineofemeeliramim16
+	}
+	8471.03.06 = {
+		holder = lineofemeeliramim30
+	}
+	8498.01.08 = {
+		holder = lineofemeeliramim51
+	}
+	8547.07.15 = {
+		holder = lineofemeeliramim88
+	}
+	8581.06.17 = {
+		holder = lineofemeeliramim90
+	}
+	8593.12.04 = {
+		holder = lineofemeeliramim85
+	}
+}
+
+c_tamangosi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_emelantose = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 4
+	}
+	6716.12.17 = {
+		holder = lineofuyaromulaeim1 #Maane
+		government = tribal_government
+	}
+	6805.8.21 = {
+		holder = lineofuyaromulaeim3 #Neenyr
+	}
+	6835.10.3 = {
+		holder = lineofuyaromulaeim5 #Thaar
+	}
+	6898.1.28 = {
+		holder = lineofuyaromulaeim7 #Vaariiyar
+	}
+	6929.2.18 = {
+		holder = lineofuyaromulaeim9 #Harunyaar
+	}
+	6934.2.10 = {
+		holder = lineofuyaromulaeim13 #Maakantar
+	}
+	6969.9.13 = {
+		holder = lineofuyaromulaeim15 #Marak_mbam
+	}
+
+	8150.09.01 = {
+		holder = lineofbaakakambam1
+	}
+	8227.11.21 = {
+		holder = lineofbaakakambam3
+	}
+	8239.12.23 = {
+		holder = lineofbaakakambam10
+	}
+	8274.10.20 = {
+		holder = lineofbaakakambam13
+		liege = d_matathayan
+	}
+	8317.07.03 = {
+		holder = lineofbaakakambam17
+	}
+	8327.11.17 = {
+		holder = lineofbaakakambam21
+	}
+
+	8350.06.10 = {
+		holder = lineofemeeliramim1
+	}
+	8423.07.16 = {
+		holder = lineofemeeliramim3
+	}
+	8447.01.14 = {
+		holder = lineofemeeliramim8
+	}
+	8469.04.20 = {
+		holder = lineofemeeliramim16
+	}
+	8471.03.06 = {
+		holder = lineofemeeliramim30
+	}
+	8498.01.08 = {
+		holder = lineofemeeliramim51
+	}
+	8547.07.15 = {
+		holder = lineofemeeliramim88
+	}
+	8581.06.17 = {
+		holder = lineofemeeliramim90
+	}
+	8593.12.04 = {
+		holder = lineofemeeliramim85
+	}
+}
+
+c_kirimugum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2500.1.1 = {
+		change_development_level = 5
+	}
+
+	6716.12.17 = {
+		holder = lineofuyaromulaeim1 #Maane
+		government = tribal_government
+	}
+	6805.8.21 = {
+		holder = lineofuyaromulaeim3 #Neenyr
+	}
+	6835.10.3 = {
+		holder = lineofuyaromulaeim5 #Thaar
+	}
+	6898.1.28 = {
+		holder = lineofuyaromulaeim7 #Vaariiyar
+	}
+	6929.2.18 = {
+		holder = lineofuyaromulaeim9 #Harunyaar
+	}
+	6934.2.10 = {
+		holder = lineofuyaromulaeim13 #Maakantar
+	}
+	6969.9.13 = {
+		holder = lineofuyaromulaeim15 #Marak_mbam
+	}
+
+	8150.03.07 = {
+		holder = lineofuyarenaarim1
+	}
+	8219.05.02 = {
+		holder = lineofuyarenaarim3
+	}
+	8229.08.20 = {
+		holder = lineofuyarenaarim10
+	}
+	8274.05.11 = {
+		holder = lineofuyarenaarim15
+	}
+	8286.04.14 = {
+		holder = lineofuyarenaarim17
+	}
+	8300.1.1 = { # TEMP DATE - Ravaged by wars of the expanding Sekak realm
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	# 6818.05.24 = {
+	#	holder = lineofuyarenaarim33
+	# }
+	# 6845.05.08 = {
+	#	holder = lineofuyarenaarim38
+	# }
+	# 6880.02.05 = {
+	#	holder = lineofthatahaymim1
+	# }
+	# 6953.11.27 = {
+	#	holder = lineofthatahaymim3
+	# }
+	# 6963.09.15 = {
+	#	holder = lineofthatahaymim8
+	# }
+	# 6996.01.14 = {
+	#	holder = lineofthatahaymim17
+	# }
+	# 7018.07.15 = {
+	#	holder = lineofthatahaymim21
+	# }
+	# 7034.10.05 = {
+	#	holder = lineofthatahaymim22
+	# }
+	# 7035.08.19 = {
+	#	holder = lineofthatahaymim28
+	# }
+	# 7051.10.04 = {
+	#	holder = lineofthatahaymim44
+	# }
+	# 7069.07.24 = {
+	#	holder = lineofthatahaymim52
+	# }
+}
+
+c_mpelomel = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+	}
+	6778.8.6 = {
+		holder = lineofshiibaarim1 #Lysiove
+		government = tribal_government
+	}
+	6912.4.5 = { # the Father of Gân unifies all of Gân
+		liege = k_gan
+	}
+	6864.10.19 = {
+		holder = lineofshiibaarim3 #Thaar
+	}
+	6865.2.19 = {
+		holder = lineofshiibaarim6 #Ndakar
+	}
+	6939.2.7 = {
+		holder = lineofshiibaarim8 #Loavethe
+		liege = 0 # Gân ruler fails to consolidate his inherited realm
+	}
+	6970.9.25 = {
+		holder = lineofshiibaarim10 #Elyaar
+	}
+
+	8150.07.27 = {
+		holder = lineofeelchini1
+	}
+	8224.12.19 = {
+		holder = lineofeelchini3
+	}
+	8252.12.23 = {
+		holder = lineofeelchini11
+		liege = d_matathayan
+	}
+	8282.05.12 = {
+		holder = lineofeelchini15
+	}
+	8303.12.27 = {
+		holder = lineofeelchini27
+	}
+	8317.01.06 = {
+		holder = lineofeelchini33
+	}
+	8320.02.23 = {
+		holder = lineofeelchini36
+	}
+	8350.04.07 = {
+		holder = lineofmarakhaymim1
+		liege = 0
+	}
+	8414.04.28 = {
+		holder = lineofmarakhaymim3
+	}
+	8436.09.06 = {
+		holder = lineofmarakhaymim8
+	}
+	8468.12.17 = {
+		holder = lineofmarakhaymim11
+	}
+	8493.06.07 = {
+		holder = lineofmarakhaymim20
+	}
+	8503.04.03 = {
+		holder = lineofmarakhaymim24
+	}
+}
+
+c_tanganik = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6778.8.6 = {
+		holder = lineofshiibaarim1 #Lysiove
+		government = tribal_government
+	}
+	6864.10.19 = {
+		holder = lineofshiibaarim3 #Thaar
+	}
+	6865.2.19 = {
+		holder = lineofshiibaarim6 #Ndakar
+	}
+	6912.4.5 = { # the Father of Gân unifies all of Gân
+		liege = k_gan
+	}
+	6939.2.7 = {
+		holder = lineofshiibaarim8 #Loavethe
+		liege = 0 # Gân ruler fails to consolidate his inherited realm
+	}
+	6970.9.25 = {
+		holder = lineofshiibaarim10 #Elyaar
+	}
+
+	8150.11.09 = {
+		holder = lineofkrifaarazand1
+	}
+	8204.08.05 = {
+		holder = lineofkrifaarazand3
+	}
+	8223.12.22 = {
+		holder = lineofkrifaarazand9
+	}
+	8258.04.10 = {
+		holder = lineofkrifaarazand15
+		liege = d_matathayan
+	}
+	8297.12.10 = {
+		holder = lineofkrifaarazand25
+	}
+	8313.02.01 = {
+		holder = lineofkrifaarazand26
+	}
+	8324.08.20 = {
+		holder = lineofkrifaarazand30
+	}
+	8350.10.08 = {
+		holder = lineofneevetheim1
+	}
+	8415.12.16 = {
+		holder = lineofneevetheim3
+	}
+	8426.03.15 = {
+		holder = lineofneevetheim7
+	}
+	8453.06.17 = {
+		holder = lineofneevetheim10
+	}
+	8489.09.25 = {
+		holder = lineofneevetheim14
+	}
+	8503.02.20 = {
+		holder = lineofneevetheim17
+	}
+	8503.06.01 = {
+		holder = lineofneevetheim19
+	}
+	8552.12.26 = {
+		holder = lineofneevetheim22
+	}
+	8566.01.11 = {
+		holder = lineofneevetheim27
+	}
+}
+
+
+### Kingdom of Senga Muta ###
+
+## Duchy of Mutayiisi Sengani ##
+
+d_mutayiisi_sengani = {
+	8324.11.21 = { # Fall of Codyan Yoke
+		holder = lineofakaleemai38
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8339.11.09 = {
+		holder = lineofthayanari40
+	}
+	8351.10.17 = {
+		holder = lineofthayanari45
+	}
+	8355.12.05 = {
+		holder = lineofmbaakamai38
+	}
+	8370.04.06 = {
+		holder = lineofmbaakamai40
+	}
+	8373.02.19 = {
+		holder = lineofmbaakamai49
+	}
+	8382.08.03 = {
+		holder = lineofmbaakamai54
+	}
+	8391.12.28 = {
+		holder = lineofthayanari60
+	}
+	8396.04.08 = {
+		holder = lineofmbaakamai56
+	}
+	8412.07.17 = {
+		holder = lineofakaleemai102
+	}
+	8450.01.27 = {
+		holder = lineofakaleemai107
+	}
+	8456.03.18 = {
+		holder = lineofakaleemai129
+	}
+	8473.09.10 = {
+		holder = lineofakaleemai144
+	}
+	8514.11.22 = {
+		holder = lineofakaleemai154
+	}
+	8533.12.25 = {
+		holder = lineofakaleemai162
+	}
+	8553.01.23 = {
+		holder = lineofsylaleni37
+	}
+	8561.05.06 = {
+		holder = lineofsylaleni39
+	}
+	8562.12.20 = {
+		holder = lineofsylaleni41
+	}
+	8569.01.21 = {
+		holder = lineofusaatham28
+	}
+	8576.10.21 = {
+		holder = lineofusaatham34
+	}
+	8610.07.20 = {
+		holder = lineofusaatham43
+	}
+	8631.08.15 = {
+		holder = lineofusaatham44
+	}
+	8636.07.05 = {
+		holder = lineofusaatham52
+	}
+	8652.06.24 = {
+		holder = lineofsylaleni53
+	}
+}
+
+c_thaamutasenga = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6834.3.11 = {
+		holder = lineofakvulmes1 #Lyniiyaar
+		change_development_level = 7
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6905.9.18 = {
+		holder = lineofakvulmes3 #Taalikaphar
+	}
+
+	# 6000.1.1 = {
+	#	change_development_level = 15
+	#	government = oligarchy_government
+	#	succession_laws = { oligarchic_elective_succession_law }
+	# }
+	8137.9.11 = {
+		liege = e_codya
+	}
+	8151.08.26 = {
+		holder = lineofchiinzai1
+	}
+	8219.08.09 = {
+		holder = lineofchiinzai3
+	}
+	8233.12.27 = {
+		holder = lineofchiinzai7
+	}
+	8252.06.08 = {
+		holder = lineofchiinzai10
+	}
+	8299.05.20 = {
+		holder = lineofchiinzai12
+	}
+	8308.09.10 = {
+		holder = lineofchiinzai27
+	}
+	8324.11.21 = { # Fall of Codyan Yoke
+		liege = d_mutayiisi_sengani
+		holder = lineofakaleemai38
+	}
+	8339.11.09 = {
+		holder = lineofthayanari40
+	}
+	8351.10.17 = {
+		holder = lineofthayanari45
+	}
+	8355.12.05 = {
+		holder = lineofmbaakamai38
+	}
+	8370.04.06 = {
+		holder = lineofmbaakamai40
+	}
+	8373.02.19 = {
+		holder = lineofmbaakamai49
+	}
+	8382.08.03 = {
+		holder = lineofmbaakamai54
+	}
+	8391.12.28 = {
+		holder = lineofthayanari60
+	}
+	8396.04.08 = {
+		holder = lineofmbaakamai56
+	}
+	8412.07.17 = {
+		holder = lineofakaleemai102
+	}
+	8450.01.27 = {
+		holder = lineofakaleemai107
+	}
+	8456.03.18 = {
+		holder = lineofakaleemai129
+	}
+	8473.09.10 = {
+		holder = lineofakaleemai144
+	}
+	8514.11.22 = {
+		holder = lineofakaleemai154
+	}
+	8533.12.25 = {
+		holder = lineofakaleemai162
+	}
+	8553.01.23 = {
+		holder = lineofsylaleni37
+	}
+	8561.05.06 = {
+		holder = lineofsylaleni39
+	}
+	8562.12.20 = {
+		holder = lineofsylaleni41
+	}
+	8569.01.21 = {
+		holder = lineofusaatham28
+	}
+	8576.10.21 = {
+		holder = lineofusaatham34
+	}
+	8610.07.20 = {
+		holder = lineofusaatham43
+	}
+	8631.08.15 = {
+		holder = lineofusaatham44
+	}
+	8636.07.05 = {
+		holder = lineofusaatham52
+	}
+	8652.06.24 = {
+		holder = lineofsylaleni53
+	}
+}
+
+c_thaalarakan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6834.3.11 = {
+		holder = lineofakvulmes1 #Lyniiyaar
+		change_development_level = 8
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6905.9.18 = {
+		holder = lineofakvulmes3 #Taalikaphar
+	}
+
+	# 6000.1.1 = {
+	#	change_development_level = 8
+	#	government = oligarchy_government
+	#	succession_laws = { oligarchic_elective_succession_law }
+	# }
+	8137.9.11 = {
+		liege = e_codya
+	}
+	8175.01.18 = {
+		holder = lineofusaatham1
+	}
+	8255.08.05 = {
+		holder = lineofusaatham3
+	}
+	8279.07.16 = {
+		holder = lineofusaatham6
+	}
+	8302.06.22 = {
+		holder = lineofusaatham7
+	}
+	8307.02.07 = {
+		holder = lineofusaatham8
+	}
+	8324.11.21 = { # Fall of Codyan Yoke
+		liege = d_mutayiisi_sengani
+	}
+	8358.03.15 = {
+		holder = lineofusaatham9
+	}
+	8370.03.13 = {
+		holder = lineofusaatham11
+	}
+	8402.09.07 = {
+		holder = lineofusaatham14
+	}
+	8417.12.16 = {
+		holder = lineofusaatham17
+	}
+	8472.04.04 = {
+		holder = lineofusaatham19
+	}
+	8488.08.08 = {
+		holder = lineofakaleemai149
+	}
+	8504.04.18 = {
+		holder = lineofakaleemai157
+	}
+	8532.06.19 = {
+		holder = lineofsylaleni37
+	}
+	8561.05.06 = {
+		holder = lineofsylaleni39
+	}
+	8562.12.20 = {
+		holder = lineofsylaleni41
+	}
+	8569.01.21 = {
+		holder = lineofusaatham28
+	}
+	8576.10.21 = {
+		holder = lineofusaatham34
+	}
+	8610.07.20 = {
+		holder = lineofusaatham43
+	}
+	8631.08.15 = {
+		holder = lineofusaatham44
+	}
+	8636.07.05 = {
+		holder = lineofusaatham52
+	}
+	8652.06.24 = {
+		holder = lineofsylaleni53
+	}
+}
+
+c_sengamuumayaar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6789.6.19 = {
+		holder = lineofzaandaalambai1 #Maavethe
+		government = tribal_government
+	}
+	6845.4.25 = {
+		holder = lineofzaandaalambai3 #Orzandar
+	}
+	6900.11.16 = {
+		holder = lineofzaandaalambai5 #Zaandaove
+	}
+	6931.5.28 = {
+		holder = lineofzaandaalambai9 #Ndakal
+	}
+	6975.12.18 = {
+		holder = lineofzaandaalambai11 #Ndakar
+	}
+
+	8162.02.14 = {
+		holder = lineofzaandaovi1
+	}
+	8215.07.23 = {
+		holder = lineofzaandaovi3
+	}
+	8228.06.22 = {
+		holder = lineofzaandaovi8
+	}
+	8262.05.24 = { # Codya vassalizes the Ahava
+		holder = lineofpharambami1
+		liege = e_codya
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8321.09.17 = {
+		holder = lineofpharambami3
+	}
+	8332.07.02 = {
+		holder = lineofpharambami4
+	}
+	8324.11.21 = { # Fall of Codyan Yoke
+		liege = 0
+	}
+
+	8364.01.19 = { # Ahava reclaim independence
+		holder = lineofkriima1 #Lysiihayk
+		government = tribal_government
+	}
+	8365.8.26 = {
+		holder = lineofkriima3 #Cod_lalen
+	}
+	8426.3.23 = {
+		holder = lineofkriima82
+	}
+	8495.5.15 = {
+		holder = lineofkriima84
+	}
+	8520.1.6 = {
+		holder = lineofkriima86
+	}
+	8537.8.17 = {
+		holder = lineofkriima88
+	}
+}
+
+c_maabichisa = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6728.10.8 = {
+		holder = lineofthataveovi1 #Avarynam
+		government = tribal_government
+	}
+	6812.2.11 = {
+		holder = lineofthataveovi3 #Uyarenaar
+	}
+	6867.2.10 = {
+		holder = lineofthataveovi5 #Vaariiyar
+	}
+	6877.8.17 = {
+		holder = lineofthataveovi7 #Lynnyra
+	}
+	6930.9.26 = {
+		holder = lineofthataveovi11 #Krifaarazand
+	}
+	6964.8.23 = {
+		holder = lineofthataveovi13 #Neenyr
+	}
+	7002.8.21 = {
+		holder = lineofthataveovi15 #Kal_eel
+	}
+
+	8162.02.14 = {
+		holder = lineofzaandaovi1
+	}
+	8215.07.23 = {
+		holder = lineofzaandaovi3
+	}
+	8228.06.22 = {
+		holder = lineofzaandaovi8
+	}
+	8262.05.24 = { # Codya vassalizes the Ahava
+		holder = lineofpharambami1
+		liege = e_codya
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8321.09.17 = {
+		holder = lineofpharambami3
+	}
+	8332.07.02 = {
+		holder = lineofpharambami4
+	}
+	8336.03.20 = { # Last Codyan loyalists conquered
+		holder = lineofakaleemai38
+		liege = d_mutayiisi_sengani
+	}
+	8339.11.09 = {
+		holder = lineofthayanari40
+	}
+	8351.10.17 = {
+		holder = lineofthayanari45
+	}
+	8355.12.05 = {
+		holder = lineofmbaakamai38
+	}
+	8370.04.06 = {
+		holder = lineofmbaakamai40
+	}
+	8373.02.19 = {
+		holder = lineofmbaakamai49
+	}
+	8382.08.03 = {
+		holder = lineofmbaakamai54
+	}
+	8391.12.28 = {
+		holder = lineofthayanari60
+	}
+	8396.04.08 = {
+		holder = lineofmbaakamai56
+	}
+	8412.07.17 = {
+		holder = lineofakaleemai102
+	}
+	8450.01.27 = {
+		holder = lineofakaleemai107
+	}
+	8456.03.18 = {
+		holder = lineofakaleemai129
+	}
+	8473.09.10 = {
+		holder = lineofakaleemai144
+	}
+	8514.11.22 = {
+		holder = lineofakaleemai154
+	}
+	8533.12.25 = {
+		holder = lineofakaleemai162
+	}
+	8553.01.23 = {
+		holder = lineofsylaleni37
+	}
+	8561.05.06 = {
+		holder = lineofsylaleni39
+	}
+	8562.12.20 = {
+		holder = lineofsylaleni41
+	}
+	8569.01.21 = {
+		holder = lineofusaatham28
+	}
+	8576.10.21 = {
+		holder = lineofusaatham34
+	}
+	8610.07.20 = {
+		holder = lineofusaatham43
+	}
+	8631.08.15 = {
+		holder = lineofusaatham44
+	}
+	8636.07.05 = {
+		holder = lineofusaatham52
+	}
+	8652.06.24 = {
+		holder = lineofsylaleni53
+	}
+}
+
+c_nakuuka = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 10
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	6732.2.3 = {
+		holder = lineofmajimakuuyi1 #Voonoor
+		government = republic_government
+	}
+	6792.8.4 = {
+		holder = lineofmajimakuuyi3 #Loovyrkrii
+	}
+	6829.1.8 = {
+		holder = lineofmajimakuuyi5 #Shiimba
+	}
+	6874.7.7 = {
+		holder = lineofmajimakuuyi7 #Emeviiyar
+	}
+	6888.9.8 = {
+		holder = lineofmajimakuuyi9 #Aaraaram
+	}
+	6934.4.19 = {
+		holder = lineofmajimakuuyi13 #Eelchini
+	}
+	6988.12.19 = {
+		holder = lineofmajimakuuyi15 #Ndalyn
+	}
+
+	7500.1.1 = {
+		change_development_level = 10
+		government = oligarchy_government
+		succession_laws = { oligarchic_elective_succession_law }
+	}
+	8137.9.11 = {
+		liege = e_codya
+	}
+	8150.07.10 = {
+		holder = lineofthayanari1
+	}
+	8217.08.14 = {
+		holder = lineofthayanari3
+	}
+	8244.07.22 = {
+		holder = lineofthayanari11
+	}
+	8270.07.17 = {
+		holder = lineofthayanari14
+	}
+	8298.06.06 = {
+		holder = lineofthayanari16
+	}
+	8301.05.02 = {
+		holder = lineofthayanari28
+	}
+	8324.11.21 = { # Fall of Codyan Yoke
+		liege = d_mutayiisi_sengani
+	}
+	8354.10.23 = {
+		holder = lineofthayanari41
+	}
+	8380.08.14 = {
+		holder = lineofthayanari46
+	}
+	8387.10.28 = {
+		holder = lineofthayanari57
+	}
+	8413.02.20 = {
+		holder = lineofakaleemai114
+	}
+	8476.01.27 = {
+		holder = lineofsylaleni31
+	}
+	8483.07.08 = {
+		holder = lineofsylaleni33
+	}
+	8491.08.12 = {
+		holder = lineofsylaleni34
+	}
+	8524.12.10 = {
+		holder = lineofsylaleni37
+	}
+	8561.05.06 = {
+		holder = lineofsylaleni39
+	}
+	8562.12.20 = {
+		holder = lineofsylaleni41
+	}
+	8569.01.21 = {
+		holder = lineofusaatham28
+	}
+	8576.10.21 = {
+		holder = lineofusaatham34
+	}
+	8610.07.20 = {
+		holder = lineofusaatham43
+	}
+	8631.08.15 = {
+		holder = lineofusaatham44
+	}
+	8636.07.05 = {
+		holder = lineofusaatham52
+	}
+	8652.06.24 = {
+		holder = lineofsylaleni53
+	}
+}
+
+## Duchy of Sekasenaak ##
+
+#d_sekasenaak = {}
+
+c_sekasenaak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 6
+	}
+	6748.7.10 = {
+		holder = lineofemeviinaraim1 #Mbuguumar
+		government = tribal_government
+	}
+	6829.5.28 = {
+		holder = lineofemeviinaraim3 #Kihauraym
+	}
+	6867.4.19 = {
+		holder = lineofemeviinaraim5 #Sylalen
+	}
+	6904.7.18 = {
+		holder = lineofemeviinaraim7 #Cod_krii
+	}
+	6937.12.16 = {
+		holder = lineofemeviinaraim9 #Lysiihayk
+	}
+	6966.3.1 = {
+		holder = lineofemeviinaraim12 #Nduraara
+	}
+	6987.12.20 = {
+		holder = lineofemeviinaraim14 #Elyaar
+	}
+
+	8150.05.06 = {
+		holder = lineofnuunove1
+	}
+	8225.03.04 = {
+		holder = lineofnuunove3
+	}
+	8247.08.16 = {
+		holder = lineofnuunove8
+	}
+	8350.06.12 = {
+		holder = lineofrokoohyrim1
+	}
+	8417.11.25 = {
+		holder = lineofrokoohyrim3
+	}
+	8449.03.21 = {
+		holder = lineofrokoohyrim16
+	}
+	8486.07.06 = {
+		holder = lineofrokoohyrim20
+	}
+	8507.12.17 = {
+		holder = lineofrokoohyrim27
+	}
+	8552.02.02 = {
+		holder = lineofrokoohyrim30
+	}
+	8552.09.28 = {
+		holder = lineofrokoohyrim36
+	}
+}
+
+c_phariiyar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 7
+	}
+	6769.3.9 = {
+		holder = lineofmaakantaim1 #Neenyr
+		government = tribal_government
+	}
+	6838.2.22 = {
+		holder = lineofmaakantaim3 #Oyahaym
+	}
+	6884.2.22 = {
+		holder = lineofmaakantaim5 #Aavoyr_mbam
+	}
+	6927.3.16 = {
+		holder = lineofmaakantaim7 #Lokal
+	}
+	6958.6.7 = {
+		holder = lineofmaakantaim9 #Akaleema
+	}
+	6990.9.21 = {
+		holder = lineofmaakantaim13 #Thatahaym
+	}
+
+	8150.10.03 = {
+		holder = lineofthaar1
+		liege = e_codya
+	}
+	8225.02.03 = {
+		holder = lineofthaar3
+	}
+	8240.06.24 = {
+		holder = lineofthaar8
+	}
+	8249.07.25 = {
+		holder = lineofthaar19
+	}
+	8287.07.19 = {
+		holder = lineofthaar32
+	}
+	8302.10.09 = {
+		holder = lineofthaar66
+	}
+
+	8350.06.21 = {
+		holder = lineofovenarim1
+		liege = 0
+	}
+	8419.05.13 = {
+		holder = lineofovenarim3
+	}
+	8439.03.26 = {
+		holder = lineofovenarim9
+	}
+	8485.11.05 = {
+		holder = lineofovenarim12
+	}
+	8521.07.27 = {
+		holder = lineofovenarim14
+	}
+	8530.10.21 = {
+		holder = lineofovenarim22
+	}
+	8545.02.09 = {
+		holder = lineofovenarim34
+	}
+	8571.04.07 = {
+		holder = lineofovenarim42
+	}
+}
+
+c_lysiinakar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6748.7.10 = {
+		holder = lineofemeviinaraim1 #Mbuguumar
+		government = tribal_government
+	}
+	6829.5.28 = {
+		holder = lineofemeviinaraim3 #Kihauraym
+	}
+	6867.4.19 = {
+		holder = lineofemeviinaraim5 #Sylalen
+	}
+	6904.7.18 = {
+		holder = lineofemeviinaraim7 #Cod_krii
+	}
+	6937.12.16 = {
+		holder = lineofemeviinaraim9 #Lysiihayk
+	}
+	6966.3.1 = {
+		holder = lineofemeviinaraim12 #Nduraara
+	}
+	6987.12.20 = {
+		holder = lineofemeviinaraim14 #Elyaar
+	}
+
+	8150.11.18 = {
+		holder = lineoflyniiyaar1
+	}
+	8205.02.05 = {
+		holder = lineoflyniiyaar7
+	}
+	8266.05.06 = {
+		holder = lineoflyniiyaar8
+		liege = d_matathayan
+	}
+	8289.03.28 = {
+		holder = lineoflyniiyaar9
+	}
+	8302.02.07 = {
+		holder = lineoflyniiyaar15
+	}
+	8320.04.27 = {
+		holder = lineoflyniiyaar26
+	}
+	8334.03.24 = {
+		holder = lineoflyniiyaar25
+	}
+
+	8350.06.12 = {
+		holder = lineofrokoohyrim1
+	}
+	8417.11.25 = {
+		holder = lineofrokoohyrim3
+	}
+	8449.03.21 = {
+		holder = lineofrokoohyrim16
+	}
+	8486.07.06 = {
+		holder = lineofrokoohyrim20
+	}
+	8507.12.17 = {
+		holder = lineofrokoohyrim27
+	}
+	8552.02.02 = {
+		holder = lineofrokoohyrim30
+	}
+	8552.09.28 = {
+		holder = lineofrokoohyrim36
+	}
+}
+
+## Duchy of Ahavayiisi ##
+
+#d_ahavayiisi = { }
+
+c_maakahava = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 4
+	}
+	6789.6.19 = {
+		holder = lineofzaandaalambai1 #Maavethe
+		government = tribal_government
+	}
+	6845.4.25 = {
+		holder = lineofzaandaalambai3 #Orzandar
+	}
+	6900.11.16 = {
+		holder = lineofzaandaalambai5 #Zaandaove
+	}
+	6931.5.28 = {
+		holder = lineofzaandaalambai9 #Ndakal
+	}
+	6975.12.18 = {
+		holder = lineofzaandaalambai11 #Ndakar
+	}
+
+	8156.09.16 = {
+		holder = lineofndakari1
+	}
+	8232.03.02 = {
+		holder = lineofndakari4
+	}
+	8262.05.24 = {
+		holder = lineoforaahaymi1
+	}
+	8340.02.21 = {
+		holder = lineoforaahaymi3
+	}
+	8341.12.25 = {
+		holder = lineoforaahaymi4
+	}
+	8364.01.19 = {
+		holder = lineofkriima1 #Lysiihayk
+	}
+	8365.8.26 = {
+		holder = lineofkriima3 #Cod_lalen
+	}
+	8426.3.23 = {
+		holder = lineofkriima8 #E_thelweard
+	}
+	8491.12.6 = {
+		holder = lineofkriima10 #Olyaanam
+	}
+	8510.5.6 = {
+		holder = lineofkriima16 #Aykaafar
+	}
+	8554.6.28 = {
+		holder = lineofkriima18 #Myraolyar
+	}
+	8578.3.9 = {
+		holder = lineofkriima20 #Mbalyn
+	}
+
+}
+
+c_skazantar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_ambason = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6500.1.1 = {
+		change_development_level = 5
+	}
+	6789.8.15 = {
+		holder = lineofandobai1 #Mbuan
+		government = tribal_government
+	}
+	6874.10.13 = {
+		holder = lineofandobai3 #Mbaakaga
+	}
+	6885.11.11 = {
+		holder = lineofandobai5 #Faazantak
+	}
+	6932.11.14 = {
+		holder = lineofandobai7 #Haayaar
+	}
+	6957.5.20 = {
+		holder = lineofandobai10 #Valorirag
+	}
+
+	8190.08.19 = {
+		holder = lineofnuunmuri1
+	}
+	8261.07.09 = {
+		holder = lineofnuunmuri3
+	}
+	8294.01.01 = {
+		holder = lineofnuunmuri4
+	}
+	8314.08.02 = {
+		holder = lineofnuunmuri6
+	}
+	8315.11.18 = {
+		holder = lineofzaandaovi16
+	}
+	8339.06.19 = {
+		holder = lineofnuunmuri8
+	}
+	8355.10.12 = {
+		holder = lineofnuunmuri10
+	}
+	8372.07.16 = {
+		holder = lineofamba1 #Thathaayak
+	}
+	8376.9.14 = {
+		holder = lineofamba3 #Uyarenaag
+	}
+	8419.2.17 = {
+		holder = lineofamba5 #Nuun_mur
+	}
+	8449.11.9 = {
+		holder = lineofamba7 #Kallyrak
+	}
+	8501.5.12 = {
+		holder = lineofamba9 #Arazaandak
+	}
+	8520.9.5 = {
+		holder = lineofamba11 #Aykaafak
+	}
+	8535.8.17 = {
+		holder = lineofamba13 #Voonook
+	}
+}
+
+c_duuribaatha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -3
+		government = wastelands_government
+		liege = 0
+	}
+}

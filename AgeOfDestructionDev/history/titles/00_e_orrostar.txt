@@ -1,0 +1,324 @@
+##################################
+### Empire of Orrostar Noldoro ###
+##################################
+e_orrostar = {
+	2012.1.1 = {
+		holder = lineoforodreth4 # Ereinion Gil-galad
+	}
+	5533.7.12 = {
+		holder = 0 # Destroyed
+	}
+}
+### Kingdom of Imladris ###
+k_imladris = { # The House of Elrond
+	3789.1.1 = {
+		holder = lineofelrond1
+		liege = e_orrostar
+	}
+	5533.7.12 = {
+		liege = 0
+	}
+	8554.9.29 = {
+		holder = lineofelrond2
+	}
+	8654.9.29 = {
+		holder = 0
+	}
+}
+
+d_imladris = { # The House of Elrond
+	3789.1.1 = {
+		holder = lineofelrond1
+		liege = e_orrostar
+	}
+	5533.7.12 = {
+		liege = 0
+	}
+	8554.9.29 = {
+		holder = lineofelrond2
+	}
+	8654.9.29 = {
+		holder = 0
+	}
+}
+
+c_imladris = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = {
+		holder = lineofelrond1
+		change_development_level = 16
+		government = elven_government
+	}
+	8554.9.29 = {
+		holder = lineofelrond2
+	}
+	8654.9.29 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_mirybinim = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = {
+		holder = lineofelrond1
+		change_development_level = 10
+		government = elven_government
+	}
+	8554.9.29 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_ladforthon = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = {
+		holder = lineofglorfindel
+		change_development_level = 10
+		liege = d_imladris
+		government = elven_government
+	}
+	8604.7.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Ost-in-Edhil
+c_ost_in_edhil = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Arabrand
+c_arabrand = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Sirannon
+c_sirannon = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Nîn-in-Eilph
+c_nin_in_eilph = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Talath Formir
+c_talath_formir = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Lanthiring
+c_lanthiring = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Emyn Dindal
+c_emyn_dindal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Edraregion
+c_edraregion = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Gwingris
+c_gwingris = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Mên Andrath
+c_men_andrath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Nan Rhawereg
+c_nan_rhawereg = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Anglennalâd
+c_anglennalad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Faronador
+c_faronador = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Ladenris
+c_ladenris = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3789.1.1 = { # Eregion gets abandoned after Sauron kills Celebrimbor
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+k_eregion = {
+	2842.1.1 = { # Celebrimbor
+		holder = lineoffeanor10
+		liege = e_orrostar
+	}
+	3789.1.1 = { # Abandoned
+		holder = 0
+	}
+}

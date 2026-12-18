@@ -1,0 +1,1745 @@
+﻿###########################
+###########################
+########## EDAIN ##########
+###########################
+###########################
+
+# First Age starts in 3
+
+### Atanatári - The Fathers of Men ###
+
+### In order:
+# House of Bëor
+# House of Malach/Hador
+# House of Haleth
+# Barahir's Outlaws
+
+#########################
+##### House of Bëor #####
+#########################
+
+lineofbeor1 = {
+	name = Balan # Bëor the Old
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+		dna = beor_dna
+
+	trait = education_martial_3
+	trait = brave
+		trait = content
+		trait = zealous
+
+	1764.6.16 = {
+		birth = yes
+	}
+	1800.1.1 = {
+		give_nickname = nick_beor
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1857.11.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor2 = {
+	name = Baran
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor1
+
+	trait = education_stewardship_3
+	trait = honest
+		trait = calm
+
+	1791.6.17 = {
+		birth = yes
+	}
+	1882.7.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor3 = {
+	name = Boron
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor2
+
+	trait = education_stewardship_4
+	trait = just
+		trait = honest
+		trait = content
+
+	1817.11.21 = {
+		birth = yes
+	}
+	1910.6.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor4 = {
+	name = Boromir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor3
+
+	trait = education_stewardship_3
+	trait = ambitious
+		trait = diligent
+		trait = gregarious
+
+	1840.2.28 = {
+		birth = yes
+	}
+	1934.2.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor5 = {
+	name = Bregor
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor4
+
+	trait = education_learning_3
+	trait = just
+		trait = lustful
+		trait = beauty_good_1
+
+	1861.8.15 = {
+		birth = yes
+	}
+	1950.4.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor6 = {
+	name = Andreth
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+	father = lineofbeor4
+
+		trait = education_learning_3
+		trait = content
+		trait = patient
+		trait = chaste
+		trait = lifestyle_mystic
+
+	1863.4.17 = {
+		birth = yes
+	}
+
+		1893.4.17 = {
+		give_nickname = nick_saelind
+			effect = {
+				add_character_flag = {
+					flag = had_nickname_event
+				}
+			}
+		}
+	1946.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor7 = {
+	name = Beril
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+	father = lineofbeor4
+
+	trait = education_learning_4
+	trait = diligent
+		trait = zealous
+		trait = chaste
+		trait = celibate
+
+	1867.5.7 = {
+		birth = yes
+	}
+	1949.10.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor8 = {
+	name = Belegor
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor3
+
+	trait = education_intrigue_2
+	trait = deceitful
+		trait = chaste
+		trait = shy
+
+	1842.3.16 = {
+		birth = yes
+	}
+	1930.12.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor9 = {
+	name = Baranor
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor2
+
+	trait = education_martial_3
+	trait = lifestyle_blademaster
+		trait = brave
+		trait = wrathful
+		trait = gregarious
+
+	1819.12.3 = {
+		birth = yes
+	}
+	1914.10.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor10 = {
+	name = Bereg
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor9
+
+	trait = education_learning_4
+	trait = chaste
+		trait = patient
+		trait = temperate
+
+	1842.12.8 = {
+		birth = yes
+	}
+	1922.8.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor11 = {
+	name = Belen
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor1
+
+	trait = education_diplomacy_3
+	trait = gregarious
+		trait = calm
+		trait = temperate
+		trait = chaste
+
+	1794.12.12 = {
+		birth = yes
+	}
+	1882.3.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor12 = {
+	name = Beldir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor11
+
+	trait = education_martial_1
+	trait = craven
+		trait = lifestyle_blademaster
+		trait = wrathful
+		trait = shy
+
+	1818.10.17 = {
+		birth = yes
+	}
+	1905.10.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor13 = {
+	name = Belemir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor12
+
+	trait = education_stewardship_4
+	trait = just
+		trait = diligent
+		trait = ambitious
+
+	1841.6.9 = {
+		birth = yes
+	}
+		1866.6.9 = {
+		add_spouse = lineofmarach5
+	}
+	1919.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor15 = {
+	name = Beren
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor13
+	mother = lineofmarach5
+
+	trait = education_diplomacy_3
+	trait = honest
+		trait = just
+		trait = compassionate
+
+	1876.12.26 = {
+		birth = yes
+	}
+	1952.2.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor16 = {
+	name = Bregil
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+		female = yes
+
+		father = lineofbeor5
+
+		trait = education_diplomacy_2
+		trait = just
+		trait = honest
+		trait = humble
+
+	1888.5.12 = {
+		birth = yes
+	}
+		1910.1.1 = {
+			add_matrilineal_spouse = lineofbeor17
+		}
+	1961.6.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor17 = {
+	name = Arachon
+	# dynasty = dynasty_beor # Trig note - no known lineage, removing to clean tree.
+	religion = faith_numenorean
+	culture = beorian
+
+		martial = 10
+	trait = education_learning_3
+	trait = just
+		trait = diligent
+		trait = temperate
+
+	1886.1.7 = {
+		birth = yes
+	}
+	1952.3.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor18 = {
+	name = Brandir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor17
+	mother = lineofbeor16
+
+	trait = education_martial_3
+	trait = wrathful
+		trait = brave
+		trait = lifestyle_blademaster
+		trait = strong
+
+	1911.5.25 = {
+		birth = yes
+	}
+	1957.3.6 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor19 = {
+	name = Beldis
+		female = yes
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor17
+	mother = lineofbeor16
+
+	trait = education_stewardship_3
+	trait = craven
+		trait = diligent
+		trait = calm
+
+	1913.3.10 = {
+		birth = yes
+	}
+	1982.11.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor20 = {
+	name = Hirwen
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+
+	father = lineofbeor5
+
+	trait = education_diplomacy_3
+
+	1891.7.22 = {
+		birth = yes
+	}
+	1967.10.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor21 = {
+	name = Bregolas
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor5
+
+	trait = education_martial_3
+	trait = brave
+		trait = just
+		trait = wrathful
+		trait = lifestyle_blademaster
+
+	1895.10.24 = {
+		birth = yes
+	}
+	1957.1.19 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor22 = {
+	name = Beleth
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+
+	father = lineofbeor21
+
+	trait = education_stewardship_2
+	trait = diligent
+		trait = calm
+
+	1919.1.25 = {
+		birth = yes
+	}
+	2002.11.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor23 = {
+	name = Baragund
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor21
+
+	trait = education_martial_3
+	trait = lifestyle_blademaster
+		trait = just
+		trait = vengeful
+		trait = wrathful
+
+	1922.12.17 = {
+		birth = yes
+	}
+	1962.1.16 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor24 = {
+	name = Morwen
+		female = yes
+
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+		dna = morwen_dna
+
+	father = lineofbeor23
+
+	trait = education_stewardship_2
+	trait = calm
+		trait = shy
+		trait = stubborn
+		trait = temperate
+		trait = beauty_good_2
+
+	1945.3.12 = {
+		birth = yes
+	}
+		1965.12.20 = {
+		give_nickname = nick_eledhwen
+			effect = {
+				add_character_flag = {
+					flag = had_nickname_event
+				}
+			}
+		}
+	2002.6.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor25 = {
+	name = Belegund
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor21
+
+	trait = education_martial_2
+	trait = lifestyle_blademaster
+		trait = calm
+		trait = vengeful
+		trait = cynical
+
+	1924.3.11 = {
+		birth = yes
+	}
+	1962.10.22 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor26 = {
+	name = R_ian
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+
+	father = lineofbeor25
+
+	trait = education_diplomacy_3
+	trait = compassionate
+	trait = calm
+	trait = beauty_good_2
+	trait = depressed_1
+
+	1952.10.8 = {
+			birth = yes
+	}
+	1974.12.31 = { # Dies of grief after the Nirnaeth Arnoediad
+		death = { death_reason = death_faded_grief }
+	}
+}
+
+lineofbeor27 = {
+	name = Gilwen
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+
+	father = lineofbeor5
+
+	trait = education_diplomacy_2
+	trait = beauty_good_1
+		trait = arbitrary
+		trait = callous
+		trait = lustful
+
+	1899.1.19 = {
+		birth = yes
+	}
+	1972.10.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor28 = {
+	name = Barahir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor5
+
+	trait = education_martial_3
+	trait = lifestyle_blademaster
+		trait = brave
+		trait = humble
+		trait = compassionate
+
+	1902.6.15 = {
+		birth = yes
+	}
+	1927.6.15 = {
+		add_spouse = lineofbeor29
+	}
+	1962.6.18 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor29 = {
+	name = Emeldir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+	female = yes
+
+	father = lineofbeor15
+
+	trait = education_martial_2
+	trait = lifestyle_blademaster
+		trait = brave
+		trait = diligent
+		trait = beauty_good_1
+
+	1908.9.5 = {
+		birth = yes
+	}
+	1965.7.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbeor30 = {
+	name = Bregoldir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor15
+
+	trait = education_martial_2
+	trait = brave
+		trait = lifestyle_blademaster
+		trait = arrogant
+
+	1905.6.6 = {
+		birth = yes
+	}
+	1957.10.21 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor31 = {
+	name = Beradir
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofbeor15
+
+	trait = education_martial_1
+	trait = brave
+	trait = lifestyle_blademaster
+	trait = calm
+	trait = compassionate
+	trait = honest
+
+	1907.11.19 = {
+		birth = yes
+	}
+	1957.6.17 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofbeor32 = {
+	name = Beren # One-Handed
+	dynasty = dynasty_beor
+	religion = faith_numenorean
+	culture = beorian
+		dna = beren_dna
+
+	father = lineofbeor28
+		mother = lineofbeor29
+
+	trait = education_martial_4
+		trait = lifestyle_blademaster
+		trait = lifestyle_herbalist
+		trait = zealous
+	trait = brave
+		trait = vengeful
+		trait = physique_good_2
+		trait = beauty_good_2
+
+	1934.12.16 = {
+		birth = yes
+	}
+		1965.12.20 = {
+		give_nickname = nick_erchamion
+			effect = {
+				add_character_flag = {
+					flag = had_nickname_event
+				}
+			}
+			trait = maimed
+		}
+		1965.12.25 = { # Marries Luthien before first death, which is not modeled here
+			add_matrilineal_spouse = lineofelwe2
+		}
+	2005.4.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+##########################
+##### House of Hador #####
+##########################
+
+lineofmarach1 = {
+	name = Marach # First of the Line of Marach
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	1784.10.19 = { # F.A. 282
+		birth = yes
+	}
+	1803.2.19 = {
+		add_spouse = marachwife
+	}
+	1878.4.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+marachwife = {
+	name = Arachel
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	1786.9.2 = { # F.A. 284
+		birth = yes
+	}
+	1883.5.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofmarach2 = {
+	name = Malach
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	father = lineofmarach1
+	mother = marachwife
+
+	1809.7.10 = { # F.A. 307
+		birth = yes
+	}
+	1839.8.13 = {
+		add_spouse = malachwife
+	}
+	1878.4.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+malachwife = {
+	name = Zimrahin
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	1819.2.9 = { # F.A. 317
+		birth = yes
+	}
+	1839.8.14 = {
+		give_nickname = nick_meldis
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1901.2.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofmarach3 = {
+	name = Imlach
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	father = lineofmarach1
+	mother = marachwife
+
+	1812.3.20 = { # F.A. 310
+		birth = yes
+	}
+	1894.3.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofmarach4 = { # Son of Imlach
+	name = Amlach
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	father = lineofmarach3
+
+	trait = education_martial_4
+	trait = wrathful
+	trait = brave
+	trait = zealous
+	trait = strong
+	trait = physique_good_1
+	trait = scarred
+
+	1839.8.12 = { # F.A. 337
+		birth = yes
+	}
+	#371.4.21 = { # Enters Maedhros's service
+	#	employer = lineoffeanor1 # Invalid, Maedhros is unlanded at this time
+	#}
+	1933.12.29 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofmarach5 = {
+	name = Adanel
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	father = lineofmarach2
+	mother = malachwife
+
+	trait = education_learning_3
+
+	trait = just
+	trait = patient
+	trait = humble
+
+	trait = lifestyle_mystic
+
+	1841.7.7 = { # F.A. 339
+		birth = yes
+	}
+	1929.5.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofmarach6 = {
+	name = Magor
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	trait = education_stewardship_2
+	#trait = cynical
+	#trait = craven
+
+	father = lineofmarach2
+	mother = malachwife
+
+	1843.2.12 = { # F.A. 341
+		birth = yes
+	}
+	1921.9.2 = {
+		death = { death_reason = death_ill }
+	}
+}
+lineofmarach7 = {
+	name = Hathol
+	dynasty = dynasty_marach
+	religion = faith_numenorean
+	culture = hadorim
+
+	trait = education_stewardship_4
+	trait = calm
+	trait = patient
+	trait = gregarious
+
+	father = lineofmarach6
+
+	1867.6.16 = { # F.A. 365
+		birth = yes
+	}
+	1949.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+lineofhador1 = { # Hador Lórindol, lord of Dor-lómin
+	name = Hador
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = hador_dna
+
+	trait = education_martial_4
+	trait = brave
+	trait = just
+	trait = diligent
+	trait = beauty_good_3
+	trait = physique_good_3
+	trait = lifestyle_blademaster
+
+	father = lineofmarach7
+
+	1892.1.2 = { # F.A. 390
+		birth = yes
+	}
+	1912.3.23 = {
+		add_spouse = hadorwife
+	}
+	1918.6.11 = { # Granted the Fief of Dor-lómin
+		give_nickname = nick_lorindol
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1957.5.29 = { # Slain in the Dagor Bragollach
+		death = { death_reason = death_battle }
+	}
+}
+hadorwife = {
+	name = Gildis
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	trait = education_stewardship_3
+	trait = gregarious
+	trait = brave
+	trait = diligent
+	trait = beauty_good_2
+	trait = physique_good_1
+
+
+	1896.4.14 = { # F.A. 394
+		birth = yes
+	}
+	1959.2.12 = { # Dies in the enslavement of Dor-lómin
+		death = { death_reason = death_wounds }
+	}
+}
+lineofhador2 = {
+	name = Gl_oredhel
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	trait = education_learning_3
+	trait = humble
+	trait = compassionate
+	trait = diligent
+	trait = beauty_good_2
+	trait = physique_good_3
+
+	father = lineofhador1
+	mother = hadorwife
+
+	1917.3.19 = { # F.A. 415
+		birth = yes
+	}
+	1974.8.18 = { # Dies of grief after the Nirnaeth Arnoediad
+		death = { death_reason = death_faded_grief }
+	}
+}
+lineofhador3 = {
+	name = Galdor
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+
+	trait = education_martial_4
+	trait = brave
+	trait = zealous
+	trait = diligent
+	trait = physique_good_3
+	trait = strong
+	trait = lifestyle_blademaster
+
+	father = lineofhador1
+	mother = hadorwife
+
+	1919.4.12 = { # F.A. 417
+		birth = yes
+	}
+	1938.8.12 = {
+		add_spouse = lineofhaleth8
+	}
+	1964.8.18 = { # Slain by Orcs attacking the passes of the Ered Wethrin
+		death = { death_reason = death_battle }
+	}
+}
+lineofhador4 = {
+	name = Gundor
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+
+	trait = education_learning_3
+	trait = brave
+	trait = zealous
+	trait = diligent
+	trait = physique_good_3
+	trait = strong
+
+	father = lineofhador1
+	mother = hadorwife
+
+	1921.5.25 = { # F.A. 419
+		birth = yes
+	}
+	1957.5.29 = { # Slain in the Dagor Bragollach
+		death = { death_reason = death_battle }
+	}
+}
+lineofhador5 = {
+	name = H_urin
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = hurin_dna
+
+	trait = education_martial_4
+	trait = education_martial_prowess_5
+	trait = brave
+	trait = wrathful
+	trait = diligent
+	trait = physique_good_3
+	trait = strong
+	trait = lifestyle_blademaster
+
+	father = lineofhador3
+	mother = lineofhaleth8
+
+	1943.9.3 = { # F.A. 441
+		birth = yes
+	}
+	1965.1.1 = {
+		give_nickname = nick_thalion
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1966.9.2 = {
+		add_spouse = lineofbeor24
+	}
+	2004.5.29 = {
+		death = { death_reason = death_suicide }
+	}
+}
+lineofhador6 = {
+	name = Huor
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = huor_dna
+
+	trait = education_martial_4
+	trait = brave
+	trait = zealous
+	trait = diligent
+	trait = physique_good_3
+	trait = strong
+
+	father = lineofhador3
+	mother = lineofhaleth8
+
+	1946.2.7 = { # F.A. 444
+		birth = yes
+	}
+	1974.1.1 = {
+		add_spouse = lineofbeor26
+	}
+	1974.3.3 = { # Slain in the Nirnaeth Arnoediad
+		death = { death_reason = death_battle }
+	}
+}
+lineofhador7 = {
+	name = T_urin # Turambar
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = turin_dna
+
+	martial = 12
+	prowess = 15
+
+	trait = education_martial_3
+	trait = education_martial_prowess_5
+	trait = compassionate
+	trait = arrogant
+	trait = wrathful
+	trait = brave
+	trait = physique_good_2
+	trait = beauty_good_3
+	trait = lifestyle_blademaster
+
+	father = lineofhador5
+	mother = lineofbeor24
+
+	1966.9.3 = { # F.A. 464
+		birth = yes
+	}
+	1985.1.1 = {
+		give_nickname = nick_turambar
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1990.1.1 = {
+		add_spouse = lineofhador9
+	}
+	2001.6.12 = {
+		death = { death_reason = death_suicide }
+	}
+}
+lineofhador8 = {
+	name = Urwen
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	female = yes
+
+	father = lineofhador5
+	mother = lineofbeor24
+
+	1968.9.3 = { # F.A. 466
+		birth = yes
+	}
+	1969.1.1 = {
+		give_nickname = nick_lalaith
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	1971.12.12 = {
+		death = { death_reason = death_ill }
+	}
+}
+lineofhador9 = {
+	name = Nienor
+	female = yes
+
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = nienor_dna
+
+	trait = education_diplomacy_2
+	trait = compassionate
+	trait = chaste
+	trait = shy
+	trait = beauty_good_3
+	trait = pregnant
+
+	father = lineofhador5
+	mother = lineofbeor24
+
+	1975.2.11 = { # F.A. 473
+		birth = yes
+	}
+	1990.1.1 = {
+		give_nickname = nick_niniel
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	2001.2.20 = {
+		death = { death_reason = death_suicide }
+	}
+}
+lineofhador10 = {
+	name = Tuor
+
+	dynasty_house = house_hador
+	religion = faith_numenorean
+	culture = hadorim
+	dna = tuor_dna
+
+	father = lineofhador6
+	mother = lineofbeor26
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = gregarious
+	trait = diligent
+
+	diplomacy = 9
+	martial = 10
+	stewardship = 6
+	intrigue = 5
+	learning = 8
+	prowess = 27
+
+	trait = education_martial_4
+	trait = education_martial_prowess_5
+	trait = holy_warrior
+	trait = physique_good_3
+	trait = strong
+	trait = doom_sundered
+	trait = sailed_west
+	trait = lifestyle_blademaster
+	trait = lifestyle_hunter
+
+	1974.10.3 = { # F.A. 472
+		birth = yes
+	}
+	2002.1.1 = {
+		give_nickname = nick_the_blessed
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+		add_trait_xp = {
+			trait = holy_warrior
+			value = 66
+		}
+		add_trait_xp = {
+			trait = lifestyle_blademaster
+			value = 100
+		}
+	}
+	2004.6.8 = {
+		add_matrilineal_spouse = lineoffingolfin5
+	}
+	2025.5.5 = {
+		set_variable = {
+			name = sailed_west_date
+			value = current_year
+		}
+		create_character_memory = {
+			type = sailed_west_memory
+		}
+	}
+}
+
+###########################
+##### House of Haleth #####
+###########################
+
+lineofhaleth1 = {
+	name = Haldad # First of the Line of Haleth
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	1817.8.24 = {
+		birth = yes
+	}
+	1867.3.12 = { # Battle of the Gelion-Ascar Stockade
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofhaleth2 = {
+	name = Haldar
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth1
+
+	trait = twin
+
+
+	1843.2.3 = {
+		birth = yes
+	}
+	1867.3.12 = { # Battle of the Gelion-Ascar Stockade
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofhaleth3 = {
+	name = Haleth
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+	female = yes
+	dna = haleth_dna
+
+	father = lineofhaleth1
+
+	trait = education_martial_4
+	trait = beauty_good_2
+	trait = physique_good_2
+	trait = twin
+	trait = brave
+	trait = stubborn
+
+	1843.2.3 = {
+		birth = yes
+	}
+	1922.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofhaleth4 = {
+	name = Haldan
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth2
+
+	1868.5.25 = {
+		birth = yes
+	}
+	1953.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofhaleth5 = {
+	name = Halmir
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth4
+
+	1892.4.5 = {
+		birth = yes
+	}
+	1971.9.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofhaleth6 = {
+	name = Haldir
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth5
+
+	1916.2.20 = { # F.A. 414
+		birth = yes
+	}
+	1935.9.22 = {
+		add_spouse = lineofhador2
+	}
+	1974.3.3 = { # Slain in the Nirnaeth Arnoediad
+		death = { death_reason = death_battle }
+	}
+}
+lineofhaleth7 = {
+	name = Hundar
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth5
+
+	1919.12.31 = { # F.A. 417
+		birth = yes
+	}
+	1974.3.3 = { # Slain in the Nirnaeth Arnoediad
+		death = { death_reason = death_battle }
+	}
+}
+lineofhaleth8 = {
+	name = Hareth	# Marries Galdor in F.A. 436
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+	female = yes
+
+	father = lineofhaleth5
+
+	1922.9.23 = { # F.A. 420
+		birth = yes
+	}
+	1997.3.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofhaleth9 = {
+	name = Hiril
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+	female = yes
+
+	father = lineofhaleth5
+
+	1924.6.10 = { # F.A. 422
+		birth = yes
+	}
+	1982.2.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+hirilhusband = {
+	name = Enthor
+	religion = faith_numenorean
+	culture = haladin
+
+	1925.2.1 = { # F.A. 423
+		birth = yes
+	}
+	1949.6.12 = {
+		add_matrilineal_spouse = lineofhaleth9
+	}
+	1974.3.3 = { # Slain in the Nirnaeth Arnoediad
+		death = { death_reason = death_battle }
+	}
+}
+
+### Line of Haldir ###
+
+lineofhaleth10 = { # Handir son of Haldir
+	name = Handir
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth6
+	mother = lineofhador2
+
+	trait = education_martial_4
+	trait = strong
+	trait = physique_good_2
+
+	1943.8.4 = {
+		birth = yes
+	}
+	1960.9.12 = {
+		add_spouse = lineofbeor19
+	}
+	1997.4.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofhaleth11 = {
+	name = Brandir # The Lame
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth10
+	mother = lineofbeor19
+
+	trait = calm
+	trait = content
+	trait = compassionate
+
+	trait = education_stewardship_2
+	trait = clubfooted
+
+	1967.1.12 = {
+		birth = yes
+	}
+	1980.1.1 = {
+		give_nickname = nick_the_lame
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+	2001.12.21 = { # Slain by Turin
+		death = { death_reason = death_murder_known killer = lineofhador7 }
+	}
+}
+
+### Line of Hundar ###
+
+lineofhaleth12 = {
+	name = Hunleth
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+	female = yes
+
+	father = lineofhaleth7
+
+	1945.2.27 = { # F.A. 443
+		birth = yes
+	}
+	1993.2.10 = {
+		death = { death_reason = death_ill }
+	}
+}
+lineofhaleth13 = {
+	name = Hundad
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth7
+
+	1949.2.21 = { # F.A. 447
+		birth = yes
+	}
+	1989.3.12 = {
+		death = { death_reason = death_battle }
+	}
+}
+lineofhaleth14 = {
+	name = Hardang
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	father = lineofhaleth13
+
+	1972.2.21 = { # F.A. 470
+		birth = yes
+	}
+	2003.10.2 = { # Slain by the folk of Brethil
+		death = { death_reason = death_battle }
+	}
+}
+
+### Line of Hinril ###
+lineofhaleth15 = {
+	name = Meleth
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+	female = yes
+
+	mother = lineofhaleth9
+	father = hirilhusband
+
+	1950.12.4 = {
+		birth = yes
+	}
+	2093.10.2 = { # Slain in Orc Raid
+		death = { death_reason = death_battle }
+	}
+}
+melethhusband = {
+	name = Agathor
+	religion = faith_numenorean
+	culture = haladin
+
+	1948.2.9 = {
+		birth = yes
+	}
+	2093.10.2 = { # Slain in Orc Raid
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofhaleth16 = {
+	name = Hunthor
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	mother = lineofhaleth15
+	father = melethhusband
+
+	1969.12.4 = { # F.A. 467
+		birth = yes
+	}
+	2001.10.2 = {
+		death = { death_reason = death_crushed }
+	}
+}
+lineofhaleth17 = {
+	name = Manthor
+	dynasty = dynasty_haleth
+	religion = faith_numenorean
+	culture = haladin
+
+	mother = lineofhaleth15
+	father = melethhusband
+
+	1971.11.14 = { # F.A. 469
+		birth = yes
+	}
+	2001.11.4 = {
+		death = { death_reason = death_wounds }
+	}
+}
+
+#############################
+##### Barahir's Outlaws #####
+#############################
+
+lineofangrim1 = {
+	name = Angrim
+
+	religion = faith_numenorean
+	culture = beorian
+
+	trait = education_martial_3
+	trait = lifestyle_blademaster
+
+		trait = just
+		trait = honest
+		trait = impatient
+
+	1880.7.20 = {
+		birth = yes
+	}
+		1910.7.20 = {
+		add_spouse = lineofangrim2
+	}
+	1947.8.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofangrim2 = {
+	name = Adanel
+		female = yes
+
+	religion = faith_numenorean
+	culture = beorian
+
+	trait = education_learning_2
+
+		trait = patient
+		trait = greedy
+		trait = fickle
+
+	1885.8.3 = {
+		birth = yes
+	}
+	1944.8.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofangrim3 = {
+	name = Gorlim
+
+	religion = faith_numenorean
+	culture = beorian
+
+	father = lineofangrim1
+		mother = lineofangrim2
+
+	trait = education_intrigue_3
+
+		trait = arbitrary
+		trait = fickle
+		trait = wrathful
+
+		trait = depressed_1
+
+	1911.4.18 = {
+		birth = yes
+	}
+
+		1935.4.18 = {
+		add_spouse = lineofangrim4
+	}
+
+		1961.1.16 = {
+		give_nickname = nick_the_unhappy
+			effect = {
+				add_character_flag = {
+					flag = had_nickname_event
+				}
+			}
+		}
+
+	1962.1.16 = { # Slain in Orc Raid
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofangrim4 = {
+	name = Eilinel
+		female = yes
+
+	religion = faith_numenorean
+	culture = beorian
+
+	trait = education_diplomacy_2
+
+		trait = trusting
+		trait = compassionate
+		trait = humble
+
+		trait = beauty_good_1
+
+	1920.4.8 = {
+		birth = yes
+	}
+	1957.1.1 = { # Killed by butchers in some burned woods
+		death = { death_reason = death_murder }
+	}
+}

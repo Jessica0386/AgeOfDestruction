@@ -1,0 +1,1517 @@
+# Dwarven Kings
+
+# Durin
+k_durins_folk = {
+	1050.2.3 = {
+		holder = lineofdurinI # Durin I
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_durins_hall } }
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.11 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.22 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.11 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.11 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6700.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Gl_oni
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.11 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7532.8.24 = {
+		holder = lineofdurin74
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_throne_of_erebor } }
+	}
+	7723.6.7 = { # Thorin I
+		holder = lineofdurin75
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_gondmaeglorn } }
+	}
+	7822.5.21 = { # Glóin
+		holder = lineofdurin76
+	}
+	7918.6.22 = { # Óin
+		holder = lineofdurin77
+	}
+	8021.3.30 = { # Náin II
+		holder = lineofdurin78
+	}
+	8118.1.8 = { # Dáin I.
+		holder = lineofdurin79
+	}
+	8122.1.6 = {
+		holder = lineofdurin81
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_throne_of_erebor } }
+	}
+	8323.5.13 = {
+		holder = lineofdurin82
+	}
+	8383.3.8 = {
+		holder = lineofdurin83
+	}
+	8474.11.30 = {
+		holder = lineofdurin90
+	}
+	8552.3.17 = { # Thorin III
+		holder = lineofdurin91
+	}
+}
+
+e_durins_folk = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_durins_hall } }
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.11 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3790.1.11 = { # Fall of Gundabad and the Alliances of Dwarves and Men fails
+		holder = 0
+	}
+	7532.8.24 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_throne_of_erebor } }
+	}
+	7743.12.25 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_gondmaeglorn } }
+	}
+	8122.1.6 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_throne_of_erebor } }
+	}
+	8562.1.13 = { # Thorin III Stonehelm
+		holder = lineofdurin91
+	}
+	8686.2.22 = { # Durin VII the Last
+		holder = lineofdurinVII
+	}
+}
+
+# Uri
+k_uris_folk = {
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_luznakuz } }
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+	}
+	2070.4.9 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_ursel_zabad } }
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # B_uin
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # Thrur
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri37a # Ani
+	}
+	4782.10.31 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6533.1.17 = {
+		holder = lineofuri63 # Barin
+	}
+	6620.8.22 = {
+		holder = lineofuri65 # Thrur
+	}
+	6751.5.15 = {
+		holder = lineofuri65b # Farli
+	}
+	6855.9.27 = {
+		holder = lineofuri65c # Fulan
+	}
+	6872.4.10 = { #Angmar start date ruler
+		holder = lineofuri67 # Fror
+	}
+	6942.10.5 = {
+		holder = lineofuri65d # Fl_oi
+	}
+	6974.11.22 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	8017.12.14 = {
+		holder = lineofuri81 # Bombur
+	}
+	8141.5.25 = {
+		holder = lineofuri83 # Austri
+	}
+	8239.3.25 = { #Long winter start date ruler
+		holder = lineofuri85 # F_orwi
+	}
+	8443.10.3 = {
+		holder = lineofuriVI # Uri VI
+	}
+	8554.2.21 = {
+		holder = lineofuri90 # Fr_ain
+	}
+	8723.3.12 = {
+		holder = lineofuri125 # Farli
+	}
+	8796.2.17 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+
+e_uris_folk = {
+	1050.1.15 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_luznakuz } }
+	}
+	2070.4.9 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_ursel_zabad } }
+	}
+}
+
+k_dwalins_folk = {
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+	}
+	2070.4.9 = { # Dwalin's Folk mostly migrate to Khazad-dûm after the War of Wrath
+		liege = e_durins_folk
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_tagakhgershad }
+		}
+	}
+	2217.4.12 = {
+		holder = lineofdwalin9 # Glonar
+	}
+	2238.1.11 = {
+		holder = lineofdwalin13 # Gr_or I
+	}
+	2488.6.19 = {
+		holder = lineofdwalin15 # Telchar
+	}
+	2610.7.21 = {
+		holder = lineofdwalin15b # Finnur II
+	}
+	2717.3.3 = {
+		holder = lineofdwalin15c # F_alar
+	}
+	2743.9.15 = {
+		holder = lineofdwalin17 # Munin I
+	}
+	3021.1.17 = {
+		holder = lineofdwalin19 # L_oni
+	}
+	3093.4.11 = {
+		holder = lineofdwalin21 # Kili
+	}
+	3228.2.15 = {
+		holder = lineofdwalin23 # Gr_or II
+	}
+	3428.1.23 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3453.7.14 = { # The two lines of Dwalin's Folk are reforged
+		liege = 0
+	}
+	3607.1.18 = {
+		holder = lineofdwalinIII # Dwalin III
+	}
+	3786.1.5 = {
+		holder = lineofdwalin29 # Munin III
+	}
+	3900.12.23 = {
+		holder = lineofdwalin31 # Tholin
+	}
+	4054.5.11 = {
+		holder = lineofdwalin33 # _Ingvi
+	}
+	4091.3.3 = {
+		holder = lineofdwalin33b # _Othin
+	}
+	4099.10.13 = {
+		holder = lineofdwalin35 # Linar I
+	}
+	4272.12.18 = {
+		holder = lineofdwalin37a # Hargrim
+	}
+	4407.3.8 = {
+		holder = lineofdwalin37 # Tholin II
+	}
+	4559.3.8 = {
+		holder = lineofdwalin39 # Gl_oi
+	}
+	4751.9.9 = {
+		holder = lineofdwalin41 # Munin IV
+	}
+	4851.9.14 = {
+		holder = lineofdwalin43 # Dorin
+	}
+	4989.5.19 = {
+		holder = lineofdwalin45 # Tholin III
+	}
+	5036.5.19 = {
+		holder = lineofdwalinIV # Dwalin IV
+	}
+	5285.8.27 = { #Realms-in-exile start date ruler
+		holder = lineofdwalin47 # _Anar I
+	}
+	5422.6.18 = {
+		holder = lineofdwalin49 # Galar
+	}
+	5536.10.22 = {
+		holder = lineofdwalin51 # Linar II
+	}
+	5691.4.17 = {
+		holder = lineofdwalin53a # Gr_uin
+	}
+	5738.3.22 = {
+		holder = lineofdwalin51b # Lonin
+	}
+	5741.10.3 = {
+		holder = lineofdwalin53b # Munin V
+	}
+	5791.11.26 = {
+		holder = lineofdwalin53 # Hannin
+	}
+	5878.3.19 = {
+		holder = lineofdwalin55 # Hannar
+	}
+	6002.3.12 = {
+		holder = lineofdwalin57 # Handin
+	}
+	6121.5.3 = {
+		holder = lineofdwalin59 # Brokkur I
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6360.5.24 = {
+		holder = lineofdwalin61b # N_iri
+	}
+	6418.5.24 = {
+		holder = lineofdwalin63 # Munin VI
+	}
+	6558.4.20 = {
+		holder = lineofdwalin65 # Onin
+	}
+	6640.10.15 = {
+		holder = lineofdwalin67 # Gr_uin
+	}
+	6767.3.22 = {
+		holder = lineofdwalin69 # Tholin IV
+	}
+	6840.11.4 = { #Angmar start date ruler
+		holder = lineofdwalinV # Dwalin V
+	}
+	6942.9.15 = {
+		holder = lineofdwalin73 # B_uin
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b # Thr_uin
+	}
+	7283.4.12 = {
+		holder = lineofdwalin75 # Thekkar
+	}
+	7465.4.8 = {
+		holder = lineofdwalinVI # Dwalin VI
+	}
+	7673.4.7 = {
+		holder = lineofdwalin79 # Brokkur II
+	}
+	7799.5.19 = {
+		holder = lineofdwalin81 # Munin VII
+	}
+	7962.2.12 = {
+		holder = lineofdwalin81b # Aurin
+	}
+	8106.6.19 = {
+		holder = lineofdwalin83 # H_ar
+	}
+	8205.4.19 = { #Long winter start date ruler
+		holder = lineofdwalin85 # Dari
+	}
+	8311.3.21 = {
+		holder = lineofdwalin89 # _Anar II
+	}
+	8415.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalin105 # Dwalin VII
+	}
+}
+
+e_dwalins_folk = {
+	1050.1.15 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_azelanduzur } }
+	}
+	2070.4.9 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_tagakhgershad } }
+	}
+}
+
+k_sindris_folk = {
+	1050.1.15 = { # Sindri I
+		holder = lineofsindriI
+	}
+	1200.4.18 = {
+		holder = lineofsindri0a #The_e_leu_u_s
+	}
+	1300.5.21 = {
+		holder = lineofsindri0c #Threvo_o_r
+	}
+	1450.8.9 = {
+		holder = lineofsindri0e #Threvo_o_r
+	}
+	1776.8.12 = {
+		holder = lineofsindri1 #Tarkha_a_n
+	}
+	1845.7.19 = {
+		holder = lineofsindri3 #Takho_o_
+	}
+	2024.7.13 = {
+		holder = lineofsindri5 #Shakhal
+	}
+	2240.4.8 = {
+		holder = lineofsindri7 #Khryakta_a_r
+	}
+	2354.3.13 = {
+		holder = lineofsindri9 #Dhru_u_s
+	}
+	2536.9.9 = {
+		holder = lineofsindri11 #Khurubra
+	}
+	2663.12.11 = { # Sindri II
+		holder = lineofsindriII
+	}
+	2877.1.23 = {
+		holder = lineofsindri15 #Bountig
+	}
+	3029.9.5 = {
+		holder = lineofsindri17 #Gour
+	}
+	3050.12.27 = {
+		holder = lineofsindri19 #Aili_i_kh
+	}
+	3236.3.24 = {
+		holder = lineofsindri21 #Retvir
+	}
+	3377.4.3 = {
+		holder = lineofsindri23 #Azernakh
+	}
+	3602.8.24 = {
+		holder = lineofsindri25 #Turga
+	}
+	3657.8.26 = {
+		holder = lineofsindri27 #Shakal
+	}
+	3819.2.17 = {
+		holder = lineofsindri29 #Rhugi_i_
+	}
+	3998.3.17 = {
+		holder = lineofsindri31 #Throme_e_l
+	}
+	4162.1.10 = { # Sindri III
+		holder = lineofsindriIII
+	}
+	4371.9.26 = {
+		holder = lineofsindri35 #Vhada_a_
+	}
+	4546.9.25 = {
+		holder = lineofsindri37 #Nikath
+	}
+	4703.7.28 = {
+		holder = lineofsindri40 #U_U_rpov
+	}
+	4720.1.8 = {
+		holder = lineofsindri94 #Akhev
+	}
+	4957.7.6 = {
+		holder = lineofsindri96 #U_U_lfakh
+	}
+	5075.11.28 = {
+		holder = lineofsindri98 #Mashak
+	}
+	5273.10.24 = {
+		holder = lineofsindri100 #Vho_o_rn
+	}
+	5445.6.22 = {
+		holder = lineofsindri102 #O_O_rn
+	}
+	5534.5.12 = {
+		holder = lineofsindri52 #Thre_e_lin
+	}
+	5707.5.28 = {
+		holder = lineofsindri54 #Lhiani_i_s
+	}
+	5805.6.5 = {
+		holder = lineofsindri56 #Balun
+	}
+	5849.3.15 = {
+		holder = lineofsindri58 #Bhari_i_
+	}
+	6133.10.4 = { # Sindri IV the Burned
+		holder = lineofsindriIV
+	}
+	6235.10.13 = {
+		holder = lineofsindri62 #Dhra_a_l
+	}
+	6373.4.22 = {
+		holder = lineofsindri64 #Arkish
+	}
+	6494.12.20 = {
+		holder = lineofsindri66 #O_O_rag
+	}
+	6650.4.14 = {
+		holder = lineofsindri68 #Vra_a_kh
+	}
+	6838.12.18 = {
+		holder = lineofsindri70 #O_O_rig
+	}
+	6853.3.3 = {
+		holder = lineofsindri72 #Anzhar
+	}
+	6948.7.24 = {
+		holder = lineofsindri74 #Akul
+	}
+	7142.5.20 = { # Sindri V the Wanderer
+		holder = lineofsindriV
+	}
+	7365.9.21 = {
+		holder = lineofsindri78 #Strogush
+	}
+	7424.11.13 = {
+		holder = lineofsindri80 #Vharta_a_n
+	}
+	7525.7.8 = {
+		holder = lineofsindri82 #O_O_van
+	}
+	7756.8.4 = {
+		holder = lineofsindri84 #Taro_o_k
+	}
+	7829.10.27 = {
+		holder = lineofsindri86 #Grasku
+	}
+	7984.2.6 = {
+		holder = lineofsindri88 #U_U_vatha
+	}
+	8281.12.19 = { # Sindri VI
+		holder = lineofsindriVI
+	}
+	8285.1.11 = { #While Sindi VI is dying early
+		holder = 0
+	}
+}
+
+k_thulins_folk = {
+	1050.1.15 = { # Thulin I the Swift
+		holder = lineofthulinI
+	}
+	1200.4.18 = {
+		holder = lineofthulin0abrother #Tha_a_maka_a_
+	}
+	1300.5.21 = {
+		holder = lineofthulin0c #Thara_a_n
+	}
+	1450.8.9 = {
+		holder = lineofthulin0e #Throme_e_l
+	}
+	1779.7.4 = {
+		holder = lineofthulin1 #Khodid
+	}
+	1843.10.7 = {
+		holder = lineofthulin3 #Dhru_u_l
+	}
+	2044.1.11 = { #Thulin II
+		holder = lineofthulinII
+	}
+	2266.5.4 = {
+		holder = lineofthulin7 #Thua_a_n
+	}
+	2307.11.26 = {
+		holder = lineofthulin9 #Kwa_a_n
+	}
+	2396.5.14 = {
+		holder = lineofthulin37 #Oran
+	}
+	2559.3.5 = {
+		holder = lineofthulin39 #Wha_a_n
+	}
+	2680.8.7 = {
+		holder = lineofthulin41 #Ia_a_x
+	}
+	2886.5.24 = {
+		holder = lineofthulin43 #Khorthu_u_l
+	}
+	3083.5.17 = { #Thulin III
+		holder = lineofthulinIII
+	}
+	3174.3.11 = {
+		holder = lineofthulin47 #Thua_a_n
+	}
+	3321.11.3 = {
+		holder = lineofthulin49 #Azev
+	}
+	3387.1.20 = {
+		holder = lineofthulin51 #Nikath
+	}
+	3686.11.11 = {
+		holder = lineofthulin53 #Bhalri_i_m
+	}
+	3810.2.12 = {
+		holder = lineofthulin56 #Whoma_a_r
+	}
+	3910.6.5 = {
+		holder = lineofthulin59 #O_O_vathar
+	}
+	4062.11.22 = {
+		holder = lineofthulin61 #Nazrog
+	}
+	4166.6.16 = {
+		holder = lineofthulin63 #U_U_sriev
+	}
+	4326.2.20 = {
+		holder = lineofthulin65 #Lu_u_thku
+	}
+	4446.6.27 = {
+		holder = lineofthulin67 #Khurubra
+	}
+	4589.10.15 = {
+		holder = lineofthulin69 #Ste_e_
+	}
+	4674.6.24 = { #Thulin IV
+		holder = lineofthulinIV
+	}
+	4853.5.19 = {
+		holder = lineofthulin73 #Thua_a_n
+	}
+	5001.7.11 = {
+		holder = lineofthulin75 #O_O_van
+	}
+	5005.10.27 = {
+		holder = lineofthulin77 #Zor
+	}
+	5230.7.14 = {
+		holder = lineofthulin79 #Ya_a_rkh
+	}
+	5351.3.10 = {
+		holder = lineofthulin81 #Alau_u_ph
+	}
+	5378.11.12 = {
+		holder = lineofthulin83 #Balkha_a_
+	}
+	5526.11.7 = {
+		holder = lineofthulin85 #Mhura_a_l
+	}
+	5677.11.9 = {
+		holder = lineofthulin87 #Harva_a_l
+	}
+	5865.8.27 = {
+		holder = lineofthulin89 #Va_a_rlog
+	}
+	6045.4.3 = {
+		holder = lineofthulin91 #Tha_a_maka_a_
+	}
+	6106.1.10 = { #Thulin V
+		holder = lineofthulinV
+	}
+	6396.1.19 = {
+		holder = lineofthulin95 #Thua_a_n
+	}
+	6437.6.19 = {
+		holder = lineofthulin97 #Adhara_a_n
+	}
+	6615.6.4 = {
+		holder = lineofthulin99 #O_O_davith
+	}
+	6623.1.10 = {
+		holder = lineofthulin101 #Varid
+	}
+	6795.10.5 = {
+		holder = lineofthulin103 #Babhu_u_ta
+	}
+	6978.7.11 = {
+		holder = lineofthulin105 #Shirra_a_n
+	}
+	7206.12.27 = {
+		holder = lineofthulin107 #Verakh
+	}
+	7317.1.15 = {
+		holder = lineofthulin109 #Kho_o_nebra
+	}
+	7567.6.12 = { #Thulin VI
+		holder = lineofthulinVI
+	}
+	7770.4.7 = {
+		holder = lineofthulin113 #Thua_a_n
+	}
+	7922.5.3 = {
+		holder = lineofthulin115 #Whoma_a_r
+	}
+	8005.8.13 = {
+		holder = lineofthulin117 #Thu_u_nin
+	}
+	8208.11.12 = {
+		holder = 0
+	}
+}
+
+k_thrars_folk = {
+	1050.1.15 = { # Thrar I the Proud
+		holder = lineofthrarI
+	}
+	1200.4.18 = {
+		holder = lineofthrar0a #Thru_u_hin
+	}
+	1300.5.21 = {
+		holder = lineofthrar0c #Thra_a_hi
+	}
+	1450.8.9 = {
+		holder = lineofthrar0e #Rhanzi_i
+	}
+	1767.9.15 = {
+		holder = lineofthrar3 # Bhra_a_lli I
+	}
+	1908.5.14 = {
+		holder = lineofthrar5 # Odda_a_
+	}
+	2035.6.23 = {
+		holder = lineofthrar7 # Fulla_a_ I
+	}
+	2177.4.11 = {
+		holder = lineofthrar9 # Fulla_a_ II
+	}
+	2282.6.22 = {
+		holder = lineofthrar10b # Rodda_a_
+	}
+	2388.7.29 = {
+		holder = lineofthrar11 # Izra_a_n
+	}
+	2497.12.9 = {
+		holder = lineofthrar13 # A_A_rn
+	}
+	2592.11.13 = {
+		holder = lineofthrar15 # Bhra_a_lli II
+	}
+	2682.6.27 = {
+		holder = lineofthrar17 # Fulla_a_ III
+	}
+	2727.11.16 = { # Thrar II South-King sets up in Bizarûldûm
+		holder = lineofthrarII
+	}
+	2980.2.13 = {
+		holder = lineofthrar21 # Tormu_u_l I
+	}
+	3014.3.24 = {
+		holder = lineofthrar23 # Ta_a_uhu_u_m I
+	}
+	3089.1.4 = { # Thrar III
+		holder = lineofthrarIII
+	}
+	3216.9.3 = {
+		holder = lineofthrar27b # Vho_o_rn
+	}
+	3235.8.27 = {
+		holder = lineofthrar27c # No_o_rn
+	}
+	3412.1.22 = {
+		holder = lineofthrar29 # Tormu_u_l II
+	}
+	3524.6.19 = {
+		holder = lineofthrar31 # Fulla_a_ IV
+	}
+	3627.6.23 = {
+		holder = lineofthrar33 # Ulla_a_
+	}
+	3749.12.11 = {
+		holder = lineofthrar35 # Vella_a_
+	}
+	3895.3.9 = {
+		holder = lineofthrar37 # Fulla_a_ V
+	}
+	4033.1.26 = {
+		holder = lineofthrar39 # Ta_a_uhu_u_m II
+	}
+	4158.11.17 = {
+		holder = lineofthrar41 # Ma_a_hu_u_m
+	}
+	4293.12.18 = {
+		holder = lineofthrar43 # Ghru_u_m
+	}
+	4443.5.17 = {
+		holder = lineofthrar45 # Fulla_a_ VI
+	}
+	4549.1.21 = {
+		holder = lineofthrar47 # Amu_u_l
+	}
+	4680.12.18 = {
+		holder = lineofthrar49 # Tormu_u_l III
+	}
+	4794.1.22 = {
+		holder = lineofthrar49son # Farhu_u_m
+	}
+	4860.2.5 = {
+		holder = lineofthrar51 # Fulla_a_ VII Flamehand
+	}
+	4979.6.18 = { # Thrar IV
+		holder = lineofthrarIV
+	}
+	4979.6.21 = {
+		holder = thirdlineofthrar31 # Dru_u_hin I
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_ursulbazari } }
+	}
+	5111.11.12 = {
+		holder = thirdlineofthrar33 #Ra_a_uhe_e_n
+	}
+	5202.11.9 = {
+		holder = thirdlineofthrar35 #Soze_e_n
+	}
+	5292.3.14 = {
+		holder = thirdlineofthrar37 #Sulla_a_
+	}
+	5408.9.6 = {
+		holder = thirdlineofthrar39 #Bhroda_a_ I
+	}
+	5526.9.4 = {
+		holder = thirdlineofthrar41 #Dru_u_hin II
+	}
+	5648.3.24 = {
+		holder = thirdlineofthrar43 #Na_a_rn
+	}
+	5767.4.17 = {
+		holder = thirdlineofthrar45 #A_A_rn II
+	}
+	5893.8.8 = {
+		holder = thirdlineofthrar47 #A_A_tor
+	}
+	6007.4.28 = {
+		holder = thirdlineofthrar49 #A_A_gor
+	}
+	6121.8.10 = {
+		holder = thirdlineofthrar51 #Ha_a_gor
+	}
+	6238.11.19 = {
+		holder = thirdlineofthrar53 #Da_a_gor
+	}
+	6337.12.11 = {
+		holder = thirdlineofthrar55 #Dha_a_rim
+	}
+	6438.1.14 = {
+		holder = thirdlineofthrar56 #Dru_u_hin III
+	}
+	6537.6.21 = { # Thrar V
+		holder = lineofthrarV
+	}
+	6669.1.18 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_nar_agathol } }
+	}
+	6821.10.24 = {
+		holder = thirdlineofthrar61 #Bhroda_a_ II
+	}
+	6862.9.9 = {
+		holder = thirdlineofthrar61c #Bru_u_nin
+	}
+	6879.8.23 = {
+		holder = thirdlineofthrar63 #Dru_u_hin IV
+	}
+	6999.3.5 = {
+		holder = thirdlineofthrar65 #Mu_u_razo_o_r
+	}
+	7133.3.26 = {
+		holder = thirdlineofthrar67 #Gimilzo_o_r
+	}
+	7241.5.10 = {
+		holder = thirdlineofthrar69 #Go_o_dratho_o_r
+	}
+	7376.7.20 = {
+		holder = thirdlineofthrar71 #Sapazu_u_r
+	}
+	7481.11.15 = {
+		holder = thirdlineofthrar72 #Sakalba_a_r
+	}
+	7591.8.3 = {
+		holder = thirdlineofthrar73 #Sakalba_a_r
+	}
+	7715.1.17 = {
+		holder = thirdlineofthrar75 #Narkuzi_i_r
+	}
+	7838.4.22 = { #Thrar VI
+		holder = lineofthrarVI
+	}
+	8023.10.8 = {
+		holder = thirdlineofthrar79 #Pharazo_o_n
+	}
+	8093.10.11 = {
+		holder = thirdlineofthrar81 #Za_a_nabe_e_n
+	}
+	8221.7.9 = {
+		holder = thirdlineofthrar83 #Be_e_lzagar
+	}
+	8333.4.25 = {
+		holder = thirdlineofthrar85 #Khibla_a_n
+	}
+	8454.7.6 = {
+		holder = thirdlineofthrar87 #Adu_u_naba_a_r
+	}
+	8578.4.10 = {
+		holder = thirdlineofthrar92 #Balkutho_o_r
+	}
+	8709.6.19 = {
+		holder = lineofthrarVII #Thrar VII
+	}
+}
+
+e_thrars_folk = {
+	2727.11.16 = { # Thrar II Main line sets up in Bizarûldûm
+		holder = lineofthrarII
+	}
+	2980.2.13 = {
+		holder = lineofthrar21 # Tormu_u_l
+	}
+	3014.3.24 = {
+		holder = lineofthrar23 # Ta_a_uhu_u_m
+	}
+	3089.1.4 = { # Thrar III
+		holder = lineofthrarIII
+	}
+	3216.9.3 = {
+		holder = lineofthrar27b # Vho_o_rn
+	}
+	3235.8.27 = {
+		holder = lineofthrar27c # No_o_rn
+	}
+	3412.1.22 = {
+		holder = lineofthrar29 # Tormu_u_l II
+	}
+	3524.6.19 = {
+		holder = lineofthrar31 # Fulla_a_ IV
+	}
+	3627.6.23 = {
+		holder = lineofthrar33 # Ulla_a_
+	}
+	3749.12.11 = {
+		holder = lineofthrar35 # Vella_a_
+	}
+	3895.3.9 = {
+		holder = lineofthrar37 # Fulla_a_ V
+	}
+	4033.1.26 = {
+		holder = lineofthrar39 # Ta_a_uhu_u_m
+	}
+	4158.11.17 = {
+		holder = lineofthrar41 # Ma_a_hu_u_m
+	}
+	4293.12.18 = {
+		holder = lineofthrar43 # Ghru_u_m
+	}
+	4443.5.17 = {
+		holder = lineofthrar45 # Fulla_a_ VI
+	}
+	4549.1.21 = {
+		holder = lineofthrar47 # Amu_u_l
+	}
+	4680.12.18 = {
+		holder = lineofthrar49 # Tormu_u_l
+	}
+	4794.1.22 = {
+		holder = lineofthrar49son # Farhu_u_m
+	}
+	4860.2.5 = { # Fulla_a_ VII Flamehand
+		holder = lineofthrar51
+	}
+	4979.6.18 = { # Thrar IV
+		holder = lineofthrarIV
+	}
+	4979.6.21 = {
+		holder = 0
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_ursulbazari } }
+	}
+	6669.1.18 = {
+		effect = { lotr_move_dejure_capital_effect = { COUNTY = c_nar_agathol } }
+	}
+}
+
+e_bavors_folk = {
+	4979.6.21 = {
+		holder = lineofbavor42 #Ma_a_lan
+	}
+	5080.6.11 = {
+		holder = lineofbavor44 #Takho_o_
+	}
+	5106.4.5 = {
+		holder = lineofbavor46 #Lakhi_i_r
+	}
+	5174.12.13 = { #Bavor IV Sole-King
+		holder = lineofbavorIV
+	}
+	5428.3.6 = {
+		holder = lineofbavor50 #Brodvaga
+	}
+	5444.1.25 = {
+		holder = lineofbavor52 #Demi_i_
+	}
+	5598.7.24 = {
+		holder = lineofbavor54 #Olriag
+	}
+	5782.3.7 = {
+		holder = lineofbavor56 #Nikath
+	}
+	5923.6.23 = {
+		holder = lineofbavor58 #Adhara_a_n
+	}
+	6093.3.23 = {
+		holder = lineofbavor60 #Hurnen
+	}
+	6138.12.27 = {
+		holder = lineofbavor62 #Ka_a_ledor
+	}
+	6339.11.23 = {
+		holder = lineofbavor64 #Varghu_u_s
+	}
+	6498.2.14 = { #Bavor V the Blessed
+		holder = lineofbavorV
+	}
+	6667.12.19 = {
+		holder = lineofbavor68 #Harvatha
+	}
+	6842.4.22 = {
+		holder = lineofbavor70 #Begu_u_lakariz
+	}
+	6939.2.23 = {
+		holder = lineofbavor72 #O_O_vatha
+	}
+	7061.12.24 = {
+		holder = lineofbavor74 #Dhama_a_
+	}
+	7210.7.6 = {
+		holder = lineofbavor76 #Shakal
+	}
+	7465.3.22 = {
+		holder = lineofbavor78 #Kadon
+	}
+	7605.8.16 = {
+		holder = lineofbavor80 #Karm
+	}
+	7616.7.16 = {
+		holder = lineofbavor82 #Ao_o_n
+	}
+	7822.12.26 = {
+		holder = lineofbavor84 #Ma_a_lan
+	}
+	7998.6.26 = { #Bavor VI
+		holder = lineofbavorVI
+	}
+	8184.12.21 = {
+		holder = lineofbavor88 #O_O_rag
+	}
+	8243.4.10 = {
+		holder = 0
+	}
+}
+
+k_bavors_folk = {
+	1050.1.15 = { # Bavor I the Cold
+		holder = lineofbavorI
+	}
+	1200.4.18 = {
+		holder = lineofbavor0a #Threvo_o_r
+	}
+	1300.5.21 = {
+		holder = lineofbavor0c #Dauthar
+	}
+	1450.8.9 = {
+		holder = lineofbavor0e #Balun
+	}
+	1731.9.10 = {
+		holder = lineofbavor1 #Bha_a_s
+	}
+	1905.10.16 = {
+		holder = lineofbavor3 #Ma_a_lan
+	}
+	2016.10.8 = {
+		holder = lineofbavor5 #Whoma_a_r
+	}
+	2206.6.6 = {
+		holder = lineofbavor7 #Dhru_u_s
+	}
+	2324.4.14 = {
+		holder = lineofbavor9 #Adhara_a_n
+	}
+	2549.5.16 = { # Bavor II North-King
+		holder = lineofbavorII
+	}
+	2767.4.20 = {
+		holder = lineofbavor13 #Ma_a_lan
+	}
+	2967.8.12 = {
+		holder = lineofbavor16 #Dru_u_har
+	}
+	3109.7.22 = { #Bavor III the Steward
+		holder = lineofbavorIII
+	}
+	3328.3.21 = {
+		holder = lineofbavor20 #Dru_u_s
+	}
+	3389.1.6 = {
+		holder = lineofbavor22 #Dha_a_rim
+	}
+	3595.10.11 = {
+		holder = lineofbavor24 #Bhu_u_m
+	}
+	3717.4.14 = {
+		holder = lineofbavor26 #Gle_e_m
+	}
+	3857.8.12 = {
+		holder = lineofbavor28 #Dra_a_rn
+	}
+	4008.11.22 = {
+		holder = lineofbavor30 #Ma_a_lan
+	}
+	4249.9.12 = {
+		holder = lineofbavor32 #Gu_u_rn
+	}
+	4432.11.4 = {
+		holder = lineofbavor34 #Tormog
+	}
+	4509.9.6 = {
+		holder = lineofbavor36 #Vargaelaz
+	}
+	4767.1.16 = {
+		holder = lineofbavor38 #O_O_rag
+	}
+	4820.2.27 = {
+		holder = lineofbavor40 #The_e_leu_u_s
+	}
+	4933.2.25 = {
+		holder = lineofbavor42 #Ma_a_lan
+	}
+	5080.6.11 = {
+		holder = lineofbavor44 #Takho_o_
+	}
+	5106.4.5 = {
+		holder = lineofbavor46 #Lakhi_i_r
+	}
+	5174.12.13 = { #Bavor IV Sole-King
+		holder = lineofbavorIV
+	}
+	5428.3.6 = {
+		holder = lineofbavor50 #Brodvaga
+	}
+	5444.1.25 = {
+		holder = lineofbavor52 #Demi_i_
+	}
+	5598.7.24 = {
+		holder = lineofbavor54 #Olriag
+	}
+	5782.3.7 = {
+		holder = lineofbavor56 #Nikath
+	}
+	5923.6.23 = {
+		holder = lineofbavor58 #Adhara_a_n
+	}
+	6093.3.23 = {
+		holder = lineofbavor60 #Hurnen
+	}
+	6138.12.27 = {
+		holder = lineofbavor62 #Ka_a_ledor
+	}
+	6339.11.23 = {
+		holder = lineofbavor64 #Varghu_u_s
+	}
+	6498.2.14 = { #Bavor V the Blessed
+		holder = lineofbavorV
+	}
+	6667.12.19 = {
+		holder = lineofbavor68 #Harvatha
+	}
+	6842.4.22 = {
+		holder = lineofbavor70 #Begu_u_lakariz
+	}
+	6939.2.23 = {
+		holder = lineofbavor72 #O_O_vatha
+	}
+	7061.12.24 = {
+		holder = lineofbavor74 #Dhama_a_
+	}
+	7210.7.6 = {
+		holder = lineofbavor76 #Shakal
+	}
+	7465.3.22 = {
+		holder = lineofbavor78 #Kadon
+	}
+	7605.8.16 = {
+		holder = lineofbavor80 #Karm
+	}
+	7616.7.16 = {
+		holder = lineofbavor82 #Ao_o_n
+	}
+	7822.12.26 = {
+		holder = lineofbavor84 #Ma_a_lan
+	}
+	7998.6.26 = { #Bavor VI
+		holder = lineofbavorVI
+	}
+	8184.12.21 = {
+		holder = lineofbavor88 #O_O_rag
+	}
+	8243.4.10 = {
+		holder = 0
+	}
+}

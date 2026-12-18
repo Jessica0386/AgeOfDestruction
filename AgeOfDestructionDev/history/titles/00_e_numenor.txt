@@ -1,0 +1,253 @@
+# THE KINGDOM OF NUMENOR
+
+h_numenor = {
+	3965.1.1 = { # The Numenoreans begin to exert dominion over the shores of Middle-earth
+		holder = lineofelros13 # Ciryatan
+	}
+	4127.1.1 = {
+		holder = lineofelros14 # Atanamir
+	}
+	4313.1.1 = {
+		holder = lineofelros15 # Ancalimon
+	}
+	4478.1.1 = {
+		holder = lineofelros16 # Telemmaitë
+	}
+	4618.1.1 = {
+		holder = lineofelros17 # Vanimeldë
+	}
+	4729.1.1 = {
+		holder = lineofelros18 # Alcarin
+	}
+	4829.1.1 = {
+		holder = lineofelros19 # Calmacil
+	}
+	4917.1.1 = {
+		holder = lineofelros20 # Ardamin
+	}
+	4991.1.1 = {
+		holder = lineofelros21 # Adûnakhôr
+	}
+	5054.1.1 = {
+		holder = lineofelros22 # Zimrathôn
+	}
+	5125.1.1 = {
+		holder = lineofelros23 # Sakalthôr
+	}
+	5194.1.1 = {
+		holder = lineofelros24 # Gimilzôr
+	}
+	5269.1.1 = {
+		holder = lineofelros25 # Palantir
+	}
+	5347.1.1 = {
+		holder = lineofelros28 # Pharazôn
+	}
+	5411.1.1 = {
+		holder = 0 # Destruction of Numenor
+	}
+}
+
+e_numenor = {
+	2124.1.1 = {
+		holder = lineofelros1 # Elros Minyatur
+	}
+	2534.9.20 = {
+		holder = lineofelros2 # Vardamir
+	}
+	2563.1.1 = {
+		holder = lineofelros3 # Amandil
+	}
+	2695.1.1 = {
+		holder = lineofelros4 # Elendil
+	}
+	2843.1.1 = {
+		holder = lineofelros5 # Meneldur
+	}
+	3034.1.1 = {
+		holder = lineofelros6 # Aldarion
+		succession_laws = { equal_law } # Aldarion amends the law of succession
+	}
+	3190.1.1 = {
+		holder = lineofelros7 # Ancalimë
+	}
+	3377.1.1 = {
+		holder = lineofelros8 # Anárion
+	}
+	3496.1.1 = {
+		holder = lineofelros9 # Súrion
+	}
+	3666.1.1 = {
+		holder = lineofelros10 # Telperiën
+	}
+	3823.1.1 = {
+		holder = lineofelros12 # Minastir
+	}
+	3965.1.1 = {
+		holder = lineofelros13 # Ciryatan
+	}
+	4127.1.1 = {
+		holder = lineofelros14 # Atanamir
+	}
+	4313.1.1 = {
+		holder = lineofelros15 # Ancalimon
+	}
+	4478.1.1 = {
+		holder = lineofelros16 # Telemmaitë
+	}
+	4618.1.1 = {
+		holder = lineofelros17 # Vanimeldë
+	}
+	4729.1.1 = {
+		holder = lineofelros18 # Alcarin
+	}
+	4829.1.1 = {
+		holder = lineofelros19 # Calmacil
+	}
+	4917.1.1 = {
+		holder = lineofelros20 # Ardamin
+	}
+	4991.1.1 = {
+		holder = lineofelros21 # Adûnakhôr
+	}
+	5054.1.1 = {
+		holder = lineofelros22 # Zimrathôn
+	}
+	5125.1.1 = {
+		holder = lineofelros23 # Sakalthôr
+	}
+	5194.1.1 = {
+		holder = lineofelros24 # Gimilzôr
+	}
+	5269.1.1 = {
+		holder = lineofelros25 # Palantir
+	}
+	5347.1.1 = {
+		holder = lineofelros28 # Pharazôn
+	}
+	5411.1.1 = {
+		holder = 0 # Destruction of Numenor
+	}
+}
+
+d_andunie = {
+	2790.1.1 = {
+		holder = lineofelatan2 # Valandil
+		liege = e_numenor
+	}
+	3124.1.1 = {
+		holder = lineofelatan3 # Anardur
+	}
+	3271.1.1 = {
+		holder = lineofelatan4 # Astandil
+	}
+	3413.1.1 = {
+		holder = lineofelatan5 # Lauremacil
+	}
+	3571.1.1 = {
+		holder = lineofelatan6 # Elecar
+	}
+	3775.1.1 = {
+		holder = lineofelatan7 # Isildur
+	}
+	3913.1.1 = {
+		holder = lineofelatan8 # Anárion
+	}
+	4173.1.1 = {
+		holder = lineofelatan9 # Elendur
+	}
+	4295.1.1 = {
+		holder = lineofelatan10 # Vëandur
+	}
+	4396.1.1 = {
+		holder = lineofelatan11 # Mírendil
+	}
+	4519.1.1 = {
+		holder = lineofelatan12 # Nárendur
+	}
+	4695.1.1 = {
+		holder = lineofelatan13 # Elentur
+	}
+	4813.1.1 = {
+		holder = lineofelatan14 # Olórendil
+	}
+	4924.1.1 = {
+		holder = lineofelatan15 # Incandur
+	}
+	5025.1.1 = {
+		holder = lineofelatan16 # Eärendur
+	}
+	5117.1.1 = {
+		holder = lineofelatan17 # Silmardil
+	}
+	5184.1.1 = {
+		holder = lineofelatan18 # Númendil
+	}
+	5202.1.1 = {
+		holder = lineofelatan19 # Amandil
+	}
+	5408.1.1 = {
+		holder = 0 # Amandil sails east
+	}
+}
+
+d_nisimaldar = {
+	2650.1.1 = {
+		holder = lineveantur1 # Vëandur
+		liege = e_numenor
+	}
+	2899.1.1 = {
+		holder = lineveantur3 # Vinyaher
+	}
+	3060.1.1 = {
+		holder = lineveantur4 # Vorondil
+	}
+	3196.1.1 = {
+		holder = lineveantur5 # Voronwe
+	}
+	3331.1.1 = {
+		holder = lineveantur6 # Turin
+	}
+	3489.1.1 = {
+		holder = lineveantur7 # Heruaryon
+	}
+	3684.1.1 = {
+		holder = lineveantur8 # Elendur
+	}
+	3831.1.1 = {
+		holder = lineveantur9 # Ciryatur
+	}
+	3973.1.1 = {
+		holder = lineveantur10 # Calimehtar
+	}
+	4134.1.1 = {
+		holder = lineveantur11 # Cirdan
+	}
+	4264.1.1 = {
+		holder = lineveantur12 # Castamir
+	}
+	4408.1.1 = {
+		holder = lineveantur13 # Belehir
+	}
+	4553.1.1 = {
+		holder = lineveantur14 # Arciryas
+	}
+	4773.1.1 = {
+		holder = lineveantur15 # Vorommaite
+	}
+	4937.1.1 = {
+		holder = lineveantur16 # Sulicar
+	}
+	5042.1.1 = {
+		holder = lineveantur17 # Vinyarion
+	}
+	5180.1.1 = {
+		holder = lineveantur18 # Tarciryan
+	}
+	5252.1.1 = {
+		holder = predolamroth1 # Arassuil
+	}
+	5339.1.1 = {
+		holder = 0
+	}
+}

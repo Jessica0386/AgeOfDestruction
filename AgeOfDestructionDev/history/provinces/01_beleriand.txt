@@ -1,0 +1,688 @@
+﻿7980 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_07
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			bear_den
+		}
+	}
+}
+
+7981 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		troll_cave
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+			troll_cave
+		}
+	}
+}
+
+7982 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+}
+
+7983 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			troll_cave
+		}
+	}
+}
+
+7984 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			bear_den
+		}
+	}
+}
+
+7985 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_cirith_taw
+	special_building = wonder_fa_cirith_taw
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = { elven_settlement_01 }
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+			dense_growth
+		}
+	}
+}
+
+7986 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+}
+
+7987 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+}
+
+7988 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+}
+
+7989 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+}
+
+7990 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+}
+
+7991 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		bear_den
+	}
+	1152.3.2 = { # Sindarin settlement
+		culture = sindar
+		religion = faith_eldar
+		holding = none
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = none
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+}
+
+7992 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			bear_den
+		}
+	}
+}
+
+7993 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+}
+
+7994 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+}
+
+7995 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		dense_growth
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			troll_cave
+			dense_growth
+		}
+	}
+}
+
+7996 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			bear_den
+			troll_cave
+		}
+	}
+}
+
+7997 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+}
+
+7998 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+}
+
+7999 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			troll_cave
+		}
+	}
+}
+
+8000 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			bear_den
+			dense_growth
+		}
+	}
+}
+
+8001 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		bear_den
+	}
+	1618.3.20 = { # Gondolin founded
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+			elven_guild_05
+			elven_mine_07
+		}
+	}
+	2012.1.1 = { # Fall of Gondolin
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+			bear_den
+		}
+	}
+}
+
+8020 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+}
+
+8021 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		troll_cave
+	}
+	1562.1.1 = { # Minas Tirith
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		buildings = {
+			elven_settlement_05
+		}
+	}
+	1959.1.1 = { # Tol-in-Gaurhoth
+		culture = murdurhai
+		religion = lidless_eye
+		holding = castle_holding
+		buildings = {
+			castle_04
+		}
+	}
+	1968.1.1 = { # Ruined fortress
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+			troll_cave
+		}
+	}
+}

@@ -1,0 +1,8084 @@
+﻿#############################
+#############################
+########## HILLMEN ##########
+#############################
+#############################
+
+### Thúir tribe
+# Legendary first King of Rhudaur
+linethuir0 = {
+	name = Leu
+
+	religion = faith_hillmen
+	culture = daen_lintis
+
+	trait = patient
+	trait = fickle
+	trait = shy
+
+	trait = education_stewardship_1
+
+	4639.2.5 = {
+		birth = yes
+	}
+
+	4665.11.2 = {
+		add_spouse = linethuir0b
+	}
+
+	4697.12.5 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+linethuir0b = {
+	name = Terhi
+	female = yes
+
+	religion = faith_angmar_balsha
+	culture = balsharim
+
+	trait = chaste
+	trait = gregarious
+	trait = ambitious
+
+	trait = education_diplomacy_2
+
+	4645.7.2 = {
+		birth = yes
+	}
+
+	4697.12.5 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+linethuir1 = { # Legendary Hillmen King, united the Nine Tribes and founded the culture
+	name = Cuag
+
+	dynasty = dynasty_thuir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linethuir0
+	mother = linethuir0b
+
+	trait = ambitious
+	trait = brave
+	trait = gregarious
+
+	diplomacy = 8
+	martial = 9
+	stewardship = 5
+	intrigue = 6
+	learning = 3
+
+	trait = education_intrigue_4
+	trait = education_martial_prowess_4
+	trait = shrewd
+	trait = august
+	trait = diplomat
+	trait = lifestyle_reveler
+	trait = lifestyle_blademaster
+
+	4668.2.5 = {
+		birth = yes
+	}
+
+	4701.1.1 = {
+		give_nickname = nick_nine_chief
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	4757.6.12 = {
+		death = { death_reason = death_old_age }
+	}
+}
+
+### Braighir Tribe
+linebraighir1 = {
+	name = Br_ach
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = humble
+	trait = arbitrary
+
+	6406.1.5 = {
+		birth = yes
+	}
+
+	6439.11.9 = {
+		add_spouse = linebraighir2
+	}
+
+	6486.2.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir2 = {
+	name = Braedi
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = calm
+	trait = lustful
+	trait = stubborn
+
+	6422.3.9 = {
+		birth = yes
+	}
+
+	6498.1.4 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+linebraighir3 = {
+	name = Cormac
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir1
+	mother = linebraighir2
+
+	trait = paranoid
+	trait = craven
+	trait = cynical
+
+	6459.7.28 = {
+		birth = yes
+	}
+
+	6479.2.22 = {
+		add_spouse = linebraighir4
+	}
+
+	6533.8.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir4 = {
+	name = Emergaid
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = chaste
+	trait = arbitrary
+
+	6457.9.17 = {
+		birth = yes
+	}
+
+	6499.1.7 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+linebraighir5 = {
+	name = Gillan
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir3
+	mother = linebraighir4
+
+	trait = ambitious
+	trait = shy
+	trait = arrogant
+
+	6481.1.9 = {
+		birth = yes
+	}
+
+	6553.8.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir6 = {
+	name = Br_ach
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir3
+	mother = linebraighir4
+
+	trait = vengeful
+	trait = craven
+	trait = cynical
+
+	trait = education_stewardship_2
+	trait = widowed
+	trait = beauty_good_1
+
+	6488.5.23 = {
+		birth = yes
+	}
+
+	6511.2.19 = {
+		add_spouse = linebraighir7
+	}
+
+	6562.10.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir7 = {
+	name = Dichorb
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = compassionate
+	trait = diligent
+	trait = deceitful
+
+	6490.12.12 = {
+		birth = yes
+	}
+
+	6514.6.12 = {
+		death = { death_reason = death_childbirth }
+	}
+}
+
+linebraighir8 = { # Mother of Aramir
+	name = Bannie
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linebraighir6
+	mother = linebraighir7
+
+	trait = gregarious
+	trait = fickle
+	trait = lustful
+
+	trait = education_diplomacy_2
+	trait = beauty_good_1
+
+	6512.8.16 = {
+		birth = yes
+	}
+
+	6582.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir9 = {
+	name = Cormac
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir6
+	mother = linebraighir7
+
+	trait = sickly
+
+	6514.6.12 = {
+		birth = yes
+	}
+
+	6514.6.19 = {
+		death = { death_reason = death_sickly }
+	}
+}
+
+linebraighir10 = { # Secondary line
+	name = Cethor
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir3
+	mother = linebraighir4
+
+	trait = lustful
+	trait = compassionate
+	trait = wrathful
+
+	6491.8.9 = {
+		birth = yes
+	}
+
+	6519.6.9 = {
+		add_spouse = linebraighir11
+	}
+
+	6557.4.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir11 = {
+	name = Briam
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = zealous
+	trait = temperate
+	trait = lazy
+
+	6502.6.14 = {
+		birth = yes
+	}
+
+	6581.12.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir12 = {
+	name = Lodan
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir10
+	mother = linebraighir11
+
+	trait = wrathful
+	trait = craven
+	trait = stubborn
+
+	6529.5.7 = {
+		birth = yes
+	}
+
+	6563.7.11 = {
+		add_spouse = linebraighir13
+	}
+
+	6602.11.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir13 = {
+	name = Erni
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = diligent
+	trait = gregarious
+	trait = stubborn
+
+	6526.8.15 = {
+		birth = yes
+	}
+
+	6593.4.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir14 = {
+	name = Dubad
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir12
+	mother = linebraighir13
+
+	trait = ambitious
+	trait = zealous
+	trait = humble
+
+	6564.1.25 = {
+		birth = yes
+	}
+
+	6593.12.2 = {
+		add_spouse = linebraighir15
+	}
+
+	6628.8.12 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linebraighir15 = {
+	name = Arlend
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = stubborn
+	trait = deceitful
+	trait = calm
+
+	6563.7.10 = {
+		birth = yes
+	}
+
+	6634.9.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir16 = {
+	name = Gordaigh
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir14
+	mother = linebraighir15
+
+	trait = callous
+	trait = chaste
+	trait = arrogant
+
+	6596.4.15 = {
+		birth = yes
+	}
+
+	6622.9.8 = {
+		add_spouse = linebraighir17
+	}
+
+	6670.10.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir17 = {
+	name = Curcog
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = ambitious
+	trait = sadistic
+	trait = chaste
+
+	6593.6.18 = {
+		birth = yes
+	}
+
+	6654.5.4 = {
+		death = { death_reason = death_disappearance }
+	}
+}
+
+linebraighir18 = {
+	name = Arlend
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir16
+	mother = linebraighir17
+
+	trait = deceitful
+	trait = compassionate
+	trait = generous
+
+	6627.9.10 = {
+		birth = yes
+	}
+
+	6702.10.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir19 = {
+	name = Eremon
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir16
+	mother = linebraighir17
+
+	trait = arbitrary
+	trait = impatient
+	trait = sadistic
+
+	6629.8.12 = {
+		birth = yes
+	}
+
+	6655.7.13 = {
+		add_spouse = linebraighir20
+	}
+
+	6695.9.1 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+linebraighir20 = {
+	name = Mugain
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = generous
+	trait = patient
+	trait = content
+
+	6629.7.10 = {
+		birth = yes
+	}
+
+	6713.12.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir21 = {
+	name = Fial
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir19
+	mother = linebraighir20
+
+	trait = trusting
+	trait = honest
+	trait = generous
+
+	6656.7.23 = {
+		birth = yes
+	}
+
+	6729.7.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir22 = {
+	name = Dathas
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir19
+	mother = linebraighir20
+
+	trait = shy
+	trait = arbitrary
+	trait = cynical
+
+	6660.4.17 = {
+		birth = yes
+	}
+
+	6678.12.19 = {
+		add_spouse = linebraighir23
+	}
+
+	6724.10.21 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+linebraighir23 = {
+	name = Derbforgaill
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = fickle
+	trait = lustful
+	trait = honest
+
+	6660.8.3 = {
+		birth = yes
+	}
+
+	6732.3.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir24 = {
+	name = Curcog
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir19
+	mother = linebraighir20
+
+	trait = forgiving
+	trait = zealous
+	trait = gregarious
+
+	6662.5.21 = {
+		birth = yes
+	}
+
+	6730.10.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir25 = {
+	name = Rudraige
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir22
+	mother = linebraighir23
+
+	trait = temperate
+	trait = arrogant
+	trait = lustful
+
+	6683.9.10 = {
+		birth = yes
+	}
+
+	6713.7.20 = {
+		add_spouse = linebraighir26
+	}
+
+	6761.9.21 = {
+		death = { death_reason = death_pneumonic }
+	}
+}
+
+linebraighir26 = {
+	name = Airmed
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = callous
+	trait = calm
+	trait = gluttonous
+
+	6696.6.19 = {
+		birth = yes
+	}
+
+	6765.8.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir27 = {
+	name = Ogma
+
+	dynasty = dynasty_braighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linebraighir25
+	mother = linebraighir26
+
+	trait = chaste
+	trait = content
+	trait = craven
+
+	6736.6.26 = {
+		birth = yes
+	}
+
+	6768.3.4 = {
+		add_spouse = linebraighir28
+	}
+
+	6805.1.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir27sister = { # Mother of linehunen29brother, dwells in the lands of the Aramirach
+	name = Ernmas
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linebraighir25
+	mother = linebraighir26
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = deceitful
+	trait = gregarious
+
+	trait = education_intrigue_3
+	trait = seducer
+	trait = beauty_good_2
+
+	6732.6.21 = {
+		birth = yes
+	}
+
+	6788.4.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir28 = {
+	name = Nemainn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = deceitful
+	trait = ambitious
+	trait = gregarious
+
+	6734.4.3 = {
+		birth = yes
+	}
+
+	6800.10.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir29 = {
+	name = Credne
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir27
+	mother = linebraighir28
+
+	trait = vengeful
+	trait = cynical
+	trait = temperate
+
+	6770.6.23 = {
+		birth = yes
+	}
+
+	6788.2.3 = {
+		add_spouse = linebraighir30
+	}
+
+	6850.7.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir30 = {
+	name = Liadain
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = patient
+	trait = brave
+	trait = greedy
+
+	6769.6.24 = {
+		birth = yes
+	}
+
+	6835.12.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir31 = {
+	name = Moctallan
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir29
+	mother = linebraighir30
+
+	trait = sadistic
+	trait = trusting
+	trait = patient
+
+	6803.2.15 = {
+		birth = yes
+	}
+
+	6835.4.28 = {
+		add_spouse = linebraighir32
+	}
+
+	6868.1.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir32 = {
+	name = Finnabair
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = lazy
+	trait = forgiving
+	trait = greedy
+
+	6805.8.2 = {
+		birth = yes
+	}
+
+	6881.10.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch4 = { # Intermarried
+	name = Fingel
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir29
+	mother = linebraighir30
+
+	trait = sadistic
+	trait = lazy
+	trait = content
+
+	6807.2.15 = {
+		birth = yes
+	}
+
+	6878.1.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir33 = {
+	name = Tull
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir31
+	mother = linebraighir32
+
+	trait = forgiving
+	trait = wrathful
+	trait = content
+
+	6845.12.26 = {
+		birth = yes
+	}
+
+	6861.12.28 = {
+		add_spouse = linebraighir34
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6909.7.7 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+linebraighir34 = {
+	name = Sionnach
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = callous
+	trait = honest
+	trait = shy
+
+	6843.11.9 = {
+		birth = yes
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6924.7.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir35 = {
+	name = Lanaigh
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir33
+	mother = linebraighir34
+
+	trait = vengeful
+	trait = sadistic
+	trait = shy
+
+	trait = education_intrigue_2
+	trait = kinslayer_3
+
+	6863.6.25 = {
+		birth = yes
+	}
+
+	6881.6.3 = {
+		add_spouse = linebraighir36
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6928.4.11 = {
+		death = { death_reason = death_ended_on_feast_table }
+	}
+}
+
+linebraighir36 = {
+	name = Cathach
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = callous
+	trait = deceitful
+	trait = cynical
+
+	6861.7.27 = {
+		birth = yes
+	}
+
+	6931.10.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir37 = {
+	name = Sethor
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linebraighir35
+	mother = linebraighir36
+
+	trait = patient
+	trait = calm
+	trait = temperate
+
+	6889.7.4 = {
+		birth = yes
+	}
+
+	6921.12.21 = {
+		add_spouse = linebraighir38
+	}
+
+	6951.11.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir38 = {
+	name = Cathach
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = lustful
+	trait = ambitious
+	trait = stubborn
+
+	6888.3.2 = {
+		birth = yes
+	}
+
+	6967.2.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir39 = {
+	name = Lod
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linebraighir37
+	mother = linebraighir38
+
+	trait = temperate
+	trait = trusting
+	trait = stubborn
+
+	6922.7.10 = {
+		birth = yes
+	}
+
+	6923.11.6 = {
+		give_nickname = nick_the_troubadour
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6938.8.23 = {
+		add_spouse = linebraighir40
+	}
+
+	6968.7.9 = {
+		death = { death_reason = death_wounds }
+	}
+}
+
+linebraighir40 = {
+	name = Fingel
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = arbitrary
+	trait = cynical
+	trait = generous
+
+	6921.5.9 = {
+		birth = yes
+	}
+
+	6988.7.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir41 = {
+	name = Neit
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linebraighir39
+	mother = linebraighir40
+
+	trait = gluttonous
+	trait = patient
+	trait = generous
+
+	6946.1.9 = {
+		birth = yes
+	}
+
+	6979.4.11 = {
+		add_spouse = linebraighir42
+	}
+
+	7025.7.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir42 = {
+	name = Deoch
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lustful
+	trait = shy
+	trait = generous
+
+	6944.12.25 = {
+		birth = yes
+	}
+
+	7020.11.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir43 = {
+	name = Leanan
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linebraighir37
+	mother = linebraighir38
+
+	trait = just
+	trait = paranoid
+	trait = shy
+
+	6924.6.23 = {
+		birth = yes
+	}
+
+	7002.7.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir44 = {
+	name = Ethniu
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linebraighir35
+	mother = linebraighir36
+
+	trait = vengeful
+	trait = stubborn
+	trait = temperate
+
+	6895.7.14 = {
+		birth = yes
+	}
+
+	6961.3.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir45 = {
+	name = Briam
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir33
+	mother = linebraighir34
+
+	trait = diligent
+	trait = zealous
+	trait = bossy
+
+	disallow_random_traits = yes
+
+	trait = education_martial_3
+
+	6870.12.12 = {
+		birth = yes
+	}
+
+	6886.12.12 = {
+		trait = arrogant
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6939.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebraighir46 = {
+	name = Elcmar
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir33
+	mother = linebraighir34
+
+	trait = charming
+
+	disallow_random_traits = yes
+
+	trait = education_diplomacy_2
+
+	6875.1.1 = {
+		birth = yes
+	}
+
+	6891.1.1 = {
+		trait = zealous
+		trait = humble
+		trait = compassionate
+	}
+
+	6891.2.11 = {
+		death = { death_reason = death_battle killer = linebraighir35 }
+	}
+}
+
+### Aramirach Tribe
+linearamir1 = {
+	name = Aramir
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+	dna = aramir_dna # Feel free to change, added to show relation to his father Elenthorn the Strong of Rhudaur
+
+	father = linerhudaur3
+	mother = linebraighir8
+
+	trait = gregarious
+	trait = patient
+	trait = diligent
+
+	trait = education_diplomacy_3
+	trait = beauty_good_2
+	trait = bastard_founder
+	trait = blood_of_numenor_5
+
+	6512.8.16 = {
+		birth = yes
+	}
+
+	6541.1.3 = {
+		add_spouse = linearamir2
+	}
+
+	6701.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir2 = {
+	name = Dana
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	6524.8.13 = {
+		birth = yes
+	}
+
+	6600.2.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir3 = { # never married, celibate
+	name = Eri
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	sexuality = asexual
+
+	father = linearamir1
+	mother = linearamir2
+
+	trait = shy
+	trait = chaste
+	trait = just
+
+	trait = education_learning_2
+	trait = beauty_good_1
+	trait = celibate
+	trait = blood_of_numenor_5
+
+	6545.2.3 = {
+		birth = yes
+	}
+
+	6725.1.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir4 = {
+	name = Midhir
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir1
+	mother = linearamir2
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = arrogant
+	trait = patient
+
+	trait = education_stewardship_2
+	trait = beauty_good_1
+	trait = blood_of_numenor_5
+
+	6548.12.18 = {
+		birth = yes
+	}
+
+	6599.1.1 = {
+		add_spouse = linearamir5
+	}
+
+	6724.5.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir5 = {
+	name = Eithne
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	6581.6.28 = {
+		birth = yes
+	}
+
+	6638.2.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir6 = {
+	name = Duilin
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir4
+	mother = linearamir5
+
+	trait = calm
+	trait = just
+	trait = greedy
+
+	trait = education_diplomacy_1
+	trait = blood_of_numenor_4
+
+	6601.11.5 = {
+		birth = yes
+	}
+
+	6657.1.1 = {
+		add_spouse = linearamir7
+	}
+
+	6705.3.6 = {
+		death = { death_reason = death_hunting_accident }
+	}
+}
+
+linearamir7 = {
+	name = Clothra
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	6638.3.7 = {
+		birth = yes
+	}
+
+	6704.4.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir8 = {
+	name = Lugh
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir4
+	mother = linearamir5
+
+	trait = compassionate
+	trait = deceitful
+	trait = temperate
+	trait = blood_of_numenor_4
+
+	6606.7.10 = {
+		birth = yes
+	}
+
+	6639.4.16 = {
+		add_spouse = linearamir9
+	}
+
+	6771.7.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir9 = {
+	name = Tlachtga
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = humble
+	trait = greedy
+	trait = craven
+
+	6623.2.10 = {
+		birth = yes
+	}
+
+	6727.6.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir10 = { # Usurper-King of Rhudaur, Ruadcara was of part-Dúnedain descent, claiming he was descended from king Elenthorn and seizing the throne from the indolent Forodagnir
+	name = R_uadcara
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir6
+	mother = linearamir7
+
+	trait = just
+	trait = ambitious
+	trait = brave
+
+	trait = education_martial_4
+	trait = aggressive_attacker
+	trait = giant
+	trait = disloyal
+	trait = blood_of_numenor_4
+
+	6661.4.17 = {
+		birth = yes
+		effect = {
+			learn_language = language_westron
+		}
+	}
+
+	6709.1.1 = {
+		give_nickname = nick_the_butcher
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6719.2.7 = {
+		add_spouse = lineendril35b
+	}
+
+	6764.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = linerhudaur6
+		}
+	}
+}
+
+linearamir11 = {
+	name = Breor
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir8
+	mother = linearamir9
+
+	trait = generous
+	trait = forgiving
+	trait = just
+	trait = blood_of_numenor_4
+
+	6640.5.9 = {
+		birth = yes
+	}
+
+	6668.3.16 = {
+		add_spouse = linearamir12
+	}
+
+	6792.4.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir12 = {
+	name = Durra
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = lustful
+	trait = callous
+	trait = lazy
+
+	6641.7.9 = {
+		birth = yes
+	}
+
+	6712.10.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir13 = {
+	name = Fachtna
+	female = yes
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir10
+	mother = lineendril35b
+
+	trait = patient
+	trait = just
+	trait = arrogant
+
+	trait = education_learning_2
+	trait = blood_of_numenor_4
+
+	6724.2.7 = {
+		birth = yes
+	}
+
+	6764.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = linerhudaur6
+		}
+	}
+}
+
+linearamir14 = {
+	name = Elenthorn
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir10
+	mother = lineendril35b
+
+	trait = wrathful
+	trait = ambitious
+	trait = chaste
+
+	trait = education_diplomacy_3
+	trait = blood_of_numenor_4
+
+	6729.11.25 = {
+		birth = yes
+	}
+
+	6764.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = linerhudaur6
+		}
+	}
+}
+
+linearamir15 = {
+	name = Aramir
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir10
+	mother = lineendril35b
+
+	trait = content
+	trait = lazy
+	trait = chaste
+
+	trait = education_intrigue_1
+	trait = blood_of_numenor_4
+
+	6736.8.14 = {
+		birth = yes
+	}
+
+	6764.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = linerhudaur6
+		}
+	}
+}
+
+linearamir16 = {
+	name = Baga
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir11
+	mother = linearamir12
+
+	trait = patient
+	trait = diligent
+	trait = gluttonous
+
+	trait = blood_of_numenor_3
+
+	6669.8.25 = {
+		birth = yes
+	}
+
+	6690.7.27 = {
+		add_spouse = linearamir17
+	}
+
+	6808.9.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir17 = {
+	name = Gullion
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = lazy
+	trait = gregarious
+	trait = cynical
+
+	6670.4.8 = {
+		birth = yes
+	}
+
+	6748.1.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir18 = {
+	name = Cormak
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir16
+	mother = linearamir17
+
+	trait = patient
+	trait = humble
+	trait = generous
+
+	trait = education_stewardship_3
+	trait = loyal
+	trait = blood_of_numenor_3
+
+	6697.12.5 = {
+		birth = yes
+	}
+
+	6736.5.21 = {
+		add_spouse = linearamir19
+	}
+
+	6834.3.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir19 = {
+	name = Faife
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = cynical
+	trait = lustful
+	trait = gluttonous
+
+	6716.7.28 = {
+		birth = yes
+	}
+
+	6786.8.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir20 = { # Intermarried, grandmother of Hwaldar
+	name = Muirne
+	female = yes
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir18
+	mother = linearamir19
+
+	trait = wrathful
+	trait = just
+	trait = cynical
+
+	trait = education_diplomacy_2
+	trait = blood_of_numenor_1
+
+	6737.8.15 = {
+		birth = yes
+	}
+
+	6845.4.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir21 = {
+	name = Osgar
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir18
+	mother = linearamir19
+
+	trait = paranoid
+	trait = gluttonous
+	trait = gregarious
+	trait = blood_of_numenor_2
+
+	6738.4.24 = {
+		birth = yes
+	}
+
+	6772.12.18 = {
+		add_spouse = linearamir22
+	}
+
+	6851.10.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir22 = {
+	name = Argoen
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = lustful
+	trait = fickle
+	trait = gregarious
+
+	6757.11.7 = {
+		birth = yes
+	}
+
+	6823.4.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir23 = {
+	name = Cen
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	dna = cen_the_tactician_dna
+
+	father = linearamir21
+	mother = linearamir22
+
+	trait = vengeful
+	trait = callous
+	trait = shy
+	trait = blood_of_numenor_2
+
+	6774.6.19 = {
+		birth = yes
+	}
+
+	6808.3.20 = {
+		give_nickname = nick_the_tactician
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6809.9.21 = {
+		add_spouse = linearamir24
+	}
+
+	6881.10.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir24 = {
+	name = Finnine
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = gluttonous
+	trait = fickle
+	trait = calm
+
+	6790.6.20 = {
+		birth = yes
+	}
+
+	6863.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir25 = {
+	name = Camman
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir21
+	mother = linearamir22
+
+	trait = sadistic
+	trait = vengeful
+	trait = gluttonous
+	trait = blood_of_numenor_2
+
+	6777.5.16 = {
+		birth = yes
+	}
+
+	6815.5.18 = {
+		add_spouse = linearamir26
+	}
+
+	6873.1.1 = { # Low level conflict breaks out with Hillmen
+		death = { death_reason = death_raid }
+	}
+}
+
+linearamir26 = {
+	name = Dunlaith
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = humble
+	trait = arbitrary
+
+	6796.4.12 = {
+		birth = yes
+	}
+
+	6881.12.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linearamir27 = { # Dunedain loyalist hillmen chieftain, slaughtered during invasion of the Angle
+	name = Duinfinn
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	dna = duinfinn_dna
+
+	father = linearamir23
+	mother = linearamir24
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = trusting
+	trait = temperate
+
+	diplomacy = 5
+	martial = 10
+	stewardship = 6
+	intrigue = 3
+	learning = 6
+	prowess = 9
+
+	trait = education_martial_2
+	trait = loyal
+	trait = blood_of_numenor_1
+
+	6810.8.13 = {
+		birth = yes
+		effect = {
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:spear }
+		}
+	}
+
+	6856.7.8 = {
+		add_spouse = linedaurich33b
+	}
+
+	6867.10.18 = {
+		give_nickname = nick_the_honorable
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+			vassal_contract_set_obligation_level = {
+				type = title_revocation_rights
+				level = 1
+			}
+			vassal_contract_set_obligation_level = {
+				type = religious_rights
+				level = 1
+			}
+		}
+		give_council_position = councillor_marshal
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_duel killer = lineormoch5 }
+	}
+}
+
+linearamir28 = {
+	name = Gaidiar
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	dna = gaidiar_dna
+
+	father = linearamir23
+	mother = linearamir24
+
+	trait = gluttonous
+	trait = honest
+	trait = forgiving
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 9
+	intrigue = 8
+	learning = 3
+	prowess = 4
+
+	trait = education_stewardship_3
+	trait = blood_of_numenor_1
+
+	6814.6.17 = {
+		birth = yes
+	}
+
+	6838.5.6 = {
+		add_spouse = linearamir29
+	}
+
+	6873.1.1 = { # Low level conflict breaks out with Hillmen
+		death = { death_reason = death_raid }
+	}
+}
+
+linearamir29 = {
+	name = Ethniu
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = chaste
+	trait = arrogant
+	trait = paranoid
+
+	6819.1.10 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_siege }
+	}
+}
+
+linearamir30 = {
+	name = Emergaid
+	female = yes
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir23
+	mother = linearamir24
+
+	trait = just
+	trait = gregarious
+	trait = fickle
+
+	trait = depressed_1
+	trait = blood_of_numenor_1
+
+	6829.5.11 = {
+		birth = yes
+	}
+
+	6873.1.1 = { # Low level conflict breaks out with Hillmen
+		death = { death_reason = death_raid }
+	}
+}
+
+linearamir31 = {
+	name = Darragh
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir25
+	mother = linearamir26
+
+	trait = calm
+	trait = lustful
+	trait = stubborn
+
+	trait = blood_of_numenor_1
+
+	6817.3.12 = {
+		birth = yes
+	}
+
+	6847.6.11 = {
+		add_spouse = linearamir32
+	}
+
+	6873.1.1 = { # Low level conflict breaks out with Hillmen
+		death = { death_reason = death_raid }
+	}
+}
+
+linearamir32 = {
+	name = Righa
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = paranoid
+	trait = craven
+	trait = cynical
+
+	6824.1.8 = {
+		birth = yes
+	}
+
+	6882.5.1 = { # Angmar start date
+		employer = linearamir27
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linearamir33 = { # Dunedain loyalist hillman, slaughtered during invasion of the Angle
+	name = Culainn
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	dna = culainn_dna
+
+	father = linearamir27
+	mother = linedaurich33b
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = just
+	trait = ambitious
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 6
+	intrigue = 4
+	learning = 4
+	prowess = 8
+
+	trait = education_diplomacy_4
+	trait = cannot_marry # Can marry an Isildurioni and re-adopt the house of Galadhion
+	trait = blood_of_numenor_1
+
+	6859.2.29 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_duel killer = lineormoch5 }
+	}
+}
+
+linearamir34 = { # Dunedain loyalist hillman
+	name = Magmor
+
+	dynasty = dynasty_aramirach
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linearamir28
+	mother = linearamir29
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = greedy
+	trait = wrathful
+
+	diplomacy = 7
+	martial = 3
+	stewardship = 8
+	intrigue = 4
+	learning = 5
+	prowess = 7
+
+	trait = education_martial_1
+	trait = blood_of_numenor_1
+
+	6840.6.17 = {
+		birth = yes
+	}
+
+	6873.1.1 = { # Low level conflict breaks out with Hillmen
+		death = { death_reason = death_raid }
+	}
+}
+
+# Bastard son of Rhudaurian noble and Noi-Trevan woman
+
+linehunen29brotherbastard = { # Bastard son of linehunen29brother and linebraighir27sister, not known to his father when he leaves for Cardolan over disagreements with the family
+	name = Midhir
+
+	dynasty = dynasty_braighir
+	religion = faith_westmen
+	culture = hillmen
+	dna = midhir_dna
+
+	father = linehunen29brother
+	mother = linebraighir27sister
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = generous
+	trait = compassionate
+
+	diplomacy = 4
+	martial = 9
+	stewardship = 2
+	intrigue = 2
+	learning = 8
+	prowess = 9
+
+	trait = education_martial_3
+	trait = unyielding_defender
+	trait = beauty_good_1
+	trait = bastard
+	trait = blood_of_numenor_5
+
+	6734.6.21 = {
+		birth = yes
+		lotr_set_signature_weapon_history_effect = { WEAPON = flag:axe }
+	}
+
+	6837.6.21 = {
+		give_nickname = nick_the_old
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6881.10.18 = {
+		employer = linearamir27
+		give_council_position = councillor_marshal
+		effect = {
+			set_relation_friend = {
+				reason = friend_matters_of_culture
+				target = character:linearamir27
+			}
+		}
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_duel killer = lineormoch5 }
+	}
+}
+
+### Daurich Tribe
+linedaurich1 = {
+	name = Raghnuill
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = humble
+	trait = temperate
+	trait = compassionate
+
+	trait = education_diplomacy_3
+	trait = peasant_leader
+	trait = loyal
+
+	6739.6.27 = {
+		birth = yes
+	}
+
+	6768.9.25 = {
+		add_spouse = linedaurich2
+	}
+
+	6794.10.18 = {
+		death = { death_reason = death_drowned }
+	}
+}
+
+linedaurich2 = {
+	name = Oicnis
+	female = yes
+
+	religion = faith_edain
+	culture = arnorian
+
+	trait = calm
+	trait = just
+	trait = generous
+	trait = blood_of_numenor_2
+
+	6731.1.21 = {
+		birth = yes
+	}
+
+	6829.12.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich3 = {
+	name = Daonghlas
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich1
+	mother = linedaurich2
+
+	trait = arrogant
+	trait = forgiving
+	trait = lustful
+
+	trait = blood_of_numenor_1
+
+	6775.2.17 = {
+		birth = yes
+	}
+
+	6808.5.27 = {
+		add_spouse = linedaurich4
+	}
+
+	6840.5.2 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+linedaurich4 = {
+	name = Emer
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = sadistic
+	trait = chaste
+	trait = craven
+
+	6776.3.1 = {
+		birth = yes
+	}
+
+	6861.7.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich5 = {
+	name = Esa
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich3
+	mother = linedaurich4
+
+	trait = compassionate
+	trait = honest
+	trait = generous
+
+	trait = blood_of_numenor_1
+
+	6809.9.3 = {
+		birth = yes
+	}
+
+	6870.9.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich6 = { # Chief Cuag stays loyal to King Aldor of Rhudaur, dies
+	name = Cuag
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich3
+	mother = linedaurich4
+
+	trait = content
+	trait = patient
+	trait = just
+
+	trait = education_stewardship_2
+	trait = loyal
+
+	6813.6.6 = {
+		birth = yes
+	}
+
+	6835.11.15 = {
+		add_spouse = linedaurich7
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_duel killer = linebraighir33 }
+	}
+}
+
+linedaurich7 = {
+	name = Eimhir
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = generous
+	trait = patient
+	trait = content
+
+	6813.7.6 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich8 = {
+	name = Tailtiu
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich6
+	mother = linedaurich7
+
+	trait = trusting
+	trait = honest
+	trait = generous
+
+	trait = education_learning_1
+	trait = depressed_1
+
+	6839.5.19 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich9 = {
+	name = Portan
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich6
+	mother = linedaurich7
+
+	trait = shy
+	trait = arbitrary
+	trait = cynical
+
+	6846.12.14 = {
+		birth = yes
+	}
+
+	6869.8.23 = {
+		add_spouse = linedaurich10
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich10 = {
+	name = Brecc
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = fickle
+	trait = lustful
+	trait = honest
+
+	6845.2.28 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich13 = {
+	name = Brug_aed
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich1
+	mother = linedaurich2
+
+	trait = calm
+	trait = gluttonous
+	trait = vengeful
+
+	trait = blood_of_numenor_1
+
+	6776.8.22 = {
+		birth = yes
+	}
+
+	6810.10.13 = {
+		add_spouse = linedaurich14
+	}
+
+	6820.5.18 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+linedaurich14 = {
+	name = Aige
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = content
+	trait = craven
+	trait = impatient
+
+	6773.7.25 = {
+		birth = yes
+	}
+
+	6828.6.28 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+linedaurich15 = {
+	name = Broccach
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich13
+	mother = linedaurich14
+
+	trait = ambitious
+	trait = gregarious
+	trait = temperate
+
+	trait = blood_of_numenor_1
+
+	6811.1.26 = {
+		birth = yes
+	}
+
+	6836.6.20 = {
+		add_spouse = linedaurich16
+	}
+
+	6871.9.21 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linedaurich16 = {
+	name = Derbforgaill
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = cynical
+	trait = temperate
+	trait = wrathful
+
+	6809.10.15 = {
+		birth = yes
+	}
+
+	6871.6.27 = {
+		death = { death_reason = death_execution }
+	}
+}
+
+linedaurich17 = {
+	name = Druin
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich15
+	mother = linedaurich16
+
+	trait = brave
+	trait = greedy
+	trait = lazy
+
+	6843.9.19 = {
+		birth = yes
+	}
+
+	6868.10.3 = {
+		add_spouse = linedaurich18
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich18 = {
+	name = Caintigern
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = patient
+	trait = generous
+	trait = lazy
+
+	6845.2.24 = {
+		birth = yes
+	}
+
+	6873.6.2 = {
+		death = { death_reason = death_execution }
+	}
+}
+
+linedaurich19 = {
+	name = Taise
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich17
+	mother = linedaurich18
+
+	trait = twin
+
+	6869.12.5 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich20 = {
+	name = Briam
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich17
+	mother = linedaurich18
+
+	trait = twin
+
+	6872.5.21 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich21 = {
+	name = Devin
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich17
+	mother = linedaurich18
+
+	trait = sadistic
+	trait = ambitious
+	trait = vengeful
+
+	6871.5.2 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich23 = {
+	name = Tuiri
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich1
+	mother = linedaurich2
+
+	trait = cynical
+	trait = arbitrary
+	trait = greedy
+
+	6777.11.15 = {
+		birth = yes
+	}
+
+	6803.6.14 = {
+		add_spouse = linedaurich24
+	}
+
+	6854.5.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich24 = {
+	name = Crochan
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = patient
+	trait = shy
+	trait = lustful
+
+	6777.1.28 = {
+		birth = yes
+	}
+
+	6860.6.11 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+linedaurich25 = {
+	name = Emergaid
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich23
+	mother = linedaurich24
+
+	trait = gluttonous
+	trait = craven
+	trait = honest
+
+	6804.5.17 = {
+		birth = yes
+	}
+
+	6864.2.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich26 = {
+	name = Tiabhal
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich23
+	mother = linedaurich24
+
+	trait = stubborn
+	trait = sadistic
+	trait = trusting
+
+	6808.12.9 = {
+		birth = yes
+	}
+
+	6826.6.1 = {
+		add_spouse = linedaurich27
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linedaurich27 = {
+	name = Deichtine
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = zealous
+	trait = generous
+	trait = chaste
+
+	6808.3.6 = {
+		birth = yes
+	}
+
+	6881.9.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaurich28 = { # Leads few remaining tribesmen to the Angle during Hwaldar's uprising for a last stand of the Dunedain loyalists
+	name = Rhagan_gr
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich26
+	mother = linedaurich27
+
+	trait = patient
+	trait = generous
+	trait = brave
+
+	6838.2.27 = {
+		birth = yes
+	}
+
+	6869.2.25 = {
+		add_spouse = linedaurich29
+	}
+
+	6881.10.18 = {
+		effect = {
+			vassal_contract_set_obligation_level = {
+				type = title_revocation_rights
+				level = 1
+			}
+			vassal_contract_set_obligation_level = {
+				type = religious_rights
+				level = 1
+			}
+		}
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich29 = {
+	name = Aoife
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	trait = shy
+	trait = generous
+	trait = wrathful
+
+	6837.7.15 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich30 = {
+	name = Medb
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich28
+	mother = linedaurich29
+
+	trait = paranoid
+	trait = shy
+	trait = content
+
+	6871.4.7 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich31 = {
+	name = Brogan
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich28
+	mother = linedaurich29
+
+	trait = stubborn
+	trait = temperate
+	trait = ambitious
+
+	6874.2.18 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich33 = {
+	name = Liadain
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich26
+	mother = linedaurich27
+
+	trait = humble
+	trait = compassionate
+	trait = honest
+
+	6839.9.3 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich33b = { # Intermarried
+	name = Etain
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich26
+	mother = linedaurich27
+
+	trait = patient
+	trait = diligent
+	trait = zealous
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 7
+	intrigue = 6
+	learning = 6
+	prowess = 2
+
+	trait = education_diplomacy_2
+
+	6830.10.21 = {
+		birth = yes
+	}
+
+	6883.9.22 = { # Hwaldar seizes the angle, slaughtering remaining Dunedain
+		death = { death_reason = death_execution killer = linecenndoch1 }
+	}
+}
+
+linedaurich34 = {
+	name = Ablach
+	female = yes
+
+	dynasty = dynasty_daurich
+	religion = faith_westmen
+	culture = hillmen
+
+	father = linedaurich23
+	mother = linedaurich24
+
+	trait = lazy
+	trait = content
+	trait = forgiving
+
+	6811.6.7 = {
+		birth = yes
+	}
+
+	6872.6.12 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+### Déirach Tribe
+linedeirach6 = {
+	name = Derg
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = stubborn
+	trait = zealous
+	trait = lazy
+
+	6673.6.28 = {
+		birth = yes
+	}
+
+	6690.7.10 = {
+		add_spouse = linedeirach7
+	}
+
+	6751.10.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach7 = {
+	name = Dairine
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = brave
+	trait = impatient
+
+	6673.2.5 = {
+		birth = yes
+	}
+
+	6757.4.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach8 = {
+	name = M_urin
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach6
+	mother = linedeirach7
+
+	trait = patient
+	trait = generous
+	trait = trusting
+
+	6698.12.22 = {
+		birth = yes
+	}
+
+	6716.3.25 = {
+		add_spouse = linedeirach9
+	}
+
+	6775.12.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach9 = {
+	name = Dorn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = calm
+	trait = generous
+	trait = stubborn
+
+	6698.1.17 = {
+		birth = yes
+	}
+
+	6760.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach10 = {
+	name = Crennan
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach8
+	mother = linedeirach9
+
+	trait = gluttonous
+	trait = lustful
+	trait = humble
+
+	6718.1.5 = {
+		birth = yes
+	}
+
+	6734.10.4 = {
+		add_spouse = linedeirach11
+	}
+
+	6797.10.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach11 = {
+	name = Eab
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = chaste
+	trait = sadistic
+
+	6717.2.15 = {
+		birth = yes
+	}
+
+	6787.4.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach12 = {
+	name = Tuan
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach10
+	mother = linedeirach11
+
+	trait = cynical
+	trait = humble
+	trait = diligent
+
+	6751.1.7 = {
+		birth = yes
+	}
+
+	6771.7.14 = {
+		add_spouse = linedeirach13
+	}
+
+	6826.6.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach13 = {
+	name = Boi
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = temperate
+	trait = diligent
+	trait = vengeful
+
+	6753.3.8 = {
+		birth = yes
+	}
+
+	6797.6.19 = {
+		death = { death_reason = death_consumption }
+	}
+}
+
+linedeirach14 = {
+	name = Bior
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach12
+	mother = linedeirach13
+
+	trait = lazy
+	trait = humble
+	trait = ambitious
+
+	6777.5.15 = {
+		birth = yes
+	}
+
+	6796.8.17 = {
+		add_spouse = linearamir20
+	}
+
+	6847.7.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach15 = {
+	name = Caer
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach12
+	mother = linedeirach13
+
+	trait = stubborn
+	trait = greedy
+	trait = wrathful
+
+	6780.9.23 = {
+		birth = yes
+	}
+
+	6798.4.17 = {
+		add_spouse = linedeirach15wife
+	}
+
+	6843.12.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach15wife = {
+	name = Dichorb
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = trusting
+	trait = arbitrary
+	trait = patient
+
+	6781.2.2 = {
+		birth = yes
+	}
+
+	6800.3.17 = {
+		death = { death_reason = death_childbirth }
+	}
+}
+
+linedeirach16 = { # Intermarried
+	name = Cesarn
+	female = yes
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach14
+	mother = linearamir20
+
+	trait = paranoid
+	trait = greedy
+	trait = shy
+
+	6800.8.19 = {
+		birth = yes
+	}
+
+	6882.5.1 = { # Angmar start date
+		employer = linedeirach19
+	}
+
+	6885.12.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach17 = { # Father of Hwaldar
+	name = Osgar
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach14
+	mother = linearamir20
+
+	trait = vengeful
+	trait = content
+	trait = stubborn
+
+	6801.10.28 = {
+		birth = yes
+	}
+
+	6832.6.28 = {
+		add_spouse = linedeirach18
+	}
+
+	6861.8.11 = {
+		death = { death_reason = death_ill }
+	}
+}
+
+linedeirach18 = {
+	name = Blathine
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = arrogant
+	trait = wrathful
+	trait = ambitious
+
+	6802.7.3 = {
+		birth = yes
+	}
+
+	6880.9.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach19 = {
+	name = Bratach
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linedeirach30husband
+	mother = linedeirach30
+
+	trait = content
+	trait = sadistic
+	trait = gregarious
+
+	trait = education_stewardship_2
+
+	6839.4.11 = {
+		birth = yes
+	}
+
+	6861.4.7 = {
+		add_spouse = linedeirach20
+	}
+
+	6910.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6914.9.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach20 = { #Tull Braighir's older sister, imported Aziran
+	name = Delgnat
+	female = yes
+
+	dynasty = dynasty_braighir
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linebraighir31
+	mother = linebraighir32
+
+	trait = fickle
+	trait = temperate
+	trait = zealous
+	trait = education_learning_3
+
+	6839.12.9 = {
+		birth = yes
+	}
+
+	6902.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach21 = {
+	name = Buarainech
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linedeirach19
+	mother = linedeirach20
+
+	trait = brave
+	trait = lustful
+	trait = vengeful
+	trait = charming
+	trait = education_diplomacy_4
+	disallow_random_traits = yes
+
+	6867.2.17 = {
+		birth = yes
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6900.2.12 = {
+		add_spouse = linedeirach22
+	}
+
+	6915.6.2 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+linedeirach22 = {
+	name = Maga
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = zealous
+	trait = humble
+	trait = impatient
+	disallow_random_traits = yes
+
+	6864.8.4 = {
+		birth = yes
+	}
+
+	6925.11.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach23 = {
+	name = Malloye
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linedeirach21
+	mother = linedeirach22
+
+	trait = brave
+	trait = trusting
+	trait = gluttonous
+	disallow_random_traits = yes
+
+	6901.6.16 = {
+		birth = yes
+	}
+
+	6920.4.4 = {
+		add_spouse = linedeirach24
+	}
+
+	6971.3.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach24 = {
+	name = Domnu
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = greedy
+	trait = deceitful
+	trait = trusting
+	disallow_random_traits = yes
+
+	6903.9.27 = {
+		birth = yes
+	}
+
+	6985.4.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach25 = {
+	name = Laebur
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linedeirach19
+	mother = linedeirach20
+
+	trait = forgiving
+	trait = humble
+	trait = curious
+	trait = education_diplomacy_2
+	disallow_random_traits = yes
+
+	6870.11.18 = {
+		birth = yes
+	}
+
+	6886.11.18 = {
+		trait = honest
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6900.12.7 = {
+		add_spouse = linedeirach26
+	}
+
+	6931.4.24 = {
+		death = { death_reason = death_dungeon }
+	}
+}
+
+linedeirach26 = {
+	name = Clidna
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = deceitful
+	trait = rowdy
+	trait = education_intrigue_2
+	disallow_random_traits = yes
+
+	6871.4.16 = {
+		birth = yes
+	}
+
+	6887.4.16 = {
+		trait = ambitious
+	}
+
+	6951.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach27 = {
+	name = Dagan
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linedeirach25
+	mother = linedeirach26
+
+	trait = sadistic
+	trait = paranoid
+	trait = generous
+
+	6911.4.23 = {
+		birth = yes
+	}
+
+	6937.3.4 = {
+		add_spouse = linedeirach28
+	}
+
+	6991.2.22 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linedeirach28 = {
+	name = Cethlenn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lazy
+	trait = content
+	trait = patient
+
+	6913.10.8 = {
+		birth = yes
+	}
+
+	6978.11.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach29 = {
+	name = Creide
+	female = yes
+
+	dynasty = dynasty_deirach
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linedeirach19
+	mother = linedeirach20
+
+	disallow_random_traits = yes
+
+	trait = bossy
+	trait = education_martial_2
+
+	6873.7.21 = {
+		birth = yes
+	}
+	6900.1.1= {
+		trait = patient
+		trait = wrathful
+		trait = fickle
+	}
+	6951.3.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach30 = {
+	name = Badh
+	female = yes
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach14
+	mother = linearamir20
+
+	trait = fickle
+	trait = trusting
+	trait = vengeful
+
+	6803.9.21 = {
+		birth = yes
+	}
+
+	6881.1.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedeirach30husband = {
+	name = Conn
+
+	dynasty = dynasty_deirach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach15
+	mother = linedeirach15wife
+
+	trait = lustful
+	trait = greedy
+	trait = callous
+
+	6800.3.17 = {
+		birth = yes
+	}
+
+	6847.1.27 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+### Broccach Tribe
+linebroccach = { # Hwaldar, High-Chief of Rhudaur and the Hill-men, lieutenant of Angmar
+	name = Hwaldar
+	dna = hwaldar_dna
+
+	dynasty_house = house_broccach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linedeirach17 # His grandmother was of the dynasty of Rúadcara, giving him a VERY distant connection to the kingship
+	mother = linedeirach18
+
+	sexuality = homosexual
+
+	trait = wrathful
+	trait = brave
+	trait = stubborn
+
+	diplomacy = 11
+	martial = 9
+	stewardship = 6
+	intrigue = 8
+	learning = 4
+	prowess = 8
+
+	trait = education_martial_4
+	trait = aggressive_attacker
+	trait = strong
+
+	6837.7.21 = {
+		birth = yes
+		effect = {
+			add_character_flag = do_not_generate_starting_family
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:axe }
+		}
+	}
+
+	6872.6.12 = {
+		give_nickname = nick_chief_of_chiefs
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	# 5389.1.1 = { # Cult was widely adopted shortly after his death
+	# 	religion = faith_angmar_evil
+	# }
+
+	6900.5.21 = { # Death perhaps orchestrated by the Witch King
+		death = {
+			death_reason = death_raid
+		}
+	}
+}
+
+## Ormoch Tribe
+lineormoch1 = {
+	name = Nuadan
+
+	dynasty = dynasty_ormoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = ambitious
+	trait = forgiving
+	trait = humble
+
+	6759.2.27 = {
+		birth = yes
+	}
+
+	6788.11.27 = {
+		add_spouse = lineormoch2
+	}
+
+	6844.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch2 = {
+	name = Buann
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = generous
+	trait = humble
+	trait = craven
+
+	6771.5.3 = {
+		birth = yes
+	}
+
+	6856.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch3 = {
+	name = Derc
+
+	dynasty = dynasty_ormoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineormoch1
+	mother = lineormoch2
+
+	trait = deceitful
+	trait = sadistic
+	trait = paranoid
+
+	6807.6.24 = {
+		birth = yes
+	}
+
+	6834.3.5 = {
+		add_spouse = lineormoch4
+	}
+
+	6844.3.1 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+lineormoch5 = {
+	name = Nuadan
+
+	dynasty = dynasty_ormoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineormoch3
+	mother = lineormoch4
+
+	trait = patient
+	trait = wrathful
+	trait = fickle
+
+	6843.4.6 = {
+		birth = yes
+	}
+
+	6872.1.23 = {
+		add_spouse = lineormoch6
+	}
+
+	6883.9.22 = {
+		death = { death_reason = death_duel killer = linearamir27 }
+	}
+}
+
+lineormoch6 = {
+	name = Ethlenn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = fickle
+	trait = trusting
+	trait = vengeful
+
+	6846.11.11 = {
+		birth = yes
+	}
+
+	6907.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch7 = {
+	name = Seinecaid
+	disallow_random_traits = yes
+
+	dynasty = dynasty_ormoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineormoch5
+	mother = lineormoch6
+
+	trait = generous
+	trait = impatient
+	trait = arbitrary
+	trait = rowdy
+	trait = education_martial_3
+
+	6872.12.27 = {
+		birth = yes
+	}
+
+	6897.3.15 = {
+		add_spouse = lineormoch8
+	}
+
+	6935.2.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch8 = {
+	name = Nuala
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	6874.7.7 = {
+		birth = yes
+	}
+	6900.1.1= {
+		trait = just
+		trait = honest
+		trait = ambitious
+	}
+	6959.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch9 = {
+	name = Gorm
+
+	dynasty = dynasty_ormoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = lineormoch7
+	mother = lineormoch8
+
+	trait = greedy
+	trait = cynical
+	trait = lazy
+
+	6913.12.8 = {
+		birth = yes
+	}
+
+	6931.12.22 = {
+		add_spouse = lineormoch10
+	}
+
+	6998.9.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch10 = {
+	name = Elgnat
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = lazy
+	trait = forgiving
+	trait = brave
+
+	6914.7.25 = {
+		birth = yes
+	}
+
+	6988.4.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch11 = {
+	name = Badh
+	female = yes
+
+	dynasty = dynasty_ormoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = lineormoch9
+	mother = lineormoch10
+
+	trait = temperate
+	trait = humble
+	trait = lazy
+
+	6944.5.2 = {
+		birth = yes
+	}
+
+	7026.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch12 = {
+	name = Rhagan_gr
+
+	dynasty = dynasty_ormoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = lineormoch9
+	mother = lineormoch10
+
+	trait = zealous
+	trait = wrathful
+	trait = honest
+
+	6947.1.13 = {
+		birth = yes
+	}
+
+	6971.6.9 = {
+		add_spouse = lineormoch13
+	}
+
+	7010.9.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineormoch13 = {
+	name = Cainder
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = patient
+	trait = shy
+	trait = generous
+
+	6944.8.19 = {
+		birth = yes
+	}
+
+	6983.3.8 = {
+		death = { death_reason = death_consumption }
+	}
+}
+
+lineormoch14 = {
+	name = Nuadan
+
+	dynasty = dynasty_ormoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = lineormoch12
+	mother = lineormoch13
+
+	trait = deceitful
+	trait = callous
+	trait = wrathful
+
+	trait = education_martial_3
+	trait = disloyal
+
+	6974.6.27 = {
+		birth = yes
+	}
+
+	7000.10.17 = {
+		add_spouse = lineormoch15
+	}
+
+	7011.2.26 = {
+		death = { death_reason = death_battle killer = lineofgirithlin59 }
+	}
+}
+
+lineormoch15 = {
+	name = Banba
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = brave
+	trait = lustful
+	trait = generous
+
+	6975.11.20 = {
+		birth = yes
+	}
+
+	7052.7.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Cénndoch Tribe
+# Bastard founded line related to Ormoch
+linecenndoch1 = {
+	name = Tethra
+
+	dynasty = dynasty_ormoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineormoch3
+	mother = linetaobach13
+
+	trait = brave
+	trait = ambitious
+	trait = fickle
+
+	trait = education_martial_3
+	trait = bastard
+
+	6843.9.26 = {
+		birth = yes
+	}
+
+	6865.7.28 = {
+		add_spouse = linecenndoch2
+	}
+
+	6870.5.18 = {
+		effect = {
+			remove_trait = bastard
+			add_trait = bastard_founder
+		}
+		dynasty = dynasty_cenndoch
+	}
+
+	6914.8.4 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+linecenndoch2 = {
+	name = Dordmair
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = brave
+	trait = temperate
+	trait = trusting
+
+	6848.5.20 = {
+		birth = yes
+	}
+
+	6924.6.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch3 = {
+	name = Or_in
+
+	dynasty = dynasty_cenndoch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linecenndoch1
+	mother = linecenndoch2
+
+	trait = zealous
+	trait = gluttonous
+	trait = rowdy
+
+	trait = education_martial_2
+	trait = education_martial_prowess_3
+
+	disallow_random_traits = yes
+
+	6870.5.18 = {
+		birth = yes
+	}
+
+	6886.5.18 = {
+		trait = vengeful
+	}
+
+	6896.2.21 = {
+		add_spouse = linecenndoch4
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6929.3.14 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linecenndoch4 = {
+	name = Doirenn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = pensive
+
+	disallow_random_traits = yes
+
+	trait = education_learning_2
+
+	6872.8.18 = {
+		birth = yes
+	}
+
+	6888.8.18 = {
+		trait = callous
+		trait = forgiving
+	}
+
+	6936.12.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch5 = {
+	name = Toin
+
+	dynasty = dynasty_cenndoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linecenndoch3
+	mother = linecenndoch4
+
+	trait = craven
+	trait = humble
+	trait = gregarious
+
+	6903.2.25 = {
+		birth = yes
+	}
+
+	6922.4.9 = {
+		add_spouse = linecenndoch6
+	}
+
+	6985.10.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch6 = {
+	name = Odras
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = just
+	trait = lazy
+	trait = paranoid
+
+	6902.2.19 = {
+		birth = yes
+	}
+
+	6976.7.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch7 = {
+	name = Bruad
+
+	dynasty = dynasty_cenndoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linecenndoch5
+	mother = linecenndoch6
+
+	trait = sadistic
+	trait = cynical
+	trait = ambitious
+
+	6924.10.21 = {
+		birth = yes
+	}
+
+	6949.8.11 = {
+		add_spouse = linecenndoch8
+	}
+
+	6989.10.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch8 = {
+	name = Mesca
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = diligent
+	trait = honest
+	trait = wrathful
+
+	6921.5.10 = {
+		birth = yes
+	}
+
+	6999.7.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch9 = {
+	name = Harer
+
+	dynasty = dynasty_cenndoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linecenndoch5
+	mother = linecenndoch6
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	6929.2.14 = {
+		birth = yes
+	}
+
+	6945.6.23 = {
+		add_spouse = linecenndoch10
+	}
+
+	7006.2.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch10 = {
+	name = Dubh
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = lazy
+	trait = craven
+	trait = fickle
+
+	6928.7.27 = {
+		birth = yes
+	}
+
+	7005.12.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch11 = {
+	name = Cesarn
+	female = yes
+
+	dynasty = dynasty_cenndoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linecenndoch3
+	mother = linecenndoch4
+
+	trait = callous
+	trait = generous
+	trait = lazy
+
+	6907.8.17 = {
+		birth = yes
+	}
+
+	6991.6.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecenndoch12 = {
+	name = Caith
+	female = yes
+
+	disallow_random_traits = yes
+
+	dynasty = dynasty_cenndoch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linecenndoch1
+	mother = linecenndoch2
+
+	trait = education_learning_3
+	trait = pensive
+
+	6874.12.16 = {
+		birth = yes
+	}
+	6900.1.1 = {
+		trait = just
+		trait = generous
+		trait = patient
+	}
+	6934.4.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Merghach Tribe
+linemerghach1 = {
+	name = Conn
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = honest
+	trait = humble
+	trait = fickle
+
+	6731.1.13 = {
+		birth = yes
+	}
+
+	6748.10.20 = {
+		add_spouse = linemerghach2
+	}
+
+	6801.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach2 = {
+	name = Morrigu
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = brave
+	trait = temperate
+	trait = trusting
+
+	6731.2.22 = {
+		birth = yes
+	}
+
+	6803.11.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach3 = {
+	name = Luachaid
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach1
+	mother = linemerghach2
+
+	trait = zealous
+	trait = gluttonous
+	trait = vengeful
+
+	6752.2.11 = {
+		birth = yes
+	}
+
+	6783.7.24 = {
+		add_spouse = linemerghach4
+	}
+
+	6826.12.2 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linemerghach4 = {
+	name = Nuala
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	6751.12.20 = {
+		birth = yes
+	}
+
+	6827.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach5 = {
+	name = Corc
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach3
+	mother = linemerghach4
+
+	trait = craven
+	trait = humble
+	trait = gregarious
+
+	6784.6.19 = {
+		birth = yes
+	}
+
+	6813.8.22 = {
+		add_spouse = linemerghach6
+	}
+
+	6867.3.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach6 = {
+	name = Tara
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = just
+	trait = lazy
+	trait = paranoid
+
+	6784.7.11 = {
+		birth = yes
+	}
+
+	6867.9.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach7 = {
+	name = Sigmall
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach5
+	mother = linemerghach6
+
+	trait = sadistic
+	trait = cynical
+	trait = ambitious
+
+	6814.8.8 = {
+		birth = yes
+	}
+
+	6844.11.5 = {
+		add_spouse = linemerghach8
+	}
+
+	6879.1.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach8 = {
+	name = Ainder
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = diligent
+	trait = honest
+	trait = wrathful
+
+	6812.1.22 = {
+		birth = yes
+	}
+
+	6890.12.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach9 = {
+	name = Seammus
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach5
+	mother = linemerghach6
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	6818.1.21 = {
+		birth = yes
+	}
+
+	6847.10.2 = {
+		add_spouse = linelaighannach18b
+	}
+
+	6885.4.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach11 = {
+	name = R_oin
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach3
+	mother = linemerghach4
+
+	trait = ambitious
+	trait = vengeful
+	trait = wrathful
+
+	trait = education_martial_2
+
+	6785.10.8 = {
+		birth = yes
+	}
+
+	6818.4.11 = {
+		add_spouse = linemerghach11wife
+	}
+
+	6828.8.23 = { # Left Rhudaur out of shame of failing to save his father in battle go Angmar and swearing vengeance against the Dunedain
+		religion = faith_angmar_azira
+	}
+
+	6852.4.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach11wife = {
+	name = Eorann
+	female = yes
+
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	trait = just
+	trait = callous
+	trait = impatient
+
+	trait = education_stewardship_2
+
+	6792.8.14 = {
+		birth = yes
+	}
+
+	6828.8.23 = {
+		religion = faith_angmar_azira
+	}
+
+	6859.6.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach11daughter = {
+	name = Durbhola
+	female = yes
+
+	dynasty = dynasty_merghach
+	religion = faith_angmar_azira
+	culture = hillmen
+
+	father = linemerghach11
+	mother = linemerghach11wife
+
+	sexuality = bisexual
+
+	trait = just
+	trait = callous
+	trait = impatient
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 7
+	intrigue = 6
+	learning = 4
+	prowess = 4
+
+	trait = education_stewardship_2
+
+	6819.1.17 = {
+		birth = yes
+	}
+
+	6874.6.14 = {
+		trait = widowed
+	}
+
+	6890.7.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach12 = {
+	name = Bannie
+	female = yes
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach1
+	mother = linemerghach2
+
+	trait = just
+	trait = generous
+	trait = patient
+
+	6755.4.12 = {
+		birth = yes
+	}
+
+	6831.4.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach13 = {
+	name = Uirne
+	female = yes
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach1
+	mother = linemerghach2
+
+	trait = ambitious
+	trait = humble
+	trait = calm
+
+	6757.2.23 = {
+		birth = yes
+	}
+
+	6842.1.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach14 = {
+	name = Gobhan
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach5
+	mother = linemerghach6
+
+	trait = cynical
+	trait = lazy
+	trait = gluttonous
+
+	6821.3.4 = {
+		birth = yes
+	}
+
+	6847.5.17 = {
+		add_spouse = linemerghach15
+	}
+
+	6883.1.1 = {
+		trait = incapable
+	}
+
+	6885.12.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach15 = {
+	name = Badh
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = compassionate
+	trait = just
+	trait = arrogant
+
+	6830.9.7 = {
+		birth = yes
+	}
+
+	6901.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach16 = {
+	name = Cian
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach14
+	mother = linemerghach15
+
+	trait = patient
+	trait = cynical
+	trait = paranoid
+
+	6864.9.20 = {
+		birth = yes
+	}
+
+	6884.7.22 = {
+		add_spouse = linemerghach17
+	}
+
+	6894.1.2 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linemerghach17 = {
+	name = Cochrann
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = compassionate
+	trait = greedy
+	trait = arbitrary
+
+	6863.8.20 = {
+		birth = yes
+	}
+
+	6942.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach18 = {
+	name = Cl_uan
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach16
+	mother = linemerghach17
+
+	trait = gregarious
+	trait = forgiving
+	trait = generous
+
+	6886.1.28 = {
+		birth = yes
+	}
+
+	6905.8.15 = {
+		add_spouse = linemerghach19
+	}
+
+	6969.5.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach19 = {
+	name = Achtan
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = sadistic
+	trait = calm
+	trait = vengeful
+
+	6888.11.9 = {
+		birth = yes
+	}
+
+	6933.8.9 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+linemerghach20 = {
+	name = Mey
+	female = yes
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach18
+	mother = linemerghach19
+
+	trait = lustful
+	trait = gregarious
+	trait = lazy
+
+	6913.4.19 = {
+		birth = yes
+	}
+
+	6974.3.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach21 = {
+	name = Aed
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach18
+	mother = linemerghach19
+
+	trait = lustful
+	trait = compassionate
+	trait = just
+
+	6915.9.23 = {
+		birth = yes
+	}
+
+	6931.1.21 = {
+		add_spouse = linemerghach22
+	}
+
+	6987.10.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach22 = {
+	name = Dubh
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	6912.7.23 = {
+		birth = yes
+	}
+
+	6973.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach23 = {
+	name = Aonghas
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach16
+	mother = linemerghach17
+
+	trait = paranoid
+	trait = brave
+	trait = ambitious
+
+	6887.12.9 = {
+		birth = yes
+	}
+
+	6922.3.1 = {
+		add_spouse = linemerghach24
+	}
+
+	6958.12.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach24 = {
+	name = Maga
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = chaste
+	trait = brave
+	trait = honest
+
+	6890.2.15 = {
+		birth = yes
+	}
+
+	6932.6.17 = {
+		death = { death_reason = death_murder }
+	}
+}
+
+linemerghach25 = {
+	name = Mathbran
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach23
+	mother = linemerghach24
+
+	trait = trusting
+	trait = calm
+	trait = content
+
+	6925.4.17 = {
+		birth = yes
+	}
+
+	6960.3.16 = {
+		add_spouse = linemerghach26
+	}
+
+	6987.8.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach26 = {
+	name = Cailleach
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = lustful
+	trait = patient
+
+	6922.6.22 = {
+		birth = yes
+	}
+
+	6998.12.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach27 = {
+	name = Nemed
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach16
+	mother = linemerghach17
+
+	trait = wrathful
+	trait = temperate
+	trait = generous
+
+	6889.12.27 = {
+		birth = yes
+	}
+
+	6909.11.15 = {
+		add_spouse = linemerghach28
+	}
+
+	6950.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach28 = {
+	name = Bebo
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = ambitious
+	trait = stubborn
+	trait = wrathful
+
+	6892.2.25 = {
+		birth = yes
+	}
+
+	6977.11.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach29 = {
+	name = Eremon
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach27
+	mother = linemerghach28
+
+	trait = wrathful
+	trait = greedy
+	trait = lazy
+
+	6919.12.28 = {
+		birth = yes
+	}
+
+	6937.12.25 = {
+		add_spouse = linemerghach30
+	}
+
+	6962.12.13 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+linemerghach30 = {
+	name = Ablach
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lazy
+	trait = arbitrary
+	trait = wrathful
+
+	6917.1.12 = {
+		birth = yes
+	}
+
+	7002.9.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemerghach31 = {
+	name = Blanaid
+	female = yes
+
+	dynasty = dynasty_merghach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemerghach27
+	mother = linemerghach28
+
+	trait = gluttonous
+	trait = fickle
+	trait = diligent
+
+	6920.8.23 = {
+		birth = yes
+	}
+
+	6988.12.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Taobach Tribe
+linetaobach1 = {
+	name = Easgan
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = honest
+	trait = humble
+	trait = fickle
+
+	6716.7.25 = {
+		birth = yes
+	}
+
+	6743.3.16 = {
+		add_spouse = linetaobach2
+	}
+
+	6789.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach2 = {
+	name = Fiachra
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = brave
+	trait = temperate
+	trait = trusting
+
+	6726.11.28 = {
+		birth = yes
+	}
+
+	6808.7.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach3 = {
+	name = Braig
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach1
+	mother = linetaobach2
+
+	trait = zealous
+	trait = gluttonous
+	trait = vengeful
+
+	6750.7.9 = {
+		birth = yes
+	}
+
+	6767.5.13 = {
+		add_spouse = linetaobach4
+	}
+
+	6785.7.25 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linetaobach4 = {
+	name = Eri
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	6750.10.15 = {
+		birth = yes
+	}
+
+	6822.7.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach5 = {
+	name = Gordaigh
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach3
+	mother = linetaobach4
+
+	trait = craven
+	trait = humble
+	trait = gregarious
+
+	6774.12.20 = {
+		birth = yes
+	}
+
+	6803.10.7 = {
+		add_spouse = linetaobach6
+	}
+
+	6840.12.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach6 = {
+	name = Etain
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = just
+	trait = lazy
+	trait = paranoid
+
+	6771.6.13 = {
+		birth = yes
+	}
+
+	6854.6.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach7 = {
+	name = Eber
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach5
+	mother = linetaobach6
+
+	trait = sadistic
+	trait = cynical
+	trait = ambitious
+
+	6803.12.13 = {
+		birth = yes
+	}
+
+	6820.10.24 = {
+		add_spouse = linetaobach8
+	}
+
+	6886.4.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach8 = {
+	name = Sionnach
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = diligent
+	trait = honest
+	trait = wrathful
+
+	6803.8.5 = {
+		birth = yes
+	}
+
+	6883.12.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach9 = {
+	name = Tull
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach7
+	mother = linetaobach8
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	6827.9.6 = {
+		birth = yes
+	}
+
+	6843.7.16 = {
+		add_spouse = linetaobach10
+	}
+
+	6887.3.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach10 = {
+	name = Mugan
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lazy
+	trait = craven
+	trait = fickle
+
+	6824.2.4 = {
+		birth = yes
+	}
+
+	6888.10.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach11 = {
+	name = Fuinche
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach7
+	mother = linetaobach8
+
+	trait = callous
+	trait = generous
+	trait = lazy
+
+	6830.11.4 = {
+		birth = yes
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6914.3.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach12 = {
+	name = Cuimne
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach7
+	mother = linetaobach8
+
+	trait = just
+	trait = generous
+	trait = patient
+
+	6833.11.19 = {
+		birth = yes
+	}
+
+	6900.2.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach13 = {
+	name = Camrynn
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach5
+	mother = linetaobach6
+
+	trait = ambitious
+	trait = humble
+	trait = calm
+
+	6805.11.20 = {
+		birth = yes
+	}
+
+	6882.5.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach14 = {
+	name = Blai
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach3
+	mother = linetaobach4
+
+	trait = lazy
+	trait = gluttonous
+	trait = vengeful
+
+	6776.9.15 = {
+		birth = yes
+	}
+
+	6849.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach15 = {
+	name = Cainder
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach3
+	mother = linetaobach4
+
+	trait = just
+	trait = arrogant
+	trait = generous
+
+	6778.10.19 = {
+		birth = yes
+	}
+
+	6844.3.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach16 = {
+	name = Blathnath
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach1
+	mother = linetaobach2
+
+	trait = patient
+	trait = cynical
+	trait = paranoid
+
+	6751.1.1 = {
+		birth = yes
+	}
+
+	6829.4.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach17 = {
+	name = Badb
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach1
+	mother = linetaobach2
+
+	trait = compassionate
+	trait = greedy
+	trait = arbitrary
+
+	6752.4.22 = {
+		birth = yes
+	}
+
+	6837.11.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linetaobach18 = { # Intermarried
+	name = Uirne
+	female = yes
+
+	dynasty = dynasty_taobach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linetaobach1
+	mother = linetaobach2
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	6754.10.4 = {
+		birth = yes
+	}
+
+	6838.9.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Moighir Tribe
+linemoighir1 = {
+	name = Ailill
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = honest
+	trait = humble
+	trait = fickle
+
+	trait = education_diplomacy_1
+
+	6792.10.17 = {
+		birth = yes
+	}
+
+	6826.12.19 = {
+		add_spouse = linedeirach16
+	}
+
+	6871.10.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir3 = { # Brother in arms of Hwaldar during his uprising, died
+	name = Bura
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir1
+	mother = linedeirach16
+
+	trait = callous
+	trait = zealous
+	trait = vengeful
+
+	trait = education_martial_1
+	trait = lifestyle_blademaster
+
+	6836.5.6 = {
+		birth = yes
+	}
+
+	6869.2.5 = {
+		add_spouse = linemoighir4
+	}
+
+	6872.3.11 = { # Died in Hwaldar's war against Aldor, the last King of Rhudaur
+		death = { death_reason = death_battle }
+	}
+}
+
+linemoighir4 = {
+	name = Cailleach
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	6833.8.22 = {
+		birth = yes
+	}
+
+	6894.9.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir5 = { # Granted a title by Hwaldar in recognition of his fathers service
+	name = Cagh
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir3
+	mother = linemoighir4
+
+	trait = brave
+	trait = vengeful
+	trait = rowdy
+	trait = education_martial_2
+
+	disallow_random_traits = yes
+
+	6869.11.26 = {
+		birth = yes
+	}
+
+	6885.11.26 = {
+		trait = sadistic
+	}
+
+	6891.3.23 = {
+		add_spouse = linemoighir6
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6946.8.21 = {
+		death = { death_reason = death_assassination }
+	}
+}
+
+linemoighir6 = {
+	name = Befind
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = just
+	trait = lazy
+	trait = paranoid
+	trait = bossy
+
+	disallow_random_traits = yes
+
+	trait = education_stewardship_1
+
+	6866.8.3 = {
+		birth = yes
+	}
+
+	6951.4.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir7 = {
+	name = Gaidiar
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir5
+	mother = linemoighir6
+
+	trait = sadistic
+	trait = cynical
+	trait = ambitious
+
+	6898.3.23 = {
+		birth = yes
+	}
+
+	6920.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6924.4.28 = {
+		add_spouse = linemoighir8
+	}
+
+	6966.4.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir8 = {
+	name = Fuamnach
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = diligent
+	trait = honest
+	trait = wrathful
+
+	6898.1.2 = {
+		birth = yes
+	}
+
+	6971.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir9 = {
+	name = Muc
+
+	dynasty = dynasty_moighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linemoighir7
+	mother = linemoighir8
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	trait = education_intrigue_2
+
+	6925.8.20 = {
+		birth = yes
+	}
+
+	6941.6.4 = {
+		add_spouse = linemoighir10
+	}
+
+	6968.1.6 = {
+		death = { death_reason = death_murder_known killer = lineormoch9 }
+	}
+}
+
+linemoighir10 = {
+	name = Uirne
+	female = yes
+
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	trait = lazy
+	trait = craven
+	trait = fickle
+
+	6923.6.26 = {
+		birth = yes
+	}
+
+	6983.5.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir11 = {
+	name = Cainte
+
+	dynasty = dynasty_moighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linemoighir9
+	mother = linemoighir10
+
+	trait = callous
+	trait = generous
+	trait = lazy
+
+	6943.10.21 = {
+		birth = yes
+	}
+
+	6966.11.1 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+linemoighir12 = {
+	name = Dris
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = just
+	trait = generous
+	trait = patient
+
+	6940.10.1 = {
+		birth = yes
+	}
+
+	7018.3.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir13 = {
+	name = Boand
+	female = yes
+
+	dynasty = dynasty_moighir
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linemoighir7
+	mother = linemoighir8
+
+	trait = ambitious
+	trait = humble
+	trait = calm
+
+	6930.5.18 = {
+		birth = yes
+	}
+
+	6995.3.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir14 = {
+	name = Maigneis
+	female = yes
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir5
+	mother = linemoighir6
+
+	trait = lazy
+	trait = gluttonous
+	trait = vengeful
+
+	6899.9.12 = {
+		birth = yes
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6978.1.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir15 = {
+	name = Eibhlear
+	female = yes
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir3
+	mother = linemoighir4
+
+	trait = just
+	trait = arrogant
+	trait = generous
+
+	6871.7.10 = {
+		birth = yes
+	}
+
+	6947.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linemoighir16 = {
+	name = Mugain
+	female = yes
+
+	dynasty = dynasty_moighir
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linemoighir3
+	mother = linemoighir4
+
+	trait = patient
+	trait = cynical
+	trait = paranoid
+
+	6872.4.8 = {
+		birth = yes
+	}
+
+	6956.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Laighannach
+linelaighannach1 = {
+	name = Seammus
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = compassionate
+	trait = greedy
+	trait = arbitrary
+
+	6676.8.22 = {
+		birth = yes
+	}
+
+	6702.3.25 = {
+		add_spouse = linelaighannach2
+	}
+
+	6727.9.17 = {
+		death = { death_reason = death_wounds }
+	}
+}
+
+linelaighannach2 = {
+	name = Eile
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = gregarious
+	trait = forgiving
+	trait = generous
+
+	6685.1.20 = {
+		birth = yes
+	}
+
+	6751.7.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach3 = {
+	name = Lodan
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach1
+	mother = linelaighannach2
+
+	trait = sadistic
+	trait = calm
+	trait = vengeful
+
+	6717.10.18 = {
+		birth = yes
+	}
+
+	6750.2.6 = {
+		add_spouse = linelaighannach4
+	}
+
+	6775.3.5 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linelaighannach4 = {
+	name = Buanann
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lustful
+	trait = gregarious
+	trait = lazy
+
+	6719.2.22 = {
+		birth = yes
+	}
+
+	6803.2.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach5 = {
+	name = _Uasal
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach3
+	mother = linelaighannach4
+
+	trait = lustful
+	trait = compassionate
+	trait = just
+
+	6751.9.18 = {
+		birth = yes
+	}
+
+	6785.5.19 = {
+		add_spouse = linetaobach18
+	}
+
+	6822.4.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach7 = {
+	name = Hearon
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach5
+	mother = linetaobach18
+
+	trait = paranoid
+	trait = brave
+	trait = ambitious
+
+	6786.3.6 = {
+		birth = yes
+	}
+
+	6809.1.14 = {
+		add_spouse = linelaighannach8
+	}
+
+	6870.3.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach8 = {
+	name = Tailtiu
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = chaste
+	trait = brave
+	trait = honest
+
+	6786.9.11 = {
+		birth = yes
+	}
+
+	6819.1.10 = {
+		death = { death_reason = death_murder }
+	}
+}
+
+linelaighannach9 = {
+	name = Nemed
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach7
+	mother = linelaighannach8
+
+	trait = trusting
+	trait = calm
+	trait = content
+
+	6809.6.15 = {
+		birth = yes
+	}
+
+	6834.11.10 = {
+		add_spouse = linelaighannach10
+	}
+
+	6886.11.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach10 = {
+	name = Fidelm
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = lustful
+	trait = patient
+
+	6811.1.26 = {
+		birth = yes
+	}
+
+	6875.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach11 = {
+	name = Durkin
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach9
+	mother = linelaighannach10
+
+	trait = wrathful
+	trait = temperate
+	trait = generous
+
+	6839.4.14 = {
+		birth = yes
+	}
+
+	6866.8.25 = {
+		add_spouse = linelaighannach12
+	}
+
+	6921.11.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach12 = {
+	name = Derdriu
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = ambitious
+	trait = stubborn
+	trait = wrathful
+
+	6842.11.21 = {
+		birth = yes
+	}
+
+	6926.4.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach13 = {
+	name = Gaidiar
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach11
+	mother = linelaighannach12
+
+	trait = wrathful
+	trait = greedy
+	trait = lazy
+	trait = rowdy
+	trait = education_martial_1
+	disallow_random_traits = yes
+
+	6868.10.20 = {
+		birth = yes
+	}
+
+	6898.11.11 = {
+		add_spouse = linelaighannach14
+	}
+
+	6905.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6922.2.3 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+linelaighannach14 = {
+	name = Murna
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = lazy
+	trait = rowdy
+
+	disallow_random_traits = yes
+
+	trait = education_martial_1
+
+	6871.9.24 = {
+		birth = yes
+	}
+
+	6887.9.24 = {
+		trait = arbitrary
+		trait = wrathful
+	}
+
+	6905.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6932.7.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach15 = {
+	name = Goitne
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach11
+	mother = linelaighannach12
+
+	trait = gluttonous
+	trait = fickle
+	trait = diligent
+	trait = curious
+
+	disallow_random_traits = yes
+
+	trait = education_learning_1
+
+	6869.1.3 = {
+		birth = yes
+	}
+
+	6936.2.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach16 = {
+	name = Caer
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach11
+	mother = linelaighannach12
+
+	trait = stubborn
+	trait = curious
+
+	disallow_random_traits = yes
+
+	trait = education_diplomacy_1
+
+	6872.3.28 = {
+		birth = yes
+	}
+
+	6888.3.28 = {
+		trait = craven
+		trait = gregarious
+	}
+
+	6905.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6935.9.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach17 = {
+	name = Aide
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach9
+	mother = linelaighannach10
+
+	trait = humble
+	trait = temperate
+	trait = compassionate
+
+	6845.2.13 = {
+		birth = yes
+	}
+
+	6905.1.1 = {
+		religion = faith_angmar_evil
+	}
+
+	6920.3.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach18 = {
+	name = Fethnat
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach7
+	mother = linelaighannach8
+
+	trait = gregarious
+	trait = lustful
+	trait = deceitful
+	trait = education_intrigue_2
+
+	6811.8.13 = {
+		birth = yes
+	}
+
+	6881.9.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach18b = { # Intermarried
+	name = Slissima
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	mother = linelaighannach18
+
+	trait = lazy
+	trait = craven
+	trait = fickle
+
+	trait = education_learning_1
+	trait = bastard
+
+	6821.11.7 = {
+		birth = yes
+	}
+
+	6900.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach19 = {
+	name = Mong_an
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach7
+	mother = linelaighannach8
+
+	trait = arrogant
+	trait = forgiving
+	trait = lustful
+
+	6812.4.8 = {
+		birth = yes
+	}
+
+	6834.1.12 = {
+		add_spouse = linelaighannach20
+	}
+
+	6871.4.23 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+linelaighannach20 = { # Lowborn Dunedain woman
+	name = Buachalla
+	female = yes
+
+	religion = faith_hillmen
+	culture = arnorian
+
+	trait = patient
+	trait = lustful
+	trait = craven
+
+	trait = education_diplomacy_1
+	trait = blood_of_numenor_1
+
+	6813.12.12 = {
+		birth = yes
+	}
+
+	6888.3.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach21 = {
+	name = Boann
+	female = yes
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach19
+	mother = linelaighannach20
+
+	trait = compassionate
+	trait = honest
+	trait = generous
+	trait = blood_of_numenor_1
+
+	6840.12.12 = {
+		birth = yes
+	}
+
+	6908.1.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach22 = {
+	name = Measgan
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach19
+	mother = linelaighannach20
+
+	trait = arbitrary
+	trait = impatient
+	trait = sadistic
+	trait = blood_of_numenor_1
+
+	6845.10.10 = {
+		birth = yes
+	}
+
+	6874.9.6 = {
+		add_spouse = linelaighannach23
+	}
+
+	6922.1.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach23 = {
+	name = Fidelm
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = generous
+	trait = patient
+	trait = content
+
+	6845.1.25 = {
+		birth = yes
+	}
+
+	6908.7.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach24 = {
+	name = Beul
+
+	dynasty = dynasty_laighannach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach22
+	mother = linelaighannach23
+
+	trait = trusting
+	trait = honest
+	trait = generous
+
+	6883.6.2 = {
+		birth = yes
+	}
+
+	6911.9.3 = {
+		add_spouse = linelaighannach25
+	}
+
+	6965.7.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach25 = {
+	name = Ceithlenn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = education_intrigue_3
+
+	6880.6.6 = {
+		birth = yes
+	}
+
+	6896.6.6 = {
+		trait = arrogant
+		trait = shy
+		trait = arbitrary
+	}
+
+	6952.3.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Ornúch Tribe
+linelaighannach26 = {
+	name = Braes
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach5
+	mother = linetaobach18
+
+	trait = fickle
+	trait = lustful
+	trait = honest
+
+	6788.7.9 = {
+		birth = yes
+	}
+
+	6814.12.27 = {
+		add_spouse = linelaighannach27
+	}
+
+	6869.8.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach27 = {
+	name = Clidna
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = forgiving
+	trait = zealous
+	trait = gregarious
+
+	6787.7.21 = {
+		birth = yes
+	}
+
+	6870.11.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach28 = {
+	name = Cochrann
+	female = yes
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach26
+	mother = linelaighannach27
+
+	trait = temperate
+	trait = arrogant
+	trait = lustful
+
+	6814.6.10 = {
+		birth = yes
+	}
+
+	6878.11.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach29 = {
+	name = Portan
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach26
+	mother = linelaighannach27
+
+	trait = calm
+	trait = gluttonous
+	trait = vengeful
+
+	trait = education_martial_3
+
+	6816.3.9 = {
+		birth = yes
+	}
+
+	6835.7.3 = {
+		add_spouse = linelaighannach30
+	}
+
+	6888.4.5 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+linelaighannach30 = {
+	name = Cuimne
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = content
+	trait = craven
+	trait = impatient
+
+	6818.7.15 = {
+		birth = yes
+	}
+
+	6883.1.28 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+linelaighannach31 = {
+	name = Balfor
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach29
+	mother = linelaighannach30
+
+	trait = ambitious
+	trait = gregarious
+	trait = temperate
+
+	6841.1.17 = {
+		birth = yes
+	}
+
+	6873.8.1 = {
+		add_spouse = linelaighannach32
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6905.4.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach32 = {
+	name = Sgoith
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = cynical
+	trait = temperate
+	trait = wrathful
+
+	6841.2.7 = {
+		birth = yes
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6920.4.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach33 = {
+	name = Iuchar
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach31
+	mother = linelaighannach32
+
+	trait = education_martial_2
+
+	6879.8.3 = {
+		birth = yes
+	}
+
+	6895.1.6 = {
+		give_nickname = nick_the_bloody
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+		trait = reckless
+		trait = irritable
+	}
+
+	6895.8.3 = {
+		trait = brave
+		trait = wrathful
+		trait = lazy
+	}
+
+	6898.5.24 = {
+		add_spouse = linelaighannach34
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6948.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach34 = {
+	name = Fethnat
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = education_learning_1
+
+	6879.10.23 = {
+		birth = yes
+	}
+
+	6895.10.23 = {
+		trait = patient
+		trait = generous
+		trait = lazy
+	}
+
+	6900.5.21 = {
+		religion = faith_angmar_evil
+	}
+
+	6960.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach35 = {
+	name = Nass
+	female = yes
+
+	dynasty_house = house_ornuch
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linelaighannach26
+	mother = linelaighannach27
+
+	trait = callous
+	trait = chaste
+	trait = just
+
+	6817.6.5 = {
+		birth = yes
+	}
+
+	6891.9.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linelaighannach36 = {
+	name = Devin
+
+	dynasty_house = house_ornuch
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linelaighannach33
+	mother = linelaighannach34
+
+	trait = content
+	trait = trusting
+	trait = wrathful
+
+	trait = education_martial_1
+
+	6912.8.3 = {
+		birth = yes
+	}
+
+	6898.5.24 = {
+		add_spouse = linelaighannach34
+	}
+
+	6981.11.6 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+linelaighannach37 = {
+	name = Duach
+
+	dynasty = dynasty_laighannach
+	religion = faith_angmar_evil
+	culture = hillmen
+
+	father = linelaighannach13
+	mother = linelaighannach14
+
+	trait = cynical
+	trait = compassionate
+	trait = lazy
+
+	trait = education_stewardship_3
+
+	6905.7.17 = {
+		birth = yes
+	}
+
+	6975.12.8 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+### Caradach Tribe ###
+lineofcaradoc1 = {
+	name = Caradoc
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = gregarious
+	trait = just
+	trait = vengeful
+
+	trait = education_diplomacy_3
+	trait = peasant_leader
+
+	8445.6.26 = {
+		birth = yes
+	}
+	8468.12.6 = {
+		add_spouse = lineofcaradoc2
+	}
+	8505.10.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc2 = {
+	name = Esa
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	8447.12.2 = {
+		birth = yes
+	}
+	8501.3.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc3 = {
+	name = Boann
+	female = yes
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc1
+	mother = lineofcaradoc2
+
+	trait = craven
+	trait = just
+	trait = patient
+
+	trait = education_learning_1
+
+	8470.4.3 = {
+		birth = yes
+	}
+	8531.10.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc4 = {
+	name = Tuan
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc1
+	mother = lineofcaradoc2
+
+	trait = content
+	trait = fickle
+	trait = patient
+
+	trait = education_diplomacy_1
+
+	8472.5.3 = {
+		birth = yes
+	}
+	8491.3.11 = {
+		add_spouse = lineofcaradoc5
+	}
+	8526.2.26 = {
+		death = { death_reason = death_hunting_accident }
+	}
+}
+
+lineofcaradoc5 = {
+	name = Becfola
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	trait = patient
+	trait = compassionate
+	trait = vengeful
+
+	trait = education_intrigue_1
+	trait = ill
+
+	8476.3.3 = {
+		birth = yes
+	}
+	8515.9.3 = {
+		death = { death_reason = death_ill }
+	}
+}
+
+lineofcaradoc6 = { # Uncle of the last hillman, taught him to hunt and fight
+	name = Kermac
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc1
+	mother = lineofcaradoc2
+
+	trait = content
+	trait = gregarious
+	trait = cynical
+
+	trait = education_martial_2
+	trait = education_martial_prowess_3
+	trait = whole_of_body
+
+	8479.1.13 = {
+		birth = yes
+	}
+	8500.1.1 = {
+		effect = {
+			add_trait = lifestyle_hunter
+			add_trait_xp = {
+				trait = lifestyle_hunter
+				track = hunter
+				value = {
+					integer_range = {
+						min = medium_lifestyle_random_xp_low
+						max = medium_lifestyle_random_xp_high
+					}
+				}
+			}
+		}
+	}
+	8539.6.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc7 = { # The Last Hillman, only Noi Trevan ruler in the TA 3000 start date
+	name = Caradoc
+	dna = caradoc_dna
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc4
+	mother = lineofcaradoc5
+
+	diplomacy = 5
+	martial = 9
+	stewardship = 6
+	intrigue = 6
+	learning = 3
+	prowess = 8
+
+	trait = strong
+
+	trait = brave
+	trait = vengeful
+	trait = patient
+
+	trait = education_stewardship_3
+	trait = education_martial_prowess_2
+
+	8504.3.7 = {
+		birth = yes
+	}
+	8524.4.8 = {
+		add_spouse = lineofcaradoc8
+		set_relation_friend = {
+			reason = friend_generic_history
+			target = character:lineofcaradoc6
+		}
+		effect = {
+			add_trait = lifestyle_hunter
+			add_trait_xp = {
+				trait = lifestyle_hunter
+				track = hunter
+				value = {
+					integer_range = {
+						min = medium_lifestyle_random_xp_low
+						max = medium_lifestyle_random_xp_high
+					}
+				}
+			}
+		}
+	}
+	8553.12.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc8 = {
+	name = Aelrwyn
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 9
+	intrigue = 6
+	learning = 5
+	prowess = 7
+
+	trait = beauty_good_3
+
+	trait = ambitious
+	trait = wrathful
+	trait = compassionate
+
+	trait = education_learning_3
+
+	8508.10.2 = {
+		birth = yes
+	}
+	8571.3.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc9 = {
+	name = R_uadcara
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc7
+	mother = lineofcaradoc8
+
+	trait = beauty_good_1
+
+	trait = rowdy
+
+	martial = 4
+
+	trait = education_martial_3
+
+	8529.5.11 = {
+		birth = yes
+	}
+	8545.5.11 = {
+		trait = brave
+		trait = zealous
+		trait = temperate
+	}
+	8547.4.3 = {
+		add_spouse = lineofcaradoc10
+	}
+	8600.12.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc10 = {
+	name = Cruacha
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 6
+	intrigue = 7
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	8530.10.2 = {
+		birth = yes
+	}
+
+	8546.10.2 = {
+		trait = callous
+		trait = zealous
+		trait = craven
+	}
+
+	8591.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc11 = {
+	name = Becfola
+	female = yes
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc7
+	mother = lineofcaradoc8
+
+	trait = beauty_good_1
+
+	trait = rowdy
+
+	8530.4.2 = {
+		birth = yes
+	}
+	8598.7.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc12 = {
+	name = Urias
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc9
+	mother = lineofcaradoc10
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = lazy
+	trait = paranoid
+
+	diplomacy = 6
+	martial = 10
+	stewardship = 9
+	intrigue = 5
+	learning = 7
+	prowess = 10
+
+	trait = education_martial_2
+
+	8550.7.7 = {
+		birth = yes
+	}
+
+	8574.7.5 = {
+		add_spouse = lineofcaradoc13
+	}
+
+	8607.3.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc13 = {
+	name = Liadain
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = arbitrary
+	trait = brave
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 4
+	intrigue = 8
+	learning = 5
+	prowess = 3
+
+	trait = education_intrigue_2
+
+	8557.7.20 = {
+		birth = yes
+	}
+
+	8624.4.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc14 = {
+	name = Aodha
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc12
+	mother = lineofcaradoc13
+
+	sexuality = homosexual
+
+	trait = sadistic
+	trait = generous
+	trait = lazy
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 6
+	intrigue = 6
+	learning = 7
+	prowess = 5
+
+	trait = education_martial_3
+
+	8580.11.8 = {
+		birth = yes
+	}
+
+	8599.12.3 = {
+		add_spouse = lineofcaradoc15
+	}
+
+	8656.7.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc15 = {
+	name = Scota
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = calm
+	trait = gregarious
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 8
+	intrigue = 5
+	learning = 5
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	8582.12.27 = {
+		birth = yes
+	}
+
+	8637.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc16 = {
+	name = Acair
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc14
+	mother = lineofcaradoc15
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = patient
+	trait = cynical
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 9
+	intrigue = 6
+	learning = 7
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	8599.4.1 = {
+		birth = yes
+	}
+
+	8622.9.12 = {
+		add_spouse = lineofcaradoc17
+	}
+
+	8674.1.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc17 = {
+	name = Ailsa
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = lazy
+	trait = craven
+
+	diplomacy = 5
+	martial = 10
+	stewardship = 3
+	intrigue = 5
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_2
+
+	8605.12.5 = {
+		birth = yes
+	}
+
+	8664.4.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc18 = {
+	name = Neacal
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc16
+	mother = lineofcaradoc17
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = lustful
+	trait = compassionate
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 4
+	intrigue = 8
+	learning = 6
+	prowess = 7
+
+	trait = education_intrigue_3
+
+	8627.3.19 = {
+		birth = yes
+	}
+
+	8648.5.5 = {
+		add_spouse = lineofcaradoc19
+	}
+
+	8674.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_protectorate
+				suzerain = character:lineisildur43
+			}
+		}
+	}
+
+	8687.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc19 = {
+	name = Mor
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = calm
+	trait = stubborn
+
+	diplomacy = 4
+	martial = 1
+	stewardship = 6
+	intrigue = 7
+	learning = 6
+	prowess = 8
+
+	trait = education_intrigue_1
+
+	8631.5.10 = {
+		birth = yes
+	}
+
+	8691.3.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc20 = {
+	name = Grian
+	female = yes
+
+	religion = faith_westmen
+	culture = hillmen
+
+	father = lineofcaradoc14
+	mother = lineofcaradoc15
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = lustful
+	trait = patient
+
+	diplomacy = 9
+	martial = 6
+	stewardship = 3
+	intrigue = 7
+	learning = 6
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	8603.9.7 = {
+		birth = yes
+	}
+
+	8676.3.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc21 = {
+	name = Righa
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc14
+	mother = lineofcaradoc15
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = lustful
+	trait = compassionate
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 5
+	intrigue = 8
+	learning = 7
+	prowess = 5
+
+	trait = education_intrigue_3
+
+	8605.3.26 = {
+		birth = yes
+	}
+
+	8677.9.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc22 = {
+	name = Bres
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc18
+	mother = lineofcaradoc19
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = stubborn
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 6
+
+	trait = education_martial_2
+
+	8650.2.8 = {
+		birth = yes
+	}
+
+
+	8724.7.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofcaradoc23 = {
+	name = Aoife
+	female = yes
+
+	dynasty = dynasty_caradach
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = lineofcaradoc18
+	mother = lineofcaradoc19
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = compassionate
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 3
+	stewardship = 7
+	intrigue = 6
+	learning = 10
+	prowess = 4
+
+	trait = education_learning_4
+
+	8651.4.6 = {
+		birth = yes
+	}
+
+	8728.12.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Line of Crannog ~ Hillmen tribe attempting a modest expansion right before the Long Winter ###
+
+linecrannog1 = {
+	name = Crannog
+
+	dynasty = dynasty_crannog
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	8188.10.6 = {
+		birth = yes
+	}
+
+	8207.5.12 = {
+		add_spouse = linecrannog2
+	}
+
+	8248.3.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecrannog2 = {
+	name = Mesca
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = callous
+	trait = forgiving
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 1
+	intrigue = 6
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_3
+
+	8190.2.26 = {
+		birth = yes
+	}
+
+	8266.5.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecrannog3 = { #Long winter start date ruler
+	name = Aed
+
+	dynasty = dynasty_crannog
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linecrannog1
+	mother = linecrannog2
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = ambitious
+	trait = diligent
+	trait = athletic
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 11
+	intrigue = 4
+	learning = 4
+	prowess = 7
+
+	trait = education_stewardship_4
+
+	8228.6.23 = {
+		birth = yes
+	}
+
+	8255.1.11 = {
+		add_spouse = linecrannog4
+		give_nickname = nick_the_builder
+		effect = {
+			add_character_flag = had_nickname_event
+		}
+	}
+
+	8309.11.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecrannog4 = {
+	name = Gillan
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = lazy
+
+	diplomacy = 1
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 8
+	prowess = 9
+
+	trait = education_learning_2
+
+	8227.9.27 = {
+		birth = yes
+	}
+
+	8265.4.7 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+linecrannog5 = {
+	name = Duach
+
+	dynasty = dynasty_crannog
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linecrannog3
+	mother = linecrannog4
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = patient
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	8260.1.8 = {
+		birth = yes
+	}
+
+	8290.12.22 = {
+		add_spouse = linecrannog6
+	}
+
+	8311.11.1 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+linecrannog6 = {
+	name = Colleen
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = compassionate
+	trait = just
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 4
+	intrigue = 6
+	learning = 7
+	prowess = 7
+
+	trait = education_learning_1
+
+	8263.9.26 = {
+		birth = yes
+	}
+
+	8324.12.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecrannog7 = {
+	name = Aonghas
+
+	dynasty = dynasty_crannog
+	religion = faith_hillmen
+	culture = hillmen
+
+	father = linecrannog5
+	mother = linecrannog6
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = shy
+	trait = forgiving
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 3
+	intrigue = 9
+	learning = 1
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	8292.3.17 = {
+		birth = yes
+	}
+
+	8325.11.9 = {
+		add_spouse = linecrannog8
+	}
+
+	8355.3.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecrannog8 = {
+	name = Adene
+	female = yes
+
+	religion = faith_hillmen
+	culture = hillmen
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = just
+	trait = honest
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	8295.6.23 = {
+		birth = yes
+	}
+
+	8373.8.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+

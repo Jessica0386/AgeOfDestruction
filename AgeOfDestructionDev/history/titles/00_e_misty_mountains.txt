@@ -1,0 +1,7777 @@
+### THE EMPIRE OF MISTY MOUNTAINS ###
+
+#### Empire of misty mountains
+#### e_misty_mountains
+
+e_misty_mountains = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3790.1.1 = {
+		holder = 0
+	}
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		government = orcish_government
+		effect = {
+			holder ?= { add_realm_law_skip_effects = orc_authority_4 }
+		}
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = 0
+	}
+}
+
+### Kingdom Khazad-dum
+### k_khazad_dum
+
+k_khazad_dum = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6692.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Gl_oni
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.1 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = 0
+	}
+	8290.1.21 = { # Azog of Moria, the Defiler, becomes king
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = 0
+	}
+}
+
+d_balins_expedition = {
+	8522.1.1 = { # T.A. 2989 Balin's expedition arives in Khazad-dum
+		holder = lineofdurin95
+		de_jure_liege = k_khazad_dum
+	}
+}
+
+d_zirakzigil = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6692.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Fyolswithur
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.1 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = 0
+	}
+	8220.1.21 = { # Azog of Moria, the Defiler, rises to power
+		holder = lineofazog1
+		government = orcish_government
+		effect = {
+			holder ?= { add_realm_law_skip_effects = orc_authority_2 }
+		}
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = 0
+	}
+}
+
+c_durins_hall = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5412.1.1 = { # L.A. start date
+		change_development_level = 29
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6692.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Fyolswithur
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.1 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8220.1.21 = { # Azog of Moria, the Defiler rises to power
+		holder = lineofazog1
+		change_development_level = 11
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8406.9.13 = { #Malech One-Eye returns to reconquer Moria in the name of Bolg.
+		holder = lineofrotbag1
+		change_development_level = 5
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_east_hall = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5020.6.1 = {
+		holder = linemardin0a #Mardin
+		change_development_level = 8
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5171.9.2 = {
+		holder = linemardin0b #Marni
+	}
+	5222.2.2 = {
+		holder = linemardin0c #_Ari
+	}
+	5425.3.16 = { #Realms-in-exile start date ruler
+		holder = linemardin0d #Andin
+	}
+	5547.9.5 = {
+		holder = linemardin1 #Endin
+	}
+	5641.9.24 = {
+		holder = linemardin3 #Fundin
+	}
+	5771.1.28 = {
+		holder = linemardin4 #F_alar
+	}
+	5900.5.29 = {
+		holder = linemardin5 #F_ar
+	}
+	6038.8.3 = {
+		holder = linemardin7 #G_ori
+	}
+	6168.12.2 = {
+		holder = linemardin9 #B_ori
+	}
+	6307.11.18 = {
+		holder = linemardin11 #Mardin
+	}
+	6421.3.28 = {
+		holder = linemardin13 #Narin
+	}
+	6551.8.23 = {
+		holder = linemardin14 #Tholin
+	}
+	6651.11.26 = {
+		holder = linemardin15 #Mardin
+	}
+	6767.11.26 = {
+		holder = linemardin17 #Vitar
+	}
+	6899.5.27 = { #Angmar start date ruler
+		holder = linemardin19 #Ginar
+	}
+	6990.2.18 = {
+		holder = linemardin21 #_Anar
+	}
+	7101.3.28 = {
+		holder = linemardin23 #Mardin
+	}
+	7218.5.13 = {
+		holder = linemardin25 #Fundin
+	}
+	7343.12.9 = {
+		holder = linemardin27 #Fulan
+	}
+	7448.7.11 = { # The Longbeards of Khazad-dûm continue to retreat inward has the Mardin's as lords of the East Hall
+		holder = linemardin29 #Tholin
+	}
+	7513.3.1 = {
+		holder = linemardin32 #Thur_ain
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane has awoken and the Longbeards are pushed out
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8240.4.30 = { # Azog, Lord of Moria, appoints his Gate-warden
+		holder = linegatewarden1
+		change_development_level = 8
+		liege = d_zirakzigil
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8426.2.4 = {	#Gorlakh the Doorwarden bars the East-Gate
+		holder = lineofbagronk1
+		change_development_level = 3
+		government = orcish_government
+	}
+	8498.7.12 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8521.5.15 = { # Kurfrag, brother of Kalmog Dwarf-Cutter occupies East Hall
+		holder = linehallroamer1brother
+		change_development_level = 2
+		government = orcish_government
+	}
+	8532.4.3 = { # Kurfrag is slain by Flói of Balin's Expedition and East-Hall is abandoned
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_endless_stair = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5412.1.1 = { # L.A. start date
+		change_development_level = 12
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6692.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Fyolswithur
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.1 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8473.1.1 = { #Naglur infiltrates Moria
+		holder = lineofmorlug1
+		change_development_level = 3
+		government = orcish_government
+	}
+	8498.8.4 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_chamber_of_mazarbul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5277.8.15 = {
+		holder = linedrar1a #Lóni
+		change_development_level = 16
+		liege = d_zirakzigil
+		government = feudal_government
+	}
+	5469.12.9 = { #Realms-in-exile start date ruler
+		holder = linedrar1c #Vighar
+	}
+	5604.2.6 = {
+		holder = linedrar1 #Lofar
+	}
+	5728.9.9 = {
+		holder = linedrar3 #Bl_ain
+	}
+	5863.1.22 = {
+		holder = linedrar4 #Bl_owur
+	}
+	5966.3.29 = {
+		holder = linedrar5 #Bl_owur
+	}
+	6069.8.12 = {
+		holder = linedrar7 #_Anar
+	}
+	6205.4.23 = {
+		holder = linedrar9 #Wigur
+	}
+	6331.1.3 = {
+		holder = linedrar11 #Alfik
+	}
+	6462.10.24 = {
+		holder = linedrar13 #Sindri
+	}
+	6582.3.3 = {
+		holder = linedrar15 #_Anar
+	}
+	6727.10.4 = {
+		holder = linedrar17 #Hannar
+	}
+	6844.1.22 = { #Angmar start date ruler
+		holder = linedrar19 #_An
+	}
+	6990.6.4 = {
+		holder = linedrar21 #Morgrim
+	}
+	7096.7.21 = {
+		holder = linedrar23 #Atvar
+	}
+	7213.4.1 = {
+		holder = linedrar25 #Lofar
+	}
+	7318.9.18 = {
+		holder = linedrar27 #Ginar
+	}
+	7432.7.6 = {
+		holder = linedrar29 #Motin
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8235.4.30 = { # Azog, Lord of Moria, subjugates the local goblins and settles them
+		holder = linebookkeeper1
+		change_development_level = 6
+		liege = d_zirakzigil
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8522.1.1 = { # T.A. 2989 Balin's expedition arives in Khazad-dum
+		holder = lineofdurin95
+		change_development_level = 3
+		government = feudal_government
+	}
+	8534.1.1 = { # T.A. 3001 Balin's expedition fails
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_hall_of_a_thousand_pillars = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5412.1.1 = { # L.A. start date
+		change_development_level = 14
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6692.2.16 = {
+		holder = lineofdurin62
+	}
+	6875.1.16 = { #Angmar start date ruler - Fyolswithur
+		holder = lineofdurin64
+	}
+	7047.10.13 = {
+		holder = lineofdurin66
+	}
+	7160.2.28 = {
+		holder = lineofdurin68
+	}
+	7228.3.9 = {
+		holder = lineofdurin70
+	}
+	7351.8.20 = {
+		holder = lineofdurin72
+	}
+	7452.12.20 = {
+		holder = lineofdurinVI # Durin VI
+	}
+	7513.3.1 = {
+		holder = lineofdurin73 # Nain 1
+	}
+	7514.4.22 = { # Khazad-dum is abandoned - the Black Pit is born
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8220.4.30 = { # Azog becomes Lord of Moria
+		holder = lineofazog1
+		change_development_level = 8
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_west_hall = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5277.8.15 = {
+		holder = lineofivaldi1a #Farin
+		change_development_level = 10
+		liege = d_zirakzigil
+		government = feudal_government
+	}
+	5446.12.9 = { #Realms-in-exile start date ruler
+		holder = lineofivaldi1c #Tigwi
+	}
+	5554.2.6 = {
+		holder = lineofivaldi1d #T_ori
+	}
+	5660.3.10 = {
+		holder = lineofivaldi1 #Berling
+	}
+	5762.9.12 = {
+		holder = lineofivaldi3 #Borin
+	}
+	5854.5.8 = {
+		holder = lineofivaldi5 #Alfik
+	}
+	5993.11.28 = {
+		holder = lineofivaldi7 #Wigur
+	}
+	6113.1.9 = {
+		holder = lineofivaldi9 #Nithi
+	}
+	6235.8.9 = {
+		holder = lineofivaldi11 #Wigur
+	}
+	6347.3.28 = {
+		holder = lineofivaldi12 #Hanar
+	}
+	6468.11.11 = {
+		holder = lineofivaldi13 #Hanar
+	}
+	6590.6.7 = {
+		holder = lineofivaldi15 #Br_uni
+	}
+	6695.12.24 = {
+		holder = lineofivaldi17 #Dolgur
+	}
+	6813.12.15 = { #Angar start date ruler
+		holder = lineofivaldi19 #Nithi
+	}
+	6938.9.1 = {
+		holder = lineofivaldi20 #Nalin
+	}
+	7034.3.2 = {
+		holder = lineofivaldi21 #_Anar
+	}
+	7149.3.2 = {
+		holder = lineofivaldi23 #Bafur
+	}
+	7257.10.13 = {
+		holder = lineofivaldi25 #Lofar
+	}
+	7372.11.11 = {
+		holder = lineofivaldi27 #Farin
+	}
+	7483.2.14 = {
+		holder = lineofivaldi29 #Hannar
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8235.4.30 = { # Azog, Lord of Moria, subjugates the local goblins and settles them
+		holder = linebookkeeper1
+		change_development_level = 5
+		government = orcish_government
+		liege = d_zirakzigil
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8452.8.11 = { #Hagrot the Sneak establishes outpost in the West Hall
+		holder = lineofgarosh6
+		change_development_level = 3
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_central_halls = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5233.3.20 = {
+		holder = lineofaugur0a #Augur
+		change_development_level = 15
+		liege = d_zirakzigil
+		government = feudal_government
+	}
+	5422.12.4 = { #Realms-in-exile start date ruler
+		holder = lineofaugur0b #Aurin
+	}
+	5544.4.4 = {
+		holder = lineofaugur1 #Frerin
+	}
+	5657.7.16 = {
+		holder = lineofaugur2 #Fundar
+	}
+	5760.3.30 = {
+		holder = lineofaugur3 #Gr_imur
+	}
+	5874.5.23 = {
+		holder = lineofaugur5 #Augur
+	}
+	6007.7.8 = {
+		holder = lineofaugur7 #Auri
+	}
+	6108.2.6 = {
+		holder = lineofaugur9 #_Ingvi
+	}
+	6216.12.3 = {
+		holder = lineofaugur10 #_Othin
+	}
+	6321.1.28 = {
+		holder = lineofaugur11 #Aurin
+	}
+	6425.8.14 = {
+		holder = lineofaugur13 #Dorin
+	}
+	6557.8.26 = {
+		holder = lineofaugur15 #_Ori
+	}
+	6645.7.12 = {
+		holder = lineofaugur17 #_Ingvi
+	}
+	6753.7.9 = {
+		holder = lineofaugur19 #N_ali
+	}
+	6849.11.14 = {
+		holder = lineofaugur21 #Auri
+	}
+	6860.2.8 = { #Angmar start date ruler
+		holder = lineofaugur23 #Aurin
+	}
+	7074.9.4 = {
+		holder = lineofaugur25 #Augur
+	}
+	7195.3.13 = {
+		holder = lineofaugur27 #Bilbur
+	}
+	7315.12.17 = {
+		holder = lineofaugur29 #Brunar
+	}
+	7437.9.22 = {
+		holder = lineofaugur31 #Borin
+	}
+	7513.5.3 = {
+		holder = lineofaugur34 #Aurin
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8235.4.30 = { # Azog, Lord of Moria, subjugates the local goblins and settles them
+		holder = linebookkeeper1
+		change_development_level = 6
+		government = orcish_government
+		liege = d_zirakzigil
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8406.9.13 = { #Malech One-Eye returns to reconquer Moria in the name of Bolg.
+		holder = lineofrotbag1
+		change_development_level = 4
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8522.1.1 = {
+		holder = linehallroamer1
+		change_development_level = 5
+		government = orcish_government
+	}
+}
+
+c_great_mines = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5233.3.20 = {
+		holder = lineofaugur0a #Augur
+		change_development_level = 14
+		liege = d_zirakzigil
+		government = feudal_government
+	}
+	5422.12.4 = { #Realms-in-exile start date ruler
+		holder = lineofaugur0b #Aurin
+	}
+	5544.4.4 = {
+		holder = lineofaugur1 #Frerin
+	}
+	5657.7.16 = {
+		holder = lineofaugur2 #Fundar
+	}
+	5760.3.30 = {
+		holder = lineofaugur3 #Gr_imur
+	}
+	5874.5.23 = {
+		holder = lineofaugur5 #Augur
+	}
+	6007.7.8 = {
+		holder = lineofaugur7 #Auri
+	}
+	6108.2.6 = {
+		holder = lineofaugur9 #_Ingvi
+	}
+	6216.12.3 = {
+		holder = lineofaugur10 #_Othin
+	}
+	6321.1.28 = {
+		holder = lineofaugur11 #Aurin
+	}
+	6425.8.14 = {
+		holder = lineofaugur13 #Dorin
+	}
+	6557.8.26 = {
+		holder = lineofaugur15 #_Ori
+	}
+	6645.7.12 = {
+		holder = lineofaugur17 #_Ingvi
+	}
+	6753.7.9 = {
+		holder = lineofaugur19 #N_ali
+	}
+	6849.11.14 = {
+		holder = lineofaugur21 #Auri
+	}
+	6860.2.8 = { #Angmar start date ruler
+		holder = lineofaugur23 #Aurin
+	}
+	7074.9.4 = {
+		holder = lineofaugur25 #Augur
+	}
+	7195.3.13 = {
+		holder = lineofaugur27 #Bilbur
+	}
+	7315.12.17 = {
+		holder = lineofaugur29 #Brunar
+	}
+	7437.9.22 = {
+		holder = lineofaugur31 #Borin
+	}
+	7513.5.3 = {
+		holder = lineofaugur34 #Aurin
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8240.4.23 = { # Orcs begin to resettle Moria
+		holder = linescrapper1
+		change_development_level = 10
+		government = orcish_government
+	}
+	8290.2.4 = { # Azog the Defiler becomes King of Moria
+		liege = d_zirakzigil
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_zirin_kuk = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5233.3.20 = {
+		holder = lineofaugur0a #Augur
+		change_development_level = 9
+		liege = d_zirakzigil
+		government = feudal_government
+	}
+	5422.12.4 = { #Realms-in-exile start date ruler
+		holder = lineofaugur0b #Aurin
+	}
+	5544.4.4 = {
+		holder = lineofaugur1 #Frerin
+	}
+	5657.7.16 = {
+		holder = lineofaugur2 #Fundar
+	}
+	5760.3.30 = {
+		holder = lineofaugur3 #Gr_imur
+	}
+	5874.5.23 = {
+		holder = lineofaugur5 #Augur
+	}
+	6007.7.8 = {
+		holder = lineofaugur7 #Auri
+	}
+	6108.2.6 = {
+		holder = lineofaugur9 #_Ingvi
+	}
+	6216.12.3 = {
+		holder = lineofaugur10 #_Othin
+	}
+	6321.1.28 = {
+		holder = lineofaugur11 #Aurin
+	}
+	6425.8.14 = {
+		holder = lineofaugur13 #Dorin
+	}
+	6557.8.26 = {
+		holder = lineofaugur15 #_Ori
+	}
+	6645.7.12 = {
+		holder = lineofaugur17 #_Ingvi
+	}
+	6753.7.9 = {
+		holder = lineofaugur19 #N_ali
+	}
+	6849.11.14 = {
+		holder = lineofaugur21 #Auri
+	}
+	6860.2.8 = { #Angmar start date ruler
+		holder = lineofaugur23 #Aurin
+	}
+	7074.9.4 = {
+		holder = lineofaugur25 #Augur
+	}
+	7195.3.13 = {
+		holder = lineofaugur27 #Bilbur
+	}
+	7315.12.17 = {
+		holder = lineofaugur29 #Borin
+	}
+	7411.9.22 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#5911.9.22 = {
+	#	holder = lineofaugur31 #Eikar
+	#}
+	#5939.5.3 = {
+	#	holder = lineofaugur34 #Ginar
+	#}
+	#6014.1.1 = { # T.A. 1980 Durin's Bane awakens
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#	liege = 0
+	#}
+	8255.5.5 = { # Orcs resettle the empty halls of Moria
+		holder = lineburrower1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8290.1.1 = { # Azog becomes King of Moria
+		liege = k_khazad_dum
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8522.1.1 = {
+		holder = linehallroamer1
+		change_development_level = 7
+		government = orcish_government
+	}
+}
+
+c_dimrill_dale = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5020.6.1 = {
+		holder = linemardin0a #Mardin
+		change_development_level = 7
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5171.9.2 = {
+		holder = linemardin0b #Marni
+	}
+	5222.2.2 = {
+		holder = linemardin0c #_Ari
+	}
+	5425.3.16 = { #Realms-in-exile start date ruler
+		holder = linemardin0d #Andin
+	}
+	5547.9.5 = {
+		holder = linemardin1 #Endin
+	}
+	5641.9.24 = {
+		holder = linemardin3 #Fundin
+	}
+	5771.1.28 = {
+		holder = linemardin4 #F_alar
+	}
+	5900.5.29 = {
+		holder = linemardin5 #F_ar
+	}
+	6038.8.3 = {
+		holder = linemardin7 #G_ori
+	}
+	6168.12.2 = {
+		holder = linemardin9 #B_ori
+	}
+	6307.11.18 = {
+		holder = linemardin11 #Mardin
+	}
+	6421.3.28 = {
+		holder = linemardin13 #Narin
+	}
+	6551.8.23 = {
+		holder = linemardin14 #Tholin
+	}
+	6651.11.26 = {
+		holder = linemardin15 #Mardin
+	}
+	6767.11.26 = {
+		holder = linemardin17 #Vitar
+	}
+	6899.5.27 = { #Angmar start date ruler
+		holder = linemardin19 #Ginar
+	}
+	6990.2.18 = {
+		holder = linemardin21 #_Anar
+	}
+	7101.3.28 = {
+		holder = linemardin23 #Mardin
+	}
+	7237.5.13 = {
+		holder = linemardin25 #Rekkur
+	}
+	7358.12.9 = {
+		holder = linemardin27 #Morgrim
+	}
+	7430.7.11 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.5.5 = { # Azog, Lord of Moria, appoints his Gate-warden
+		holder = linegatewarden1
+		change_development_level = 8
+		liege = d_zirakzigil
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_caradhras_pass = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5269.3.5 = {
+		holder = lineofdurin42
+		government = feudal_government
+	}
+	5391.9.28 = {
+		holder = lineofdurin44
+	}
+	5401.1.11 = {
+		holder = lineofdurinIV
+	}
+	5412.1.1 = { # L.A. start date
+		change_development_level = 5
+	}
+	5644.11.30 = {
+		holder = lineofdurin46
+	}
+	5685.1.3 = {
+		holder = lineofdurin48
+	}
+	5853.7.3 = {
+		holder = lineofdurin50
+	}
+	5979.1.18 = {
+		holder = lineofdurin52
+	}
+	6095.7.10 = {
+		holder = lineofdurin54
+	}
+	6234.6.4 = {
+		holder = lineofdurin56
+	}
+	6295.5.17 = {
+		holder = lineofdurin54a
+	}
+	6307.5.16 = {
+		holder = lineofdurin56a
+	}
+	6374.8.4 = {
+		holder = lineofdurin58
+	}
+	6516.4.1 = {
+		holder = lineofdurinV
+	}
+	6668.7.18 = {
+		holder = lineofdurin60
+	}
+	6679.7.18 = {
+		holder = lineofwegdrasil1 #Wegdrasil
+		liege = k_khazad_dum
+	}
+	6770.2.15 = {
+		holder = lineofwegdrasil3 #T_oki
+	}
+	6956.4.9 = {
+		holder = lineofwegdrasil5 #Wegdrasil
+	}
+	7201.7.1 = {
+		holder = lineofwegdrasil7 #Eiki
+	}
+	7389.2.17 = {
+		holder = lineofwegdrasil9 #Dolgur
+	}
+	7430.7.11 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Barazinbar/ Caradhras
+d_barazinbar = {
+	8270.3.12 = { # The Spear-tosser Goblin chieftain rises to power
+		holder = linespeartosser1
+		government = orcish_government
+	}
+	8290.1.21 = { # Azog of Moria, the Defiler, becomes king
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8305.1.1 = {
+		holder = lineofazog4c
+		liege = e_misty_mountains
+	}
+	8329.11.25 = {
+		holder = lineofazog11
+		government = orcish_government
+	}
+	8331.4.27 = {
+		holder = 0
+		liege = 0
+	}
+}
+
+c_etharul_nula = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5280.4.3 = {
+		holder = linefinin01 #Finin
+		change_development_level = 17
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5483.2.5 = { #Realms-in-exile start date ruler
+		holder = linefinin1 #R_ori
+	}
+	5582.1.22 = {
+		holder = linefinin2 #B_ori
+	}
+	5694.4.13 = {
+		holder = linefinin3 #Gr_or
+	}
+	5825.11.17 = {
+		holder = linefinin5 #Fr_or
+	}
+	5942.1.14 = {
+		holder = linefinin7 #Finin
+	}
+	6045.1.11 = {
+		holder = linefinin8 #Finur
+	}
+	6149.11.16 = {
+		holder = linefinin9 #F_ili
+	}
+	6252.7.17 = {
+		holder = linefinin11 #R_ori
+	}
+	6379.4.5 = {
+		holder = linefinin13 #Gamli
+	}
+	6493.8.13 = {
+		holder = linefinin15 #Gimil
+	}
+	6601.7.21 = {
+		holder = linefinin17 #Gorin
+	}
+	6733.6.27 = {
+		holder = linefinin19 #Farin
+	}
+	6837.10.21 = { #Angmar start date ruler
+		holder = linefinin21 #F_alar
+	}
+	6965.6.12 = {
+		holder = linefinin23 #Finur
+	}
+	7069.4.20 = {
+		holder = linefinin25 #Brandur
+	}
+	7172.9.11 = {
+		holder = linefinin27 #D_avur
+	}
+	7295.9.15 = {
+		holder = linefinin29 #Dorin
+	}
+	7429.7.15 = {
+		holder = linefinin31 #Finin
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.5.5 = { # Orcs spread through the misties once more
+		holder = linespeartosser1
+		change_development_level = 8
+		government = orcish_government
+	}
+	8290.3.1 = { #Azog becomes King of Moria
+		liege = d_barazinbar
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8450.2.22 = {	#Granny Goblin establishes "Goblin Village" at the Ancient Crossing
+		holder = lineofgarosh1
+		change_development_level = 6
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+}
+c_sigin_dum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5300.3.22 = {
+		holder = linebrogur01 #Brogur
+		change_development_level = 13
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5501.6.1 = { #Realms-in-exile start date ruler
+		holder = linebrogur1 #Bersi
+	}
+	5612.8.28 = {
+		holder = linebrogur2 #Brunin
+	}
+	5727.2.13 = {
+		holder = linebrogur3 #Dorin
+	}
+	5850.5.3 = {
+		holder = linebrogur5 #Dunar
+	}
+	5978.5.14 = {
+		holder = linebrogur7 #D_ani
+	}
+	6083.11.26 = {
+		holder = linebrogur9 #Eitri
+	}
+	6214.4.22 = {
+		holder = linebrogur11 #Egin
+	}
+	6342.9.7 = {
+		holder = linebrogur12 #Eikur
+	}
+	6439.4.6 = {
+		holder = linebrogur13 #Fragur
+	}
+	6564.11.23 = {
+		holder = linebrogur15 #F_alar
+	}
+	6699.3.7 = {
+		holder = linebrogur17 #Fr_ain
+	}
+	6800.1.24 = { #Angmar start date ruler
+		holder = linebrogur19 #Gr_ain
+	}
+	6908.8.6 = {
+		holder = linebrogur21 #Gr_ar
+	}
+	7036.10.22 = {
+		holder = linebrogur23 #Gl_oi
+	}
+	7144.10.2 = {
+		holder = linebrogur25 #Heri
+	}
+	7246.4.22 = {
+		holder = linebrogur27 #Hargrim
+	}
+	7370.8.4 = {
+		holder = linebrogur29 #H_ogur
+	}
+	7473.2.4 = {
+		holder = linebrogur31 #_Ingvi
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8269.1.21 = { # Goblins spread throughout Moria once more
+		holder = linehandeater1
+		change_development_level = 6
+		government = orcish_government
+	}
+	8290.1.4 = { # Azog the Defiler becomes Lord of Moria
+		holder = lineofazog1
+		government = orcish_government
+		liege = d_barazinbar
+	}
+	8305.1.1 = {
+		holder = lineofazog4c
+	}
+	8329.11.25 = {
+		holder = lineofazog11
+	}
+	8331.4.27 = {
+		holder = lineofazog12
+	}
+	8387.3.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	8480.1.1 = {
+		holder = linefangstealer1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8527.1.1 = {
+		holder = linefangstealer3
+	}
+}
+c_athkushmur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5255.5.17 = {
+		holder = linemithur01 #Vighar
+		liege = k_khazad_dum
+		change_development_level = 10
+		government = feudal_government
+	}
+	5521.2.24 = { #Realms in Exile start date ruler
+		holder = linemithur03 #Bori
+	}
+	5629.4.4 = {
+		holder = linemithur1 #Br_uni
+	}
+	5745.4.16 = {
+		holder = linemithur3 #_An
+	}
+	5875.6.5 = {
+		holder = linemithur5 #Wili
+	}
+	6002.12.22 = {
+		holder = linemithur7 #Thur_or
+	}
+	6118.2.15 = {
+		holder = linemithur9 #F_orwi
+	}
+	6236.8.7 = {
+		holder = linemithur11 #Br_uni
+	}
+	6342.4.3 = {
+		holder = linemithur13 #Bl_ain
+	}
+	6461.10.24 = {
+		holder = linemithur15 #F_alar
+	}
+	6601.12.9 = {
+		holder = linemithur17 #Hanar
+	}
+	6707.12.18 = {
+		holder = linemithur19 #Heri
+	}
+	6828.11.23 = { #Angmar start date ruler
+		holder = linemithur21 #Alfik
+	}
+	6961.4.11 = {
+		holder = linemithur23 #Hugi
+	}
+	7051.2.25 = {
+		holder = linemithur25 #_Anar
+	}
+	7168.8.27 = {
+		holder = linemithur27 #Eil_if
+	}
+	7283.7.18 = {
+		holder = linemithur29 #B_ari
+	}
+	7417.8.2 = {
+		holder = linemithur31 #B_ari
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_buzra_um = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5280.4.3 = {
+		holder = linefinin01 #Finin
+		change_development_level = 14
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5483.2.5 = { #Realms-in-exile start date ruler
+		holder = linefinin1 #R_ori
+	}
+	5582.1.22 = {
+		holder = linefinin2 #B_ori
+	}
+	5694.4.13 = {
+		holder = linefinin3 #Gr_or
+	}
+	5825.11.17 = {
+		holder = linefinin5 #Fr_or
+	}
+	5942.1.14 = {
+		holder = linefinin7 #Finin
+	}
+	6045.1.11 = {
+		holder = linefinin8 #Finur
+	}
+	6149.11.16 = {
+		holder = linefinin9 #F_ili
+	}
+	6252.7.17 = {
+		holder = linefinin11 #R_ori
+	}
+	6379.4.5 = {
+		holder = linefinin13 #Gamli
+	}
+	6493.8.13 = {
+		holder = linefinin15 #Gimil
+	}
+	6601.7.21 = {
+		holder = linefinin17 #Gorin
+	}
+	6733.6.27 = {
+		holder = linefinin19 #Farin
+	}
+	6837.10.21 = { #Angmar start date ruler
+		holder = linefinin21 #F_alar
+	}
+	6965.6.12 = {
+		holder = linefinin23 #Finur
+	}
+	7069.4.20 = {
+		holder = linefinin25 #Brandur
+	}
+	7172.9.11 = {
+		holder = linefinin27 #D_avur
+	}
+	7295.9.15 = {
+		holder = linefinin29 #Dorin
+	}
+	7429.7.15 = {
+		holder = linefinin31 #Finin
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8269.1.21 = { # Goblins spread throughout Moria once more
+		holder = linehandeater1
+		change_development_level = 6
+		government = orcish_government
+	}
+	8290.1.4 = { # Azog the Defiler becomes Lord of Moria
+		holder = lineofazog1
+		government = orcish_government
+		liege = d_barazinbar
+	}
+	8305.1.1 = {
+		holder = lineofazog4c
+	}
+	8329.11.25 = {
+		holder = lineofazog11
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8450.2.22 = {	#Granny Goblin establishes "Goblin Village" at the Ancient Crossing
+		holder = lineofgarosh1
+		change_development_level = 5
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_mines_of_caradhras = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5300.3.22 = {
+		holder = linebrogur01 #Brogur
+		change_development_level = 15
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5501.6.1 = { #Realms-in-exile start date ruler
+		holder = linebrogur1 #Bersi
+	}
+	5612.8.28 = {
+		holder = linebrogur2 #Brunin
+	}
+	5727.2.13 = {
+		holder = linebrogur3 #Dorin
+	}
+	5850.5.3 = {
+		holder = linebrogur5 #Dunar
+	}
+	5978.5.14 = {
+		holder = linebrogur7 #D_ani
+	}
+	6083.11.26 = {
+		holder = linebrogur9 #Eitri
+	}
+	6214.4.22 = {
+		holder = linebrogur11 #Egin
+	}
+	6342.9.7 = {
+		holder = linebrogur12 #Eikur
+	}
+	6439.4.6 = {
+		holder = linebrogur13 #Fragur
+	}
+	6564.11.23 = {
+		holder = linebrogur15 #F_alar
+	}
+	6699.3.7 = {
+		holder = linebrogur17 #Fr_ain
+	}
+	6800.1.24 = { #Angmar start date ruler
+		holder = linebrogur19 #Gr_ain
+	}
+	6908.8.6 = {
+		holder = linebrogur21 #Gr_ar
+	}
+	7036.10.22 = {
+		holder = linebrogur23 #Gl_oi
+	}
+	7144.10.2 = {
+		holder = linebrogur25 #Heri
+	}
+	7246.4.22 = {
+		holder = linebrogur27 #Hargrim
+	}
+	7370.8.4 = {
+		holder = linebrogur29 #H_ogur
+	}
+	7473.2.4 = {
+		holder = linebrogur31 #_Ingvi
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8269.1.21 = { # Goblins spread throughout Moria once more
+		holder = linespeartosser1
+		change_development_level = 8
+		government = orcish_government
+	}
+	8290.1.4 = { # Azog the Defiler becomes Lord of Moria
+		liege = d_barazinbar
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8452.10.1 = {	#Shagram the Merry Fellow occupies the mines
+		holder = lineofsnagathrak1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = linefangstealer1
+	}
+	8527.1.1 = {
+		holder = linefangstealer4
+		liege = d_fangstealer
+	}
+}
+c_dufhumul_agar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5280.4.3 = {
+		holder = linefinin01 #Finin
+		change_development_level = 9
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5483.2.5 = { #Realms-in-exile start date ruler
+		holder = linefinin1 #R_ori
+	}
+	5582.1.22 = {
+		holder = linefinin2 #B_ori
+	}
+	5694.4.13 = {
+		holder = linefinin3 #Gr_or
+	}
+	5825.11.17 = {
+		holder = linefinin5 #Fr_or
+	}
+	5942.1.14 = {
+		holder = linefinin7 #Finin
+	}
+	6045.1.11 = {
+		holder = linefinin8 #Finur
+	}
+	6149.11.16 = {
+		holder = linefinin9 #F_ili
+	}
+	6252.7.17 = {
+		holder = linefinin11 #R_ori
+	}
+	6379.4.5 = {
+		holder = linefinin13 #Gamli
+	}
+	6493.8.13 = {
+		holder = linefinin15 #Gimil
+	}
+	6601.7.21 = {
+		holder = linefinin17 #Gorin
+	}
+	6733.6.27 = {
+		holder = linefinin19 #Farin
+	}
+	6837.10.21 = { #Angmar start date ruler
+		holder = linefinin21 #F_alar
+	}
+	6965.6.12 = {
+		holder = linefinin23 #Finur
+	}
+	7069.4.20 = {
+		holder = linefinin25 #Brandur
+	}
+	7172.9.11 = {
+		holder = linefinin27 #D_avur
+	}
+	7295.9.15 = {
+		holder = linefinin29 #Dorin
+	}
+	7302.9.11 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#5802.9.11 = {
+	#	holder = linefinin29 #Berling
+	#}
+	#5929.7.15 = {
+	#	holder = linefinin31 #Motin
+	#}
+	#6013.1.1 = { # T.A. 1980 Durin's Bane awakens
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#	liege = 0
+	#}
+	8262.1.21 = { # Goblins spread throughout Moria once more
+		holder = linespeartosser1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.1.4 = { # Azog the Defiler becomes Lord of Moria
+		liege = d_barazinbar
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_kalah_etharul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5255.5.17 = {
+		holder = linemithur01 #Vighar
+		liege = k_khazad_dum
+		change_development_level = 12
+		government = feudal_government
+	}
+	5521.2.24 = { #Realms in Exile start date ruler
+		holder = linemithur03 #Bori
+	}
+	5629.4.4 = {
+		holder = linemithur1 #Br_uni
+	}
+	5745.4.16 = {
+		holder = linemithur3 #_An
+	}
+	5875.6.5 = {
+		holder = linemithur5 #Wili
+	}
+	6002.12.22 = {
+		holder = linemithur7 #Thur_or
+	}
+	6118.2.15 = {
+		holder = linemithur9 #F_orwi
+	}
+	6236.8.7 = {
+		holder = linemithur11 #Br_uni
+	}
+	6342.4.3 = {
+		holder = linemithur13 #Bl_ain
+	}
+	6461.10.24 = {
+		holder = linemithur15 #F_alar
+	}
+	6601.12.9 = {
+		holder = linemithur17 #Hanar
+	}
+	6707.12.18 = {
+		holder = linemithur19 #Heri
+	}
+	6828.11.23 = { #Angmar start date ruler
+		holder = linemithur21 #Alfik
+	}
+	6961.4.11 = {
+		holder = linemithur23 #Hugi
+	}
+	7051.2.25 = {
+		holder = linemithur25 #_Anar
+	}
+	7168.8.27 = {
+		holder = linemithur27 #Eil_if
+	}
+	7283.7.18 = {
+		holder = linemithur29 #B_ari
+	}
+	7359.7.18 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#5859.7.18 = {
+	#	holder = linemithur29 #B_ari
+	#}
+	#5913.8.2 = {
+	#	holder = linemithur31 #B_ari
+	#}
+	#6014.1.1 = { #Durin's Bane awakens
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+	8243.3.5 = { # Orcs spread out from Moria under Azog the Defiler
+		holder = lineamicable1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.2.4 = { # Azog unites the Orcs of Moria
+		liege = d_barazinbar
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8438.7.21 = { #Yagul the Snatcher seizes the Cold Forges
+		holder = lineofyagshukh1
+		change_development_level = 3
+		government = orcish_government
+	}
+	8498.8.9 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = linebellbreaker
+		change_development_level = 4
+		government = orcish_government
+	}
+}
+c_dufhuzrak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5255.5.17 = {
+		holder = linemithur01 #Vighar
+		liege = k_khazad_dum
+		change_development_level = 12
+		government = feudal_government
+	}
+	5521.2.24 = { #Realms in Exile start date ruler
+		holder = linemithur03 #Bori
+	}
+	5629.4.4 = {
+		holder = linemithur1 #Br_uni
+	}
+	5745.4.16 = {
+		holder = linemithur3 #_An
+	}
+	5875.6.5 = {
+		holder = linemithur5 #Wili
+	}
+	6002.12.22 = {
+		holder = linemithur7 #Thur_or
+	}
+	6118.2.15 = {
+		holder = linemithur9 #F_orwi
+	}
+	6236.8.7 = {
+		holder = linemithur11 #Br_uni
+	}
+	6342.4.3 = {
+		holder = linemithur13 #Bl_ain
+	}
+	6461.10.24 = {
+		holder = linemithur15 #F_alar
+	}
+	6601.12.9 = {
+		holder = linemithur17 #Hanar
+	}
+	6707.12.18 = {
+		holder = linemithur19 #Heri
+	}
+	6828.11.23 = { #Angmar start date ruler
+		holder = linemithur21 #Alfik
+	}
+	6961.4.11 = {
+		holder = linemithur23 #Hugi
+	}
+	7051.2.25 = {
+		holder = linemithur25 #_Anar
+	}
+	7168.8.27 = {
+		holder = linemithur27 #Eil_if
+	}
+	7283.7.18 = {
+		holder = linemithur29 #B_ari
+	}
+	7417.8.2 = {
+		holder = linemithur31 #B_ari
+	}
+	7513.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8243.3.5 = { # Orcs spread out from Moria under Azog the Defiler
+		holder = lineamicable1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.2.4 = { # Azog unites the Orcs of Moria
+		liege = d_barazinbar
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## d_bundushathur
+
+d_bundushathur = {
+	8277.7.7 = { # Rise of a Goblin lord / merchant
+		holder = linefishmonger1
+		government = orcish_government
+	}
+	8290.1.21 = { # Azog of Moria becomes King
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8320.12.7 = { # Azog grants garrison to his son Urro One-hand
+		holder = lineofazog4
+		liege = e_misty_mountains
+	}
+	8332.4.8 = {
+		holder = 0
+		liege = 0
+	}
+}
+
+c_durins_way = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5254.9.11 = {
+		holder = linefrolni1 #Wigur
+		liege = k_khazad_dum
+		change_development_level = 12
+		government = feudal_government
+	}
+	5529.3.7 = { #Realms-in-exile start date ruler
+		holder = linefrolni3 #Gorin
+	}
+	5638.3.19 = {
+		holder = linefrolni5 #Dolgur
+	}
+	5776.5.6 = {
+		holder = linefrolni6 #Rekkur
+	}
+	5882.11.23 = {
+		holder = linefrolni7 #Wigur
+	}
+	5998.4.12 = {
+		holder = linefrolni9 #Eil_if
+	}
+	6104.5.11 = {
+		holder = linefrolni11 #Dwili
+	}
+	6207.2.15 = {
+		holder = linefrolni12 #Vilar
+	}
+	6321.6.21 = {
+		holder = linefrolni13 #Nalar
+	}
+	6429.10.7 = {
+		holder = linefrolni15 #Eil_if
+	}
+	6555.8.6 = {
+		holder = linefrolni17 #Rekkur
+	}
+	6677.7.7 = {
+		holder = linefrolni19 #Rekkur
+	}
+	6782.11.22 = {
+		holder = linefrolni21 #Eikur
+	}
+	6912.12.26 = { #Angmar start date ruler
+		holder = linefrolni23 #Lofar
+	}
+	7055.3.3 = {
+		holder = linefrolni25 #B_ari
+	}
+	7153.7.11 = {
+		holder = linefrolni27 #Hor
+	}
+	7267.2.23 = {
+		holder = linefrolni29 #Witur
+	}
+	7382.4.23 = {
+		holder = linefrolni31 #Nithi
+	}
+	7512.7.13 = {
+		holder = linefrolni33 #Bl_ain
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8267.6.7 = { # Goblins begin to resettle Moria
+		holder = linefishmonger1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.1.12 = { # Azog subjugates the Goblins
+		liege = d_bundushathur
+	}
+	8320.12.7 = { # Azog grants garrison to his son Urro One-hand
+		holder = lineofazog4
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = linegloomdrinker
+		change_development_level = 5
+		government = orcish_government
+		liege = 0
+	}
+}
+c_zandrukul_akhar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5254.9.11 = {
+		holder = linefrolni1 #Wigur
+		liege = k_khazad_dum
+		change_development_level = 11
+		government = feudal_government
+	}
+	5529.3.7 = { #Realms-in-exile start date ruler
+		holder = linefrolni3 #Gorin
+	}
+	5638.3.19 = {
+		holder = linefrolni5 #Dolgur
+	}
+	5776.5.6 = {
+		holder = linefrolni6 #Rekkur
+	}
+	5882.11.23 = {
+		holder = linefrolni7 #Wigur
+	}
+	5998.4.12 = {
+		holder = linefrolni9 #Eil_if
+	}
+	6104.5.11 = {
+		holder = linefrolni11 #Dwili
+	}
+	6207.2.15 = {
+		holder = linefrolni12 #Vilar
+	}
+	6321.6.21 = {
+		holder = linefrolni13 #Nalar
+	}
+	6429.10.7 = {
+		holder = linefrolni15 #Eil_if
+	}
+	6555.8.6 = {
+		holder = linefrolni17 #Rekkur
+	}
+	6677.7.7 = {
+		holder = linefrolni19 #Rekkur
+	}
+	6782.11.22 = {
+		holder = linefrolni21 #Eikur
+	}
+	6912.12.26 = { #Angmar start date ruler
+		holder = linefrolni23 #Lofar
+	}
+	7055.3.3 = {
+		holder = linefrolni25 #B_ari
+	}
+	7153.7.11 = {
+		holder = linefrolni27 #Hor
+	}
+	7267.2.23 = {
+		holder = linefrolni29 #Witur
+	}
+	7382.4.23 = {
+		holder = linefrolni31 #Nithi
+	}
+	7512.7.13 = {
+		holder = linefrolni33 #Bl_ain
+	}
+	7514.1.1 = { #Durin's Bane awakens
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_jazargund = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5150.3.1 = {
+		holder = linebrogni1 #Regin
+		government = feudal_government
+	}
+	5254.9.11 = {
+		liege = k_khazad_dum
+		change_development_level = 10
+	}
+	5418.6.11 = { #Realms-in-exile start date
+		holder = linebrogni3 #Hanar
+	}
+	5540.10.4 = {
+		holder = linebrogni5 #Bl_ain
+	}
+	5671.9.20 = {
+		holder = linebrogni7 #Bafur
+	}
+	5771.7.17 = {
+		holder = linebrogni9 #Berling
+	}
+	5885.10.19 = {
+		holder = linebrogni11 #Heri
+	}
+	6020.3.3 = {
+		holder = linebrogni13 #B_ari
+	}
+	6136.10.14 = {
+		holder = linebrogni15 #B_ari
+	}
+	6246.1.16 = {
+		holder = linebrogni17 #Bl_owur
+	}
+	6374.2.9 = {
+		holder = linebrogni19 #F_alar
+	}
+	6506.6.26 = {
+		holder = linebrogni20 #Frari
+	}
+	6603.4.13 = {
+		holder = linebrogni21 #Farin
+	}
+	6718.11.8 = {
+		holder = linebrogni23 #_An
+	}
+	6841.4.27 = { #Angmar start date ruler
+		holder = linebrogni25 #Heri
+	}
+	6973.5.14 = {
+		holder = linebrogni27 #Galar
+	}
+	7087.11.16 = {
+		holder = linebrogni29 #Berling
+	}
+	7204.11.2 = {
+		holder = linebrogni31 #Lofar
+	}
+	7306.5.9 = {
+		holder = linebrogni33 #Thur_or
+	}
+	7427.11.2 = {
+		holder = linebrogni35 #F_orwi
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8267.6.7 = { # Goblins begin to resettle Moria
+		holder = linefishmonger1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.1.12 = { # Azog subjugates the Goblins
+		liege = d_bundushathur
+	}
+	8320.12.7 = { # Azog grants garrison to his son Urro One-hand
+		holder = lineofazog4
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_sanzigunud = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5144.4.15 = {
+		holder = linethorak1 #Morgrim
+		government = feudal_government
+	}
+	5254.9.11 = {
+		liege = k_khazad_dum
+		change_development_level = 12
+	}
+	5390.11.28 = { #Realms-in-exile start date ruler
+		holder = linethorak3 #F_alar
+	}
+	5508.3.16 = {
+		holder = linethorak5 #Witur
+	}
+	5622.4.27 = {
+		holder = linethorak7 #Galar
+	}
+	5740.3.1 = {
+		holder = linethorak8 #Witur
+	}
+	5845.3.15 = {
+		holder = linethorak9 #Witur
+	}
+	5962.1.21 = {
+		holder = linethorak11 #B_ari
+	}
+	6079.7.4 = {
+		holder = linethorak13 #Bafur
+	}
+	6201.10.24 = {
+		holder = linethorak15 #Rekkur
+	}
+	6317.7.18 = {
+		holder = linethorak17 #Farin
+	}
+	6439.4.18 = {
+		holder = linethorak19 #Wigur
+	}
+	6533.7.11 = {
+		holder = linethorak21 #Br_uni
+	}
+	6657.1.4 = {
+		holder = linethorak23 #Wigur
+	}
+	6785.5.18 = {
+		holder = linethorak25 #Bafur
+	}
+	6881.11.11 = { #Angmar start date ruler
+		holder = linethorak27 #Eikur
+	}
+	7019.5.8 = {
+		holder = linethorak29 #Ginar
+	}
+	7134.5.23 = {
+		holder = linethorak31 #Rekkur
+	}
+	7259.6.15 = {
+		holder = linethorak33 #F_alar
+	}
+	7381.11.7 = {
+		holder = linethorak35 #Morgrim
+	}
+	7507.5.9 = {
+		holder = linethorak37 #Brandur
+	}
+	7514.1.1 = { #Durin's Bane awakens
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8259.4.1 = { # Goblins begin to multiply in the misties
+		holder = linepeakwatcher1
+		change_development_level = 6
+		government = orcish_government
+	}
+	8290.1.21 = { # Azog becomes Lord of Moria
+		liege = d_bundushathur
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_tharakh_bazan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5150.3.1 = {
+		holder = linebrogni1 #Regin
+		liege = k_khazad_dum
+		change_development_level = 14
+		government = feudal_government
+	}
+	5418.6.11 = { #Realms-in-exile start date
+		holder = linebrogni3 #Hanar
+	}
+	5540.10.4 = {
+		holder = linebrogni5 #Bl_ain
+	}
+	5671.9.20 = {
+		holder = linebrogni7 #Bafur
+	}
+	5771.7.17 = {
+		holder = linebrogni9 #Berling
+	}
+	5885.10.19 = {
+		holder = linebrogni11 #Heri
+	}
+	6020.3.3 = {
+		holder = linebrogni13 #B_ari
+	}
+	6136.10.14 = {
+		holder = linebrogni15 #B_ari
+	}
+	6246.1.16 = {
+		holder = linebrogni17 #Bl_owur
+	}
+	6374.2.9 = {
+		holder = linebrogni19 #F_alar
+	}
+	6506.6.26 = {
+		holder = linebrogni20 #Frari
+	}
+	6603.4.13 = {
+		holder = linebrogni21 #Farin
+	}
+	6718.11.8 = {
+		holder = linebrogni23 #_An
+	}
+	6841.4.27 = { #Angmar start date ruler
+		holder = linebrogni25 #Heri
+	}
+	6973.5.14 = {
+		holder = linebrogni27 #Galar
+	}
+	7087.11.16 = {
+		holder = linebrogni29 #Berling
+	}
+	7204.11.2 = {
+		holder = linebrogni31 #Lofar
+	}
+	7306.5.9 = {
+		holder = linebrogni33 #Thur_or
+	}
+	7332.4.23 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	#5832.4.23 = {
+	#	holder = linefrolni31 #Nithi
+	#}
+	#6014.1.1 = { #Durin's Bane awakens
+	#	liege = 0
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+	8428.7.11 = { #Grimnar the Gaoler creeps into the Darkest Dungeons
+		holder = lineofgorlabhai1
+		change_development_level = 3
+		government = orcish_government
+	}
+	8498.8.10 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_gairurakhanin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5144.4.15 = {
+		holder = linethorak1 #Morgrim
+		government = feudal_government
+	}
+	5254.9.11 = {
+		liege = k_khazad_dum
+		change_development_level = 11
+	}
+	5390.11.28 = { #Realms-in-exile start date ruler
+		holder = linethorak3 #F_alar
+	}
+	5508.3.16 = {
+		holder = linethorak5 #Witur
+	}
+	5622.4.27 = {
+		holder = linethorak7 #Galar
+	}
+	5740.3.1 = {
+		holder = linethorak8 #Witur
+	}
+	5845.3.15 = {
+		holder = linethorak9 #Witur
+	}
+	5962.1.21 = {
+		holder = linethorak11 #B_ari
+	}
+	6079.7.4 = {
+		holder = linethorak13 #Bafur
+	}
+	6201.10.24 = {
+		holder = linethorak15 #Rekkur
+	}
+	6317.7.18 = {
+		holder = linethorak17 #Farin
+	}
+	6439.4.18 = {
+		holder = linethorak19 #Wigur
+	}
+	6533.7.11 = {
+		holder = linethorak21 #Br_uni
+	}
+	6657.1.4 = {
+		holder = linethorak23 #Wigur
+	}
+	6785.5.18 = {
+		holder = linethorak25 #Bafur
+	}
+	6881.11.11 = { #Angmar start date ruler
+		holder = linethorak27 #Eikur
+	}
+	7019.5.8 = {
+		holder = linethorak29 #Ginar
+	}
+	7134.5.23 = {
+		holder = linethorak31 #Rekkur
+	}
+	7259.6.15 = {
+		holder = linethorak33 #F_alar
+	}
+	7278.6.15 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#5778.6.15 = {
+	#	holder = linethorak33 #F_alar
+	#}
+	#5964.11.7 = {
+	#	holder = linethorak35 #Morgrim
+	#}
+	#6014.1.1 = { # T.A. 1980 Durin's Bane awakens
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#	liege = 0
+	#}
+	8259.4.1 = { # Goblins begin to multiply in the misties
+		holder = linepeakwatcher1
+		change_development_level = 6
+		government = orcish_government
+	}
+	8290.1.21 = { # Azog becomes Lord of Moria
+		liege = d_bundushathur
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8525.1.1 = {
+		holder = lineclawscorcher
+		change_development_level = 3
+		government = orcish_government
+	}
+}
+c_falna_um = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5254.9.11 = {
+		holder = linefrolni1 #Wigur
+		liege = k_khazad_dum
+		change_development_level = 11
+		government = feudal_government
+	}
+	5529.3.7 = { #Realms-in-exile start date ruler
+		holder = linefrolni3 #Gorin
+	}
+	5638.3.19 = {
+		holder = linefrolni5 #Dolgur
+	}
+	5776.5.6 = {
+		holder = linefrolni6 #Rekkur
+	}
+	5882.11.23 = {
+		holder = linefrolni7 #Wigur
+	}
+	5998.4.12 = {
+		holder = linefrolni9 #Eil_if
+	}
+	6104.5.11 = {
+		holder = linefrolni11 #Dwili
+	}
+	6207.2.15 = {
+		holder = linefrolni12 #Vilar
+	}
+	6321.6.21 = {
+		holder = linefrolni13 #Nalar
+	}
+	6429.10.7 = {
+		holder = linefrolni15 #Eil_if
+	}
+	6555.8.6 = {
+		holder = linefrolni17 #Rekkur
+	}
+	6677.7.7 = {
+		holder = linefrolni19 #Rekkur
+	}
+	6782.11.22 = {
+		holder = linefrolni21 #Eikur
+	}
+	6912.12.26 = { #Angmar start date ruler
+		holder = linefrolni23 #Lofar
+	}
+	7055.3.3 = {
+		holder = linefrolni25 #B_ari
+	}
+	7153.7.11 = {
+		holder = linefrolni27 #Hor
+	}
+	7267.2.23 = {
+		holder = linefrolni29 #Witur
+	}
+	7278.6.15 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#5778.6.15 = {
+	#	holder = linethorak33 #F_alar
+	#}
+	#5964.11.7 = {
+	#	holder = linethorak35 #Morgrim
+	#}
+	#6014.1.1 = { # T.A. 1980 Durin's Bane awakens
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#	liege = 0
+	#}
+	8267.4.9 = { #The scattered tribes are overthrown by a mountain orc
+		holder = linerukhu1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		liege = d_bundushathur
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = linegloomdrinker
+		change_development_level = 6
+		government = orcish_government
+	}
+}
+
+d_fuhmdusha = {
+	8257.4.9 = { # Goblins begin to resettle
+		holder = linemenacing1
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+		liege = k_khazad_dum
+	}
+	8301.5.16 = {
+		holder = lineofazog4b
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = 0
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = linegloomdrinker
+		government = orcish_government
+	}
+}
+c_nazshun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5144.5.5 = {
+		holder = lineofurdak1 #_An
+		liege = k_khazad_dum
+	}
+	5358.7.28 = { #Realms-in-exile start date ruler
+		holder = lineofurdak3 #Thur_or
+	}
+	5603.4.19 = {
+		holder = lineofurdak5
+	}
+	5706.3.16 = {
+		holder = lineofurdak7
+	}
+	5761.10.25 = {
+		holder = lineofurdak9
+	}
+	5994.10.21 = {
+		holder = lineofurdak11
+	}
+	6117.7.22 = {
+		holder = lineofurdak13
+	}
+	6254.11.10 = {
+		holder = lineofurdak15
+	}
+	6351.5.24 = {
+		holder = lineofurdak17
+	}
+	6460.3.7 = {
+		holder = lineofurdak19
+	}
+	6570.10.3 = {
+		holder = lineofurdak21
+	}
+	6692.2.16 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8257.4.9 = { # Goblins begin to resettle
+		holder = linemenacing1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8301.5.16 = {
+		holder = lineofazog4b
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_id_nazsh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5067.2.14 = {
+		holder = lineofdurin40a
+	}
+	5101.11.8 = {
+		holder = lineofdurin40
+	}
+	5144.5.5 = {
+		holder = lineofurdak1 #_An
+		liege = k_khazad_dum
+	}
+	5358.7.28 = { #Realms-in-exile start date ruler
+		holder = lineofurdak3 #Thur_or
+	}
+	5603.4.19 = {
+		holder = lineofurdak5
+	}
+	5706.3.16 = {
+		holder = lineofurdak7
+	}
+	5761.10.25 = {
+		holder = lineofurdak9
+	}
+	5994.10.21 = {
+		holder = lineofurdak11
+	}
+	6117.7.22 = {
+		holder = lineofurdak13
+	}
+	6254.11.10 = {
+		holder = lineofurdak15
+	}
+	6351.5.24 = {
+		holder = lineofurdak17
+	}
+	6460.3.7 = {
+		holder = lineofurdak19
+	}
+	6570.10.3 = {
+		holder = lineofurdak21
+	}
+	6692.2.16 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8257.4.9 = { # Goblins begin to resettle
+		holder = linemenacing1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8301.5.16 = {
+		holder = lineofazog4b
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = lineshroombrewer
+		change_development_level = 4
+		government = orcish_government
+		#liege = d_ridgelurkers
+	}
+}
+c_fuhma_hirba = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5054.9.19 = {
+		holder = linesogin1 #F_alar
+		liege = k_khazad_dum
+	}
+	5273.4.21 = {
+		holder = linesogin3 #Halti
+	}
+	5398.10.18 = { #Realms-in-exile start date ruler
+		holder = linesogin5 #Galar
+	}
+	5533.3.25 = {
+		holder = lineofurdak3
+	}
+	5603.4.19 = {
+		holder = lineofurdak5
+	}
+	5706.3.16 = {
+		holder = lineofurdak7
+	}
+	5761.10.25 = {
+		holder = lineofurdak9
+	}
+	5994.10.21 = {
+		holder = lineofurdak11
+	}
+	6117.7.22 = {
+		holder = lineofurdak13
+	}
+	6254.11.10 = {
+		holder = lineofurdak15
+	}
+	6351.5.24 = {
+		holder = lineofurdak17
+	}
+	6460.3.7 = {
+		holder = lineofurdak19
+	}
+	6570.10.3 = {
+		holder = lineofurdak21
+	}
+	6692.2.16 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8257.4.9 = { # Goblins begin to resettle
+		holder = linemenacing1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8301.5.16 = {
+		holder = lineofazog4b
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8505.1.1 = {
+		holder = lineshroombrewer
+		change_development_level = 3
+		government = orcish_government
+	}
+}
+c_fuhma_kuk = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3932.1.2 = {
+		holder = lineofdurin18
+	}
+	4011.8.23 = {
+		holder = lineofdurin20
+	}
+	4179.9.14 = {
+		holder = lineofdurin22
+	}
+	4191.11.24 = {
+		holder = lineofdurin24
+	}
+	4197.6.1 = {
+		holder = lineofdurin24b
+	}
+	4387.3.16 = {
+		holder = lineofdurin24c
+	}
+	4401.8.22 = {
+		holder = lineofdurin26
+	}
+	4436.4.18 = {
+		holder = lineofdurin28
+	}
+	4563.1.18 = {
+		holder = lineofdurin30
+	}
+	4651.10.26 = {
+		holder = lineofdurin32
+	}
+	4698.5.26 = {
+		holder = lineofdurin34
+	}
+	4811.11.22 = {
+		holder = lineofdurin36
+	}
+	4908.10.27 = {
+		holder = lineofdurin38
+	}
+	5054.9.19 = {
+		holder = linesogin1 #F_alar
+		liege = k_khazad_dum
+	}
+	5273.4.21 = {
+		holder = linesogin3 #Halti
+	}
+	5398.10.18 = { #Realms-in-exile start date ruler
+		holder = linesogin5 #Galar
+	}
+	5533.3.25 = {
+		holder = lineofurdak3
+	}
+	5603.4.19 = {
+		holder = lineofurdak5
+	}
+	5706.3.16 = {
+		holder = lineofurdak7
+	}
+	5761.10.25 = {
+		holder = lineofurdak9
+	}
+	5994.10.21 = {
+		holder = lineofurdak11
+	}
+	6117.7.22 = {
+		holder = lineofurdak13
+	}
+	6254.11.10 = {
+		holder = lineofurdak15
+	}
+	6351.5.24 = {
+		holder = lineofurdak17
+	}
+	6460.3.7 = {
+		holder = lineofurdak19
+	}
+	6570.10.3 = {
+		holder = lineofurdak21
+	}
+	6692.2.16 = { # The Longbeards of Khazad-dûm continue to retreat inward
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+### Kingdom of High Pass
+k_high_pass = {
+	## Ashmog Rule
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8332.4.8 = {
+		holder = 0
+	}
+}
+
+d_high_pass = {
+	8255.4.7 = { # Goblins spread out from Goblin-town and block the High Pass
+		holder = linetollcollector1
+		government = orcish_government
+	}
+	8292.3.25 = { # Azog of Moria conquers the Misty Mountains
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8315.3.25 = {
+		holder = lineofazog4e
+		liege = k_high_pass
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = 0
+	}
+}
+c_central_high_pass = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3790.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.4.7 = { # Orcs multiply in the Misties
+		holder = linetollcollector1
+		government = orcish_government
+		change_development_level = 10
+	}
+	8292.3.25 = { # Azog of Moria conquers the Misty Mountains
+		holder = lineofazog1
+	}
+	8315.3.25 = {
+		holder = lineofazog4e
+		liege = k_high_pass
+	}
+	8341.2.14 = { # War of Dwarves and Orcs, the Longbeards cleanse the High Pass
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_western_high_pass = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3790.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_eastern_high_pass = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3790.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.4.7 = { # Orcs multiply in the Misties
+		holder = linetollcollector1
+		government = orcish_government
+		change_development_level = 10
+	}
+	8292.3.25 = { # Azog of Moria conquers the Misty Mountains
+		holder = lineofazog1
+	}
+	8315.3.25 = {
+		holder = lineofazog4e
+		liege = k_high_pass
+	}
+	8341.2.14 = { # War of Dwarves and Orcs, the Longbeards cleanse the High Pass
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8529.1.1 = {
+		holder = lineofherimundi7
+		change_development_level = 3
+		liege = d_carrock_vale
+		government = tribal_government
+	}
+	8581.5.19 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Goblin Town
+d_goblin_town = {
+	6859.3.7 = { #Angmar start date ruler
+		holder = lineangmargreatgoblin1
+		change_development_level = 12
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegreatgoblinlw1
+	}
+	8292.3.25 = { # Azog of Moria subjugates Goblin-town
+		liege = k_high_pass
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+	}
+	8474.7.4 = {
+		holder = lineofgoblinking1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = lineofdwindlingtown2
+	}
+	8627.6.29 = {
+		holder = lineofdwindlingtown3
+	}
+}
+c_goblin_town = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6859.3.7 = { #Angmar start date ruler
+		holder = lineangmargreatgoblin1
+		change_development_level = 10
+		government = orcish_government
+	}
+	8245.3.2 = {
+		holder = linegutsmasher1
+		government = orcish_government
+	}
+	8288.4.9 = {
+		liege = d_goblin_town
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 16
+	}
+	8474.7.4 = {
+		holder = lineofgoblinking1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = lineofdwindlingtown2
+	}
+	8627.6.29 = {
+		holder = lineofdwindlingtown3
+	}
+}
+c_throne_of_immensity = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6859.3.7 = { #Angmar start date ruler
+		holder = lineangmargreatgoblin1
+		change_development_level = 12
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegreatgoblinlw1
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 16
+	}
+	8474.7.4 = {
+		holder = lineofgoblinking1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = lineofdwindlingtown2
+	}
+	8627.6.29 = {
+		holder = lineofdwindlingtown3
+	}
+}
+c_fetid_sump = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.6.4 = {
+		holder = linedarkseeker1
+		change_development_level = 11
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegreatgoblinlw1
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 12
+	}
+	8474.7.4 = {
+		liege = d_goblin_town
+		holder = lineoffrontporch1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_torture_racks = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.6.4 = {
+		holder = linedarkseeker1
+		change_development_level = 9
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegrogstealer
+		liege = d_goblin_town
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 12
+	}
+	8474.7.4 = {
+		liege = d_goblin_town
+		holder = lineofgoblingate1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = lineofdwindlingtown2
+	}
+	8627.6.29 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_goblin_gate = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.6.4 = {
+		holder = linewhisperingone1
+		change_development_level = 14
+		government = orcish_government
+	}
+	8255.5.5 = { # Sauron sends a strong orc to whip the Goblins in line
+		holder = dolguldurorc5
+		liege = k_dark_lord
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegrogstealer
+		liege = d_goblin_town
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 10
+	}
+	8474.7.4 = {
+		liege = d_goblin_town
+		holder = lineoffrontporch1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_front_porch = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.6.4 = {
+		holder = lineflameflinger1
+		change_development_level = 13
+		government = orcish_government
+	}
+	8271.3.5 = {
+		holder = linegreatgoblinlw1
+		government = orcish_government
+	}
+	8436.1.1 = {
+		holder = lineofgreatgoblin1
+		change_development_level = 10
+	}
+	8474.7.4 = {
+		liege = d_goblin_town
+		holder = lineofgoblingate1
+		government = orcish_government
+	}
+	8541.1.1 = {
+		holder = lineofdwindlingtown1
+	}
+	8589.4.12 = {
+		holder = lineofdwindlingtown2
+	}
+	8627.6.29 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+#Duchy of Gabilgir
+d_gabilgir = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2070.4.9 = { # Royal line of Belegost Broadbeams move to Khazad-dûm
+		holder = lineofdwalinII # Dwalin II
+		liege = e_durins_folk
+	}
+	2217.4.12 = {
+		holder = lineofdwalin9 # Glonar
+	}
+	2238.1.11 = {
+		holder = lineofdwalin13 # Gr_or
+	}
+	2488.6.19 = {
+		holder = lineofdwalin15 # Telchar
+	}
+	2610.7.21 = {
+		holder = lineofdwalin15b # Finnur II
+	}
+	2717.3.3 = {
+		holder = lineofdwalin15c # F_alar
+	}
+	2743.9.15 = {
+		holder = lineofdwalin17 # Munin I
+	}
+	3021.1.17 = {
+		holder = lineofdwalin19 # L_oni
+	}
+	3093.4.1 = {
+		holder = lineofdwalin21 # Kili
+	}
+	3228.2.15 = {
+		holder = lineofdwalin23 # Gror II
+	}
+	3428.1.23 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3453.7.14 = {
+		holder = lineofhargrim21
+		liege = e_durins_folk
+	}
+	3531.8.13 = {
+		holder = lineofhargrim23
+	}
+	3695.10.2 = {
+		holder = lineofhargrim25
+	}
+	3790.1.1 = {
+		liege = k_khazad_dum
+	}
+	3816.12.2 = {
+		holder = lineofhargrim27
+	}
+	3912.12.28 = {
+		holder = lineofhargrim29
+	}
+	4144.7.16 = {
+		holder = lineofhargrim31
+	}
+	4233.8.16 = {
+		holder = lineofhargrim33
+	}
+	4408.8.15 = {
+		holder = lineofhargrim35
+	}
+	4493.10.7 = {
+		holder = lineofhargrim37
+	}
+	4705.7.12 = {
+		holder = lineofhargrim39
+	}
+	4715.2.1 = {
+		holder = lineofhargrim41
+	}
+	5019.12.1 = {
+		holder = lineofhargrim43
+	}
+	5138.8.4 = {
+		holder = lineofhargrim45
+	}
+	5345.7.7 = { #Realms-in-exile start date ruler
+		holder = lineofhargrim47
+	}
+	5514.1.2 = {
+		holder = lineofhargrim49
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = 0
+	}
+	8259.7.1 = { #The Snatcher rises to power
+		holder = linesnatcher1
+		government = orcish_government
+	}
+	8292.3.25 = { # Azog of Moria subjugates the High Pass Goblins
+		liege = k_high_pass
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8305.6.21 = {
+		holder = lineofazog3
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = 0
+	}
+}
+c_akht_bazari = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Royal line of Belegost Broadbeams move to Khazad-dûm
+		holder = lineofdwalinII # Dwalin II
+		liege = e_durins_folk
+		change_development_level = 8
+	}
+	2217.4.12 = {
+		holder = lineofdwalin9 # Glonar
+	}
+	2238.1.11 = {
+		holder = lineofdwalin13 # Gr_or
+	}
+	2488.6.19 = {
+		holder = lineofdwalin15 # Telchar
+	}
+	2610.7.21 = {
+		holder = lineofdwalin15b # Finnur II
+	}
+	2717.3.3 = {
+		holder = lineofdwalin15c # F_alar
+	}
+	2743.9.15 = {
+		holder = lineofdwalin17 # Munin I
+	}
+	3021.1.17 = {
+		holder = lineofdwalin19 # L_oni
+	}
+	3093.4.1 = {
+		holder = lineofdwalin21 # Kili
+	}
+	3228.2.15 = {
+		holder = lineofdwalin23 # Gror II
+	}
+	3428.1.23 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3453.7.14 = {
+		holder = lineofhargrim21
+	}
+	3531.8.13 = {
+		holder = lineofhargrim23
+	}
+	3695.10.2 = {
+		holder = lineofhargrim25
+	}
+	3816.12.2 = {
+		holder = lineofhargrim27
+	}
+	3912.12.28 = {
+		holder = lineofhargrim29
+	}
+	4144.7.16 = {
+		holder = lineofhargrim31
+	}
+	4233.8.16 = {
+		holder = lineofhargrim33
+	}
+	4408.8.15 = {
+		holder = lineofhargrim35
+	}
+	4493.10.7 = {
+		holder = lineofhargrim37
+	}
+	4705.7.12 = {
+		holder = lineofhargrim39
+	}
+	4715.2.1 = {
+		holder = lineofhargrim41
+	}
+	5019.12.1 = {
+		holder = lineofhargrim43
+	}
+	5138.8.4 = {
+		holder = lineofhargrim45
+	}
+	5345.7.7 = { #Realms-in-exile start date ruler
+		holder = lineofhargrim47
+	}
+	5514.1.2 = {
+		holder = lineofhargrim49
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8259.7.1 = { #The Snatcher rises to power
+		holder = linesnatcher1
+		liege = d_gabilgir
+		change_development_level = 8
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8305.6.21 = {
+		holder = lineofazog3
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8510.1.1 = {
+		holder = lineridgelurker1
+		change_development_level = 5
+		government = orcish_government
+	}
+	8526.1.1 = {
+		holder = lineofazog10
+		government = orcish_government
+	}
+	8577.5.12 = { # Bolgakh Descendant of Azog
+		holder = lineofbolgakh
+		government = orcish_government
+	}
+
+}
+c_furka_anut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Royal line of Belegost Broadbeams move to Khazad-dûm
+		holder = lineofdwalinII # Dwalin II
+		liege = e_durins_folk
+		change_development_level = 8
+	}
+	2217.4.12 = {
+		holder = lineofdwalin9 # Glonar
+	}
+	2238.1.11 = {
+		holder = lineofdwalin13 # Gr_or
+	}
+	2238.1.15 = {
+		holder = lineofdwalin11c # Gl_oi
+	}
+	2393.7.8 = {
+		holder = lineofdwalin13 # Gr_or
+	}
+	2488.6.19 = {
+		holder = lineofdwalin15 # Telchar
+	}
+	2610.7.21 = {
+		holder = lineofdwalin15b # Finnur II
+	}
+	2717.3.3 = {
+		holder = lineofdwalin15c # F_alar
+	}
+	2743.9.15 = {
+		holder = lineofdwalin17 # Munin I
+	}
+	3021.1.17 = {
+		holder = lineofdwalin19 # L_oni
+	}
+	3093.4.1 = {
+		holder = lineofdwalin21 # Kili
+	}
+	3228.2.15 = {
+		holder = lineofdwalin23 # Gror II
+	}
+	3428.1.23 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3453.7.14 = {
+		holder = lineofhargrim21
+	}
+	3531.8.13 = {
+		holder = lineofhargrim23
+	}
+	3695.10.2 = {
+		holder = lineofhargrim25
+	}
+	3816.12.2 = {
+		holder = lineofhargrim27
+	}
+	3912.12.28 = {
+		holder = lineofhargrim29
+	}
+	4144.7.16 = {
+		holder = lineofhargrim31
+	}
+	4233.8.16 = {
+		holder = lineofhargrim33
+	}
+	4408.8.15 = {
+		holder = lineofhargrim35
+	}
+	4493.10.7 = {
+		holder = lineofhargrim37
+	}
+	4705.7.12 = {
+		holder = lineofhargrim39
+	}
+	4715.2.1 = {
+		holder = lineofhargrim41
+	}
+	5019.12.1 = {
+		holder = lineofhargrim43
+	}
+	5138.8.4 = {
+		holder = lineofhargrim45
+	}
+	5345.7.7 = { #Realms-in-exile start date ruler
+		holder = lineofhargrim47
+	}
+	5514.1.2 = {
+		holder = lineofhargrim49
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8259.7.1 = { #The Snatcher rises to power
+		holder = linesnatcher1
+		liege = d_gabilgir
+		change_development_level = 8
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8305.6.21 = {
+		holder = lineofazog3
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8510.1.1 = {
+		holder = lineridgelurker1
+		change_development_level = 4
+		government = orcish_government
+		liege = 0
+	}
+	8526.1.1 = {
+		holder = lineofazog10
+		government = orcish_government
+	}
+	8577.5.12 = { # Bolgakh Descendant of Azog
+		holder = lineofbolgakh
+		government = orcish_government
+	}
+}
+c_ingudumsu = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Royal line of Belegost Broadbeams move to Khazad-dûm
+		holder = lineofmazdul5 #Lofar
+		liege = k_belegost
+		change_development_level = 8
+	}
+	2252.6.5 = {
+		holder = lineofmazdul7 #Br_oin
+	}
+	2326.2.9 = {
+		holder = lineofmazdul9 #F_ili
+	}
+	2499.7.4 = {
+		holder = lineofmazdul11 #Thur_or
+	}
+	2674.4.17 = {
+		holder = lineofmazdul13 #Brosi
+	}
+	2774.1.9 = {
+		holder = lineofmazdul15 #Wirwir
+	}
+	2995.11.19 = {
+		holder = lineofmazdul17 #Thrain
+	}
+	3170.12.6 = {
+		holder = lineofmazdul19 #Bombur
+	}
+	3289.3.28 = {
+		holder = lineofmazdul21 #_Oin
+	}
+	3423.7.11 = {
+		holder = lineofmazdul23 #Gamil
+	}
+	3453.7.14 = {
+		holder = lineofmorgrim1 #Morgrim
+		liege = d_gabilgir
+	}
+	3567.10.15 = {
+		holder = lineofmorgrim3 #H_ar
+	}
+	3836.2.18 = {
+		holder = lineofmorgrim5 #Halti
+	}
+	3853.9.2 = {
+		holder = lineofmorgrim7 #Farin
+	}
+	4130.3.15 = {
+		holder = lineofmorgrim9 #Northri
+	}
+	4297.8.8 = {
+		holder = lineofmorgrim11 #Fafnir
+	}
+	4412.5.9 = {
+		holder = lineofmorgrim13 #Gamil
+	}
+	4475.12.15 = {
+		holder = lineofmorgrim15 #Gr_uin
+	}
+	4598.3.13 = {
+		holder = lineofmorgrim17 #Fin
+	}
+	4677.6.12 = {
+		holder = lineofmorgrim19 #Ginar
+	}
+	4888.8.7 = {
+		holder = lineofmorgrim21 #Morgrim
+	}
+	5022.4.6 = {
+		holder = lineofmorgrim23 #Telchar
+	}
+	5105.1.6 = {
+		holder = lineofmorgrim25 #Litar
+	}
+	5309.1.20 = { # Realm-in-exile start date ruler
+		holder = lineofmorgrim27 #Gl_oni
+	}
+	5499.11.5 = {
+		holder = lineofmorgrim29 #Morgrim
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8259.7.1 = { #The Snatcher rises to power
+		holder = linesnatcher1
+		liege = d_gabilgir
+		change_development_level = 8
+		government = orcish_government
+	}
+	8290.1.21 = { #Azog becomes Lord of Moria
+		holder = lineofazog1
+	}
+	8305.6.21 = {
+		holder = lineofazog3
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_nala_zudra = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Vassal Broadbeams move to Khazad-dûm
+		holder = lineofhargrim3 # Haugar
+		liege = k_belegost
+		change_development_level = 6
+	}
+	2183.9.5 = {
+		holder = lineofhargrim5
+	}
+	2310.9.6 = {
+		holder = lineofhargrim7
+	}
+	2550.9.13 = {
+		holder = lineofhargrim9
+	}
+	2657.4.23 = {
+		holder = lineofhargrim11
+	}
+	2868.10.7 = {
+		holder = lineofhargrim13
+	}
+	3015.11.5 = {
+		holder = lineofhargrim15
+	}
+	3166.2.3 = {
+		holder = lineofhargrim17
+	}
+	3302.9.22 = {
+		holder = lineofhargrim19
+	}
+	3398.8.14 = {
+		holder = lineofhargrim21
+	}
+	3531.8.13 = {
+		holder = lineofhargrim23
+	}
+	3695.10.2 = {
+		holder = lineofhargrim25
+	}
+	3816.12.2 = {
+		holder = lineofhargrim27
+	}
+	3912.12.28 = {
+		holder = lineofhargrim29
+	}
+	4144.7.16 = {
+		holder = lineofhargrim31
+	}
+	4233.8.16 = {
+		holder = lineofhargrim33
+	}
+	4408.8.15 = {
+		holder = lineofhargrim35
+	}
+	4493.10.7 = {
+		holder = lineofhargrim37
+	}
+	4705.7.12 = {
+		holder = lineofhargrim39
+	}
+	4715.2.1 = {
+		holder = lineofhargrim41
+	}
+	5019.12.1 = {
+		holder = lineofhargrim43
+	}
+	5138.8.4 = {
+		holder = lineofhargrim45
+	}
+	5345.7.7 = { #Realms-in-exile start date ruler
+		holder = lineofhargrim47
+	}
+	5514.1.2 = {
+		holder = lineofhargrim49
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_binakhram_bazari = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	5535.1.1 = { # War of the Last Alliance, dwarves are forced to converge towards Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+# Duchy of Zandith-dûm
+d_zandith_dum = {
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2087.1.1 = {
+		holder = secondlineofuri1 # Duri, brother of Thrur, first king of Buzrâ-dûm, moves to Khazad-dûm after the War of Wrath
+		liege = e_durins_folk
+	}
+	2167.4.19 = {
+		holder = secondlineofuri3 #Gorin
+	}
+	2305.5.17 = {
+		holder = secondlineofuri5 #K_ari
+	}
+	2463.8.4 = {
+		holder = secondlineofuri5a #Gamli
+	}
+	2602.11.24 = {
+		holder = secondlineofuri7 #Tholin
+	}
+	2677.1.18 = { # Firebeard population is assimilated by Longbeards of Khazad-dûm
+		holder = secondlineofuri9 #Barin
+	}
+	2831.4.8 = {
+		holder = secondlineofuri11 #Th_urar
+	}
+	2932.8.2 = {
+		holder = secondlineofuri15 #Heri
+	}
+	3117.1.17 = {
+		holder = secondlineofuri17 #Barin
+	}
+	3259.4.3 = {
+		holder = secondlineofuri19 #Galar
+	}
+	3481.5.18 = {
+		holder = secondlineofuri21 #Haugar
+	}
+	3599.1.22 = {
+		holder = secondlineofuri23 #Thrasir
+	}
+	3765.3.4 = {
+		holder = secondlineofuri25 #Barin
+	}
+	3790.1.20 = {
+		holder = 0
+	}
+}
+c_zudra_zabad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		change_development_level = 10
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2087.1.1 = {
+		holder = secondlineofuri1 # Duri, brother of Thrur, first king of Buzrâ-dûm, moves to Khazad-dûm after the War of Wrath
+		liege = e_durins_folk
+	}
+	2167.4.19 = {
+		holder = secondlineofuri3 #Gorin
+	}
+	2305.5.17 = {
+		holder = secondlineofuri5 #K_ari
+	}
+	2463.8.4 = {
+		holder = secondlineofuri5a #Gamli
+	}
+	2602.11.24 = {
+		holder = secondlineofuri7 #Tholin
+	}
+	2677.1.18 = { # Firebeard population is assimilated by Longbeards of Khazad-dûm
+		holder = secondlineofuri9 #Barin
+	}
+	2831.4.8 = {
+		holder = secondlineofuri11 #Th_urar
+	}
+	2932.8.2 = {
+		holder = secondlineofuri15 #Heri
+	}
+	3117.1.17 = {
+		holder = secondlineofuri17 #Barin
+	}
+	3259.4.3 = {
+		holder = secondlineofuri19 #Galar
+	}
+	3481.5.18 = {
+		holder = secondlineofuri21 #Haugar
+	}
+	3599.1.22 = {
+		holder = secondlineofuri23 #Thrasir
+	}
+	3765.3.4 = {
+		holder = secondlineofuri25 #Barin
+	}
+	3790.1.20 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6880.12.3 = { # Lóni the Turncoat, banished from Khazad-dûm - Angmar start date ruler
+		holder = lineofdurin65
+		government = feudal_government
+		change_development_level = 7
+	}
+	6981.9.21 = { # Lóni the Turncoat dies, while his collaborators, dwindling in number, are forced to abandon the area
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8114.1.25 = { #Orcs begin to resettle the Misty Mountains
+		holder = linevrasku1 #Vraskû
+		government = orcish_government
+		change_development_level = 10
+	}
+	8158.2.22 = {
+		holder = linevrasku3 #Lagbug
+	}
+	8207.11.1 = {
+		holder = linevrasku5 #Gazlag
+	}
+	8266.6.4 = {
+		holder = linevrasku7 #A_A_rlok
+	}
+	8278.9.8 = { #Long winter start date ruler
+		holder = linevrasku9 #Uglag
+	}
+	8292.3.25 = { # Azog of Moria unites the Orcs
+		liege = k_high_pass
+	}
+	8299.7.4 = {
+		holder = linevrasku11
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_nalu_iuzna = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2.2.4 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8188.4.5 = { # The Orcs begin to resettle
+		holder = linegranakh1 #Gazlag
+		government = orcish_government
+		change_development_level = 9
+	}
+	8267.5.2 = {
+		holder = linegranakh3 #Radgash
+	}
+	8273.10.25 = { # Long winter start date ruler
+		holder = linegranakh5 #Lagdush
+	}
+	8292.3.25 = { # Azog of Moria unites the Orcs
+		liege = k_high_pass
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_athrur_duban = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2087.1.1 = { # Firebeard line of Az-Ganûr move to Khazad-dûm with Baraz, brother of Thrur, after the War of Wrath
+		holder = lineofazganur5 #F_alar
+		liege = k_khazad_dum
+		government = feudal_government
+		change_development_level = 10
+	}
+	2105.12.17 = {
+		holder = lineofazganur7 #D_ori
+	}
+	2270.10.11 = {
+		holder = lineofazganur9 #Munin
+	}
+	2402.12.8 = {
+		holder = lineofazganur11 #Morgrim
+	}
+	2529.10.19 = {
+		holder = lineofazganur13 #Nali
+	}
+	2693.10.27 = {
+		holder = lineofazganur15 #T_uta
+	}
+	2882.2.14 = {
+		holder = lineofazganur17 #_Olni
+	}
+	2953.7.6 = {
+		holder = lineofazganur19 #_Ori
+	}
+	3185.2.18 = {
+		holder = lineofazganur21 #F_ain
+	}
+	3283.12.9 = {
+		holder = lineofazganur23 #Nefi
+	}
+	3523.3.7 = {
+		holder = lineofazganur25 #Fl_oi
+	}
+	3679.2.14 = {
+		holder = lineofazganur27 #Sw_iur
+	}
+	3790.1.1 = { # Firebeard line of Az-Ganûr dies out and the remaining cadet branch of the Úri dynasty occupy the last holding north of the High Pass
+		holder = secondlineofuri25 #Barin
+		liege = k_khazad_dum
+	}
+	3790.1.20 = {
+		holder = secondlineofuri27 #Gr_ain
+		liege = k_khazad_dum
+	}
+	4011.8.23 = { # The outpost is eventually overrun
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	5644.11.30 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8188.4.5 = { # The Orcs begin to resettle
+		holder = linegranakh1 #Gazlag
+		government = orcish_government
+		change_development_level = 9
+	}
+	8267.5.2 = {
+		holder = linegranakh3 #Radgash
+	}
+	8273.10.25 = { # Long winter start date ruler
+		holder = linegranakh5 #Lagdush
+	}
+	8292.3.25 = { # Azog of Moria unites the Orcs
+		liege = k_high_pass
+	}
+	8341.2.14 = { # War of Dwarves and Orcs
+		liege = 0
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_fukla_ibab = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2.2.4 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+}
+
+### Kingdom of Gundabad
+k_gundabad = {
+	## Gundurub Rule
+	3790.1.1 = { # Skorg conquers Gundabad
+		holder = lineofskorg1
+	}
+	4022.7.9 = { # S.A. 1930 Brok passes away of natural causes, the only ruler of Gundabad to do so, and his spawn takes the throne
+		holder = lineofskorg2
+	}
+	4115.1.1 = { # Morgh claims leadership
+		holder = lineofskorg3
+	}
+	4122.1.1 = { # Umaug takes the throne
+		holder = lineofskorg4
+	}
+	4254.1.1 = { # Sark takes the throne
+		holder = lineofskorg5
+	}
+	4294.1.1 = {
+		holder = 0
+	}
+
+	## Urundur Rule
+	4895.1.1 = { # Ufkral takes the throne
+		holder = lineofskorg6
+	}
+	4912.1.1 = { # Brak takes the throne
+		holder = lineofskorg7
+	}
+	4972.1.1 = {
+		holder = 0
+	}
+
+	## Skorgrim Rule
+	5294.1.12 = {
+		holder = lineofskorg8
+	}
+	5321.1.1 = { # Morghash takes the throne ~ Realms-in-exile start date ruler
+		holder = lineofskorg9
+	}
+	5417.1.1 = { # Grimtok takes the throne
+		holder = lineofskorg10
+	}
+	5533.9.9 = { # Urro takes the throne
+		holder = lineofurro1
+	}
+
+	5587.12.7 = { # Urro dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = 0
+	}
+
+	## Lokikrah Rule
+	6030.12.17 = { # Urro the Reconqueror of the Lokikrah retakes Gundabad
+		holder = lineofurro14
+	}
+	6226.12.17 = { # Rugrul, first Spawn of Urro (the second), takes the throne
+		holder = lineofurro16
+	}
+	6278.10.27 = {
+		holder = 0
+	}
+	#4778.10.27 = { # Radgul, spawn of Rugrul, takes the throne
+	#	holder = lineofurro20
+	#}
+	#4866.1.1 = { # Kalmog, spawn of Radgul. takes the throne
+	#	holder = lineofurro24
+	#}
+
+	## Gazatgayutar rule
+	6426.1.1 = { # Kurtuk takes over Gundabad
+		holder = lineoferfaukar3
+	}
+	6588.4.23 = {
+		holder = lineoferfaukar5
+	}
+
+	## Kargorokh rule
+	6663.5.26 = { # Erfaukar die out
+		holder = lineofurro32
+	}
+	6725.1.6 = {
+		holder = lineofurro34
+	}
+	6845.6.23 = {
+		holder = 0
+	}
+
+	### Balkog rule
+	#5345.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+	#		holder = 0
+	#}
+	#5345.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+	#		holder = lineofbalcog1
+	#}
+	#5368.12.21 = { # # Gnorn, spawn of Bolcog. takes the throne	#Angmar start date ruler
+	#		holder = lineofbalcog3
+	#}
+	#5496.4.5 = { # Burrazog, spawn of Tormog. takes the throne
+	#		holder = lineofbalcog7
+	#}
+	#5554.3.25 = { # Moshrul takes gundabad instead of older brother
+	#	holder = lineofbalcog13
+	#}
+
+	### Trokghaz Rule
+	#5600.11.3 = { # [Zalg](https://notionclubarchives.fandom.com/wiki/Zalg) A notoriuous Gundabad Ruler, threw intrigue schems takes the throne
+	#		holder = lineofbalcog31
+	#}
+	#5683.7.4 = { # 1650 T.A. Bralg, spawn of Zalg. takes the throne
+	#		holder = lineofbalcog34
+	#}
+	#
+	### Trupalog Rule
+	#5832.4.15 = { # Gorkil, a uruk-ongmair secures a marriage with the daughter of Bralg, and usurps the throne on Bralgs death.
+	#	holder = lineofgorkil1
+	#}
+	#6008.9.22 = { # 1975 the fall of Angmar
+	#	holder = lineofgorkil2
+	#}
+	#6010.5.13 = { # After the fall of Angmar, Gorkil can't hold the kingdom together, it splinters with him
+	#	holder = 0
+	#}
+
+	## Ashmog Rule
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		liege = e_misty_mountains
+		government = orcish_government
+	}
+	8332.4.8 = { # Bolg, spawn of Azog the Defiler, inherits the throne
+		holder = lineofazog2
+		liege = 0
+	}
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies, his eldest son Gorgol seizes gundabad but his realm is too weak to retain kingship
+		#holder = lineofazog6
+		holder = 0
+	}
+}
+
+d_gundabad = {
+	## Gundurub Rule
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3790.1.1 = { # # Skorg conquers Gundabad
+		holder = lineofskorg1
+	}
+	4022.7.9 = { # S.A. 1930 passes away of natural causes, the only ruler of Gundabad to do so, and his spawn takes the throne Brok
+		holder = lineofskorg2
+	}
+	4115.1.1 = { # Morgh claims leadership
+		holder = lineofskorg3
+	}
+	4122.1.1 = { # Umaug takes the throne
+		holder = lineofskorg4
+	}
+	4254.1.1 = { # Sark takes the throne
+		holder = lineofskorg5
+	}
+	#2794.1.1 = {
+	#}
+	## Urundur Rule
+	4895.1.1 = { # Ufkral takes the throne
+		holder = lineofskorg6
+	}
+	4912.1.1 = { # Brak takes the throne
+		holder = lineofskorg7
+	}
+	4972.1.1 = {
+		holder = 0
+	}
+
+	## Skorgrim Rule
+	5294.1.12 = {
+		holder = lineofskorg8
+	}
+	5321.1.1 = { # Morghash takes the throne
+		holder = lineofskorg9
+	}
+	5417.1.1 = { # Grimtok takes the throne
+		holder = lineofskorg10
+	}
+	5533.9.9 = { # Urro takes the throne
+		holder = lineofurro1
+	}
+
+	## Longbeards rule
+	5587.12.7 = { # Urro dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = lineofdurinIV
+	}
+	5644.11.30 = { # After Durin IV dies, his heirs abandon the culturally important but indefensible hold
+		holder = 0
+	}
+
+	## Lokikrah Rule
+	6030.12.17 = { # Urro the Reconqueror of the Lokikrah retakes Gundabad
+		holder = lineofurro14
+	}
+	6226.12.17 = { # Rugrul, first Spawn of Urro (the second), takes the throne
+		holder = lineofurro16
+	}
+	6278.10.27 = { # Radgul, spawn of Rugrul, takes the throne
+		holder = lineofurro20
+	}
+	6366.1.1 = { # Kalmog, spawn of Radgul. takes the throne
+		holder = lineofurro24
+	}
+
+	## Gazatgayutar rule
+	6426.1.1 = { # Kurtuk takes over Gundabad
+		holder = lineoferfaukar3
+	}
+	6588.4.23 = {
+		holder = lineoferfaukar5
+	}
+
+	## Kargorokh rule
+	6663.5.26 = { # Erfaukar die out
+		holder = lineofurro32
+	}
+	6725.1.6 = {
+		holder = lineofurro34
+	}
+
+	## Balkog rule
+	6845.6.23 = { # Gundabad gets seized by Balkog, who serves as a puppet for the Witch-King.
+		holder = lineofbalcog1
+		government = orcish_government
+	}
+	6868.12.21 = { # # Gnorn, spawn of Balkog, takes the throne	~ Angmar start date ruler
+		holder = lineofbalcog3
+	}
+	6996.4.5 = { # B�razog, spawn of Tormog, takes the throne
+		holder = lineofbalcog7
+	}
+	7054.3.25 = { # Moshrul takes gundabad instead of older brother
+		holder = lineofbalcog13
+	}
+
+	## Trokghaz Rule
+	7100.11.3 = { # [Zalg](https://notionclubarchives.fandom.com/wiki/Zalg) A notorious Gundabad Ruler, threw intrigue schems takes the throne
+		holder = lineofbalcog31
+	}
+	7183.7.4 = { # 1650 T.A. Bralg, spawn of Zalg. takes the throne
+		holder = lineofbalcog34
+	}
+
+	## Trupalog Rule
+	7332.4.15 = { # Gorkil, a uruk-ongmair secures a marriage with the daughter of Bralg, and usurps the throne on Bralgs death.
+		holder = lineofgorkil1
+	}
+	7508.9.22 = { # 1975 the fall of Angmar
+		holder = lineofgorkil2
+	}
+	7510.5.13 = { # After the fall of Angmar, Gorkin can't hold the kingdom together, it splinters with him
+		holder = 0
+	}
+
+	## Khûrim Rule
+	8177.1.4 = { # Lagbug "the Aggressive" claims the rule over Mount Gundabad
+		holder = linegranakh1 #Lagbug
+		government = orcish_government
+	}
+	8220.5.13 = { # Yaglûn takes the throne
+		holder = linegranakh3 #Yaglu_u_n
+	}
+	8282.5.8 = { # Long Winter start date ruler, Zagthak the Gourmet
+		holder = linekhur5 #Zagthak
+	}
+
+	## Ashmog Rule
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		liege = e_misty_mountains
+		government = orcish_government
+	}
+	8305.5.8 = { # Bolg, spawn of Azog the Defiler, is granted Gundabad
+		holder = lineofazog2
+		liege = e_misty_mountains
+		government = orcish_government
+	}
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies, his eldest son Gorgol claims the throne
+		holder = lineofazog6
+		effect = {
+			holder ?= { add_realm_law_skip_effects = orc_authority_2 }
+		}
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # A new ruler emerges following severe infighting
+		holder = lineofmorgdukh3
+	}
+}
+
+d_ulukai = { # "Ashdurbúk" of Cult of the Ulûkai
+	## Gundurub Rule
+	3790.1.1 = { # Skorg conquers Gundaba
+		holder = lineofskorg1
+		succession_laws = {
+			temporal_head_of_faith_succession_law
+		}
+	}
+	4022.7.9 = { # S.A. 1930 passes away of natural causes, the only ruler of Gundabad to do so, and his spawn takes the throne Brok
+		holder = lineofskorg2
+	}
+	4115.1.1 = { # Morgh claims leadership
+		holder = lineofskorg3
+	}
+	4122.1.1 = { # Umaug takes the throne
+		holder = lineofskorg4
+	}
+	4254.1.1 = { # Sark takes the throne
+		holder = lineofskorg5
+	}
+	4294.1.1 = {
+		holder = 0
+	}
+
+	## Urundur Rule
+	4912.1.1 = { # Brak takes the throne
+		holder = lineofskorg7
+	}
+	4972.1.1 = { # Blazolg takes the throne
+		holder = 0
+	}
+
+	## Skorgrim Rule
+	5294.1.12 = {
+		holder = lineofskorg8
+	}
+	5321.1.1 = { # Morghash takes the throne ~ Realms-in-exile start date ruler
+		holder = lineofskorg9
+	}
+	5417.1.1 = { # Grimtok takes the throne
+		holder = lineofskorg10
+	}
+	5533.9.9 = { # Urro takes the throne
+		holder = lineofurro1
+	}
+	5587.12.7 = { # Urro dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = lineofurro1
+	}
+	5587.12.7 = {
+		holder = 0
+	}
+
+	## Ashmog Rule
+	8292.3.25 = { # Azog the Defiller kills Zagthak, conquers Gundabad and restores the kingdom, claiming the Ulûkai to prove his rightful claim
+		holder = lineofazog1
+	}
+	8332.4.8 = { # Bolg spawn of Azog the Defiler inherits the throne and also claims the Ulûkai
+		holder = lineofazog2
+	}
+	8474.11.30 = { # # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies, and Gorgol doesn't claim the Ulûkai
+		holder = 0
+	}
+}
+
+c_mattugard = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		change_development_level = 8
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	## Gundurub Rule
+	3790.1.1 = { # Skorg conquers Gundabad
+		holder = lineofskorg1
+		change_development_level = 18
+	}
+	4022.7.9 = { # S.A. 1930 passes away of natural causes, the only ruler of Gundabad to do so, and his spawn takes the throne Brok
+		holder = lineofskorg2
+	}
+	4115.1.1 = { # Morgh claims leadership
+		holder = lineofskorg3
+	}
+	4122.1.1 = { # Umaug takes the throne
+		holder = lineofskorg4
+	}
+	4254.1.1 = { # Sark takes the throne
+		holder = lineofskorg5
+	}
+	#2794.1.1 = {
+	#	holder = 0
+	#}
+
+	## Urundur Rule
+	4895.1.1 = { # Ufkral takes the throne
+		holder = lineofskorg6
+	}
+	4912.1.1 = { # Brak takes the throne
+		holder = lineofskorg7
+	}
+	#3472.1.1 = {
+	#	holder = 0
+	#}
+
+	## Skorgrim Rule
+	5294.1.12 = {
+		holder = lineofskorg8
+	}
+	5321.1.1 = { # Morghash takes the throne ~ Realms-in-exile start date ruler
+		holder = lineofskorg9
+	}
+	5417.1.1 = { # Grimtok takes the throne
+		holder = lineofskorg10
+	}
+	5533.9.9 = { # Urro takes the throne
+		holder = lineofurro1
+	}
+
+	## Longbeards rule
+	5587.12.7 = { # Urro dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = lineofdurinIV
+	}
+	5644.11.30 = { # After Durin IV dies, his heirs abandon the culturally important but indefensible hold
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	## Lokikrah Rule
+	6030.12.17 = { # Urro the Reconqueror of the Lokikrah retakes Gundabad
+		holder = lineofurro14
+		government = orcish_government
+		change_development_level = 8
+	}
+	6226.12.17 = { # Rugrul, first Spawn of Urro (the second), takes the throne
+		holder = lineofurro16
+	}
+	6278.10.27 = { # Radgul, spawn of Rugrul, takes the throne
+		holder = lineofurro20
+	}
+	6366.1.1 = { # Kalmog, spawn of Radgul. takes the throne
+		holder = lineofurro24
+	}
+
+	## Gazatgayutar rule
+	6426.1.1 = { # Kurtuk takes over Gundabad
+		holder = lineoferfaukar3
+	}
+	6588.4.23 = {
+		holder = lineoferfaukar5
+	}
+
+	## Kargorokh rule
+	6663.5.26 = { # Erfaukar die out
+		holder = lineofurro32
+	}
+	6725.1.6 = {
+		holder = lineofurro34
+	}
+
+	## Balkog rule
+	6845.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+		holder = lineofbalcog1
+		government = orcish_government
+	}
+	6868.12.21 = { # # Gnorn, spawn of Bolcog. takes the throne	~ Angmar start date ruler
+		holder = lineofbalcog3
+	}
+	6996.4.5 = { # Burazog, spawn of Tormog. takes the throne
+		holder = lineofbalcog7
+	}
+	7054.3.25 = { # Moshrul takes gundabad instead of older brother
+		holder = lineofbalcog13
+	}
+
+	## Trokghaz Rule
+	7100.11.3 = { # [Zalg](https://notionclubarchives.fandom.com/wiki/Zalg) A notoriuous Gundabad Ruler, threw intrigue schems takes the throne
+		holder = lineofbalcog31
+	}
+	7183.7.4 = { # 1650 T.A. Bralg, spawn of Zalg. takes the throne
+		holder = lineofbalcog34
+	}
+
+	## Trupalog Rule
+	7332.4.15 = { # Gorkil, an uruk-ongmair secures a marriage with the daughter of Bralg, and usurps the throne on Bralgs death.
+		holder = lineofgorkil1
+	}
+	7508.9.22 = { # 1975 the fall of Angmar
+		holder = lineofgorkil2
+	}
+	#6010.5.13 = { # After the fall of Angmar, Gorkil can't hold the kingdom together, it splinters with him
+	#	holder = 0
+	#}
+	7528.9.22 = { # 1995 Gorkin is killed by brother Krob, who takes the throne
+		holder = lineofgorkil3
+	}
+	7549.9.22 = { # T.A. 2016 = Krûpaz son of Krob takes the title
+		holder = lineofgorkil5
+	}
+
+	## Khûrim Rule
+	8177.1.4 = { # Lagbug "the Aggressive" claims the rule over Mount Gundabad
+		holder = linegranakh1 #Lagbug
+		government = orcish_government
+	}
+	8220.5.13 = { # Yaglûn takes the throne
+		holder = linegranakh3 #Yaglu_u_n
+	}
+	8282.5.8 = { # Long Winter start date ruler, Zagthak the Gourmet
+		holder = linekhur5 #Zagthak
+	}
+
+	## Ashmog Rule
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8305.5.8 = { # Bolg, spawn of Azog the Defiler, is granted Gundabad
+		holder = lineofazog2
+	}
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies, his eldest son Gorgol claims the throne
+		holder = lineofazog6
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # A new ruler emerges following severe infighting
+		holder = lineofmorgdukh3
+	}
+}
+c_chamber_of_awakening = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		change_development_level = 5
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	3790.1.1 = { #Lost and dormant
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	## Longbeards rule
+	5587.12.7 = { # Grimtok dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = lineofdurinIV
+		change_development_level = 5
+		government = feudal_government
+	}
+	5644.11.30 = { # After Durin IV dies, his heirs abandon the culturally important but indefensible hold
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	## Lokikrah Rule
+	6030.12.17 = { # Urro the Reconqueror of the Lokikrah retakes Gundabad
+		holder = lineofurro14
+		government = orcish_government
+		change_development_level = 8
+	}
+	6226.12.17 = { # Rugrul, first Spawn of Urro (the second), takes the throne
+		holder = lineofurro16
+	}
+	6278.10.27 = { # Radgul, spawn of Rugrul, takes the throne
+		holder = lineofurro20
+	}
+	6366.1.1 = { # Kalmog, spawn of Radgul. takes the throne
+		holder = lineofurro24
+	}
+
+	## Gazatgayutar rule
+	6426.1.1 = { # Kurtuk takes over Gundabad
+		holder = lineoferfaukar3
+	}
+	6588.4.23 = {
+		holder = lineoferfaukar5
+	}
+
+	## Kargorokh rule
+	6663.5.26 = { # Erfaukar die out
+		holder = lineofurro32
+	}
+	6725.1.6 = {
+		holder = lineofurro34
+	}
+
+	## Balkog rule
+	6845.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+		holder = lineofbalcog1
+		government = orcish_government
+	}
+	6868.12.21 = { # # Gnorn, spawn of Bolcog. takes the throne	~ Angmar start date ruler
+		holder = lineofbalcog3
+	}
+	6996.4.5 = { # Burazog, spawn of Tormog. takes the throne
+		holder = lineofbalcog7
+	}
+	7054.3.25 = { # Moshrul takes gundabad instead of older brother
+		holder = lineofbalcog13
+	}
+
+	## Trokghaz Rule
+	7100.11.3 = { # [Zalg](https://notionclubarchives.fandom.com/wiki/Zalg) A notoriuous Gundabad Ruler, threw intrigue schems takes the throne
+			holder = lineofbalcog31
+	}
+	7183.7.4 = { # 1650 T.A. Bralg, spawn of Zalg. takes the throne
+			holder = lineofbalcog34
+	}
+
+	## Trupalog Rule
+	7332.4.15 = { # Gorkil, an uruk-ongmair secures a marriage with the daughter of Bralg, and usurps the throne on Bralgs death.
+		holder = lineofgorkil1
+	}
+	7508.9.22 = { # 1975 the fall of Angmar
+		holder = lineofgorkil2
+	}
+	#6010.5.13 = { # After the fall of Angmar, Gorkil can't hold the kingdom together, it splinters with him
+	#	holder = 0
+	#}
+	7528.9.22 = { # 1995 Gorkin is killed by brother Krob, who takes the throne
+		holder = lineofgorkil3
+	}
+	7549.9.22 = { # T.A. 2016 = Krûpaz son of Krob takes the title
+		holder = lineofgorkil5
+	}
+
+	## Khûrim Rule
+	8177.1.4 = { # Lagbug "the Aggressive" claims the rule over Mount Gundabad
+		holder = linegranakh1 #Lagbug
+		government = orcish_government
+	}
+	8220.5.13 = { # Yaglûn takes the throne
+		holder = linegranakh3 #Yaglu_u_n
+	}
+	8282.5.8 = { # Long Winter start date ruler, Zagthak the Gourmet
+		holder = linekhur5 #Zagthak
+	}
+
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies. In the chaos of the strife over lordship of Gundabad, carves out his own domain.
+		holder = lineofazog9
+		#liege = d_gundabad
+		change_development_level = 11
+		government = orcish_government
+	}
+	8546.2.1 = { # Gorgar dies attempting to overthrow his brother Gorgol
+		holder = lineofazog6
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # A new ruler emerges following severe infighting
+		holder = lineofmorgdukh3
+	}
+
+}
+c_gundabad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI # Durin I
+		government = feudal_government
+		change_development_level = 10
+		liege = 0
+	}
+	1912.5.12 = {
+		holder = lineofdurin2 # Borin
+		government = feudal_government
+		liege = 0
+	}
+	2100.2.30 = {
+		holder = lineofdurin3 # Farin
+	}
+	2177.4.12 = {
+		holder = lineofdurin4 # Buri
+	}
+	2275.11.1 = {
+		holder = lineofdurin5 # Dwili
+	}
+	2362.2.12 = {
+		holder = lineofdurin6 # Throri
+	}
+	2533.5.21 = {
+		holder = lineofdurin7 # Fr_ain
+	}
+	2692.8.9 = {
+		holder = lineofdurin8 # Frerin
+	}
+	2799.4.29 = {
+		holder = lineofdurinII # Durin II
+	}
+	2972.9.22 = {
+		holder = lineofdurin10
+	}
+	3003.4.29 = {
+		holder = lineofdurin11
+	}
+	3132.8.13 = {
+		holder = lineofdurin12
+	}
+	3278.3.10 = {
+		holder = lineofdurin13
+	}
+	3367.2.12 = {
+		holder = lineofdurin14
+	}
+	3523.4.15 = {
+		holder = lineofdurin15
+	}
+	3623.4.15 = {
+		holder = lineofdurin16
+	}
+	3633.7.10 = {
+		holder = lineofdurin15b
+	}
+	3684.8.12 = {
+		holder = lineofdurin17
+	}
+	3750.4.22 = {
+		holder = lineofdurinIII # Durin III
+	}
+	## Gundurub Rule
+	3790.1.1 = { # Skorg conquers Gundabad
+		holder = lineofskorg1
+		change_development_level = 18
+	}
+	4022.7.9 = { # S.A. 1930 passes away of natural causes, the only ruler of Gundabad to do so, and his spawn takes the throne Brok
+		holder = lineofskorg2
+	}
+	4115.1.1 = { # Morgh claims leadership
+		holder = lineofskorg3
+	}
+	4122.1.1 = { # Umaug takes the throne
+		holder = lineofskorg4
+	}
+	4254.1.1 = { # Sark takes the throne
+		holder = lineofskorg5
+	}
+	#2794.1.1 = {
+	#	holder = 0
+	#}
+
+	## Urundur Rule
+	4895.1.1 = { # Ufkral takes the throne
+		holder = lineofskorg6
+	}
+	4912.1.1 = { # Brak takes the throne
+		holder = lineofskorg7
+	}
+	#3472.1.1 = {
+	#	holder = 0
+	#}
+
+	## Skorgrim Rule
+	5294.1.12 = {
+		holder = lineofskorg8
+	}
+	5321.1.1 = { # Morghash takes the throne ~ Realms-in-exile start date ruler
+		holder = lineofskorg9
+	}
+	5417.1.1 = { # Grimtok takes the throne
+		holder = lineofskorg10
+	}
+	5533.9.9 = { # Urro takes the throne
+		holder = lineofurro1
+	}
+
+	## Longbeards rule
+	5587.12.7 = { # Urro dies and his forces lose Gundabad, Durin IV reclaims his stirring place
+		holder = lineofdurinIV
+		change_development_level = 5
+		government = feudal_government
+	}
+	5644.11.30 = { # After Durin IV dies, his heirs abandon the culturally important but indefensible hold
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	## Lokikrah Rule
+	6030.12.17 = { # Urro the Reconqueror of the Lokikrah retakes Gundabad
+		holder = lineofurro14
+		government = orcish_government
+		change_development_level = 8
+	}
+	6226.12.17 = { # Rugrul, first Spawn of Urro (the second), takes the throne
+		holder = lineofurro16
+	}
+	6278.10.27 = { # Radgul, spawn of Rugrul, takes the throne
+		holder = lineofurro20
+	}
+	6366.1.1 = { # Kalmog, spawn of Radgul. takes the throne
+		holder = lineofurro24
+	}
+
+	## Gazatgayutar rule
+	6426.1.1 = { # Kurtuk takes over Gundabad
+		holder = lineoferfaukar3
+	}
+	6588.4.23 = {
+		holder = lineoferfaukar5
+	}
+
+	## Kargorokh rule
+	6663.5.26 = { # Erfaukar die out
+		holder = lineofurro32
+	}
+	6725.1.6 = {
+		holder = lineofurro34
+	}
+
+	## Balkog rule
+	6845.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+		holder = lineofbalcog1
+		government = orcish_government
+	}
+	6868.12.21 = { # # Gnorn, spawn of Bolcog. takes the throne	~ Angmar start date ruler
+		holder = lineofbalcog3
+	}
+	6996.4.5 = { # Burazog, spawn of Tormog. takes the throne
+		holder = lineofbalcog7
+	}
+	7054.3.25 = { # Moshrul takes gundabad instead of older brother
+		holder = lineofbalcog13
+	}
+
+	## Trokghaz Rule
+	7100.11.3 = { # [Zalg](https://notionclubarchives.fandom.com/wiki/Zalg) A notoriuous Gundabad Ruler, threw intrigue schems takes the throne
+			holder = lineofbalcog31
+	}
+	7183.7.4 = { # 1650 T.A. Bralg, spawn of Zalg. takes the throne
+			holder = lineofbalcog34
+	}
+
+	## Trupalog Rule
+	7332.4.15 = { # Gorkil, a uruk-ongmair secures a marriage with the daughter of Bralg, and usurps the throne on Bralgs death.
+		holder = lineofgorkil1
+	}
+	7508.9.22 = { # 1975 the fall of Angmar
+		holder = lineofgorkil2
+	}
+	#6010.5.13 = { # After the fall of Angmar, Gorkin can't hold the kingdom together, it splinters with him
+	#	holder = 0
+	#}
+	7528.9.22 = { # 1995 Gorkin is killed by brother Krob, who takes the throne
+		holder = lineofgorkil3
+	}
+	7549.9.22 = { # T.A. 2016 = Krûpaz son of Krob takes the title
+		holder = lineofgorkil5
+	}
+
+	## Khûrim Rule
+	8177.1.4 = { # Lagbug "the Aggressive" claims the rule over Mount Gundabad
+		holder = linegranakh1 #Lagbug
+		government = orcish_government
+	}
+	8220.5.13 = { # Yaglûn takes the throne
+		holder = linegranakh3 #Yaglu_u_n
+	}
+	8282.5.8 = { # Long Winter start date ruler, Zagthak the Gourmet
+		holder = linekhur5 #Zagthak
+	}
+
+	## Ashmog Rule
+	8292.3.25 = { # Azog of Moria, the Defiler, unifies the Misty Mountains
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8305.5.8 = { # Bolg, spawn of Azog the Defiler, is granted Gundabad
+		holder = lineofazog2
+	}
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is Slain during the battle of the 5 armies, his eldest son Gorgol claims the throne
+		holder = lineofazog6
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # A new ruler emerges following severe infighting
+		holder = lineofmorgdukh3
+	}
+}
+c_pit_of_stonejaws = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6694.2.19 = {
+		holder = lineoforkarmur25
+		liege = d_gundabad
+		government = orcish_government
+		change_development_level = 5
+	}
+	6730.11.27 = {
+		holder = lineoforkarmur29
+	}
+	6844.12.21 = { #Angmar start date ruler
+		holder = lineofbakzur1
+	}
+	8211.11.11 = { #Goblins gain a quasi-independence
+		holder = linefraluk1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8277.7.7 = { #Long winter start date ruler
+		holder = linefraluk2
+	}
+	8292.3.25 = { #Azog unites Gundabad
+		liege = k_gundabad
+	}
+	8474.11.30 = { # T.A. 2941, the last week of autumn, Bolg is slain during the battle of the 5 armies. In the chaos of the strife over lordship of Gundabad, carves out his own domain.
+		holder = lineofazog9
+		liege = 0
+		change_development_level = 8
+		government = orcish_government
+	}
+	8546.2.1 = { # Gorgar dies attempting to overthrow his brother Gorgol
+		holder = lineofazog6
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # A new ruler emerges following severe infighting
+		holder = lineofmorgdukh3
+	}
+}
+c_the_cloven_spire = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6694.2.19 = {
+		holder = lineoforkarmur25
+		liege = d_gundabad
+		government = orcish_government
+		change_development_level = 6
+	}
+	6730.11.27 = {
+		holder = lineoforkarmur29
+	}
+	6844.12.21 = { #Angmar start date ruler
+		holder = lineofbakzur1
+	}
+	8211.11.11 = { #Goblins gain a quasi-independence
+		holder = linefraluk1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8277.7.7 = { #Long winter start date ruler
+		holder = linefraluk2
+	}
+	8292.3.25 = { #Azog unites Gundabad
+		liege = k_gundabad
+	}
+	8455.1.1 = { # Mazog
+		holder = lineofazog10
+		liege = 0
+	}
+	8523.1.1 = { # Mazog is cast out after a failed rebellion, Grishnakh is appointed as master of Western Gundabad
+		holder = lineghrazbul
+		liege = d_gundabad
+		change_development_level = 9
+		government = orcish_government
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # New ruler grants holding to his brother
+		holder = lineofmorgdukh4
+	}
+}
+c_ashlukruk_shalak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6694.2.19 = {
+		holder = lineoforkarmur25
+		liege = d_gundabad
+		government = orcish_government
+		change_development_level = 6
+	}
+	6730.11.27 = {
+		holder = lineoforkarmur29
+	}
+	6844.12.21 = { #Angmar start date ruler
+		holder = lineofbalcog3b
+	}
+	8211.11.11 = { #Goblins gain a quasi-independence
+		holder = linefraluk1
+		government = orcish_government
+		change_development_level = 5
+		liege = 0
+	}
+	8277.7.7 = { #Long winter start date ruler
+		holder = linefraluk3
+	}
+	8292.3.25 = { #Azog unites Gundabad
+		liege = k_gundabad
+	}
+	8490.1.1 = {
+		holder = lineghrazbul
+		liege = d_gundabad
+		change_development_level = 8
+		government = orcish_government
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # New ruler grants holding to his brother
+		holder = lineofmorgdukh4
+		liege = d_gundabad
+	}
+}
+c_ibdekh_buzru = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6694.2.19 = {
+		holder = lineoforkarmur25
+		liege = d_gundabad
+		government = orcish_government
+		change_development_level = 6
+	}
+	6730.11.27 = {
+		holder = lineoforkarmur29
+	}
+	6844.12.21 = { #Angmar start date ruler
+		holder = lineofbalcog3b
+	}
+	8211.11.11 = { #Goblins gain a quasi-independence
+		holder = linefraluk1
+		government = orcish_government
+		change_development_level = 5
+		liege = 0
+	}
+	8277.7.7 = { #Long winter start date ruler
+		holder = linefraluk3
+	}
+	8292.3.25 = { #Azog unites Gundabad
+		liege = k_gundabad
+	}
+	8490.1.1 = { # Mask-bearer rises to prominence for the first time in... centuries.
+		holder = linegazdukh1
+		change_development_level = 7
+		government = orcish_government
+		liege = 0
+	}
+	8534.4.12 = { # Gorgol routes Goblins
+		holder = lineofazog6
+	}
+	8570.4.3 = { # Gorgol is overthrown
+		holder = lineofmaghaz4
+	}
+	8571.9.19 = { # New ruler grants holding to his brother
+		holder = lineofmorgdukh4
+		liege = d_gundabad
+	}
+}
+
+##Duchy of Gunduz Mahab
+d_gunduz_mahab = {
+	6845.6.23 = { # Gundabad get seized by Bolkog, who serves as a puppet for the Witch-King.
+		holder = lineofbalcog1
+		government = orcish_government
+	}
+	6868.12.21 = { # # Gnorn, spawn of Bolcog. takes the throne	~ Angmar start date ruler
+		holder = lineofbalcog3
+	}
+	6996.4.5 = { # Burrazog, spawn of Tormog. takes the throne
+		holder = lineofbalcog7
+	}
+	7054.3.25 = { # Moshrul takes gundabad instead of older brother
+		holder = lineofbalcog13
+	}
+	8199.2.21 = {
+		holder = linerighazh1 #Lagdush
+	}
+	8273.2.9 = { #Long winter start date ruler
+		holder = linerighazh3 #Lagdush
+	}
+	8292.3.25 = { #Azog unites the Misty Mountains
+		liege = e_misty_mountains
+	}
+	8315.1.1 = {
+		holder = lineofazog4d
+	}
+	8330.2.14 = {
+		holder = lineofazog13
+	}
+	8397.6.6 = {
+		holder = 0
+		liege = 0
+	}
+}
+
+c_gunduz_mekh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6777.7.4 = {
+		holder = lineworgrakh1
+		government = orcish_government
+	}
+	6835.8.26 = {
+		holder = lineworgrakh3
+		liege = d_gunduz_mahab
+	}
+	6875.9.24 = { # Angmar start date ruler
+		holder = lineworgrakh5
+	}
+	6955.8.25 = {
+		holder = lineworgrakh7
+	}
+	8199.2.21 = {
+		holder = linerighazh1 #Lagdush
+		liege = d_gunduz_mahab
+		government = orcish_government
+		change_development_level = 9
+	}
+	8273.2.9 = { #Long winter start date ruler
+		holder = linerighazh3 #Lagdush
+	}
+	8315.1.1 = {
+		holder = lineofazog4d
+	}
+	8330.2.14 = {
+		holder = lineofazog13
+	}
+	8397.6.6 = {
+		liege = 0
+	}
+	8490.1.1 = {
+		holder = linekasgrat
+		change_development_level = 4
+		government = orcish_government
+	}
+}
+c_gunduz_mahab = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	4500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6835.8.26 = {
+		holder = lineworgrakh3
+		liege = d_gunduz_mahab
+		government = orcish_government
+	}
+	6875.9.24 = { # Angmar start date ruler
+		holder = lineworgrakh5
+	}
+	6955.8.25 = {
+		holder = lineworgrakh7
+	}
+	8199.2.21 = {
+		holder = linerighazh1 #Lagdush
+		liege = d_gunduz_mahab
+		government = orcish_government
+		change_development_level = 9
+	}
+	8273.2.9 = { #Long winter start date ruler
+		holder = linerighazh3 #Lagdush
+	}
+	8315.1.1 = {
+		holder = lineofazog4d
+	}
+	8330.2.14 = {
+		holder = lineofazog13
+	}
+	8474.11.30 = { # Battle of five Armies
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_naikhsesh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6772.11.5 = {
+		holder = linekorglub1
+		government = orcish_government
+	}
+	6844.10.27 = {
+		holder = linekorglub3
+	}
+	6881.9.1 = { # Angmar start date ruler
+		holder = linekorglub5
+		liege = d_gunduz_mahab
+	}
+	6929.1.25 = {
+		holder = linekorglub7
+	}
+	7514.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+##Duchy of Gundalok
+d_gundalok = {
+	6749.7.26 = {
+		holder = linefirrakh1
+	}
+	6807.2.13 = {
+		holder = linefirrakh3
+	}
+	6835.12.4 = { # Witch-king arrives in the north, conquers the pass after a few years
+		liege = k_angmar
+	}
+	6854.12.6 = {
+		holder = linefirrakh5
+	}
+	6881.12.16 = { # Angmar start date ruler
+		holder = linefirrakh7
+	}
+	6945.2.2 = {
+		holder = linefirrakh10
+	}
+	7508.1.1 = { # Witch King is defeated in battle, flees to Mordor
+		liege = 0
+		holder = 0
+	}
+}
+c_gundalok = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6724.12.9 = {
+		holder = linerugdukh1
+		government = feudal_government
+	}
+	6758.8.13 = {
+		holder = linerugdukh3
+		liege = d_gundalok
+	}
+	6811.4.6 = {
+		holder = linerugdukh5
+	}
+	6868.2.25 = { # Angmar start date ruler
+		holder = linerugdukh7
+		change_development_level = 6
+	}
+	6923.2.14 = {
+		holder = linerugdukh9
+	}
+	7508.1.1 = { # Witch King is defeated in battle, flees to Mordor
+		liege = 0
+	}
+	8199.3.23 = { # Orcs begin to rebuild the fortifications
+		holder = linegornakh1 #A_A_rlok
+		change_development_level = 8
+		government = orcish_government
+	}
+	8281.1.18 = {
+		holder = linegornakh3 #Muzrad
+	}
+	8294.2.28 = {
+		holder = linegornakh5 #Gazdush
+		liege = k_gundabad
+	}
+	8328.2.18 = {
+		holder = linegornakh7 #Gazdush
+	}
+	8474.11.30 = { # Battle of the five armies reduces gundabad population
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_ugulai = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6731.11.28 = {
+		holder = linepugrakh1
+		government = feudal_government
+	}
+	6785.5.7 = {
+		holder = linepugrakh3
+		liege = d_gundalok
+	}
+	6878.4.26 = { # Angmar start date ruler
+		holder = linepugrakh5
+		change_development_level = 4
+	}
+	6903.7.15 = {
+		holder = linepugrakh7
+	}
+	7508.1.1 = { # Witch King is defeated in battle, flees to Mordor
+		liege = 0
+	}
+	8199.2.27 = { # Orcs spread out from the mountains once more
+		holder = lineulkhul1 #A_A_rlok
+		change_development_level = 6
+	}
+	8268.3.3 = { # Long winter start date ruler
+		holder = lineulkhul3 #Greb
+		government = orcish_government
+	}
+	8304.9.18 = {
+		holder = lineulkhul5 #Wrask_u
+		liege = k_gundabad
+	}
+	8474.11.30 = { # Battle of the five armies reduces gundabad population
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_pass_of_gundabad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	6749.7.26 = {
+		holder = linefirrakh1
+		government = feudal_government
+	}
+	6807.2.13 = {
+		holder = linefirrakh3
+	}
+	6835.12.4 = { # Witch-king arrives in the north, conquers the pass after a few years
+		liege = k_angmar
+		change_development_level = 5
+	}
+	6854.12.6 = {
+		holder = linefirrakh5
+	}
+	6881.12.16 = { # Angmar start date ruler
+		holder = linefirrakh7
+	}
+	6945.2.2 = {
+		holder = linefirrakh10
+	}
+	7508.1.1 = { # Witch King is defeated in battle, flees to Mordor
+		liege = 0
+	}
+	8199.3.23 = { # Orcs begin to rebuild the fortifications
+		holder = linegornakh1 #A_A_rlok
+		change_development_level = 6
+	}
+	8281.1.18 = {
+		holder = linegornakh3 #Muzrad
+	}
+	8294.2.28 = {
+		holder = linegornakh5 #Gazdush
+		liege = k_gundabad
+	}
+	8328.2.18 = {
+		holder = linegornakh7 #Gazdush
+	}
+	8474.11.30 = { # Battle of the five armies reduces gundabad population
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+##Duchy of Malasul Tagerkar
+d_malasul_tagerkar = {
+	8255.5.5 = { #The UGLIEST Gobbo you've ever seen bumbles his way into power
+		holder = linelakestalker1
+		government = orcish_government
+	}
+	8292.3.25 = { #Even Azog recoils and kills the Frog-skin with a bow
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8315.1.1 = {
+		holder = lineofkrulgash
+		liege = e_misty_mountains
+	}
+	8332.4.8 = {
+		holder = 0
+	}
+}
+c_binnukhru_ibriz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	4500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.5.5 = { #The UGLIEST Gobbo you've ever seen bumbles his way into power
+		holder = linelakestalker1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8292.3.25 = { #Even Azog recoils and kills the Frog-skin with a bow
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8315.1.1 = {
+		holder = lineofkrulgash
+		change_development_level = 8
+	}
+	8332.4.8 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8490.1.1 = {
+		holder = linekasgrat
+		change_development_level = 5
+		government = orcish_government
+	}
+}
+c_abnan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	8255.5.5 = { #The UGLIEST Gobbo you've ever seen bumbles his way into power
+		holder = linelakestalker1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8292.3.25 = { #Even Azog recoils and kills the Frog-skin with a bow
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8315.1.1 = {
+		holder = lineofkrulgash
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_rukhbnan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	4500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8255.5.5 = { #The UGLIEST Gobbo you've ever seen bumbles his way into power
+		holder = linelakestalker1
+		government = orcish_government
+		change_development_level = 5
+	}
+	8292.3.25 = { #Even Azog recoils and kills the Frog-skin with a bow
+		holder = lineofazog1
+		government = orcish_government
+	}
+	8315.1.1 = {
+		holder = lineofkrulgash
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_tharta = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.2.4 = {
+		holder = lineofdurinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1953.1.1 = {
+		holder = lineofdurin2
+		government = feudal_government
+		liege = 0
+	}
+	4500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of the Foundations of Stone
+d_foundations_of_stone = {
+	4877.2.24 = {
+		holder = linetoraz1 #Br_uni
+		liege = k_khazad_dum
+	}
+	5116.7.17 = {
+		holder = linetoraz5 #Nithi
+	}
+	5393.2.19 = { #Realms-in-exile start date ruler
+		holder = linetoraz7 #Eil_if
+	}
+	5488.1.12 = {
+		holder = linetoraz9 #Ginar
+	}
+	5535.1.1 = { # L.A. depopulates Khazad-dum. Foundations of Stone stay depopulated for a long time
+		holder = 0
+	}
+}
+
+c_amrad_azahal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	4877.2.24 = {
+		holder = linetoraz1 #Br_uni
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5116.7.17 = {
+		holder = linetoraz5 #Nithi
+	}
+	5393.2.19 = { #Realms-in-exile start date ruler
+		holder = linetoraz7 #Eil_if
+	}
+	5488.1.12 = {
+		holder = linetoraz9 #Ginar
+	}
+	5535.1.1 = { # L.A. depopulates Khazad-dum. Foundations of Stone stay depopulated for a long time
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8292.3.25 = { # Goblin seizes his opportunity to slay his father and swear fealty to Azog when he unites the Misty Mountains
+		holder = lineponderer2
+		liege = e_misty_mountains
+		government = orcish_government
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8453.2.22 = {	#Thu "Firespeaker" establishes his cult
+		holder = lineofarghash1
+		change_development_level = 3
+		government = orcish_government
+	}
+	8500.1.10 = { # Events of ToR, power struggle in Moria
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_dar_narbugud = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	4877.2.24 = {
+		holder = linetoraz1 #Br_uni
+		liege = k_khazad_dum
+		government = feudal_government
+	}
+	5116.7.17 = {
+		holder = linetoraz5 #Nithi
+	}
+	5393.2.19 = { #Realms-in-exile start date ruler
+		holder = linetoraz7 #Eil_if
+	}
+	5488.1.12 = {
+		holder = linetoraz9 #Ginar
+	}
+	5535.1.1 = { # L.A. depopulates Khazad-dum. Foundations of Stone stay depopulated for a long time
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_mainthiri_ikrihi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2.2.4 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8259.5.9 = { #Deep-cult goblins seek for new depths to explore
+		holder = lineponderer1
+		change_development_level = 7
+		government = orcish_government
+	}
+	8292.3.25 = { # Goblin seizes his opportunity to slay his father and swear fealty to Azog when he unites the Misty Mountains
+		holder = lineponderer2
+		liege = e_misty_mountains
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8500.1.1 = {
+		holder = linedeepwalker
+		government = orcish_government
+		change_development_level = 3
+	}
+}
+c_abanathkul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2.2.4 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8259.5.9 = { #Deep-cult goblins seek for new depths to explore
+		holder = lineponderer1
+		change_development_level = 8
+		government = orcish_government
+	}
+	8292.3.25 = { # Goblin seizes his opportunity to slay his father and swear fealty to Azog when he unites the Misty Mountains
+		holder = lineponderer2
+		liege = e_misty_mountains
+	}
+	8332.4.8 = { # Azog is slain by Dain II, the Orcish domain of the Misty Mountains collapses outside of Gundabad
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8354.3.4 = { #Some sort of terrifying incident occurrs, all goblins vanish in a single night
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Furkâbbad
+#d_furkabbad
+
+c_buzradusha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_humutasadul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	6810.9.23 = {
+		holder = linekurrazhur1
+		change_development_level = 6
+		government = orcish_government
+	}
+	6858.10.20 = { #Angmar start date ruler
+		holder = linekurrazhur3
+	}
+	6908.11.9 = {
+		holder = linekurrazhur5
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_agarudlag = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	6817.6.21 = {
+		holder = lineugrog1
+		government = orcish_government
+		change_development_level = 6
+	}
+	6852.5.3 = { #Angmar start date ruler
+		holder = lineugrog3 #The "Deep"
+	}
+	6896.1.21 = {
+		holder = lineugrog6
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_abanutut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1000.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	6817.6.21 = {
+		holder = lineugrog1
+		government = orcish_government
+		change_development_level = 5
+	}
+	6852.5.3 = { #Angmar start date ruler
+		holder = lineugrog3 #The "Deep"
+	}
+	6896.1.21 = {
+		holder = lineugrog6
+	}
+	7514.1.1 = { # T.A. 1980 Durin's Bane awakens
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+### Titular Goblin Tribes
+d_hallroamer = {
+	8522.1.1 = {
+		holder = linehallroamer1
+		government = orcish_government
+		de_jure_liege = k_khazad_dum
+	}
+}
+# d_deepwalker = {
+
+#}
+
+d_fangstealer = {
+	8480.1.1 = {
+		holder = linefangstealer1
+		government = orcish_government
+	}
+	8527.1.1 = {
+		holder = linefangstealer3
+		de_jure_liege = k_khazad_dum
+	}
+}
+
+d_gloomdrinker = {
+	8505.1.1 = {
+		holder = linegloomdrinker
+		government = orcish_government
+		de_jure_liege = k_khazad_dum
+	}
+}
+
+# d_bellbreaker = {
+
+#}
+
+# d_shroombrewer = {
+
+#}
+d_mazogs_host = {
+	8526.1.1 = {
+		holder = lineofazog10
+		government = orcish_government
+		de_jure_liege = k_high_pass
+		effect = {
+			holder ?= { add_realm_law_skip_effects = orc_authority_2 }
+		}
+	}
+}
+
+d_ridgelurkers = {
+	8510.1.1 = {
+		holder = lineridgelurker1
+		de_jure_liege = k_high_pass
+	}
+	8526.1.1 = {
+		holder = 0
+	}
+	#7026.1.1 = {
+	#	holder = lineridgelurker2
+	#}
+}
+
+# d_clawscorcher = {
+
+#}
+
+d_flameflinger = {
+	6861.3.5 = { #Angmar start date
+		holder = lineflameflinger1
+		de_jure_liege = k_high_pass
+	}
+	6900.3.1 = {
+		holder = 0
+	}
+}
+
+d_darkseeker = {
+	6861.3.5 = { #Angmar start date
+		holder = linedarkseeker1
+		de_jure_liege = k_high_pass
+	}
+	6900.3.1 = {
+		holder = 0
+	}
+}
+
+d_whisperingone = {
+	6861.3.5 = { #Angmar start date
+		holder = linewhisperingone1
+		de_jure_liege = k_high_pass
+	}
+	6900.3.1 = {
+		holder = 0
+	}
+}

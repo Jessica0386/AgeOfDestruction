@@ -1,0 +1,1545 @@
+###############
+### 3320 SA ###
+###############
+# 3912 - Realms In Exile
+
+d_laamp_gildor = { # Gildor Inglorion
+	2200.1.1 = { # Started Wandering in the early SA, after the Fall of Beleriand (~200 SA)
+		liege = 0
+		holder = lineofgildor # Gildor Inglorion
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_dwarf_road_pedlars = { # Dwarf-road Pedlars
+	8474.1.4 = { # Dwarves who accompanied Bilbo to Rivendell
+		liege = 0
+		holder = lineofnarbilbo # Nar
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_iron_garrison = { # Iron Garrison, reference to LOTRO
+	8530.1.1 = { # Dwarven expedition to Moria, led by Bosi son of Bifur and Brogur son of Bofur
+		liege = 0
+		holder = lineofbifur2 # Bosi son of Bifur
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+#d_laamp_watchers_wardens = { # Watcher's Wardens # re-enable when new Firebeards Khathza-zul courtier family is in @AresOrion
+#	6882.9.6 = { # Khathza-zul adherent and protector of Khathza the Watcher's legacy
+#		liege = 0
+#		holder = lineofaugurtheoldtemp # replace with proper Augur the Old when new Firebeards Khathza-zul courtier family is in @AresOrion
+#		government = landless_adventurer_government
+#		succession_laws = { landless_adventurer_succession_law }
+#		effect = {
+#			if = {
+#				limit = {
+#					NOT = { has_dlc_feature = roads_to_power }
+#				}
+#				holder = { destroy_title = prev }
+#			}
+#			create_landless_adventurer_title_history_effect = yes
+#			set_variable = { name = adventurer_creation_reason value = flag:historical }
+#		}
+#	}
+#}
+
+d_laamp_sons_of_nain = { # Sons of Nain
+	8520.1.1 = { # Defenders of the Blue Mountains
+		liege = 0
+		holder = lineofnain44 # Grain son of Nain
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_exiles_of_nargubraz = { # Exiles of Nargubraz founded by Rôn the Exile
+	7973.5.29 = { # Exiles of Nargubraz initial band formation
+		liege = 0
+		holder = lineofbarukodlig1 # Ron the Exile
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8038.5.5 = {
+		holder = lineofbarukodlig3 # Rhanzi son of Ron the Exile
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8173.9.8 = {
+		holder = lineofbarukodlig4 # Rarn son of Rhanzi
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8292.3.12 = {
+		holder = 0
+	}
+}
+
+d_laamp_tanturak = {
+	5345.3.8 = {
+		liege = 0
+		holder = linearkinyarn2 # Ar-Kinyarn
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	5349.4.16 = {
+		holder = linearkinyarn4
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	5413.8.2 = {
+		holder = 0
+	}
+}
+
+
+###############
+### 1349 TA ###
+###############
+# 5382 - Arnor/Angmar Start
+
+d_laamp_gandalf = { # Gandalf
+	6533.1.1 = {
+		liege = 0
+		holder = lineofgandalf # Gandalf
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8554.9.29 = { #Gone West
+		holder = 0
+	}
+}
+
+d_laamp_saruman = { # Saruman - Settled in TA 3000!
+	6533.1.1 = {
+		liege = 0
+		holder = lineofsaruman # Saruman
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7996.1.1 = {
+		effect = { #Returns to the Westlands
+			holder.domicile ?= { move_domicile = title:c_imladris.title_province }
+		}
+	}
+	8290.1.1 = {
+		effect = {
+			destroy_landless_title_no_dlc_effect = { DATE = 6790.1.1 }
+		}
+	}
+	8292.8.30 = { # Orthanc Granted by the Steward Beren of Gondor to the Wizard Saruman the White.
+		holder = 0
+	}
+}
+
+d_laamp_radagast = {
+	6533.1.1 = {
+		liege = 0
+		holder = lineofradagast # Radagast
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	6933.1.1 = { # Settles down near the Greenwood as it darkens c. 1400
+		holder = 0
+	}
+}
+
+d_laamp_blues = {
+	6533.1.1 = {
+		liege = 0
+		holder = lineofpallando
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7910.1.1 = { #TEMP death as they leave Khy
+		holder = 0
+	}
+}
+
+d_laamp_voice_upon_the_sands = { # Pakhir Adraias- Reference to Paul Atreides from Dune, Legitimist LAAMP
+	6880.4.6 = {
+		liege = 0
+		holder = lineofadrais3
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7000.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_belfalathrim_expedition = { # Punitive expedition of Maratar the Avenging Swan
+	6880.4.6 = {
+		liege = 0
+		holder = predolamroth181
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	6931.12.19 = { # Goes back to Dol Amroth after completing his expedition
+		holder = 0
+	}
+}
+
+d_laamp_dulgu = {
+	6881.6.18 = {
+		liege = 0
+		holder = lineofdulgu0 # Dulgu the Black
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	6941.11.27 = {
+		holder = lineofdulgu2
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7044.11.27 = {
+		holder = 0
+	}
+}
+
+d_laamp_jackdaw = { # Crew of Edward Kenway
+	6870.4.6 = {
+		liege = 0
+		holder = linekenway1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	6944.12.19 = { # 
+		holder = 0
+	}
+}
+
+###############
+### 1944 TA ###
+###############
+# 5977.1.1 Disaster of the Morannon
+
+d_laamp_romendilion = {
+	7363.3.13 = {
+		liege = 0
+		holder = lineofromendilion24 # mercantile landless
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7412.9.2 = {
+		holder = lineofromendilion26 #Raion
+	}
+	7427.1.8 = {
+		holder = lineofromendilion29 #Sulmacil
+	}
+	7442.2.10 = {
+		holder = lineofromendilion31 #Virinar
+	}
+	7533.6.1 = {
+		holder = lineofromendilion35 #Eldarion
+	}
+	7566.5.14 = {
+		holder = lineofromendilion38 #Eldamir
+	}
+	7618.9.16 = {
+		holder = lineofromendilion41 #Meneldil
+	}
+	7655.4.2 = {
+		holder = lineofromendilion43 #Siriondil
+	}
+	7701.2.2 = {
+		holder = lineofromendilion45 #Vinyaher
+	}
+	7762.8.22 = {
+		holder = lineofromendilion47 #Earendil
+	}
+	7781.3.15 = {
+		holder = lineofromendilion49 #Derufin
+	}
+	7843.7.13 = {
+		holder = lineofromendilion52 #Baranor
+	}
+	7887.11.24 = {
+		holder = lineofromendilion56 #Vardil
+	}
+	7964.3.23 = {
+		holder = lineofromendilion71 #Baragund
+	}
+	7994.4.26 = {
+		holder = lineofromendilion73 #Amdir
+	}
+	8047.1.3 = {
+		holder = lineofromendilion76 #Gaeraglar
+	}
+	8077.3.7 = {
+		holder = lineofromendilion78 #Harathor
+	}
+	8118.3.10 = {
+		holder = lineofromendilion84 #Aphanuzu_u_r
+	}
+	8188.5.4 = {
+		holder = lineofromendilion86 #Tarygmagan
+	}
+	8228.4.10 = {
+		holder = lineofromendilion89 #Sinradun
+	}
+	8239.6.16 = {
+		holder = lineofromendilion91 #Imrakor
+	}
+	8270.4.24 = {
+		holder = lineofromendilion93 #A_A_ruaku_u_ra_a_n
+	}
+	8292.2.10 = {
+		holder = lineofromendilion95 #Avahlosi
+	}
+	8342.1.11 = {
+		holder = lineofromendilion99 #Zimruakhor
+	}
+	8367.11.24 = {
+		holder = lineofromendilion101 #Azrube_e_l
+	}
+	8406.6.23 = {
+		holder = lineofromendilion103 #Ni_i_lhuzo_o_r
+	}
+	8425.1.15 = {
+		holder = lineofromendilion105 #Balkuzo_o_r
+	}
+	8453.11.26 = {
+		holder = lineofromendilion109 #Muarazo
+	}
+	8488.7.2 = {
+		holder = lineofromendilion111 #Gimliben
+	}
+	8522.5.21 = {
+		holder = lineofromendilion113 #Go_o_dratho_o_r
+	}
+	8532.10.1 = {
+		holder = lineofromendilion135 #Minsilzua
+	}
+	8561.4.21 = {
+		holder = lineofromendilion137 #Tu_u_limizi_i_r
+	}
+}
+
+###############
+### 2754 TA ###
+###############
+# 6787 - War of the Rohirrim
+
+d_laamp_guardians_of_rhudaur = { # Thorondor - Warden of Weather Hills
+	8280.4.10 = {
+		liege = 0
+		holder = lineoforodhos65 # Thorondor - Warden of Weather Hills
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8290.1.1 = {
+		effect = {
+			destroy_landless_title_no_dlc_effect = { DATE = 6790.1.1 }
+		}
+	}
+	8320.3.12 = { # Camp gets raided by orcs and its destroyed
+		holder = 0
+	}
+}
+
+d_laamp_bountig = { # Bountig!
+	8287.1.1 = {
+		liege = 0
+		holder = bountigmedlokan # Bountig Medlokan
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8339.4.22 = {
+		holder = 0
+	}
+}
+
+d_laamp_sons_of_orcs = { # Long Winter - brother to a Honnin Lord, cast from his home
+	8271.2.12 = {
+		liege = 0
+		holder = lineofhonnighadbrother # Buroghor - it means Son of Orcs in the Drûghic tongue, for he killed his mother when he was born.
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8301.7.19 = {
+		holder = lineofhonnighadbrother1
+	}
+	8346.4.20 = {
+		holder = lineofhonnighadbrother2
+	}
+	8391.2.3 = {
+		holder = lineofhonnighadbrother3
+	}
+	8431.3.14 = {
+		holder = lineofhonnighadbrother4
+	}
+	8468.4.13 = {
+		holder = lineofhonnighadbrother5
+	}
+	8501.3.21 = {
+		holder = lineofhonnighadbrother6
+	}
+	8528.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_heroes_in_exile = { # Long Winter - when the warrior dynasty claim failed, its members wandered around a little more before the line failed entirely
+	8300.1.1 = {
+		liege = 0
+		holder = warriordynasty4 # First of the exiled princes
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8342.1.1 = {
+		holder = warriordynasty5
+	}
+	8356.3.12 = {
+		holder = warriordynasty6
+	}
+	8378.3.12 = {
+		holder = 0
+	}
+}
+
+d_laamp_ephalrazanuri = { # Adûnuzîr has had enough of his vassals, and kills them! Maryukhor flees by warning from his elders
+	8305.1.1 = {
+		liege = 0
+		holder = lineofashaturpoint2b3 # First of the Rassukhêri outlaws
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8338.3.13 = {
+		holder = lineofashaturpoint2b4
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8362.12.12 = {
+		holder = lineofashaturpoint2b5
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8401.1.14 = {
+		holder = lineofashaturpoint2c1
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8459.1.14 = {
+		holder = lineofashaturpoint2c2
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8500.10.14 = {
+		holder = lineofashaturpoint2c3
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8532.1.1 = {
+		holder = lineofashaturpoint2c4
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8601.3.14 = {
+		holder = 0
+	}
+}
+
+d_laamp_serpent_preachers = { # Unsuccessful Khäz-Gramaze Missionary
+	8281.6.21 = {
+		liege = 0
+		holder = lineofafalku28aSon
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8301.3.10 = { # Slain by Tedjin Leader
+		holder = 0
+	}
+}
+
+d_laamp_kindilar_swordclans = { # Kindilar Mercenary LAAMP in Long Winter
+	8220.5.4 = {
+		liege = 0
+		holder = lineunurani1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8246.10.12 = {
+		holder = lineunurani3a
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8248.3.1 = {
+		holder = lineunurani3
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8291.5.3 = {
+		holder = lineunurani7
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8301.5.16 = {
+		holder = 0
+	}
+}
+
+d_laamp_scions_of_the_mountains = { # Ancestors of Beorn ~ the Skinchangers
+	7944.3.21 = {
+		liege = 0
+		holder = lineprebeorn1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8048.4.20 = {
+		holder = lineprebeorn3 #Hakon
+	}
+	8057.8.26 = {
+		holder = lineprebeorn5 #Torbeorn
+	}
+	8098.6.2 = {
+		holder = lineprebeorn7 #Sigeric
+	}
+	8150.2.17 = {
+		holder = lineprebeorn9 #Hargast
+	}
+	8185.8.1 = {
+		holder = lineprebeorn11 #Stigand
+	}
+	8217.3.2 = {
+		holder = lineprebeorn13 #Sutheric
+	}
+	8231.9.12 = {
+		holder = lineprebeorn15 #Lorwini
+	}
+	8259.2.10 = {
+		holder = lineprebeorn17 #Eadweald
+	}
+	8282.1.28 = { # Long winter start date ruler
+		holder = lineprebeorn19 #Haed
+	}
+	8319.11.3 = {
+		holder = lineprebeorn23 #Olbeorn
+	}
+	8393.7.13 = {
+		holder = lineprebeorn25 #Jarbeorn
+	}
+	8449.10.12 = { # Orc raid kills all Haedings
+		holder = 0
+	}
+}
+
+#d_laamp_sindris_legion = { # Sindri's Legion
+#	6784.11.10 = {
+#		liege = 0
+#		holder = lineofsindriVI # Sindri VI
+#		government = landless_adventurer_government
+#		succession_laws = { landless_adventurer_succession_law }
+#		effect = {
+#			if = {
+#				limit = {
+#					NOT = { has_dlc_feature = roads_to_power }
+#				}
+#				holder = { destroy_title = prev }
+#			}
+#			create_landless_adventurer_title_history_effect = yes
+#			set_variable = { name = adventurer_creation_reason value = flag:historical }
+#		}
+#	}
+#	# 6787.1.1 = {
+#		effect = {
+#			destroy_landless_title_no_dlc_effect = { DATE = 6787.1.1 }
+#		}
+#	# }
+#	6889.10.15 = { # Sindri VI returns to rule Namagaluz
+#		holder = 0
+#	}
+#}
+
+d_laamp_argan = { # Axe That Walks - Before he stops walking #By Jauffre
+	8182.3.21 = { #Dad that Walks
+		liege = 0
+		holder = lineofargan1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8365.12.21 = { #When the Dad dies
+		liege = 0
+		holder = lineofargan2
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8450.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_jauffring = { # Jauffring Family - Before settling in Dorwinion #By Jauffre
+	8244.3.21 = {
+		liege = 0
+		holder = lineofjauffre3
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law equal_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8450.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_kingly_path_legitimists = { # batân an ârû - Gimilthani bastard branch legitimists #By Jauffre
+	8244.3.21 = {
+		liege = 0
+		holder = linegimilthanibastard1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8450.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_seekers_of_azie = { # Seekers of Azie - Khyan Explorers in long winter Bellakar #By Jauffre
+	8230.2.3 = {
+		liege = 0
+		holder = lineofkhyanexplorersarosh3
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8270.12.6 = {
+		holder = lineofkhyanexplorersarosh1
+	}
+	8450.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_serelond_snatchers = { # Serelond Snatchers- Eredrim Thieves in Gondor #By Jauffre
+	8244.3.21 = {
+		liege = 0
+		holder = linenorrinkaraklongwinteradventure
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8450.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_blades_of_galadriel = { # Eltariel from SoW
+	7514.7.9 = {
+		holder = lineofeltariel # Eltariel
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_cuind_rangers = { # Calmiriel, Sister of Terilaen
+	5055.5.5 = {
+		holder = lineofmeglasul6 # Calmiriel
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_laerdan = { # Laerdan of Mirkwood
+	6755.2.5 = {
+		holder = lineoflaerdan3 # Laerdan
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_nelornieth = { # Deneroth of Nelornieth
+	5500.7.2 = {
+		holder = lineoflanthir5 # Deneroth
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_talilan = { # Alilêl, the Solitary Blade
+	5439.9.13 = {
+		holder = lineofalilel # Alilêl
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_enedwaith_rangers = { # Watchers of the Road
+	8173.2.27 = {
+		liege = 0
+		holder = trgeolineofgalathol1
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8221.7.26 = {
+		holder = trgeolineofgalathol3
+	}
+	8250.11.26 = {
+		holder = trgeolineofgalathol5
+	}
+	8252.5.9 = {
+		holder = trgeolineofgalathol7
+	}
+	8315.7.26 = {
+		holder = 0 #Fell from a High Cliff while travelling with a merchant
+	}
+}
+
+###############
+### 3000 TA ###
+###############
+# 7033 - War of the Ring
+
+d_laamp_gollum = { # Gollum himself
+	8476.1.1 = { #Gollum departs to search for Baggins
+		liege = 0
+		holder = lineofgollum3
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_rangers_host_of_morgul = {
+	8524.10.25 = {
+		liege = 0
+		holder = lieutenant_gothmog # Gothmog of those called Black Numenorean
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_rangers_of_ithilien = { # Mablung - Ranger of Ithilien
+	8400.1.1 = {
+		holder = lineofdrinbarfinal # Artamir of Drinbar
+	}
+	8437.5.2 = {
+		holder = 0 # Insert some more rangers here
+	}
+	8524.10.25 = {
+		liege = 0
+		holder = linearphenian24 # Mablung - Ranger of Ithilien
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_guardians_of_sarn_ford = { # Eradan - Ranger of the North (From War in the North)
+	8531.4.10 = {
+		liege = 0
+		holder = linecalinyar8 # Eradan - Ranger of the North
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_nafarati_raiders = { # Caran-lambar the Terror of Nafarat
+	8531.4.10 = {
+		liege = 0
+		holder = linecaranlambar # Caran-Llma
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_golden_shields = { # Valathmir -- Easterling Mercenaries
+	8531.4.10 = {
+		liege = 0
+		holder = lineofvalathmir1 # Valathmir -- Easterling Mercenary
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_arkhad_venture = { # Arkhâd, errant brother of the lord of sulaj-dar, disinherited adventurer far from home
+	8514.9.13 = {
+		liege = 0
+		holder = lineofsujanir_adventurer
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_grey_company = { # The Grey Company under Elegost
+	8489.4.10 = {
+		liege = 0
+		holder = linehalbarad10 # Elegost, Ranger of the Grey Company
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8552.5.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_dusk_breaker_horde = { # Tedjin mercenaries/raiders active on Bellakars northern frontier
+	8460.6.12 = {
+		liege = 0
+		holder = lineofdriond35
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8506.4.18 = {
+		holder = lineofdriond37
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_kindilar_shrouded_tribes = { # Kindilar Brigand LAAMP in TA 3000
+	8528.8.27 = {
+		liege = 0
+		holder = linedavorka3
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+
+	8541.5.4 = {
+		holder = 0
+	}
+}
+
+d_laamp_goat = {
+	8532.12.1 = {
+		liege = 0
+		holder = lineofgoat
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+}
+
+d_laamp_last_pirate = { # Jangi Ezbaro
+	8515.12.1 = {
+		liege = 0
+		holder = lineoflastpirate0
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8551.4.26 = {
+		holder = 0
+	}
+}
+
+d_laamp_exiles_of_umbar = {
+	8531.5.1 = {
+		liege = 0
+		holder = lineofcalmacil15
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8607.1.1 = {
+		holder = 0
+	}
+}
+
+d_laamp_caravan_born = {
+	8517.9.2 = {
+		liege = 0
+		holder = lineofhidar17
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8563.2.12 = {
+		holder = 0
+	}
+}
+
+d_laamp_ring_collectors = {
+	8277.7.7 = {
+		liege = 0
+		holder = waroftherohirrim_orc_shank
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8292.1.17 = {
+		holder = 0
+	}
+}
+
+d_laamp_broken_claw = {
+	8277.7.7 = {
+		liege = 0
+		holder = lineborokhlaamp
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8290.12.4 = {
+		holder = 0
+	}
+}
+
+d_laamp_azulzirs_travels = {
+	8533.1.1 = {
+		liege = 0
+		holder = mispirtraveler
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	8590.12.4 = {
+		holder = 0
+	}
+}
+
+d_laamp_azulzirs_travels_roa = {
+	6860.1.1 = {
+		liege = 0
+		holder = mispirtraveler
+		government = landless_adventurer_government
+		succession_laws = { landless_adventurer_succession_law }
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_dlc_feature = roads_to_power }
+				}
+				holder = { destroy_title = prev }
+			}
+			create_landless_adventurer_title_history_effect = yes
+			set_variable = { name = adventurer_creation_reason value = flag:historical }
+		}
+	}
+	7090.12.4 = {
+		holder = 0
+	}
+}

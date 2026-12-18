@@ -1,0 +1,2818 @@
+﻿#####	Thâni-Hazâd (e_thani_hazad)
+####	Zimrathâni (k_zimrathani)
+###		Mispír (d_mispir)
+##		Mispír (c_mispir)
+
+5317 = {	#Mispír (b_mispir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5318 = {	#Tharazârûl (b_tharazarul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5319 = {	#Menelûri (b_meneluri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5320 = {	#Baladûrsâlân (b_baladursalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Zâyanûri (d_zayanuri)
+##	Arûrabad (c_arurabad)
+
+5324 = {	#Arûrabad (b_arurabad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5325 = {	#Akhâsrôth (b_akhasroth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5326 = {	#Zîrâlâzîrân (b_ziralaziran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5327 = {	#Lômanrâthûn (b_lomanrathun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bârânagath (c_baranagath)
+
+5321 = {	#Bârânagath (b_baranagath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5322 = {	#Kadûlântharkân (b_kadulantharkan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5323 = {	#Nûzadûn (b_nuzadun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Mîkurîdêluk (c_mikurideluk)
+
+5328 = {	#Mîkurîdêluk (b_mikurideluk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+}
+
+5329 = {	#Nimrôthazâr (b_nimrothazar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5330 = {	#Khabarân (b_khabaran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Alsarias (d_alsarias)
+##	Alsarias (c_alsarias)
+
+5331 = {	#Alsarias (b_alsarias)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5332 = {	#Kamâtabân (b_kamataban)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5333 = {	#Thûmidar (b_thumidar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5334 = {	#Dûrakil (b_durakil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5354 = {	#Gathilim (b_gathilim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Inzilânûr (c_inzilanur)
+
+5335 = {	#Inzilânûr (b_inzilanur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5336 = {	#Zarâkil (b_zarakil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5337 = {	#Narûthal (b_naruthal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Khôrân (c_khoran)
+
+5338 = {	#Khôrân (b_khoran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5339 = {	#Hamalûn (b_hamalun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5340 = {	#Bashûzim (b_bashuzim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5341 = {	#Rûkabân (b_rukaban)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Zâirânak (c_zairanak)
+
+5353 = {	#Zâirânak (b_zairanak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = mountain_pass_01
+	special_building = mountain_pass_01
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+###	Karasalas (d_karasalas)
+##	Karasalas (c_karasalas)
+
+5342 = {	#Karasalas (b_karasalas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+5343 = {	#Tharadûn (b_tharadun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5344 = {	#Sulumarzôlû (b_sulumarzolu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5345 = {	#Ganathûn (b_ganathun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rôthkadarest (c_rothkadarest)
+
+5346 = {	#Rôthkadarest (b_rothkadarest)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+5347 = {	#Balûthim (b_baluthim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5348 = {	#Kanâthar (b_kanathar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5349 = {	#Thulûnak (b_thulunak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kadar an-Nînroth (c_kadar_an_ninroth)
+
+5350 = {	#Kadar an-Nînroth (b_kadar_an_ninroth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5351 = {	#Khazâra (b_khazara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5352 = {	#Hûrabân (b_huraban)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Drêl (k_drel)
+###	Cheláyana (d_chelayana)
+##	Ainglád (c_ainglad)
+
+5355 = {	#Ainglád (b_ainglad)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	special_building_slot = wonder_hall_of_terilaen
+	special_building = wonder_hall_of_terilaen
+	buildings = {
+		elven_settlement_03
+		elven_forestry_02
+		elven_guild_01
+	}
+}
+
+5356 = {	#Taurengille (b_taurengille)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5357 = {	#Ornekylepe (b_ornekylepe)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5358 = {	#Nenlicuis (b_nenlicuis)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Elenka (c_elenka)
+
+5359 = {	#Elenka (b_elenka)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5360 = {	#Chemenalata (b_chemenalata)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5361 = {	#Rembinanya (b_rembinanya)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Ornekara (c_ornekara)
+
+5362 = {	#Ornekara (b_ornekara)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5363 = {	#Galadártaure (b_galadartaure)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Alabgarda (c_alabgarda)
+
+5364 = {	#Alabgarda (b_alabgarda)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5365 = {	#Thonogarda (b_thonogarda)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5366 = {	#Magitigondo (b_magitigondo)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5367 = {	#Tambokas (b_tambokas)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+###	Cuindore (d_cuindore)
+##	Omengoren (c_omengoren)
+
+5368 = {	#Omengoren (b_omengoren)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5369 = {	#Pedbara (b_pedbara)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5370 = {	#Lawkandore (b_lawkandore)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Cuinen (c_cuinen)
+
+5371 = {	#Cuinen (b_cuinen)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5372 = {	#Laikataw (b_laikataw)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5373 = {	#Nyeleka (b_nyeleka)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Galadutor (c_galadutor)
+
+5374 = {	#Galadutor (b_galadutor)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5375 = {	#Turuktalam (b_turuktalam)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5376 = {	#Arinarat (b_arinarat)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+###	Mêtkhâran (d_metkharan)
+##	Mekhrad (c_mekhrad)
+
+5377 = {	#Kharas Mekhrad (b_kharas_mekhrad)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_mine_01
+	}
+}
+
+5378 = {	#Shaloka (b_shaloka)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5379 = {	#Likhota (b_likhota)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Mitharin (c_mitharin)
+
+5380 = {	#Kharas Mitharin (b_kharas_mitharin)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_mine_01
+	}
+}
+
+5381 = {	#Obal Mitharmin (b_obal_mitharmin)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5382 = {	#Kumbosi (b_kumbosi)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Thambara (c_thambara)
+
+5383 = {	#Thambara (b_thambara)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_mine_01
+	}
+}
+
+5384 = {	#Bajaro (b_bajaro)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Rukwala (c_rukwala)
+
+5385 = {	#Rukwala (b_rukwala)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_agriculture_01
+	}
+}
+
+5386 = {	#Wajisa (b_wajisa)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Gidwama (c_gidwama)
+
+5387 = {	#Gidwama (b_gidwama)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_agriculture_01
+	}
+}
+
+5388 = {	#Rafumi (b_rafumi)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5389 = {	#Sawida (b_sawida)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Lumgira (c_lumgira)
+
+5390 = {	#Lumgira (b_lumgira)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_agriculture_01
+	}
+}
+
+5391 = {	#Mabaro (b_mabaro)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5392 = {	#Wamaja (b_wamaja)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+###	Galádartaure (d_galadartaure)
+##	Delánda (c_delanda)
+
+5393 = {	#Delánda (b_delanda)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5394 = {	#Arnangur (b_arnangur)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5395 = {	#Malbaras (b_malbaras)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Taw Morna (c_taw_morna)
+
+5396 = {	#Taw Morna (b_taw_morna)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5397 = {	#Usukway (b_usukway)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Paladwath (c_paladwath)
+
+5398 = {	#Paladwath (b_paladwath)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_forestry_01
+	}
+}
+
+5399 = {	#Malenda (b_malenda)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Cuirissin (c_cuirissin)
+
+5400 = {	#Cuirissin (b_cuirissin)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	special_building_slot = mountain_pass_01
+	special_building = mountain_pass_01
+	buildings = {
+		elven_settlement_01
+		elven_mine_01
+	}
+}
+
+###	Gimilêth (d_gimileth)
+##	Gimilêth (c_gimileth)
+
+5401 = {	#Gimilêth (b_gimileth)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	special_building_slot = wonder_fa_starwatch
+	special_building = wonder_fa_starwatch
+	buildings = {
+		elven_settlement_03
+		elven_agriculture_02
+		elven_guild_01
+	}
+}
+
+5402 = {	#Kharadukal (b_kharadukal)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5403 = {	#Nimrânûth (b_nimranuth)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Ró-Mollo (c_ro_mollo)
+
+5404 = {	#Ró-Mollo (b_ro_mollo)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_agriculture_01
+	}
+}
+
+5405 = {	#Zarûkhal (b_zarukhal)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+5406 = {	#Thalabêth (b_thalabeth)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Gulûrath (c_gulurath)
+
+5407 = {	#Gulûrath (b_gulurath)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_mine_01
+	}
+}
+
+5408 = {	#Ezalân (b_ezalan)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+##	Nimiphurus (c_nimiphurus)
+
+5409 = {	#Nimiphurus (b_nimiphurus)
+	culture = cuind
+	religion = faith_cuind
+	holding = elven_holding
+	buildings = {
+		elven_settlement_01
+		elven_agriculture_01
+	}
+}
+
+5410 = {	#Ezalânarizar (b_ezalanarizar)
+	culture = cuind
+	religion = faith_cuind
+	holding = none
+}
+
+####	Pel (k_pel)
+###	Pél (d_pel)
+##	Arpél (c_arpel)
+
+5411 = {	#Arpél (b_arpel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5412 = {	#Mirémba (b_miremba)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5413 = {	#Ashayo (b_ashayo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5414 = {	#Nwamala (b_nwamala)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Mujua (c_mujua)
+
+5415 = {	#Mujua (b_mujua)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5416 = {	#Akwase (b_akwase)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5417 = {	#Jengozi (b_jengozi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kwawiri (c_kwawiri)
+
+5418 = {	#Kwawiri (b_kwawiri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5419 = {	#Odunjo (b_odunjo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5420 = {	#Luluma (b_luluma)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Omutano (c_omutano)
+
+5421 = {	#Omutano (b_omutano)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5422 = {	#Irawo (b_irawo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5423 = {	#Kibadili (b_kibadili)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Igiza (c_igiza)
+
+5424 = {	#Igiza (b_igiza)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5425 = {	#Iremide (b_iremide)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5426 = {	#Babayémi (b_babayemi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Mokuba (c_mokuba)
+
+5427 = {	#Mokuba (b_mokuba)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5428 = {	#Nyota (b_nyota)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5429 = {	#Adunni (b_adunni)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Oshwari (d_oshwari)
+##	Kwazuru (c_kwazuru)
+
+5430 = {	#Kwazuru (b_kwazuru)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5431 = {	#Busara (b_busara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5432 = {	#Orunmila (b_orunmila)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ojua (c_ojua)
+
+5433 = {	#Ojua (b_ojua)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5434 = {	#Iléwíde (b_ilew_i_de)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5435 = {	#Ayanfe (b_ayanfe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bwakuta (c_bwakuta)
+
+5436 = {	#Bwakuta (b_bwakuta)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+5437 = {	#Ifedayo (b_ifedayo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5438 = {	#Isimbi (b_isimbi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Barasi (d_barasi)
+##	Shalala (c_shalala)
+
+5439 = {	#Shalala (b_shalala)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5440 = {	#Omolara (b_omolara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5441 = {	#Kijaniro (b_kijaniro)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kwambiri (c_kwambiri)
+
+5442 = {	#Kwambiri (b_kwambiri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5443 = {	#Osogbo (b_osogbo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5444 = {	#Idowu (b_idowu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sukukita (c_sukukita)
+
+5445 = {	#Sukukita (b_sukukita)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5446 = {	#Mazingira (b_mazingira)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Arokwanza (c_arokwanza)
+
+5447 = {	#Arokwanza (b_arokwanza)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5448 = {	#Iléke (b_ileke)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Shanwo (d_shanwo)
+##	Igwanja (c_igwanja)
+
+5449 = {	#Igwanja (b_igwanja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5450 = {	#Olumirin (b_olumirin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5451 = {	#Mirémbe (b_mirembe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Majidodo (c_majidodo)
+
+5452 = {	#Majidodo (b_majidodo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5453 = {	#Ngwafa (b_ngwafa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5454 = {	#Adébisi (b_adebisi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Obishamba (c_obishamba)
+
+5455 = {	#Obishamba (b_obishamba)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		dense_growth
+	}
+}
+
+5456 = {	#Maridadi (b_maridadi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5457 = {	#Isimbiro (b_isimbiro)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Gimilthâni (k_gimilthani)
+###	Kôr Bawiba (d_kor_bawiba)
+##	Ûrulôni (c_uruloni)
+
+5458 = {	#Ûrulôni (b_uruloni)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5459 = {	#Ûrulômîk (b_urulomik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5460 = {	#Mizâmul (b_mizamul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5461 = {	#Durûkân (b_durukan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tôl Turgul (c_tol_turgul)
+
+5462 = {	#Tôl Turgul (b_tol_turgul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+##	Ûrland (c_urland)
+
+5463 = {	#Ûrland (b_urland)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5464 = {	#Izinduthâni (b_izinduthani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5465 = {	#Buzâkâm (b_buzakam)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5466 = {	#Nakhâshân (b_nakhashan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Khôrphazân (c_khorphazan)
+
+5467 = {	#Khôrphazân (b_khorphazan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5468 = {	#Azrakalab (b_azrakalab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5469 = {	#Kibârat (b_kibarat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nimirânthâni (c_nimiranthani)
+
+5470 = {	#Nimirânthâni (b_nimiranthani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+}
+
+5471 = {	#Zarâmûk (b_zaramuk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5472 = {	#Khirûzân (b_khiruzan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Mîkrazôr (d_mikrazor)
+##	Nînêgatân (c_ninegatan)
+
+5473 = {	#Nînêgatân (b_ninegatan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5474 = {	#Badûrîn (b_badurin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5475 = {	#Kâdushân (b_kadushan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bêlhîm (c_belhim)
+
+5476 = {	#Bêlhîm (b_belhim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+}
+
+5477 = {	#Tûrmakhûr (b_turmakhur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Urgîrush (c_urgirush)
+
+5478 = {	#Urgîrush (b_urgirush)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+	}
+}
+
+5479 = {	#Shâkhbâl (b_shakhbal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Zâirazôr (c_zairazor)
+
+5480 = {	#Zâirazôr (b_zairazor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+}
+
+5481 = {	#Durâmûr (b_duramur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5482 = {	#Nakhbîrân (b_nakhbiran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Gimilurush (d_gimilurush)
+##	Kalabânad (c_kalabanad)
+
+5492 = {	#Kalabânad (b_kalabanad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5493 = {	#Zârûlîn (b_zarulin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5494 = {	#Khurâmât (b_khuramat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5495 = {	#Sâibêthadan (b_saibethadan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nashûn (c_nashun)
+
+5483 = {	#Nashûn (b_nashun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5484 = {	#Shurâkâl (b_shurakal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5485 = {	#Zaghûl (b_zaghul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Gulzûr (c_gulzur)
+
+5486 = {	#Gulzûr (b_gulzur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+		dense_growth
+	}
+}
+
+5487 = {	#Azghâna (b_azghana)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Khasharûn (c_khasharun)
+
+5488 = {	#Khasharûn (b_khasharun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+	}
+}
+
+5489 = {	#Bêthazra (b_bethazra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Izmâthar (c_izmathar)
+
+5490 = {	#Izmâthar (b_izmathar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+		dense_growth
+	}
+}
+
+5491 = {	#Ishlûn (b_ishlun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5496 = {	#Dûmâz (b_dumaz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Kharadûnê (k_kharadune)
+###	Inzillôni (d_inzilloni)
+##	Inzillôni (c_inzilloni)
+
+5497 = {	#Inzillôni (b_inzilloni)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5498 = {	#Barûnâm (b_barunam)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5499 = {	#Dadûrîn (b_dadurin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5500 = {	#Cûrdûn (b_curdun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Indilzarest (c_indilzarest)
+
+5501 = {	#Indilzarest (b_indilzarest)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5502 = {	#Karaburûth (b_karaburuth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5503 = {	#Enûzân (b_enuzan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5504 = {	#Fûlâz (b_fulaz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Zîranad (c_ziranad)
+
+5505 = {	#Zîranad (b_ziranad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		dense_growth
+	}
+}
+
+5506 = {	#Harûkîn (b_harukin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5507 = {	#Izgûr (b_izgur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Azrathôn (c_azrathon)
+
+5508 = {	#Azrathôn (b_azrathon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5509 = {	#Kûrzâl (b_kurzal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5510 = {	#Lâzrûg (b_lazrug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Anâthârik (c_anatharik)
+
+5511 = {	#Anâthârik (b_anatharik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		bear_den
+	}
+}
+
+5512 = {	#Orûmân (b_oruman)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5513 = {	#Rûzdûl (b_ruzdul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Rôthârâna (d_rotharana)
+##	Rôthârâna (c_rotharana)
+
+5514 = {	#Rôthârâna (b_rotharana)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5515 = {	#Uzgûlîn (b_uzgulin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5516 = {	#Bûrânîm (b_buranim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tharônbal (c_tharonbal)
+
+5517 = {	#Tharônbal (b_tharonbal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+5518 = {	#Enkûr (b_enkur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5519 = {	#Fûrzân (b_furzan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Azûlzanî (c_azulzani)
+
+5520 = {	#Azûlzanî (b_azulzani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+}
+
+5521 = {	#Minalûri (b_minaluri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5522 = {	#Hazûrîn (b_hazurin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Azlôkad (c_azlokad)
+
+5523 = {	#Azlôkad (b_azlokad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+5524 = {	#Sâzârûn (b_sazarun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5525 = {	#Kûzrâm (b_kuzram)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Azarîdêth (d_azarideth)
+##	Azarîdêth (c_azarideth)
+
+5526 = {	#Azarîdêth (b_azarideth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+##	Zôlûrân (c_zoluran)
+
+5527 = {	#Zôlûrân (b_zoluran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+5528 = {	#Balânûr (b_balanur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5529 = {	#Kivran (b_kivran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Thazlô (c_thazlo)
+
+5530 = {	#Thazlô (b_thazlo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+}
+
+5531 = {	#Zingur (b_zingur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Hôlzôrêth (d_holzoreth)
+##	Hôlzôrêth (c_holzoreth)
+
+5532 = {	#Hôlzôrêth (b_holzoreth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5533 = {	#Zôlûrâneth (b_zoluraneth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5534 = {	#Tharônlôz (b_tharonloz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5535 = {	#Shuvan (b_shuvan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sâzârân (c_sazaran)
+
+5536 = {	#Sâzârân (b_sazaran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5537 = {	#Zhilab (b_zhilab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5538 = {	#Nukhur (b_nukhur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tharkadûr (c_tharkadur)
+
+5539 = {	#Tharkadûr (b_tharkadur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		dense_growth
+	}
+}
+
+5540 = {	#Lôthânth (b_lothanth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5541 = {	#Thakhadar (b_thakhadar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Azûlân (c_azulan)
+
+5542 = {	#Azûlân (b_azulan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5543 = {	#Barhanra (b_barhanra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Azgathâni (d_azgathani)
+##	Zâirazgarâ (c_zairazgara)
+
+5544 = {	#Zâirazgarâ (b_zairazgara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+}
+
+5545 = {	#Râlôrâzôn (b_ralorazon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5546 = {	#Azânkadûlân (b_azankadulan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5547 = {	#Zahiran (b_zahiran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Aganârûkh (c_aganarukh)
+
+5548 = {	#Aganârûkh (b_aganarukh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5549 = {	#Lômani (b_lomani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5550 = {	#Irânthakh (b_iranthakh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Anadûniakhô (c_anaduniakho)
+
+5551 = {	#Anadûniakhô (b_anaduniakho)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5552 = {	#Sâzâkhar (b_sazakhar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5553 = {	#Balazran (b_balazran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dolgûnai (c_dolgunai)
+
+5554 = {	#Dolgûnai (b_dolgunai)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+}
+
+5555 = {	#Kadîltharôn (b_kadiltharon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5556 = {	#Lôzîrul (b_lozirul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Zâyanaglar (c_zayanaglar)
+
+5557 = {	#Zâyanaglar (b_zayanaglar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+5558 = {	#Thazgânbalân (b_thazganbalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5559 = {	#Balathzôlû (b_balathzolu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+####		An-Balkûmagân (k_an_balkumagan)
+###		Marath (d_marath)
+##		Lâiran (c_lairan)
+
+2493 = {	#Zadan an-Adûn (b_zadan_an_adun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+2494 = {	#Kadar an-Phazân (b_kadar_an_phazan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2495 = {	#Gêphazor (b_gephazor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2496 = {	#Rêkhôtan (b_rekhotan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Thadâth (c_thadath)
+
+2498 = {	#Kinêthir (b_kinethir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2499 = {	#Zîlûkazor (b_zilukazor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2500 = {	#Mâigadas (b_maigadas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2501 = {	#Gumukhar (b_gumukhar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Zunên (c_zunen)
+
+2502 = {	#Arasakhûn (b_arasakhun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+2503 = {	#Rumisil (b_rumisil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+2504 = {	#Atakas (b_atakas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2505 = {	#Khêzîr (b_khezir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Adazan (c_adazan)
+
+2506 = {	#Dagukhan (b_dagukhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2507 = {	#Mîmithan (b_mimithan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2508 = {	#Phâirên (b_phairen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Thêru (c_theru)
+
+2509 = {	#Kusâd (b_kusad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+2510 = {	#Urêkhân (b_urekhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2511 = {	#Makhîga (b_makhiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2512 = {	#Arikhathûr (b_arikhathur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Ûrîthâni (d_urithani)
+##		Adûnazâin (c_adunazain)
+
+2513 = {	#Kadar an-Kharadûn (b_kadar_an_kharadun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+2518 = {	#Natuthas (b_natuthas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2519 = {	#Liphîr (b_liphir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2520 = {	#Ukinûn (b_ukinun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Balakizâyan (c_balikazayan)
+
+2514 = {	#Adâirîr (b_adairir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+# 2515 = {	#Ukukas (b_ukukas)	#juke note: title doesnt exist, province ID is used in gondor somewhere
+# 	culture = anbalukkhori
+# 	religion = faith_kings_men_numenorean
+# 	holding = city_holding
+# }
+
+2516 = {	#Khalâd (b_khalad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2517 = {	#Dubâd (b_dubad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Lôgakhi (c_logakhi)
+
+2521 = {	#Thâudisas (b_thaudisas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+2522 = {	#Tibin (b_tibin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2524 = {	#Wasaz (b_wasaz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Thêran (c_theran)
+
+2525 = {	#Thubazor (b_thubazor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+2527 = {	#Kadôdan (b_kadodan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2528 = {	#Pôpidîr (b_popidir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2529 = {	#Burîtan (b_buritan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Khôlath (c_kholath)
+
+2530 = {	#Dugôdân (b_dugodan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+2531 = {	#Gaphûn (b_gaphun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2532 = {	#Marzanor (b_marzanor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Zârathûn (c_zarathun)
+
+2533 = {	#Khâthîr (b_khathir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+2534 = {	#Idûlûn (b_idulun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2536 = {	#Udâiwaz (b_udaiwaz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2537 = {	#Suthêpi (b_suthepi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Ibathir (d_ibathir)
+##		Lâkhisor (c_lakhisor)
+
+2538 = {	#Arônhûr (b_aronhur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2539 = {	#Phabôki (b_phaboki)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2540 = {	#Bêtâbath (b_betabath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Kamôn (c_kamon)
+
+2542 = {	#Zusôr (b_zusor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2543 = {	#Kîmâthi (b_kimathi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2544 = {	#Khâthâpath (b_khathapath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Lûntara (c_luntara)
+
+2546 = {	#Basâd (b_basad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2548 = {	#Pûgur (b_pugur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2549 = {	#Tupin (b_tupin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Thâlara (c_thalara)
+
+2551 = {	#Akhîdazor (b_akhidazor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+2552 = {	#Mithudên (b_mithuden)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2553 = {	#Kapudâd (b_kapudad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2554 = {	#Tizûbûn (b_tizubun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2555 = {	#Dûlôr (b_dulor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Bênthâni (d_benthani)
+##		Kyerna (c_kyerna)
+
+2556 = {	#Qarnêshân (b_qarneshan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+2557 = {	#Zakirith (b_zakirith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2559 = {	#Vêlabêl (b_velabel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Krakând (c_krakand)
+
+2561 = {	#Zevôko (b_zevoko)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+2562 = {	#Mutîzo (b_mutizo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Rayk (c_rayk)
+
+2564 = {	#Mûlâri (b_mulari)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		dense_growth
+	}
+}
+
+2565 = {	#Qiâvên (b_qiaven)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2566 = {	#Qadôzath (b_qadozath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Ostozâl (c_ostozal)
+
+2567 = {	#Krayên (b_krayen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+2568 = {	#Dêlakir (b_delakir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2569 = {	#Tôkir (b_tokir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Vêlashâr (d_velashar)
+##		Brâlishîna (c_bralishina)
+
+2570 = {	#Kolmgara (b_kolmgara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2571 = {	#Mutîfar (b_mutifar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2572 = {	#Bôzarna (b_bozarna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2573 = {	#Gyomiz (b_gyomiz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Mânâgâl (c_managal)
+
+2574 = {	#Dâridish (b_daridish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+2575 = {	#Nyoko (b_nyoko)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Akuzâl (c_akuzal)
+
+2577 = {	#Qamita (b_qamita)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+2578 = {	#Milyêmir (b_milyemir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Rakashâr (c_rakashar)
+
+2580 = {	#Qâshîna (b_qashina)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+2581 = {	#Bîyên (b_biyen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2582 = {	#Hârsâsat (b_harsasat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Mânâman (c_manaman)
+
+2583 = {	#Mûlâkor (b_mulakor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		bear_den
+	}
+}
+
+2584 = {	#Qakor (b_qakor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Dobâraka (d_dobaraka)
+##		Trûlsa (c_trulsa)
+
+2586 = {	#Trûlsahôm (b_trulsahom)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2587 = {	#Ozrêsat (b_ozresat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2588 = {	#Nedilîma (b_nedilima)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Tayalîma (c_tayalima)
+
+2590 = {	#Lasîdish (b_lasidish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+}
+
+2592 = {	#Nedin (b_nedin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2593 = {	#Lalîma (b_lalima)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Asûkis (c_asukis)
+
+2594 = {	#Akuri (b_akuri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+2595 = {	#Pedari (b_pedari)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2597 = {	#Sâd (b_sad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Sâkya (d_sakya)
+##		Vesala (c_vesala)
+
+2598 = {	#Hârsâb (b_harsab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2599 = {	#Râmir (b_ramir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2600 = {	#Shâlîshâr (b_shalishar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Yâkhi (c_yakhi)
+
+2601 = {	#Tragukor (b_tragukor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+2602 = {	#Sâmiyâr (b_samiyar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2603 = {	#Mitâzo (b_mitazo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Biyori (c_biyori)
+
+2604 = {	#Sâmiyôna (b_samiyona)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		spider_nest
+	}
+}
+
+2605 = {	#Veyôrith (b_veyorith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2606 = {	#Vukasin (b_vukasin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Yêrna (c_yerna)
+
+2607 = {	#Qasin (b_qasin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+2608 = {	#Tayayân (b_tayayan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2609 = {	#Mûlâzo (b_mulazo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+

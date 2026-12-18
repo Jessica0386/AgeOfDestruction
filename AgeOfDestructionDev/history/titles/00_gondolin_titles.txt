@@ -1,0 +1,509 @@
+﻿k_gondolin = {
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = 0
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_gondolin = {
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_tumladen = {
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_orfalch_echor = {
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+c_orfalch_echor = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1152.3.2 = { # Existing Sindarin settlement
+		holder = lineofelwe1
+		liege = k_doriath
+		government = elven_government
+		change_development_level = 5
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = d_orfalch_echor
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_gondolin = { # Amon Gwareth, Turgon/Earendil
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = d_gondolin
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_tumladen_b = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineoffingolfin2
+		liege = d_tumladen
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_parth_lavarion = { # Glorfindel, House of the Golden Flower
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofglorfindel
+		liege = d_golden_flower
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_landa_ehtelion = { # Ecthelion, House of the Fountain
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofecthelion
+		liege = d_fountain
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_eithel_ninui = { # Ecthelion, House of the Fountain
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofecthelion
+		liege = d_fountain
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_nambanome = { # Rog, House of the Hammer of Wrath
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofrauggoth
+		liege = d_hammer_of_wrath
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_alquaehtele = { # Tuor
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Royal demesne before the house is established
+		holder = lineoffingolfin2
+		liege = d_gondolin
+		government = elven_government
+		change_development_level = 10
+	}
+	2004.1.1 = { # House of the Wing / Mole established
+		holder = lineofhador10
+		liege = d_wing
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_cunore = { # Egalmoth, House of the Heavenly Arch
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofegalmoth
+		liege = d_heavenly_arch
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_palar_tuilindion = { # Duilin, House of the Swallow
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofduilin
+		liege = d_swallow
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_nandemen = { # Salgant, House of the Harp
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofsalgant
+		liege = d_harp
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_ambor_nolpava = { # Maeglin, arrives in Gondolin
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Royal demesne before the house is established
+		holder = lineoffingolfin2
+		liege = d_gondolin
+		government = elven_government
+		change_development_level = 10
+	}
+	1902.12.2 = { # House of the Wing / Mole established
+		holder = lineoffingolfin6
+		liege = d_mole
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_sad_i_ngaladh = { # Galdor, House of the Tree
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofgaldortree
+		liege = d_tree
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_lossetarma = { # Penlod, House of the Pillar
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofpenlod1
+		liege = d_pillar
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+c_tarmamen = { # Penlod, House of the Tower of Snow
+	1.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	1618.3.20 = { # Gondolin founded
+		holder = lineofpenlod1
+		liege = d_tower_of_snow
+		government = elven_government
+		change_development_level = 10
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+
+d_golden_flower = { # House of the Golden Flower
+	1618.3.20 = { # Gondolin founded
+		holder = lineofglorfindel
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_fountain = { # House of the Fountain
+	1618.3.20 = { # Gondolin founded
+		holder = lineofecthelion
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_hammer_of_wrath = { # House of the Hammer of Wrath
+	1618.3.20 = { # Gondolin founded
+		holder = lineofrauggoth
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_wing = { # House of the Wing
+	2004.1.1 = { # House established
+		holder = lineofhador10
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_heavenly_arch = { # House of the Heavenly Arch
+	1618.3.20 = { # Gondolin founded
+		holder = lineofegalmoth
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_swallow = { # House of the Swallow
+	1618.3.20 = { # Gondolin founded
+		holder = lineofduilin
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_harp = { # House of the Harp
+	1618.3.20 = { # Gondolin founded
+		holder = lineofsalgant
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_mole = { # House of the Mole
+	1902.12.2 = { # House established
+		holder = lineoffingolfin6
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_tree = { # House of the Tree
+	1618.3.20 = { # Gondolin founded
+		holder = lineofgaldortree
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_pillar = { # House of the Pillar
+	1618.3.20 = { # Gondolin founded
+		holder = lineofpenlod1
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}
+
+d_tower_of_snow = { # House of the Tower of Snow
+	1618.3.20 = { # Gondolin founded
+		holder = lineofpenlod1
+		liege = k_gondolin
+		government = elven_government
+	}
+	2012.1.1 = { # Fall of Gondolin
+		holder = 0
+		liege = 0
+	}
+}

@@ -1,0 +1,1283 @@
+﻿#####	Greenwood (e_greenwood)
+####	Lasgalen (k_lasgalen)
+###		Aradhrynd (d_aradhrynd)
+##		Aradhrynd (c_aradhrynd)
+
+3216 = {	#Aradhrynd (b_aradhrynd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3217 = {	#Celebannon (b_celebannon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3218 = {	#Tauriath (b_tauriath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3219 = {	#Taur-i-elen (b_taur_i_elen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3220 = {	#Car Sindarion (b_car_sindarion)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Cerin Arhendhiril (c_cerin_arhendhiril)
+
+3221 = {	#Cerin Arhendhiril (b_cerin_arhendhiril)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3222 = {	#Sîdhadhu (b_sidhadhu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3223 = {	#Carantin (b_carantin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Celon Glossgond (c_celon_glossgond)
+
+3224 = {	#Celon Glossgond (b_celon_glossgond)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3225 = {	#Glindhrynd (b_glindhrynd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Car Rusc (c_car_rusc)
+
+3226 = {	#Car Rusc (b_car_rusc)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+3227 = {	#Bar Felagund (b_bar_felagund)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tirduin (c_tirduin)
+
+3228 = {	#Tirduin (b_tirduin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+3229 = {	#Taur-nu-rídhas (b_taur_nu_ridhas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3230 = {	#Taur-nu-aran (b_taur_nu_aran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Neldoreth (c_neldoreth)
+
+3231 = {	#Neldoreth (b_neldoreth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_greenwood
+	special_building = wonder_fa_greenwood
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3232 = {	#Thaunrad (b_thaunrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3233 = {	#Thôn Ruist (b_thon_ruist)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3234 = {	#Taeg Dîn (b_taeg_din)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Arodsenn (c_arodsenn)
+
+3235 = {	#Arodsenn (b_arodsenn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3236 = {	#Talventhad (b_talventhad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3237 = {	#Thaunbar (b_thaunbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3238 = {	#Taur-nu-arod (b_taur_nu_arod)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Taurduin (d_taurduin)
+##	Haudh-en-Aiganaur (c_haudh_en_aiganaur)
+
+3255 = {	#Haudh-en-Aiganaur (b_haudh_en_aiganaur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3253 = {	#Calensir (b_calensir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3257 = {	#Amon Caranlas (b_amon_caranlas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3258 = {	#Laegcor (b_laegcor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tham Aeldir (c_tham_aeldir)
+
+3254 = {	#Tham Aeldir (b_tham_aeldir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+3256 = {	#Aewendor (b_aewendor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3241 = {	#Aewenaedh (b_aewenaedh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tham Taerdol (c_tham_taerdol)
+
+3252 = {	#Tham Taerdol (b_tham_taerdol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+3261 = {	#Arasdor (b_arasdor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Torech Emel (c_torech_emel)
+
+3260 = {	#Torech Emel (b_torech_emel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3250 = {	#Tholkát (b_tholkat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3251 = {	#Faroth Bar (b_faroth_bar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3262 = {	#Celebrynd (b_celebrynd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Taur-nu-Fuin (d_taur_nu_fuin)
+##	Caras Tilion (c_caras_tilion)
+
+3239 = {	#Caras Tilion (b_caras_tilion)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3240 = {	#Loeglond (b_loeglond)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3244 = {	#Taur Dîn (b_taur_din)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Esglador (c_esglador)
+
+3242 = {	#Esglador (b_esglador)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		spider_nest
+	}
+}
+
+3243 = {	#Esglafen (b_esglafen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Orod Men (c_orod_men)
+
+3246 = {	#Orod Men (b_orod_men)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3245 = {	#Glad Thaw (b_glad_thaw)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Orod Annon (c_orod_annon)
+
+3247 = {	#Orod Annon (b_orod_annon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		dense_growth
+	}
+}
+
+##	Nan Gulduin (c_nan_gulduin)
+
+3248 = {	#Lursadh (b_lursadh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+3259 = {	#Lurraw (b_lurraw)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3249 = {	#Midh Nordhi (b_midh_nordhi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Emyn-i-firith (d_emyn_i_firith)
+##	Amarthrynd (c_amarthrynd)
+
+3264 = {	#Amarthrynd (b_amarthrynd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3265 = {	#Tiriamen (b_tiriamen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3266 = {	#Ost Lebethron (b_ost_lebethron)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3184 = {	#Iaurmen (b_iaurmen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Edhelmen (c_edhelmen)
+
+3280 = {	#Edhelmen (b_edhelmen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3281 = {	#Barnmen (b_barnmen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3282 = {	#Angolmen (b_angolmen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Eryn Ivann (c_eryn_ivann)
+
+3270 = {	#Eryn Ivann (b_eryn_ivann)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+3269 = {	#Lasglindrâd (b_lasglindrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3267 = {	#Pechdor (b_pechdor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Linnathôn (c_linnathon)
+
+3268 = {	#Linnathôn (b_linnathon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		spider_nest
+	}
+}
+
+3271 = {	#Sedhann (b_sedhann)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3272 = {	#Laewaglann (b_laewaglann)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Forbardh (c_forbardh)
+
+3278 = {	#Forbardh (b_forbardh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+}
+
+3274 = {	#Celulaeg (b_celulaeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3273 = {	#Lostalúth (b_lostaluth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3279 = {	#Arod Taeg (b_arod_taeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Elenfen (c_elenfen)
+
+3263 = {	#Elenfen (b_elenfen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+		dense_growth
+	}
+}
+
+##	Mornrad (c_mornrad)
+
+3285 = {	#Mornrad (b_mornrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+###	Nivrim (d_nivrim)
+##	Beraland (c_beraland)
+
+3275 = {	#Velmarhal (b_velmarhal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3276 = {	#Beraland (b_beraland)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+#	Girchirion (c_girchirion)
+
+3277 = {	#Girchirion (b_girchirion)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3283 = {	#Canas Calenpin (b_canas_calenpin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+#	Gudmarhalle (c_gudmarhalle)
+
+3284 = {	#Gudmarhalle (b_gudmarhalle)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3286 = {	#Hrigg Vidukuni (b_hrigg_vidukuni)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+####	Angáladh (k_angaladh)
+###	Dûndaedelu (d_dundaedelu)
+##	Taurongobel (c_taurongobel)
+
+3295 = {	#Taurongobel (b_taurongobel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3296 = {	#Arodgaladh (b_arodgaladh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3297 = {	#Galadbrynd (b_galadbrynd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dunmen-i-Naugrim (c_dunmen_i_naugrim)
+
+3298 = {	#Dunmen-i-Naugrim (b_dunmen_i_naugrim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+3299 = {	#Râdlaeth (b_radlaeth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tauronrâd (c_tauronrad)
+
+3301 = {	#Tauronrâd (b_tauronrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		bear_den
+	}
+}
+
+3302 = {	#Tumsarna (b_tumsarna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Talan Pengron (c_talan_pengron)
+
+3303 = {	#Talan Pengron (b_talan_pengron)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3304 = {	#Sarn Goriwing (b_sarn_goriwing)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3305 = {	#Haradglân (b_haradglan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Cor Tauraglor (c_cor_tauraglor)
+
+3306 = {	#Cor Tauraglor (b_cor_tauraglor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		wolf_den
+	}
+}
+
+3307 = {	#Gwainlant (b_gwainlant)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3308 = {	#Aewsad (b_aewsad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Angáladh Rhûnen (d_angaladh_rhunen)
+##	Eryn Aelin (c_eryn_aelin)
+
+3309 = {	#Eryn Aelin (b_eryn_aelin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3310 = {	#Ost Aelin (b_ost_aelin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3311 = {	#Aelinrad (b_aelinrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Minas Thoron (c_minas_thoron)
+
+3312 = {	#Minas Thoron (b_minas_thoron)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		spider_nest
+	}
+}
+
+3313 = {	#Thoronsarch (b_thoronsarch)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3314 = {	#Piren Gonn (b_piren_gonn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Râd Angálaladh (c_rad_angaladh)
+
+3315 = {	#Amrâd Angálaladh (b_amrad_angaladh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3316 = {	#Dunrâd Angálaladh (b_dunrad_angaladh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Gond Bangath (c_gond_bangath)
+
+3317 = {	#Gond Bangath (b_gond_bangath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		bear_den
+	}
+}
+
+3318 = {	#Ceber Caraes (b_ceber_caraes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3319 = {	#Taur Morutih (b_taur_morutih)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Men-i-Naugrim (d_men_i_naugrim)
+##	Senn-i-Naugrim (c_senn_i_naugrim)
+
+3320 = {	#Ost Ilmaryen (b_ost_ilmaryen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3321 = {	#Senn-i-Naugrim (b_senn_i_naugrim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3322 = {	#Ceber Fanuin (b_ceber_fanuin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Medelarnis (c_medelarnis)
+
+3323 = {	#Medelarnis (b_medelarnis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3324 = {	#Galbrethiel (b_galbrethiel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rhumen-i-Naugrim (c_rhumen_i_naugrim)
+
+3325 = {	#Rhumen-i-Naugrim (b_rhumen_i_naugrim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3326 = {	#Dolentir (b_dolentir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Enedhmen-i-Naugrim (c_enedhmen_i_naugrim)
+
+3327 = {	#Enedhmen-i-Naugrim (b_enedhmen_i_naugrim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+		bear_den
+	}
+}
+
+3328 = {	#Mellonbar (b_mellonbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3329 = {	#Talan Banga (b_talan_banga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Taurannon (c_taurannon)
+
+3330 = {	#Taurannon (b_taurannon)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+3331 = {	#Tauronim (b_tauronim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nidurn (c_nidurn)
+
+3332 = {	#Nidurn (b_nidurn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+3333 = {	#Torech Ungol (b_torech_ungol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3334 = {	#Gurucriss (b_gurucriss)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Carag Thoroth (c_carag_thoroth)
+
+3335 = {	#Carag Thoroth (b_carag_thoroth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3336 = {	#Emyn Rachas (b_emyn_rachas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3337 = {	#Emyn Meth (b_emyn_meth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Amon Lanc (k_amon_lanc)
+###	Amon Lanc (d_amon_lanc)
+##	Amon Lanc (c_amon_lanc)
+
+3338 = {	#Amon Lanc ~ Dol Guldur (b_amon_lanc)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_amon_lanc
+	special_building = wonder_fa_amon_lanc
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3339 = {	#Fennas Lanc (b_fennas_guldur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3340 = {	#Pêl Úmarth (b_pel_umarth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3341 = {	#Smalug (b_smalug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3342 = {	#Gathburz (b_gathburz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Gorogrod (c_gorogrod)
+
+3343 = {	#Gorogrod (b_gorogrod)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3344 = {	#Burganstath (b_burganstath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3345 = {	#Lughâsh (b_lughash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dimbar (c_dimbar)
+
+3346 = {	#Dimbar (b_dimbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		spider_nest
+	}
+}
+
+3347 = {	#Emyn Lûm (b_emyn_lum)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3348 = {	#Taur Morvitch (b_taur_morvitch)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Barad Angol (c_barad_angol)
+
+3349 = {	#Barad Angol (b_barad_angol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3350 = {	#Garmadh Maudhûl (b_garmadh_maudhul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3351 = {	#Lithuitelu (b_lithuitelu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3352 = {	#Sad Doldur (b_sad_doldur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Naerorn (c_naerorn)
+
+3353 = {	#Naerorn (b_naerorn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3354 = {	#Lugdûm (b_lugdum)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3355 = {	#Hongol (b_hongol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3356 = {	#Lagúrz Lug (b_lagurz_lug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Gwath Anglennol (d_gwath_anglennol)
+##	Gwathrad (c_gwathrad)
+
+3357 = {	#Gwathrad (b_gwathrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		spider_nest
+	}
+}
+
+3358 = {	#Elenechor (b_elenchor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3359 = {	#Thurinbar (b_thurinbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Thôn Gwaeren (c_thon_gwaeren)
+
+3360 = {	#Thôn Gwaeren (b_thon_gwaeren)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3361 = {	#Anannbardh (b_anannbardh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3362 = {	#Thibin Fû (b_thibin_fu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3363 = {	#Tirnenbar (b_tirnenbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Emyn Dúlin (c_emyn_dulin)
+3364 = {	#Emyn Dúlin (b_emyn_dulin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+3365 = {	#Dúlindor (b_dulindor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Taur-e-Ndaedlos (d_taur_e_ndaedlos)
+##	Galbrethin (c_galbrethin)
+
+3366 = {	#Galbrethin (b_galbrethin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		spider_nest
+	}
+}
+
+3367 = {	#Bainlaw (b_bainlaw)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3368 = {	#Gelirdôr (b_gelirdor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Barad Dolni (c_barad_dolni)
+
+3369 = {	#Barad Dolni (b_barad_dolni)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3370 = {	#Ost-in-gil (b_ost_in_gil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tawaroth (c_tawaroth)
+
+3371 = {	#Tawaroth (b_tawaroth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+		bear_den
+	}
+}
+
+3372 = {	#Tawinlag (b_tawinlag)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3373 = {	#Dor Lhingvar (b_dor_lhingvar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tharlag (c_tharlag)
+
+3375 = {	#Tharlag (b_tharlag)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+3376 = {	#Aglor Medui (b_aglor_medui)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Minas Raug (c_minas_raug)
+
+1225 = {	#Minas Raug (b_minas_raug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+3374 = {	#Daerungol Taur (b_daerungol_taur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+

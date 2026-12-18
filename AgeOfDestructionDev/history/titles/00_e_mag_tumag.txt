@@ -1,0 +1,5963 @@
+﻿d_tamska_main = { # Head of Faith
+	# Line of Veryana
+	5410.6.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+		succession_laws = { tamska_succession_law }
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = { # Decline of the Tamskas begins
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+	# Line of Ayanura
+	8515.9.2727 = { # After a series of incompetent Tamskas, though doing well economically, the realm is politically fractured
+		holder = linetamska186
+	}
+}
+
+e_mag_tumag = {
+	# Line of Veryana
+	5443.1.11 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		# succession_laws = { tamska_elective_succession_law }
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	6881.3.2121 = { # Valake Civil War
+		holder = 0
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+	# Line of Ayanura
+	8515.9.2727 = {
+		holder = linetamska186
+	}
+}
+
+# Valake Civil War Factions
+e_tamska_valake = { # Tamska Valake Supporters
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		holder = 0
+	}
+}
+e_tamska_anjiru = { # Tamska Ânjiru Supporters
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska66
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		holder = 0
+	}
+}
+
+k_korul = {
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = { # Becomes very powerful during her Regency over Ngelem
+		holder = linesajuumi6
+		liege = e_mag_tumag
+		de_jure_liege = e_mag_tumag
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+
+k_putorak = { # Temporary Wanua Kingdom on the Tumag coast taking advantage of the Tamska civil war to break away
+	6840.1.2323 = {
+		holder = lineasumi5 #Lomari
+		government = wanua_government
+	}
+	6871.5.2323 = {
+		holder = lineasumi7 #Adese
+	}
+	6898.9.2121 = {
+		holder = lineasumi9 #Sikawa
+	}
+	6900.4.77 = {
+		holder = 0
+	}
+}
+
+##### Twin Kingdoms of Mag and Tumag
+k_mag = {
+	# Line of Veryana
+	5443.1.11 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		# succession_laws = { tamska_elective_succession_law }
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	6881.3.2121 = { # Valake Civil War
+		holder = 0
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+	# Line of Ayanura
+	8515.9.2727 = {
+		holder = linetamska186
+	}
+}
+k_tumag = {
+	# Line of Veryana
+	5443.1.11 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		# succession_laws = { tamska_elective_succession_law }
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	6881.3.2121 = { # Valake Civil War
+		holder = 0
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+	# Line of Ayanura
+	8515.9.2727 = {
+		holder = linetamska186
+	}
+}
+
+####	Mag (k_mag)
+###	Ugab Mag (d_ugab_mag)
+d_ugab_mag = {
+	6714.10.88 = {
+		holder = lineakosa1 #Sikawa
+	}
+	6792.6.33 = {
+		holder = lineakosa3 #Kiwani
+	}
+	6804.7.66 = {
+		holder = lineakosa5 #Adanaya
+	}
+	6866.8.1212 = { # RoA ruler
+		holder = lineakosa7 #Valeya
+	}
+	6919.11.1111 = {
+		holder = lineakosa9 #Gayode
+	}
+	6956.5.1313 = {
+		holder = 0
+	}
+	# Dynasty of Amadi
+	8370.1.11 = {
+		holder = lineadamier5
+		liege = e_mag_tumag
+	}
+	8383.12.33 = {
+		holder = lineadamier7
+	}
+	8413.3.1515 = {
+		holder = lineadamier12
+	}
+	# Dynasty of Vasa
+	8441.7.1616 = { # Voted due to Tamska Blood
+		holder = linevasa1
+	}
+	# Dynasty of Inawa
+	8481.8.2626 = { # Voted due to relation to Adamier
+		holder = lineinawa3
+	}
+	8483.12.22 = {
+		holder = lineinawa5
+	}
+	8526.10.2323 = {
+		holder = lineinawa7
+	}
+}
+c_akos = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 12
+	}
+	6714.10.88 = {
+		holder = lineakosa1 #Sikawa
+	}
+	6792.6.33 = {
+		holder = lineakosa3 #Kiwani
+	}
+	6804.7.66 = {
+		holder = lineakosa5 #Adanaya
+	}
+	6866.8.1212 = { # RoA ruler
+		holder = lineakosa7 #Valeya
+	}
+	6919.11.1111 = {
+		holder = lineakosa9 #Gayode
+	}
+	8000.1.11 = {
+		holder = lineofnanege1
+		liege = e_mag_tumag
+	}
+	8040.2.77 = {
+		holder = lineofnanege2
+	}
+	8073.2.66 = {
+		holder = lineofnanege4
+	}
+	8108.11.1313 = {
+		holder = lineofnanege10
+	}
+	8131.1.2222 = {
+		holder = lineofnanege17
+	}
+	8167.7.1919 = {
+		holder = lineofnanege22
+	}
+	8183.10.1515 = { #Dynasty of Akos
+		holder = lineofakos1
+		liege = e_mag_tumag
+	}
+	8239.11.1212 = {
+		holder = lineofakos2
+	}
+	8280.1.1313 = {
+		holder = lineofakos3
+	}
+
+	# Dynasty of Amadi
+	8370.1.11 = {
+		holder = lineadamier5
+		liege = d_ugab_mag
+	}
+	8383.12.33 = {
+		holder = lineadamier7
+	}
+	8413.3.1515 = {
+		holder = lineadamier12
+	}
+	# Dynasty of Vasa
+	8441.7.1616 = {
+		holder = linevasa1
+	}
+	# Dynasty of Inawa
+	8481.8.2626 = {
+		holder = lineinawa3
+	}
+	8483.12.22 = {
+		holder = lineinawa5
+	}
+	8526.10.2323 = {
+		holder = lineinawa7
+	}
+}
+c_gepelek = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 7
+	}
+	6714.10.88 = {
+		holder = lineakosa1 #Sikawa
+	}
+	6792.6.33 = {
+		holder = lineakosa3 #Kiwani
+	}
+	6804.7.66 = {
+		holder = lineakosa5 #Adanaya
+	}
+	6866.8.1212 = { # RoA ruler
+		holder = lineakosa7 #Valeya
+	}
+	6919.11.1111 = {
+		holder = lineakosa9 #Gayode
+	}
+	8000.1.11 = {
+		holder = lineofnanege1
+		liege = e_mag_tumag
+	}
+	8040.2.77 = {
+		holder = lineofnanege2
+	}
+	8073.2.66 = {
+		holder = lineofugowadig1
+	}
+	8118.12.11 = {
+		holder = lineofugowadig2
+	}
+	8176.11.1212 = {
+		holder = lineofugowadig1a1
+	}
+	8185.11.1212 = {
+		holder = lineofugowadig1a2
+	}
+	8209.7.1818 = {
+		holder = lineofugowadig1a3
+	}
+	8235.7.1818 = {
+		holder = lineofugowadig1a4
+	}
+	8286.1.1414 = {
+		holder = lineofugowadig1a5
+	}
+	8286.6.11 = {
+		holder = lineofugowadig1a2a3
+		liege = d_chupiga_deg
+	}
+	8300.10.11 = {
+		holder = lineofugowadig1a5
+	}
+	8310.3.1515 = {
+		holder = lineofugowadig1a6
+	}
+	8316.3.1515 = {
+		holder = lineofugowadig1a7
+	}
+	8333.1.1414 = {
+		holder = lineofugowadig1a8
+	}
+	8378.1.1414 = {
+		holder = lineofugowadig1a9
+	}
+
+	# Dynasty of Inawa
+	8420.1.11 = {
+		holder = lineinawa1
+		liege = d_ugab_mag
+	}
+	8460.4.1616 = {
+		holder = lineinawa3
+	}
+	8483.12.22 = {
+		holder = lineinawa21
+	}
+	8503.1.11 = { # Chupiga Deg secedes from Twin Realms
+		liege = d_chupiga_deg
+	}
+	8530.6.11 = {
+		holder = lineinawa23
+	}
+}
+c_ongekan = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 10
+	}
+	6714.10.88 = {
+		holder = lineakosa1 #Sikawa
+	}
+	6792.6.33 = {
+		holder = lineakosa3 #Kiwani
+	}
+	6804.7.66 = {
+		holder = lineakosa5 #Adanaya
+	}
+	6866.8.1212 = { # RoA ruler
+		holder = lineakosa7 #Valeya
+	}
+	6919.11.1111 = {
+		holder = lineakosa9 #Gayode
+	}
+
+	8000.1.11 = {
+		holder = lineofoluji1
+		liege = e_mag_tumag
+	}
+	8014.3.1515 = {
+		holder = lineofoluji4
+	}
+	8058.1.2727 = {
+		holder = lineofoluji3
+	}
+	8069.4.99 = {
+		holder = lineofoluji12
+	}
+	8110.9.1010 = {
+		holder = lineofoluji13
+	}
+	8147.8.11 = {
+		holder = lineofoluji19
+	}
+	8188.5.1212 = {
+		holder = lineofoluji24
+	}
+	8195.1.1818 = {
+		holder = lineofoluji34
+	}
+	8243.6.44 = { # Dynasty of Amadi
+		holder = lineadamier1
+		liege = e_mag_tumag
+	}
+	8304.7.99 = {
+		holder = lineadamier3
+	}
+	8361.9.1212 = {
+		holder = lineadamier5
+		liege = d_ugab_mag
+	}
+	8383.12.33 = {
+		holder = lineadamier7
+	}
+	8413.3.1515 = {
+		holder = lineadamier12
+	}
+	8441.7.1616 = {
+		holder = lineadamier13
+	}
+	8447.1.2626 = {
+		holder = lineadamier13son
+	}
+	# Dynasty of Inawa
+	8481.8.2727 = {
+		holder = lineinawa3
+	}
+	8483.12.22 = {
+		holder = lineinawa5
+	}
+	8526.10.2323 = {
+		holder = lineinawa7
+	}
+}
+c_ugab_vasa = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 10
+	}
+	6721.12.2727 = {
+		holder = linejanili1 #Ayadele
+	}
+	6800.3.1717 = {
+		holder = linejanili3 #Yoside
+	}
+	6824.12.88 = {
+		holder = linejanili5 #Jolene
+	}
+	6861.4.2424 = { # RoA ruler
+		holder = linejanili7 #Emake
+	}
+	6888.4.1010 = {
+		holder = linejanili9 #Dowali
+	}
+	6938.12.1717 = {
+		holder = linejanili11 #Vamire
+	}
+
+	8000.1.11 = {
+		holder = lineofoluji1
+		liege = e_mag_tumag
+	}
+	8014.3.1515 = {
+		holder = lineofoluji4
+	}
+	8058.1.2727 = {
+		holder = lineofoluji3
+	}
+	8069.4.99 = {
+		holder = lineofoluji12
+	}
+	8110.9.1010 = {
+		holder = lineofoluji13
+	}
+	8147.8.11 = {
+		holder = lineofoluji19
+	}
+	8188.5.1212 = {
+		holder = lineofoluji24
+	}
+	8195.1.1818 = {
+		holder = lineofoluji34
+	}
+	8243.6.44 = {
+		holder = lineofoluji35
+	}
+	8245.12.11 = { # Dynasty of Vasa
+		holder = peasantleaderugabvasa1 # Seke
+		liege = e_mag_tumag
+	}
+	8316.1.11 = {
+		holder = peasantleaderugabvasa2 # Onike
+	}
+	8359.12.33 = {
+		holder = peasantleaderugabvasa3 # Siyoma
+	}
+	8401.8.1414 = {
+		holder = peasantleaderugabvasa3a1 # Ruseke
+	}
+	8406.12.1818 = {
+		holder = peasantleaderugabvasa3a2 # Seke II
+	}
+	8432.6.1313 = {
+		holder = linevasa1 #Siyoma II
+		liege = d_ugab_mag
+	}
+	8491.8.2626 = {
+		holder = linevasa3 #Igo
+	}
+}
+c_sa_taji = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 9
+	}
+	6721.12.2727 = {
+		holder = linejanili1 #Ayadele
+	}
+	6800.3.1717 = {
+		holder = linejanili3 #Yoside
+	}
+	6824.12.88 = {
+		holder = linejanili5 #Jolene
+	}
+	6861.4.2424 = { # RoA ruler
+		holder = linejanili7 #Emake
+	}
+	6888.4.1010 = {
+		holder = linejanili9 #Dowali
+	}
+	6938.12.1717 = {
+		holder = linejanili11 #Vamire
+	}
+	8000.1.11 = {
+		holder = lineofsaruka1
+		liege = e_mag_tumag
+	}
+	8033.9.2020 = {
+		holder = lineofsaruka2
+	}
+	8053.5.2121 = {
+		holder = lineofsaruka6
+	}
+	8094.5.1313 = {
+		holder = lineofsaruka11
+	}
+	8134.11.55 = {
+		holder = lineofsaruka15
+	}
+	8147.1.1515 = {
+		holder = lineofsaruka20
+	}
+	8173.9.77 = {
+		holder = lineofsaruka24
+	}
+	8192.10.2525 = {
+		holder = lineofsaruka29
+	}
+	# Dynasty of Amadi
+	8228.10.88 = {
+		holder = lineadamier1
+		liege = e_mag_tumag
+	}
+	8304.7.99 = {
+		holder = lineadamier3
+	}
+	8361.9.1212 = {
+		holder = lineadamier5
+	}
+	8383.12.33 = {
+		holder = lineadamier15
+	}
+	8410.9.2828 = {
+		holder = lineadamier17
+	}
+	# Dynasty of Vasa
+	8451.4.2222 = {
+		holder = linevasa1 #Siyoma
+	}
+	8491.8.2626 = {
+		holder = linevasa3 #Igo
+	}
+}
+
+###	Chupiga Deg (d_chupiga_deg)
+d_chupiga_deg = {
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6699.1.1111 = {
+		holder = linetainumi1 #Gewani
+	}
+	6783.2.2222 = {
+		holder = linetainumi3 #Furani
+	}
+	6803.10.88 = {
+		holder = linetainumi5 #Gayode
+	}
+	6842.1.1919 = {
+		holder = linetainumi7 #Gayode
+	}
+	6866.2.99 = { # RoA ruler
+		holder = linetainumi9 #Samure
+	}
+	6894.1.1212 = {
+		holder = linetainumi11 #Adanaya
+	}
+	6904.4.1515 = {
+		holder = 0
+	}
+	8062.1.1414 = {
+		holder = lineofugowadig1
+		liege = e_mag_tumag
+	}
+	8118.12.11 = {
+		holder = lineofugowadig2
+	}
+	8176.11.1212 = {
+		holder = lineofugowadig1a1
+	}
+	8185.11.1212 = {
+		holder = lineofugowadig1a2
+	}
+	8209.7.1818 = {
+		holder = lineofugowadig1a3
+	}
+	8235.7.1818 = {
+		holder = lineofugowadig1a4
+	}
+	8286.1.1414 = {
+		holder = lineofugowadig1a5
+	}
+	8310.3.1515 = {
+		holder = lineofugowadig1a6
+	}
+	8316.3.1515 = {
+		holder = lineofugowadig1a7
+	}
+	8333.1.1414 = {
+		holder = lineofugowadig1a8
+	}
+	8378.1.1414 = {
+		holder = lineofugowadig1a9
+	}
+	8425.1.1414 = {
+		holder = lineofugowadig1a10
+	}
+	8469.1.1414 = {
+		holder = lineinawa4
+	}
+
+	# Dynasty of Inawa
+	8503.1.11 = { # Chupiga Deg secedes from Twin Realms
+		holder = lineinawa21
+		liege = 0
+	}
+	8530.6.11 = {
+		holder = lineinawa23
+	}
+}
+c_fupudeg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6699.1.1111 = {
+		holder = linetainumi1 #Gewani
+	}
+	6783.2.2222 = {
+		holder = linetainumi3 #Furani
+	}
+	6803.10.88 = {
+		holder = linetainumi5 #Gayode
+	}
+	6842.1.1919 = {
+		holder = linetainumi7 #Gayode
+	}
+	6866.2.99 = { # RoA ruler
+		holder = linetainumi9 #Samure
+	}
+	6894.1.1212 = {
+		holder = linetainumi11 #Adanaya
+	}
+	8062.1.1414 = {
+		holder = lineofugowadig1
+	}
+	8118.12.11 = {
+		holder = lineofugowadig2
+	}
+	8176.11.1212 = {
+		holder = lineofugowadig1a1
+	}
+	8185.11.1212 = {
+		holder = lineofugowadig1a2
+	}
+	8209.7.1818 = {
+		holder = lineofugowadig1a3
+	}
+	8235.7.1818 = {
+		holder = lineofugowadig1a4
+	}
+	8286.1.1414 = {
+		holder = lineofugowadig1a6
+		liege = d_chupiga_deg
+	}
+	8316.3.1515 = {
+		holder = lineofugowadig1a7
+	}
+	8333.1.1414 = {
+		holder = lineofugowadig1a8
+	}
+	8378.1.1414 = {
+		holder = lineofugowadig1a9
+	}
+	8425.1.1414 = {
+		holder = lineofugowadig1a10
+	}
+	8469.1.1414 = {
+		holder = lineinawa4
+	}
+
+	# Dynasty of Inawa
+	8503.1.11 = { # Chupiga Deg secedes from Twin Realms
+		holder = lineinawa21
+		liege = d_chupiga_deg
+	}
+	8530.6.11 = {
+		holder = lineinawa23
+	}
+}
+c_chupiga_deg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6699.1.1111 = {
+		holder = linetainumi1 #Gewani
+	}
+	6783.2.2222 = {
+		holder = linetainumi3 #Furani
+	}
+	6803.10.88 = {
+		holder = linetainumi5 #Gayode
+	}
+	6842.1.1919 = {
+		holder = linetainumi7 #Gayode
+	}
+	6866.2.99 = { # RoA ruler
+		holder = linetainumi9 #Samure
+	}
+	6894.1.1212 = {
+		holder = linetainumi11 #Adanaya
+	}
+	8062.1.1414 = {
+		holder = lineofugowadig1
+	}
+	8118.12.11 = {
+		holder = lineofugowadig2
+	}
+	8176.11.1212 = {
+		holder = lineofugowadig1a1
+	}
+	8185.11.1212 = {
+		holder = lineofugowadig1a2
+	}
+	8209.7.1818 = {
+		holder = lineofugowadig1a3
+	}
+	8235.7.1818 = {
+		holder = lineofugowadig1a4
+	}
+
+	8276.3.1515 = {
+		holder = lineofosikogasek10 #U_U_mnyado
+	}
+	8286.3.1818 = {
+		holder = lineofosikogasek15 #U_U_mluda
+	}
+
+	# Dynasty of Inawa
+	8420.1.11 = {
+		holder = lineinawa1
+		liege = d_ugab_mag
+	}
+	8460.4.1616 = {
+		holder = lineinawa3
+	}
+	8483.12.22 = {
+		holder = lineinawa21
+	}
+	8503.1.11 = { # Chupiga Deg secedes from Twin Realms
+		liege = d_chupiga_deg
+	}
+	8530.6.11 = {
+		holder = lineinawa23
+	}
+}
+c_fugowil = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 8
+	}
+	6705.2.44 = {
+		holder = linechupanga1 #Furani
+	}
+	6784.5.2424 = {
+		holder = linechupanga3 #Fumanya
+	}
+	6818.7.1313 = {
+		holder = linechupanga5 #Folami
+	}
+	6865.5.1111 = {
+		holder = linechupanga7 #Gelesi
+	}
+	6880.4.2323 = { # RoA ruler
+		holder = linechupanga9 #Gayode
+	}
+	8062.1.1414 = {
+		holder = lineofugowadig1
+	}
+	8118.12.11 = {
+		holder = lineofugowadig2
+	}
+	8176.11.1212 = {
+		holder = lineofugowadig1a1
+	}
+	8185.11.1212 = {
+		holder = lineofugowadig1a2
+	}
+	8209.7.1818 = {
+		holder = lineofugowadig1a3
+	}
+	8235.7.1818 = {
+		holder = lineofugowadig1a4
+	}
+	8286.1.1414 = {
+		holder = lineofugowadig1a5
+	}
+	8310.3.1515 = {
+		holder = lineofugowadig1a6
+	}
+	8316.3.1515 = {
+		holder = lineofugowadig1a7
+	}
+	8333.1.1414 = {
+		holder = lineofugowadig1a8
+	}
+	8378.1.1414 = {
+		holder = lineofugowadig1a9
+	}
+	8425.1.1414 = {
+		holder = lineofugowadig1a10
+	}
+	8469.1.1414 = {
+		holder = lineinawa4
+	}
+
+	# Dynasty of Inawa
+	8503.1.11 = { # Chupiga Deg secedes from Twin Realms
+		holder = lineinawa21
+		liege = d_chupiga_deg
+	}
+	8530.6.11 = {
+		holder = lineinawa23
+	}
+}
+
+###	Rusekân (d_rusekan)
+d_rusekan = {
+	6695.8.99 = {
+		holder = linesekani1 #Mikani
+	}
+	6766.4.2828 = {
+		holder = linesekani3 #Adela
+	}
+	6795.11.11 = {
+		holder = linesekani5 #Gelesi
+	}
+	6831.1.2626 = {
+		holder = linesekani7 #Senari
+	}
+	6854.4.2727 = {
+		holder = linesekani9 #Adana
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6882.8.77 = { # RoA ruler
+		holder = linesekani12 #Haware
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		holder = 0
+		liege = 0
+	}
+
+}
+c_rusekak = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 11
+	}
+	6695.8.99 = {
+		holder = linesekani1 #Mikani
+	}
+	6766.4.2828 = {
+		holder = linesekani3 #Adela
+	}
+	6795.11.11 = {
+		holder = linesekani5 #Gelesi
+	}
+	6831.1.2626 = {
+		holder = linesekani7 #Senari
+	}
+	6854.4.2727 = {
+		holder = linesekani9 #Adana
+	}
+	6882.8.77 = { # RoA ruler
+		holder = linesekani12 #Haware
+	}
+	8000.1.11 = {
+		holder = lineofifunya1
+		liege = e_mag_tumag
+	}
+	8033.7.2323 = {
+		holder = lineofifunya2
+	}
+	8078.6.1313 = {
+		holder = lineofifunya3
+	}
+	8099.12.99 = {
+		holder = lineofifunya4
+	}
+	8115.1.1818 = {
+		holder = lineofifunya5
+	}
+	8152.7.1313 = {
+		holder = lineofifunya6
+	}
+	8178.8.55 = {
+		holder = lineofifunya9
+	}
+	8224.7.2626 = {
+		holder = lineofifunya12
+	}
+	8227.5.2525 = {
+		holder = lineofifunya17
+	}
+
+	# Dynasty of Taaweeke
+	8245.10.1010 = {
+		holder = peasantleaderrusekak1 # Taaweeke
+		liege = e_mag_tumag
+	}
+	8322.1.11 = {
+		holder = peasantleaderrusekak2 # Ruseke
+	}
+	8337.8.2323 = {
+		holder = linetaweker1
+		liege = e_mag_tumag
+	}
+	8403.3.44 = {
+		holder = linetaweker3
+	}
+	8452.8.55 = {
+		holder = linetaweker5
+	}
+	8470.8.1818 = {
+		holder = linetaweker7
+	}
+	8486.3.2626 = {
+		holder = linetaweker9
+	}
+	8507.4.2727 = {
+		holder = linetaweker11
+	}
+}
+c_rusal = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 12
+	}
+
+	# Line of Veryana
+	5417.12.55 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+
+	8000.1.11 = {
+		holder = lineofkani1
+		liege = e_mag_tumag
+	}
+	8040.9.99 = {
+		holder = lineofkani3
+	}
+	8079.7.1414 = {
+		holder = lineofkani6
+	}
+	8098.8.2323 = {
+		holder = lineofkani12
+	}
+	8134.6.22 = {
+		holder = lineofkani15
+	}
+	8163.10.2222 = {
+		holder = lineofkani20
+	}
+	8173.9.88 = {
+		holder = lineofkani23
+	}
+	8227.5.2525 = {
+		holder = lineofkani26
+	}
+	8230.4.66 = {
+		holder = lineofkani33
+	}
+	8249.7.2222 = {
+		holder = lineofkani37
+	}
+	# Line of A_A_njiru
+	#6523.12.1 = {
+	#	holder = linetamska146
+	#}
+	# # Line of Ba_a_nde
+	#6579.5.7 = {
+	#	holder = linetamska147
+	#}
+	# # Line of Ayanura
+	#6626.3.22 = {
+	#	holder = linetamska150
+	#}
+	# # Line of Ye_e_loke
+	#6709.11.3 = { # FOUNDS YÊLOKE FAITH
+	#	holder = linetamska154
+	#}
+	# # Line of Hanan
+	#6719.9.20 = { # RETURN TO KELUDA FAITH
+	#	holder = linetamska156
+	#}
+	#6796.2.7 = {
+	#	holder = linetamska159
+	#}
+	# # Line of Ta_a_nurake
+	#6813.11.4 = {
+	#	holder = linetamska166
+	#}
+
+	# Dynasty of Taaweeke
+	8337.8.2323 = {
+		holder = linetaweker1
+		liege = e_mag_tumag
+	}
+	8403.3.44 = {
+		holder = linetaweker3
+	}
+	8452.8.55 = {
+		holder = linetaweker5
+	}
+	8470.8.1818 = {
+		holder = linetaweker7
+	}
+	8486.3.2626 = {
+		holder = linetaweker9
+	}
+	8507.4.2727 = {
+		holder = linetaweker11
+	}
+}
+c_jebutu = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 9
+	}
+	6695.8.99 = {
+		holder = linesekani1 #Mikani
+	}
+	6766.4.2828 = {
+		holder = linesekani3 #Adela
+	}
+	6795.11.11 = {
+		holder = linesekani5 #Gelesi
+	}
+	6831.1.2626 = {
+		holder = linesekani7 #Senari
+	}
+	6854.4.2727 = {
+		holder = linesekani9 #Adana
+	}
+	6882.8.77 = { # RoA ruler
+		holder = linesekani12 #Haware
+	}
+	8000.1.11 = {
+		holder = lineofifunya1
+		liege = e_mag_tumag
+	}
+	8033.7.2323 = {
+		holder = lineofifunya2
+	}
+	8078.6.1313 = {
+		holder = lineofifunya3
+	}
+	8099.12.99 = {
+		holder = lineofifunya4
+	}
+	8115.1.1818 = {
+		holder = lineofifunya5
+	}
+	8152.7.1313 = {
+		holder = lineofifunya6
+	}
+	8178.8.55 = {
+		holder = lineofifunya9
+	}
+
+	8200.6.1313 = {
+		holder = linetamska153
+		liege = e_mag_tumag
+	}
+	8241.7.1616 = {
+		holder = linetamskakoril1
+	}
+	8289.3.1414 = {
+		holder = linetamskakoril2
+	}
+	8312.12.1717 = {
+		holder = linetamskakoril1a1
+	}
+	8331.4.1818 = {
+		holder = linetamskakoril1a2
+	}
+	8368.5.1616 = {
+		holder = linetamskakoril1a3
+	}
+	8393.4.11 = {
+		holder = linetamskakoril1a3a1
+	}
+	8421.10.22 = {
+		holder = linetamskakoril1a3a2
+	}
+
+	# Dynasty of Ojava
+	8465.7.2323 = {
+		holder = lineojava1
+		liege = e_mag_tumag
+	}
+	8519.3.2121 = {
+		holder = lineojava3
+	}
+	8538.9.1010 = {
+		holder = lineojava5
+	}
+}
+c_ojava = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 4
+	}
+	6695.8.99 = {
+		holder = linesekani1 #Mikani
+	}
+	6766.4.2828 = {
+		holder = linesekani3 #Adela
+	}
+	6795.11.11 = {
+		holder = linesekani5 #Gelesi
+	}
+	6831.1.2626 = {
+		holder = linesekani7 #Senari
+	}
+	6854.4.2727 = {
+		holder = linesekani9 #Adana
+	}
+	6882.8.77 = { # RoA ruler
+		holder = linesekani12 #Haware
+	}
+	8000.1.11 = {
+		holder = lineofgumanuuri1
+		liege = e_mag_tumag
+	}
+	8032.10.55 = {
+		holder = lineofgumanuuri2
+	}
+	8077.1.99 = {
+		holder = lineofgumanuuri4
+	}
+	8111.11.88 = {
+		holder = lineofgumanuuri11
+	}
+	8128.2.44 = {
+		holder = lineofgumanuuri13
+	}
+	8172.1.1010 = {
+		holder = lineofgumanuuri22
+	}
+
+	#Dynasty of Tamskal family bastard
+	8200.6.1313 = {
+		holder = linetamska153
+	}
+	8241.7.1616 = {
+		holder = linetamskakoril1
+	}
+	8289.3.1414 = {
+		holder = linetamskakoril2
+	}
+	8312.12.1717 = {
+		holder = linetamskakoril1a1
+	}
+	8331.4.1818 = {
+		holder = linetamskakoril1a2
+	}
+	8368.5.1616 = {
+		holder = linetamskakoril1a3
+	}
+	8393.4.11 = {
+		holder = linetamskakoril1a3a1
+	}
+	8421.10.22 = {
+		holder = linetamskakoril1a3a2
+	}
+	# Dynasty of Ojava
+	8465.7.2323 = {
+		holder = lineojava1
+		liege = e_mag_tumag
+	}
+	8519.3.2121 = {
+		holder = lineojava3
+	}
+	8538.9.1010 = {
+		holder = lineojava5
+	}
+}
+c_iga_kuya = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 8
+	}
+
+	# Line of Veryana
+	5414.8.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+
+
+	8000.1.11 = {
+		holder = lineofkani1
+		liege = e_mag_tumag
+	}
+	8040.9.99 = {
+		holder = lineofkani3
+	}
+	8079.7.1414 = {
+		holder = lineofkani6
+	}
+	8098.8.2323 = {
+		holder = lineofkani12
+	}
+	8134.6.22 = {
+		holder = lineofkani15
+	}
+	8163.10.2222 = {
+		holder = lineofkani20
+	}
+	8173.9.88 = {
+		holder = lineofkani23
+	}
+	8227.5.2525 = {
+		holder = lineofkani26
+	}
+	8230.4.66 = {
+		holder = lineofkani33
+	}
+	8249.7.2222 = {
+		holder = lineofkani37
+	}
+	# # Line of A_A_njiru
+	#6523.12.1 = {
+	#	holder = linetamska146
+	#}
+	# # Line of Ba_a_nde
+	#6579.5.7 = {
+	#	holder = linetamska147
+	#}
+	# # Line of Ayanura
+	#6626.3.22 = {
+	#	holder = linetamska150
+	#}
+	# # Line of Ye_e_loke
+	#6709.11.3 = { # FOUNDS YÊLOKE FAITH
+	#	holder = linetamska154
+	#}
+	# # Line of Hanan
+	#6719.9.20 = { # RETURN TO KELUDA FAITH
+	#	holder = linetamska156
+	#}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+
+	# Dynasty of Ogôka
+	8515.2.2424 = { # Secede
+		holder = lineogooka1
+		liege = 0
+	}
+	8555.12.2727 = {
+		holder = lineogooka3
+	}
+}
+
+###	Durkândig (d_durkandig)
+d_durkandig = {
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_anjiru
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		holder = 0
+		liege = 0
+	}
+	8000.1.11 = {
+		holder = lineofkuulera1
+		liege = e_mag_tumag
+	}
+	8050.6.44 = {
+		holder = lineofkuulera3
+	}
+	8092.5.2828 = {
+		holder = lineofkuulera5
+	}
+	8125.7.1717 = {
+		holder = lineofkuulera9
+	}
+	8132.2.1111 = {
+		holder = lineofkuulera12
+	}
+	8169.9.1111 = {
+		holder = lineofkuulera14
+	}
+	8211.8.99 = {
+		holder = lineofkuulera23
+	}
+	8229.3.11 = {
+		holder = lineofkuulera20
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+		liege = e_mag_tumag
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8409.2.1818 = {
+		holder = lineyamiran9 #Vamire
+	}
+	8421.10.2222 = {
+		holder = lineyamiran11 #Valeya
+		liege = 0
+	}
+	8431.8.1010 = {
+		holder = lineyamiran13 #Yoside
+	}
+	8501.1.2121 = {
+		holder = lineyamiran15 #Gayode
+	}
+	8529.1.2323 = {
+		holder = lineyamiran17 #Senari
+	}
+}
+c_chika_mag = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 8
+	}
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8409.2.1818 = {
+		holder = lineyamiran9 #Vamire
+	}
+	8421.10.2222 = {
+		holder = lineyamiran11 #Valeya
+	}
+	8431.8.1010 = {
+		holder = lineyamiran13 #Yoside
+	}
+	8501.1.2121 = {
+		holder = lineyamiran15 #Gayode
+	}
+	8529.1.2323 = {
+		holder = lineyamiran17 #Senari
+	}
+}
+c_nolil_aluda = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6200.1.11 = {
+		change_development_level = 7
+	}
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	8000.1.11 = {
+		holder = lineofsaruka1
+		liege = e_mag_tumag
+	}
+	8033.9.2020 = {
+		holder = lineofsaruka2
+	}
+	8053.5.2121 = {
+		holder = lineofsaruka6
+	}
+	8094.5.1313 = {
+		holder = lineofsaruka11
+	}
+	8134.11.55 = {
+		holder = lineofsaruka15
+	}
+	8147.1.1515 = {
+		holder = lineofsaruka20
+	}
+	8173.9.77 = {
+		holder = lineofsaruka24
+	}
+	8192.10.2525 = {
+		holder = lineofsaruka29
+	}
+	8243.1.2626 = {
+		holder = lineofsaruka31
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8409.2.1818 = {
+		holder = lineyamiran9 #Vamire
+	}
+	8421.10.2222 = {
+		holder = lineyamiran11 #Valeya
+	}
+	8431.8.1010 = {
+		holder = lineyamiran13 #Yoside
+	}
+	8501.1.2121 = {
+		holder = lineyamiran15 #Gayode
+	}
+	# Dynasty of Dayo
+	8510.4.1414 = {
+		holder = linedayer1
+		liege = e_mag_tumag
+	}
+	8543.3.33 = {
+		holder = linedayer3
+	}
+}
+c_jiraka = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	8000.1.11 = {
+		holder = lineofkuulera1
+		liege = e_mag_tumag
+	}
+	8050.6.44 = {
+		holder = lineofkuulera3
+	}
+	8092.5.2828 = {
+		holder = lineofkuulera5
+	}
+	8125.7.1717 = {
+		holder = lineofkuulera9
+	}
+	8132.2.1111 = {
+		holder = lineofkuulera12
+	}
+	8169.9.1111 = {
+		holder = lineofkuulera14
+	}
+	8211.8.99 = {
+		holder = lineofkuulera23
+	}
+	8229.3.11 = {
+		holder = lineofkuulera20
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8409.2.1818 = {
+		holder = lineyamiran9 #Vamire
+	}
+	8421.10.2222 = {
+		holder = lineyamiran11 #Valeya
+	}
+	8431.8.1010 = {
+		holder = lineyamiran13 #Yoside
+	}
+	8501.1.2121 = {
+		holder = lineyamiran15 #Gayode
+	}
+	8529.1.2323 = {
+		holder = lineyamiran17 #Senari
+	}
+}
+c_kulasa = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	8000.1.11 = {
+		holder = lineofkuulera1
+		liege = e_mag_tumag
+	}
+	8050.6.44 = {
+		holder = lineofkuulera3
+	}
+	8092.5.2828 = {
+		holder = lineofkuulera5
+	}
+	8125.7.1717 = {
+		holder = lineofkuulera9
+	}
+	8132.2.1111 = {
+		holder = lineofkuulera12
+	}
+	8169.9.1111 = {
+		holder = lineofkuulera14
+	}
+	8211.8.99 = {
+		holder = lineofkuulera23
+	}
+	8229.3.11 = {
+		holder = lineofkuulera20
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8392.9.66 = { #Cadet branch takes over as vassals
+		holder = linehanaanier1 #Furani
+		liege = d_durkandig
+	}
+	8454.8.1414 = {
+		holder = linehanaanier3 #Kani
+	}
+	8505.8.1818 = {
+		holder = linehanaanier5 #Adela
+	}
+	8531.4.1717 = {
+		holder = linehanaanier7 #Vamire
+	}
+	8532.6.77 = {
+		holder = linehanaanier9 #Korumi
+	}
+}
+c_hosis = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 7
+	}
+	6707.7.1818 = {
+		holder = linejirakil1 #Gayode
+	}
+	6773.7.1010 = {
+		holder = linejirakil3 #Magore
+	}
+	6805.12.11 = {
+		holder = linejirakil5 #Lomari
+	}
+	6850.10.2121 = {
+		holder = linejirakil7 #Gelesi
+	}
+	6875.4.11 = {
+		holder = linejirakil9 #Fumanya
+	}
+	6880.3.2727 = { # RoA ruler
+		holder = linejirakil11 #Jolene
+	}
+	8000.1.11 = {
+		holder = lineofkuulera1
+		liege = e_mag_tumag
+	}
+	8050.6.44 = {
+		holder = lineofkuulera3
+	}
+	8092.5.2828 = {
+		holder = lineofkuulera5
+	}
+	8125.7.1717 = {
+		holder = lineofkuulera9
+	}
+	8132.2.1111 = {
+		holder = lineofkuulera12
+	}
+	8169.9.1111 = {
+		holder = lineofkuulera14
+	}
+	8211.8.99 = {
+		holder = lineofkuulera23
+	}
+	8229.3.11 = {
+		holder = lineofkuulera20
+	}
+	8244.8.2828 = { #Long winter start date ruler
+		holder = lineyamiran1 #Degumi
+	}
+	8314.5.1010 = {
+		holder = lineyamiran3 #Adanaya
+	}
+	8343.7.2424 = {
+		holder = lineyamiran5 #Sikawa
+	}
+	8370.11.1616 = {
+		holder = lineyamiran7 #Samure
+	}
+	8392.9.66 = { #Cadet branch takes over as vassals
+		holder = linehanaanier1 #Furani
+		liege = d_durkandig
+	}
+	8454.8.1414 = {
+		holder = linehanaanier3 #Kani
+	}
+	8505.8.1818 = {
+		holder = linehanaanier5 #Adela
+	}
+	8531.4.1717 = {
+		holder = linehanaanier7 #Vamire
+	}
+	8532.6.77 = {
+		holder = linehanaanier9 #Korumi
+	}
+}
+
+####	Tűmag (k_tumag)
+###	Aya Ugab (d_aya_ugab)
+d_aya_ugab = {
+	# Line of Veryana
+	5417.12.55 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = { # Becomes very powerful during her Regency over Ngelem
+		holder = linesajuumi6
+		liege = e_mag_tumag
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+c_ayahopa = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 16
+	}
+	5411.1.11 = { # Small Numenorean holdout gets stranded during the downfall
+		holder = lineezirkhon6
+	}
+	# Line of Veryana
+	5417.12.55 = {
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+	# Line of Ta_a_nurake
+	8313.11.44 = {
+		holder = linetamska166
+	}
+	# Line of Sendla
+	8379.1.2525 = {
+		holder = linetamska171
+	}
+	# Line of Kuyugo
+	8438.11.2626 = {
+		holder = linetamska172
+	}
+	# Line of Ngelem
+	8476.11.2323 = {
+		holder = linetamska177
+	}
+	# Line of Ayanura
+	8515.9.2727 = {
+		holder = linetamska186
+	}
+}
+c_sajok_pul = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 14
+	}
+	6722.1.2020 = {
+		holder = linelubari1 #Inawa
+	}
+	6785.12.2323 = {
+		holder = linelubari3 #Adanaya
+	}
+	6828.11.2525 = {
+		holder = linelubari5 #Makawa
+	}
+	6867.1.55 = { # RoA ruler
+		holder = linelubari7 #Ifema
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6896.10.77 = {
+		holder = linelubari9 #Valeya
+	}
+	6915.3.2424 = {
+		holder = linelubari11 #Magore
+	}
+	8245.10.1212 = {
+		holder = peasantleadersajokpul1
+		liege = e_mag_tumag
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = { # Becomes very powerful during her Regency over Ngelem
+		holder = linesajuumi6
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+c_lub_el = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 10
+	}
+	6722.1.2020 = {
+		holder = linelubari1 #Inawa
+	}
+	6785.12.2323 = {
+		holder = linelubari3 #Adanaya
+	}
+	6828.11.2525 = {
+		holder = linelubari5 #Makawa
+	}
+	6867.1.55 = { # RoA ruler
+		holder = linelubari7 #Ifema
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6896.10.77 = {
+		holder = linelubari9 #Valeya
+	}
+	6915.3.2424 = {
+		holder = linelubari11 #Magore
+	}
+	8245.10.1212 = {
+		holder = peasantleadersajokpul1
+		liege = e_mag_tumag
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = {
+		holder = linesajuumi6
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+c_korul = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 8
+	}
+
+	# Line of Veryana
+	5414.8.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	5487.4.1717 = {
+		holder = linetamska3
+	}
+	5538.2.2828 = {
+		holder = linetamska5
+	}
+	5574.6.1919 = {
+		holder = linetamska7
+	}
+	# Line of Ngelem
+	5621.4.77 = {
+		holder = linetamska8
+	}
+	5683.4.1111 = {
+		holder = linetamska10
+	}
+	# Line of Veryana
+	5737.12.88 = {
+		holder = linetamska12
+	}
+	# Line of Jhamena
+	5809.12.2222 = {
+		holder = linetamska13
+	}
+	5876.10.1313 = {
+		holder = linetamska15
+	}
+	5905.7.1717 = {
+		holder = linetamska17
+	}
+	# Line of Ba_a_nde
+	5936.10.2828 = {
+		holder = linetamska19
+	}
+	5998.3.2020 = {
+		holder = linetamska22
+	}
+	6071.8.2020 = {
+		holder = linetamska24
+	}
+	# Line of Jhamena
+	6099.8.2121 = {
+		holder = linetamska26
+	}
+	6148.2.66 = {
+		holder = linetamska28
+	}
+	# Line of Ogeda
+	6197.7.33 = { # RISE OF OGEDA FAITH
+		holder = linetamska30 # Ogeda I
+	}
+	6267.6.2323 = {
+		holder = linetamska31 # Ogeda II
+	}
+	6279.12.88 = {
+		holder = linetamska31daughter # Ogeda III
+	}
+	# Line of Ba_a_nde
+	6325.12.88 = {
+		holder = linetamska33
+	}
+	6374.9.1010 = {
+		holder = linetamska36
+	}
+	# Line of Dag_Ema
+	6420.6.66 = {
+		holder = linetamska39 # Dag_Ema the Azure
+	}
+	# Line of Valake
+	6450.11.2323 = {
+		holder = linetamska40
+	}
+	6514.11.1515 = {
+		holder = linetamska42
+	}
+	# Line of Ayanura
+	6543.1.11 = {
+		holder = linetamska44 # Ayanura Wave-Bride
+	}
+	# Line of Ogeda
+	6605.5.2020 = {
+		holder = linetamska46
+	}
+	# Line of Valake
+	6654.7.1616 = {
+		holder = linetamska50
+	}
+	6792.4.44 = {
+		holder = linetamska52
+	}
+	6849.1.1414 = { # Murders her sister to become Tamska
+		holder = linetamska57
+	}
+	6865.2.66 = { # She is discovered and abdicates
+		holder = linetamska59
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska61
+	}
+	# Line of A_A_njiru
+	6908.8.44 = { # RISE OF ÂNJIRU FAITH
+		holder = linetamska66
+	}
+	# Line of Ogeda
+	6952.1.2222 = {
+		holder = linetamska68
+	}
+	# Line of Ngelem
+	7015.12.1111 = {
+		holder = linetamska70
+	}
+	# Line of Ayanura
+	7064.12.1616 = {
+		holder = linetamska76
+	}
+	# Line of A_A_njiru
+	7099.5.1414 = {
+		holder = linetamska81
+	}
+	7112.12.2828 = {
+		holder = linetamska85
+	}
+	# Line of Hanan
+	7130.12.1919 = {
+		holder = linetamska86
+	}
+	# Line of A_A_njiru
+	7194.9.55 = { # Tamska Hanan is killed by her daughter
+		holder = linetamska90
+	}
+	# Line of Jhamena
+	7236.11.2525 = {
+		holder = linetamska91
+	}
+	# Line of Kuyugo
+	7290.1.2525 = { # OGEDA FAITH REVIVALISM
+		holder = linetamska98
+	}
+	# Line of Ayanura
+	7354.9.2323 = {
+		holder = linetamska100
+	}
+	7405.12.1919 = {
+		holder = linetamska102
+	}
+	# Line of Ayaka
+	7444.12.66 = { # FOUNDS AYAKA FAITH
+		holder = linetamska108
+	}
+	# Line of Sendla
+	7478.11.66 = { # RETURN TO OGEDA FAITH
+		holder = linetamska109
+	}
+	7510.5.11 = {
+		holder = linetamska115 # Sendla II
+	}
+	# Line of Ba_a_nde
+	7625.10.1515 = {
+		holder = linetamska119
+	}
+	# Line of Ogeda
+	7628.2.44 = {
+		holder = linetamska121
+	}
+	7677.9.2020 = {
+		holder = linetamska123
+	}
+	# Line of Dag_Ema
+	7704.3.2727 = {
+		holder = linetamska125
+	}
+	# Line of Ayanura
+	7745.6.1818 = {
+		holder = linetamska126
+	}
+	# Line of Keluda
+	7789.10.11 = { # FOUNDS KELUDA FAITH
+		holder = linetamska130
+	}
+	# Line of Kuyugo
+	7849.6.2121 = {
+		holder = linetamska132
+	}
+	7910.3.1111 = {
+		holder = linetamska134
+	}
+	7932.1.1212 = {
+		holder = linetamska138
+	}
+	# Line of Ngelem
+	7940.6.2222 = {
+		holder = linetamska139
+	}
+	# Line of Sendla
+	7997.3.2828 = {
+		holder = linetamska141
+	}
+	# Line of A_A_njiru
+	8023.12.11 = {
+		holder = linetamska146
+	}
+	# Line of Ba_a_nde
+	8079.5.77 = {
+		holder = linetamska147
+	}
+	# Line of Ayanura
+	8126.3.2222 = {
+		holder = linetamska150
+	}
+	# Line of Ye_e_loke
+	8209.11.33 = { # FOUNDS YÊLOKE FAITH
+		holder = linetamska154
+	}
+	# Line of Hanan
+	8219.9.2020 = { # RETURN TO KELUDA FAITH
+		holder = linetamska156
+	}
+	8296.2.77 = {
+		holder = linetamska159
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = {
+		holder = linesajuumi6
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+c_tahabor = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 11
+	}
+	6700.4.77 = {
+		holder = linetamboril1 #Samure
+	}
+	6783.2.1515 = {
+		holder = linetamboril3 #Furani
+	}
+	6793.7.22 = {
+		holder = linetamboril5 #Haware
+	}
+	6821.8.1010 = {
+		holder = linetamboril7 #Amarasi
+	}
+	6826.12.1010 = {
+		holder = linetamboril9 #Gayode
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6884.10.1313 = { # RoA ruler
+		holder = linetamboril11 #Gayode
+	}
+
+	8240.12.11 = {
+		holder = peasantleadertahabor1
+		liege = e_mag_tumag
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = {
+		holder = linesajuumi6
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+c_uwangab = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 8
+	}
+	6700.4.77 = {
+		holder = linetamboril1 #Samure
+	}
+	6783.2.1515 = {
+		holder = linetamboril3 #Furani
+	}
+	6793.7.22 = {
+		holder = linetamboril5 #Haware
+	}
+	6821.8.1010 = {
+		holder = linetamboril7 #Amarasi
+	}
+	6826.12.1010 = {
+		holder = linetamboril9 #Gayode
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6884.10.1313 = { # RoA ruler
+		holder = linetamboril11 #Gayode
+	}
+	8000.1.11 = {
+		holder = lineofugosi1
+		liege = e_mag_tumag
+	}
+	8018.2.2525 = {
+		holder = lineofugosi3
+	}
+	8050.4.1313 = {
+		holder = lineofugosi5
+	}
+	8096.1.1414 = {
+		holder = lineofugosi9
+	}
+	8100.3.2828 = {
+		holder = lineofugosi11
+	}
+	8135.1.2323 = {
+		holder = lineofugosi19
+	}
+	8171.2.44 = {
+		holder = lineofugosi21
+	}
+	8206.4.1212 = {
+		holder = lineofugosi22
+	}
+	8244.10.1616 = {
+		holder = lineofugosi25
+	}
+
+	8245.1.11 = {
+		holder = peasantleaderkimeji1
+		liege = e_mag_tumag
+	}
+	8311.1.11 = {
+		holder = peasantleaderkimeji2
+	}
+
+	# Line of Sajûmi
+	8465.12.1515 = { # Granted to daughter of Tamska Kuyugo V in an act of nepotism
+		holder = linetamska175
+	}
+	8490.1.66 = { # Becomes very powerful during her Regency over Ngelem
+		holder = linesajuumi6
+	}
+	8529.7.1919 = {
+		holder = linesajuumi10
+	}
+}
+
+###	Putorak (d_putorak)
+d_putorak = {
+	6731.8.2121 = {
+		holder = lineasumi1 #Jolene
+		government = wanua_government
+	}
+	6805.9.2727 = {
+		holder = lineasumi3 #Haware
+	}
+	6840.1.2323 = {
+		holder = lineasumi5 #Lomari
+	}
+	6871.5.2323 = {
+		holder = lineasumi7 #Adese
+	}
+	6898.9.2121 = {
+		holder = lineasumi9 #Sikawa
+	}
+	6938.11.1616 = {
+		holder = lineasumi11 #Adese
+	}
+	6944.4.44 = {
+		holder = 0
+	}
+	8100.12.1010 = {
+		holder = lineofpagadeg1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8121.3.1111 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg4
+	}
+	8215.1.1212 = {
+		holder = lineofpagadeg5
+	}
+	8281.12.1414 = {
+		holder = lineofpagadeg6
+	}
+	8311.12.1414 = {
+		holder = lineofpagadeg7
+	}
+
+	# Dynasty of Adisa
+	8500.8.2525 = { # Become defacto independent during weak Tamska
+		holder = lineadisal5
+		liege = 0
+	}
+	8532.7.55 = {
+		holder = lineadisal7
+	}
+}
+c_tadeg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6722.10.1919 = {
+		holder = linejoleke1 #Dowali
+		government = wanua_government
+	}
+	6798.7.2222 = {
+		holder = linejoleke3 #Kani
+	}
+	6828.5.2626 = {
+		holder = linejoleke5 #Lomari
+		liege = d_putorak
+	}
+	6863.8.2222 = { # RoA Ruler
+		holder = linejoleke7 #Vamire
+	}
+	6898.8.22 = {
+		holder = linejoleke9 #Degumi
+	}
+	8000.1.11 = {
+		holder = lineofkereeni1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8027.4.2222 = {
+		holder = lineofkereeni2
+	}
+	8065.12.1818 = {
+		holder = lineofkereeni5
+	}
+	8105.10.1212 = {
+		holder = lineofkereeni8
+	}
+	8130.2.2828 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg4
+	}
+	8215.1.1212 = {
+		holder = lineofpagadeg5
+	}
+	8281.12.1414 = {
+		holder = lineofpagadeg6
+	}
+	8311.12.1414 = {
+		holder = lineofpagadeg7
+	}
+
+	# Dynasty of Adisa
+	8410.4.2121 = {
+		holder = lineadisal1
+		liege = e_mag_tumag
+	}
+	8435.6.2323 = {
+		holder = lineadisal3
+	}
+	8494.4.2626 = {
+		holder = lineadisal5
+	}
+	8532.7.55 = {
+		holder = lineadisal7
+	}
+}
+c_sesikan = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6722.12.44 = {
+		holder = linemesundi1 #Furani
+		government = wanua_government
+	}
+	6789.2.2525 = {
+		holder = linemesundi3 #Gayode
+	}
+	6806.3.2323 = {
+		holder = linemesundi5 #Tenise
+	}
+	6858.5.66 = {
+		holder = linemesundi7 #Yoside
+	}
+	6888.1.2626 = {
+		holder = linemesundi9 #Samure
+	}
+	8000.1.11 = {
+		holder = lineofkereeni1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8027.4.2222 = {
+		holder = lineofkereeni2
+	}
+	8065.12.1818 = {
+		holder = lineofkereeni5
+	}
+	8105.10.1212 = {
+		holder = lineofkereeni8
+	}
+	8130.2.2828 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg4
+	}
+	8215.1.1212 = {
+		holder = lineofpagadeg5
+	}
+	8281.12.1414 = {
+		holder = lineofpagadeg6
+	}
+	8311.12.1414 = {
+		holder = lineofpagadeg7
+	}
+
+	# Dynasty of Adisa
+	8410.4.2121 = {
+		holder = lineadisal1
+		liege = e_mag_tumag
+	}
+	8435.6.2323 = {
+		holder = lineadisal3
+	}
+	8494.4.2626 = {
+		holder = lineadisal5
+	}
+	8532.7.55 = {
+		holder = lineadisal7
+	}
+}
+c_paga_deg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6705.12.88 = {
+		holder = lineregundi1 #Inawa
+	}
+	6779.5.2828 = {
+		holder = lineregundi3 #Amadi
+	}
+	6812.1.1515 = {
+		holder = lineregundi5 #Daya
+	}
+	6840.9.2727 = {
+		holder = lineregundi7 #Adese
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6891.7.55 = {
+		holder = lineregundi9 #Gayode
+	}
+	6922.10.99 = {
+		holder = lineregundi11 #Gelesi
+	}
+	8000.1.11 = {
+		holder = lineofobi1
+		liege = e_mag_tumag
+		change_development_level = 10
+	}
+	8019.1.66 = {
+		holder = lineofobi3
+	}
+	8077.11.2626 = {
+		holder = lineofobi2
+	}
+	8079.8.2323 = {
+		holder = lineofobi8
+	}
+	8108.6.11 = {
+		holder = lineofobi12
+	}
+	8100.12.1010 = {
+		holder = lineofpagadeg1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8121.3.1111 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg4
+	}
+	8215.1.1212 = {
+		holder = lineofpagadeg5
+	}
+	8281.12.1414 = {
+		holder = lineofpagadeg6
+	}
+	8311.12.1414 = {
+		holder = lineofpagadeg7
+	}
+
+	# Dynasty of Mihar
+	8470.10.66 = {
+		change_development_level = 6
+		holder = linemihaher1
+		liege = e_mag_tumag
+	}
+	8526.1.2525 = {
+		holder = linemihaher3
+	}
+	8537.5.2323 = {
+		holder = linemihaher5
+	}
+}
+c_kimeji = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 7
+	}
+	6705.12.88 = {
+		holder = lineregundi1 #Inawa
+	}
+	6779.5.2828 = {
+		holder = lineregundi3 #Amadi
+	}
+	6812.1.1515 = {
+		holder = lineregundi5 #Daya
+	}
+	6840.9.2727 = {
+		holder = lineregundi7 #Adese
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_valake
+	}
+	6891.7.55 = {
+		holder = lineregundi9 #Gayode
+	}
+	6922.10.99 = {
+		holder = lineregundi11 #Gelesi
+	}
+	8000.1.11 = {
+		holder = lineofobi1
+		liege = e_mag_tumag
+	}
+	8019.1.66 = {
+		holder = lineofobi3
+	}
+	8077.11.2626 = {
+		holder = lineofobi2
+	}
+	8079.8.2323 = {
+		holder = lineofobi8
+	}
+	8108.6.11 = {
+		holder = lineofobi12
+	}
+	8156.1.44 = {
+		holder = lineofobi13
+	}
+	8189.9.2020 = {
+		holder = lineofobi19
+	}
+	8195.5.2828 = {
+		holder = lineofobi26
+	}
+	8235.1.2727 = {
+		holder = lineofobi37
+	}
+
+	8245.1.11 = {
+		holder = peasantleaderkimeji1
+		liege = 0
+	}
+
+	# Dynasty of Mihar
+	8470.10.66 = {
+		holder = linemihaher1
+		liege = e_mag_tumag
+	}
+	8526.1.2525 = {
+		holder = linemihaher3
+	}
+	8537.5.2323 = {
+		holder = linemihaher5
+	}
+}
+c_putorak = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 4
+	}
+	6722.10.1919 = {
+		holder = linejoleke1 #Dowali
+		government = wanua_government
+	}
+	6798.7.2222 = {
+		holder = linejoleke3 #Kani
+	}
+	6828.5.2626 = {
+		holder = linejoleke5 #Lomari
+		liege = d_putorak
+	}
+	6863.8.2222 = { # RoA Ruler
+		holder = linejoleke7 #Vamire
+	}
+	6898.8.22 = {
+		holder = linejoleke9 #Degumi
+	}
+	8000.1.11 = {
+		holder = lineofkorumi1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8046.7.1111 = {
+		holder = lineofkorumi2
+	}
+	8049.6.44 = {
+		holder = lineofkorumi6
+	}
+	8083.2.1818 = {
+		holder = lineofkorumi11
+	}
+	8100.12.1414 = {
+		holder = lineofkorumi12
+	}
+	8111.12.44 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg3a1
+		liege = d_putorak
+	}
+	8229.1.1212 = {
+		holder = lineofpagadeg3a2
+	}
+	8289.12.11 = {
+		holder = lineofpagadeg3a3
+	}
+
+	# Dynasty of Adisa
+	8410.4.2121 = {
+		holder = lineadisal1
+		liege = e_mag_tumag
+	}
+	8435.6.2323 = {
+		holder = lineadisal3
+	}
+	8494.4.2626 = {
+		holder = lineadisal5
+	}
+	8532.7.55 = {
+		holder = lineadisal7
+	}
+}
+c_nolil_jedil = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6709.11.22 = {
+		holder = linealodi1 #Magore
+	}
+	6783.5.1111 = {
+		holder = linealodi3 #Kani
+	}
+	6800.6.44 = {
+		holder = linealodi5 #Vamire
+	}
+	6849.8.2828 = {
+		holder = linealodi7 #Adela
+	}
+	6861.5.77 = {
+		holder = linealodi9 #Adese
+	}
+	8000.1.11 = {
+		holder = lineofkorumi1
+		liege = e_mag_tumag
+		government = tribal_government
+	}
+	8046.7.1111 = {
+		holder = lineofkorumi2
+	}
+	8049.6.44 = {
+		holder = lineofkorumi6
+	}
+	8083.2.1818 = {
+		holder = lineofkorumi11
+	}
+	8100.12.1414 = {
+		holder = lineofkorumi12
+	}
+	8111.12.44 = {
+		holder = lineofpagadeg2
+	}
+	8179.1.1313 = {
+		holder = lineofpagadeg3
+	}
+	8201.12.11 = {
+		holder = lineofpagadeg3a1
+		liege = d_putorak
+	}
+	8229.1.1212 = {
+		holder = lineofpagadeg3a2
+	}
+	8289.12.11 = {
+		holder = lineofpagadeg3a3
+	}
+
+	# Dynasty of Adisa
+	8410.4.2121 = {
+		holder = lineadisal1
+		liege = e_mag_tumag
+	}
+	8435.6.2323 = {
+		holder = lineadisal3
+	}
+	8494.4.2626 = {
+		holder = lineadisal5
+	}
+	8532.7.55 = {
+		holder = lineadisal7
+	}
+}
+
+###	Tűmag Habor (d_tumag_habor)
+d_tumag_habor = {
+	6699.2.2525 = {
+		holder = linebajakil1 #Korumi
+		government = theocracy_government
+	}
+	6774.2.1414 = {
+		holder = linebajakil3 #Senari
+	}
+	6811.3.44 = {
+		holder = linebajakil5 #Inawa
+	}
+	6865.4.1212 = { # RoA ruler
+		holder = linebajakil7 #Vamire
+	}
+	6881.2.1313 = { # Valake Civil War
+		liege = e_tamska_anjiru
+	}
+	6885.4.1515 = {
+		holder = linebajakil9 #Gelesi
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		liege = e_mag_tumag
+	}
+	6940.4.33 = {
+		holder = linebajakil11 #Kiwani
+	}
+	6970.5.22 = {
+		holder = 0
+	}
+
+	# Line of Veryana
+	5414.8.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = 0
+	}
+
+	7997.3.2828 = {
+		holder = linetamska141brother
+		liege = e_mag_tumag
+	}
+	8058.3.1414 = {
+		holder = lineofkorul2
+	}
+	8079.3.11 = {
+		holder = lineofkorul3
+	}
+	8121.3.11 = {
+		holder = lineofkorul4
+	}
+	8159.3.11 = {
+		holder = lineofkorul5
+	}
+	8199.12.44 = {
+		holder = lineofkorul6
+	}
+	8215.8.1212 = {
+		holder = lineofkorul7
+	}
+	8215.10.1212 = { # Yêloke Reforms break up nobility
+		holder = 0
+	}
+
+	# Dynasty of Onyiwa
+	8297.3.2424 = {
+		holder = lineonyiwa1
+		liege = e_mag_tumag
+	}
+	8377.4.11 = {
+		holder = lineonyiwa3
+	}
+	8412.5.1717 = {
+		holder = lineonyiwa5
+	}
+	8413.8.1414 = {
+		holder = lineonyiwa7
+	}
+	8452.12.1313 = {
+		holder = lineonyiwa9
+	}
+
+	# Dynasty of Mekali
+	8464.3.33 = {
+		holder = linemekali3
+		liege = e_mag_tumag
+	}
+	8474.3.77 = {
+		holder = linemekali4
+	}
+	8514.11.2222 = {
+		holder = linemekali6
+	}
+	8516.1.2727 = {
+		holder = linemekali7
+	}
+	8525.2.1212 = {
+		holder = linemekali9
+	}
+}
+c_tega = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5300.1.11 = {
+		change_development_level = 13
+	}
+	# Line of Veryana
+	5414.8.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+	}
+	5447.10.1515 = {
+		holder = linetamska2 # Tamska Dag Ema I
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska66
+	}
+	7997.3.2828 = {
+		holder = linetamska141brother
+		liege = e_mag_tumag
+	}
+	8058.3.1414 = {
+		holder = lineofkorul2
+	}
+	8079.3.11 = {
+		holder = lineofkorul3
+	}
+	8121.3.11 = {
+		holder = lineofkorul4
+	}
+	8159.3.11 = {
+		holder = lineofkorul5
+	}
+	8199.12.44 = {
+		holder = lineofkorul6
+	}
+	8215.8.1212 = {
+		holder = lineofkorul7
+	}
+	8281.3.1212 = {
+		holder = lineofkorul8
+	}
+	# Dynasty of Onyiwa
+	8297.3.2424 = {
+		holder = lineonyiwa1
+		liege = e_mag_tumag
+	}
+	8377.4.11 = {
+		holder = lineonyiwa3
+		liege = e_mag_tumag
+	}
+	8412.5.1717 = {
+		holder = lineonyiwa5
+	}
+	8413.8.1414 = {
+		holder = lineonyiwa7
+	}
+	8452.12.1313 = {
+		holder = lineonyiwa9
+	}
+
+	# Dynasty of Mekali
+	8464.3.33 = {
+		holder = linemekali3
+	}
+	8474.3.77 = {
+		holder = linemekali4
+	}
+	8514.11.2222 = {
+		holder = linemekali6
+	}
+	8516.1.2727 = {
+		holder = linemekali7
+	}
+	8525.2.1212 = {
+		holder = linemekali9
+	}
+}
+c_rusajok = {
+	# Line of Veryana
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5410.6.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		change_development_level = 11
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska66
+	}
+	8240.1.11 = {
+		holder = lineofkuulangier1
+		liege = e_mag_tumag
+	}
+	8278.3.1212 = {
+		holder = lineofkuulangier2
+	}
+
+	# Dynasty of Mekali
+	8430.1.11 = {
+		holder = linemekali1
+	}
+	8464.3.33 = {
+		holder = linemekali3
+	}
+	8474.3.77 = {
+		holder = linemekali4
+	}
+	8514.11.2222 = {
+		holder = linemekali6
+	}
+	8516.1.2727 = {
+		holder = linemekali7
+	}
+	8525.2.1212 = {
+		holder = linemekali9
+	}
+}
+c_sajokak = {
+	# Line of Veryana
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5410.6.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		change_development_level = 10
+	}
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska66
+	}
+	8240.1.11 = {
+		holder = lineofkuulangier1
+		liege = e_mag_tumag
+	}
+	8278.3.1212 = {
+		holder = lineofkuulangier2
+	}
+
+	# Dynasty of Onyiwa
+	8297.3.2424 = {
+		holder = lineonyiwa1
+	}
+	8377.4.11 = {
+		holder = lineonyiwa3
+	}
+	8412.5.1717 = {
+		holder = lineonyiwa5
+	}
+	8413.8.1414 = {
+		holder = lineonyiwa7
+	}
+	8452.12.1313 = {
+		holder = lineonyiwa9
+	}
+	8506.11.2626 = {
+		holder = lineonyiwa11
+		liege = 0
+	}
+	8521.12.33 = {
+		holder = lineonyiwa13
+	}
+}
+c_ngichika = {
+	# Line of Veryana
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5410.6.55 = { # RISE OF VERYANA FAITH
+		holder = linetamska1 # Tamska Veryana I
+		government = feudal_government
+		change_development_level = 7
+	}
+	6699.2.2525 = {
+		holder = linebajakil1 #Korumi
+	}
+	6774.2.1414 = {
+		holder = linebajakil3 #Senari
+	}
+	6811.3.44 = {
+		holder = linebajakil5 #Inawa
+	}
+	6865.4.1212 = { # RoA ruler
+		holder = linebajakil7 #Vamire
+	}
+	6885.4.1515 = {
+		holder = linebajakil9 #Gelesi
+	}
+	6940.4.33 = {
+		holder = linebajakil11 #Kiwani
+	}
+	8205.3.2424 = {
+		holder = linedugumier1 #Yoside
+		liege = e_mag_tumag
+	}
+	8285.1.1919 = { #Long winter start date ruler
+		holder = linedugumier3 #Magore
+	}
+	8332.5.66 = {
+		holder = linedugumier5 #Mikani
+	}
+	8357.9.2424 = {
+		holder = linedugumier7 #Ayadele
+	}
+	8409.7.88 = {
+		holder = linedugumier9 #Korumi
+	}
+	8428.4.99 = {
+		holder = linedugumier11 #Kiwani
+	}
+	8468.12.1515 = {
+		holder = linedugumier13 #Alagire
+		liege = 0
+	}
+	8501.11.11 = {
+		holder = linedugumier15 #Gewani
+	}
+	8530.12.99 = {
+		holder = linedugumier17 #Adanaya
+	}
+	8568.8.77 = {
+		holder = linedugumier19 #Furani
+	}
+}
+c_chika_jak = { #Theocracy
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6699.2.2525 = {
+		holder = linebajakil1 #Korumi
+	}
+	6774.2.1414 = {
+		holder = linebajakil3 #Senari
+	}
+	6811.3.44 = {
+		holder = linebajakil5 #Inawa
+	}
+	6865.4.1212 = { # RoA ruler
+		holder = linebajakil7 #Vamire
+	}
+	6885.4.1515 = {
+		holder = linebajakil9 #Gelesi
+	}
+	6940.4.33 = {
+		holder = linebajakil11 #Kiwani
+	}
+	8187.12.1212 = {
+		holder = lakejakholder1 #Lowborn
+	}
+	8252.5.2727 = { #Long winter start date ruler
+		holder = linesanirier3 #Valeya
+	}
+	8316.9.2121 = {
+		holder = lakejakholder2 #Lowborn
+	}
+	8337.7.1414 = {
+		holder = lakejakholder3 #Lowborn
+	}
+	8367.11.1919 = {
+		holder = lakejakholder4 #Lowborn
+	}
+	8421.5.1111 = {
+		holder = linesanirier11 #Daya
+	}
+	8457.1.2323 = {
+		holder = lakejakholder5 #Lowborn
+	}
+	8486.1.88 = {
+		holder = lakejakholder6 #Lowborn
+	}
+	8505.9.1313 = { #WotR ruler
+		holder = linesanirier17 #Sikawa
+	}
+
+}
+c_nolil_osutug = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6699.2.2525 = {
+		holder = linebajakil1 #Korumi
+	}
+	6774.2.1414 = {
+		holder = linebajakil3 #Senari
+	}
+	6811.3.44 = {
+		holder = linebajakil5 #Inawa
+	}
+	6865.4.1212 = { # RoA ruler
+		holder = linebajakil7 #Vamire
+	}
+	6885.4.1515 = {
+		holder = linebajakil9 #Gelesi
+	}
+	6940.4.33 = {
+		holder = linebajakil11 #Kiwani
+	}
+	8205.3.2424 = {
+		holder = linedugumier1 #Yoside
+		liege = e_mag_tumag
+	}
+	8285.1.1919 = { #Long winter start date ruler
+		holder = linedugumier3 #Magore
+	}
+	8332.5.66 = {
+		holder = linedugumier5 #Mikani
+	}
+	8357.9.2424 = {
+		holder = linedugumier7 #Ayadele
+	}
+	8409.7.88 = {
+		holder = linedugumier9 #Korumi
+	}
+	8428.4.99 = {
+		holder = linedugumier11 #Kiwani
+	}
+	8468.12.1515 = {
+		holder = linedugumier13 #Alagire
+		liege = 0
+	}
+	8501.11.11 = {
+		holder = linedugumier15 #Gewani
+	}
+	8530.12.99 = {
+		holder = linedugumier17 #Adanaya
+	}
+	8568.8.77 = {
+		holder = linedugumier19 #Furani
+	}
+}
+
+###	Wamo-Kula-Deg (d_wamo_kula_deg)
+c_wamo_kula_deg = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
+c_kuya_nolil = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -1000
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6900.1.11 = {
+		change_development_level = 5
+	}
+	8240.1.11 = {
+		holder = lineofkuulangier1
+		liege = e_mag_tumag
+	}
+	8278.3.1212 = {
+		holder = lineofkuulangier2
+	}
+
+	# Dynasty of Mekali
+	8430.1.11 = {
+		holder = linemekali1
+		government = feudal_government
+	}
+	8464.3.33 = {
+		holder = linemekali3
+	}
+	8474.3.77 = {
+		holder = linemekali4
+	}
+	8514.11.2222 = {
+		holder = linemekali6
+	}
+	8516.1.2727 = {
+		holder = linemekali7
+	}
+	8525.2.1212 = {
+		holder = linemekali9
+	}
+}
+c_weduluma = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	#4770.1.1 = {
+	#	change_development_level = 8
+	#	government = tribal_government
+	#}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8341.8.1717 = {
+		holder = linelowun1 #Enitaan
+		change_development_level = 8
+		government = wanua_government
+	}
+	8414.11.88 = {
+		holder = linelowun3 #Kawuun
+	}
+	8457.10.2626 = {
+		holder = linelowun5 #Dayo
+	}
+	8490.9.2121 = {
+		holder = linelowun7 #Kulakamuul
+	}
+	8502.9.1313 = {
+		holder = linelowun9 #Taamos
+	}
+}
+c_hi_chy = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+	}
+	6731.8.2121 = {
+		holder = lineasumi1 #Jolene
+	}
+	6805.9.2727 = {
+		holder = lineasumi3 #Haware
+	}
+	6840.1.2323 = {
+		holder = lineasumi5 #Lomari
+	}
+	6871.5.2323 = { # RoA ruler
+		holder = lineasumi7 #Adese
+	}
+	6898.9.2121 = {
+		holder = lineasumi9 #Sikawa
+	}
+	6938.11.1616 = {
+		holder = lineasumi11 #Adese
+	}
+	8000.1.11 = {
+		holder = lineofagwasa1
+		liege = e_mag_tumag
+	}
+	8041.5.1111 = {
+		holder = lineofagwasa2
+	}
+	8086.4.2828 = {
+		holder = lineofagwasa4
+	}
+	8112.12.2828 = {
+		holder = lineofagwasa10
+	}
+	8127.9.1616 = {
+		holder = lineofagwasa13
+	}
+	8169.10.1010 = {
+		holder = lineofagwasa22
+	}
+	8182.8.1111 = {
+		holder = lineofagwasa27
+	}
+	8205.10.33 = {
+		holder = lineofagwasa33
+	}
+	8230.12.1212 = { # Lom'Chy Migration
+		holder = lineofhukanwos4 #Alagika
+		government = wanua_government
+		liege = 0
+	}
+	8262.11.33 = {
+		holder = lineofhukanwos5 #Amgumo
+	}
+	8317.12.66 = {
+		holder = lineofhukanwos4a1 #Ongegre
+	}
+	8327.12.66 = {
+		holder = lineofhukanwos5bastard1
+	}
+	8341.8.1717 = {
+		holder = linelowun1 #Enitaan
+	}
+	8414.11.88 = {
+		holder = linelowun3 #Kawuun
+	}
+	8457.10.2626 = {
+		holder = linelowun5 #Dayo
+	}
+	8490.9.2121 = {
+		holder = linelowun7 #Kulakamuul
+	}
+	8502.9.1313 = {
+		holder = linelowun9 #Taamos
+	}
+}
+c_sa_hukaf = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6731.8.2121 = {
+		holder = lineasumi1 #Jolene
+	}
+	6805.9.2727 = {
+		holder = lineasumi3 #Haware
+	}
+	6840.1.2323 = {
+		holder = lineasumi5 #Lomari
+	}
+	6871.5.2323 = {
+		holder = lineasumi7 #Adese
+	}
+	6898.9.2121 = {
+		holder = lineasumi9 #Sikawa
+	}
+	6938.11.1616 = {
+		holder = lineasumi11 #Adese
+	}
+	8000.1.11 = {
+		holder = lineofhaanami1
+		liege = e_mag_tumag
+	}
+	8032.11.2222 = {
+		holder = lineofhaanami3
+	}
+	8065.12.77 = {
+		holder = lineofhaanami6
+	}
+	8097.9.44 = {
+		holder = lineofhaanami7
+	}
+	8125.6.2222 = {
+		holder = lineofhaanami8
+	}
+	8128.8.33 = {
+		holder = lineofhaanami10
+	}
+	8163.11.1414 = {
+		holder = lineofhaanami11
+	}
+	8165.10.1919 = {
+		holder = lineofhaanami13
+	}
+	8204.3.2525 = {
+		holder = lineofhaanami14
+	}
+	8230.12.1212 = { # Lom'Chy Migration
+		holder = lineofhukanwos4 #Alagika
+		government = wanua_government
+		liege = 0
+	}
+	8262.11.33 = {
+		holder = lineofhukanwos5 #Amgumo
+	}
+	8317.12.66 = {
+		holder = lineofhukanwos4a1 #Ongegre
+	}
+	8327.12.66 = {
+		holder = lineofhukanwos5bastard1
+	}
+	8341.8.1717 = {
+		holder = linelowun1 #Enitaan
+	}
+	8392.2.77 = {
+		holder = lineogori1 #Gumahar
+	}
+	8458.9.2222 = {
+		holder = lineogori3 #Kawuun
+	}
+	8500.7.1212 = {
+		holder = lineogori5 #Kulakamuul
+	}
+	8525.3.2626 = {
+		holder = lineogori7 #Idowu
+	}
+}
+c_dyshakan = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+###	Mbarasa (d_mbarasa)
+d_mbarasa = {
+	6500.1.11 = { # Mulamburil migration - TEMP DATE
+		holder = 0
+		government = wanua_government
+	}
+	6704.6.1212 = {
+		holder = linetarangil1 #Fumanya
+	}
+	6788.11.1010 = {
+		holder = linetarangil3 #Amarasi
+	}
+	6818.1.2727 = {
+		holder = linetarangil5 #Furani
+	}
+	6840.1.2323 = { # Rise of the Putorak Queendom
+		liege = k_putorak
+	}
+	6848.6.2424 = {
+		holder = linetarangil7 #Kani
+	}
+	6880.2.2323 = { # RoA ruler
+		holder = linetarangil9 #Magore
+	}
+	6900.1.1515 = {
+		holder = linetarangil11 #Gayode
+	}
+	6944.4.44 = {
+		holder = 0
+		de_jure_liege = k_mulambur
+	}
+	8133.12.11 = {
+		holder = lineofosikogasek1 #Adebayo
+	}
+	8189.3.11 = {
+		holder = lineofosikogasek3 #Ludaji
+	}
+	8219.3.1515 = {
+		holder = lineofosikogasek6 #Ta_a_moso
+	}
+	8256.3.1515 = {
+		holder = lineofosikogasek8 #Korombo
+	}
+	8280.12.1212 = {
+		holder = lineofosikogasek12 #Harikogseko
+	}
+
+	8392.2.77 = {
+		holder = lineogori1 #Gumahar
+	}
+	8458.9.2222 = {
+		holder = lineogori3 #Kawuun
+	}
+	8500.7.1212 = {
+		holder = lineogori5 #Kulakamuul
+	}
+	8525.3.2626 = {
+		holder = lineogori7 #Idowu
+	}
+}
+c_tarango = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 6
+		government = wanua_government
+	}
+	6699.11.2626 = {
+		holder = linetoronag1 #Jolen
+		change_development_level = 6
+		government = wanua_government
+	}
+	6775.4.1111 = {
+		holder = linetoronag3 #Adebayo
+		liege = d_mbarasa
+	}
+	6802.6.1919 = {
+		holder = linetoronag5 #Idowu
+	}
+	6833.4.11 = {
+		holder = linetoronag7 #Mihar
+	}
+	6890.11.1212 = {
+		holder = linetoronag9 #Adebayo
+	}
+	8133.12.11 = {
+		holder = lineofosikogasek1 #Adebayo
+	}
+	8189.3.11 = {
+		holder = lineofosikogasek3 #Ludaji
+	}
+	8219.3.1515 = {
+		holder = lineofosikogasek6 #Ta_a_moso
+	}
+	8256.3.1515 = {
+		holder = lineofosikogasek8 #Korombo
+	}
+	8280.12.1212 = {
+		holder = lineofosikogasek12 #Harikogseko
+	}
+
+	8392.2.77 = {
+		holder = lineogori1 #Gumahar
+	}
+	8458.9.2222 = {
+		holder = lineogori3 #Kawuun
+	}
+	8500.7.1212 = {
+		holder = lineogori5 #Kulakamuul
+	}
+	8525.3.2626 = {
+		holder = lineogori7 #Idowu
+	}
+}
+c_ngoru = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+		government = wanua_government
+	}
+	6704.6.1212 = {
+		holder = linetarangil1 #Fumanya
+	}
+	6788.11.1010 = {
+		holder = linetarangil3 #Amarasi
+	}
+	6818.1.2727 = {
+		holder = linetarangil5 #Furani
+	}
+	6848.6.2424 = {
+		holder = linetarangil7 #Kani
+	}
+	6880.2.2323 = { # RoA ruler
+		holder = linetarangil9 #Magore
+	}
+	6900.1.1515 = {
+		holder = linetarangil11 #Gayode
+	}
+
+	8133.12.11 = {
+		holder = lineofosikogasek1 #Adebayo
+	}
+	8189.3.11 = {
+		holder = lineofosikogasek3 #Ludaji
+	}
+	8219.3.1515 = {
+		holder = lineofosikogasek6 #Ta_a_moso
+	}
+	8256.3.1515 = {
+		holder = lineofosikogasek8 #Korombo
+	}
+	8280.12.1212 = {
+		holder = lineofosikogasek13 #Valahar
+		liege = d_mbarasa
+	}
+
+	8392.2.77 = {
+		holder = lineogori1 #Gumahar
+	}
+	8458.9.2222 = {
+		holder = lineogori3 #Kawuun
+	}
+	8500.7.1212 = {
+		holder = lineogori5 #Kulakamuul
+	}
+	8525.3.2626 = {
+		holder = lineogori7 #Idowu
+	}
+}
+c_chichiga = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 4
+		government = wanua_government
+	}
+	6704.6.1212 = {
+		holder = linetarangil1 #Fumanya
+	}
+	6788.11.1010 = {
+		holder = linetarangil3 #Amarasi
+	}
+	6818.1.2727 = {
+		holder = linetarangil5 #Furani
+	}
+	6848.6.2424 = {
+		holder = linetarangil7 #Kani
+	}
+	6880.2.2323 = { # RoA ruler
+		holder = linetarangil9 #Magore
+	}
+	6900.1.1515 = {
+		holder = linetarangil11 #Gayode
+	}
+
+	8133.12.11 = {
+		holder = lineofosikogasek1 #Adebayo
+	}
+	8189.3.11 = {
+		holder = lineofosikogasek3 #Ludaji
+	}
+	8219.3.1515 = {
+		holder = lineofosikogasek6 #Ta_a_moso
+	}
+	8256.3.1515 = {
+		holder = lineofosikogasek8 #Korombo
+	}
+	8280.12.1212 = {
+		holder = lineofosikogasek14 #Valego_o_
+		liege = d_mbarasa
+	}
+
+	8392.2.77 = {
+		holder = lineogori1 #Gumahar
+	}
+	8400.10.1010 = {
+		holder = linewukaana1 #Rugani
+		liege = d_mbarasa
+	}
+	8443.1.55 = {
+		holder = linewukaana3 #Enitaan
+	}
+	8496.7.2020 = {
+		holder = linewukaana5 #Kawuun
+	}
+	8509.8.2222 = {
+		holder = linewukaana7 #Oogogow
+	}
+}
+
+###	Kurusek (d_kurusek)
+d_kurusek = {
+	6881.2.1313 = { # Valake Civil War
+		holder = linetamska66
+	}
+	6908.8.44 = { # Twin Kingdoms Reunite
+		holder = 0
+	}
+	8000.1.11 = {
+		holder = lineofbatubunde1
+		liege = e_mag_tumag
+	}
+	8019.12.99 = {
+		holder = lineofbatubunde2
+	}
+	8068.2.1111 = {
+		holder = lineofbatubunde5
+	}
+	8078.4.1313 = {
+		holder = lineofbatubunde8
+	}
+	8125.4.44 = {
+		holder = lineofbatubunde10
+	}
+	8149.2.88 = {
+		holder = lineofbatubunde14
+	}
+	8172.6.1919 = {
+		holder = lineofbatubunde20
+	}
+	8201.10.1313 = {
+		holder = linesamurier1 #Samure
+		liege = e_mag_tumag
+	}
+	8262.3.1616 = { #Long winter start date ruler
+		holder = linesamurier3 #Emake
+	}
+	8319.12.1010 = {
+		holder = linesamurier5 #Tenise
+	}
+	8344.3.1010 = {
+		holder = linesamurier7 #Gelesi
+	}
+	8375.5.1818 = {
+		holder = linesamurier9 #Tenise
+	}
+	8410.5.1212 = {
+		holder = linesamurier11 #Samure
+	}
+	8453.12.2525 = {
+		holder = linesamurier13 #Dowali
+	}
+	8495.9.88 = {
+		holder = linesamurier15 #Valeya
+		liege = 0
+	}
+	8532.8.2626 = {
+		holder = linesamurier17 #Folami
+	}
+	8566.5.2222 = {
+		holder = linesamurier19 #Emake
+	}
+
+}
+c_alagisa = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 9
+	}
+	6881.2.1313 = { # Valake Civil War - Temp setup as her capital to crush a few more error
+		holder = linetamska66
+	}
+	8000.1.11 = {
+		holder = lineofbatubunde1
+		liege = e_mag_tumag
+	}
+	8019.12.99 = {
+		holder = lineofbatubunde2
+	}
+	8068.2.1111 = {
+		holder = lineofbatubunde5
+	}
+	8078.4.1313 = {
+		holder = lineofbatubunde8
+	}
+	8125.4.44 = {
+		holder = lineofbatubunde10
+	}
+	8149.2.88 = {
+		holder = lineofbatubunde14
+	}
+	8172.6.1919 = {
+		holder = lineofbatubunde20
+	}
+	8201.10.1313 = {
+		holder = linesamurier1 #Samure
+	}
+	8262.3.1616 = { #Long winter start date ruler
+		holder = linesamurier3 #Emake
+	}
+	8319.12.1010 = {
+		holder = linesamurier5 #Tenise
+	}
+	8344.3.1010 = {
+		holder = linesamurier7 #Gelesi
+	}
+	8375.5.1818 = {
+		holder = linesamurier9 #Tenise
+	}
+	8410.5.1212 = {
+		holder = linesamurier11 #Samure
+	}
+	8453.12.2525 = {
+		holder = linesamurier13 #Dowali
+	}
+	8495.9.88 = {
+		holder = linesamurier15 #Valeya
+	}
+	8532.8.2626 = {
+		holder = linesamurier17 #Folami
+	}
+	8566.5.2222 = {
+		holder = linesamurier19 #Emake
+	}
+
+}
+c_kulasa_rusek = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 7
+	}
+	6881.2.1313 = { # Valake Civil War - Temp setup as her capital to crush a few more error
+		holder = linetamska66
+	}
+	8000.1.11 = {
+		holder = lineofbatubunde1
+		liege = e_mag_tumag
+	}
+	8019.12.99 = {
+		holder = lineofbatubunde2
+	}
+	8068.2.1111 = {
+		holder = lineofbatubunde5
+	}
+	8078.4.1313 = {
+		holder = lineofbatubunde8
+	}
+	8125.4.44 = {
+		holder = lineofbatubunde10
+	}
+	8149.2.88 = {
+		holder = lineofbatubunde14
+	}
+	8172.6.1919 = {
+		holder = lineofbatubunde20
+	}
+	8201.10.1313 = {
+		holder = linesamurier1 #Samure
+	}
+	8262.3.1616 = { #Long winter start date ruler
+		holder = linesamurier3 #Emake
+	}
+	8319.12.1010 = {
+		holder = linesamurier5 #Tenise
+	}
+	8344.3.1010 = {
+		holder = linesamurier7 #Gelesi
+	}
+	8375.5.1818 = {
+		holder = linesamurier9 #Tenise
+	}
+	8410.5.1212 = {
+		holder = linesamurier11 #Samure
+	}
+	8453.12.2525 = {
+		holder = linesamurier13 #Dowali
+	}
+	8495.9.88 = {
+		holder = linesamurier15 #Valeya
+	}
+	8532.8.2626 = {
+		holder = linesamurier17 #Folami
+	}
+	8566.5.2222 = {
+		holder = linesamurier19 #Emake
+	}
+
+}
+c_rusek_habor = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5270.1.11 = {
+		change_development_level = 5
+	}
+	6699.2.2525 = {
+		holder = linebajakil1 #Korumi
+	}
+	6774.2.1414 = {
+		holder = linebajakil3 #Senari
+	}
+	6811.3.44 = {
+		holder = linebajakil5 #Inawa
+	}
+	6865.4.1212 = { # RoA ruler
+		holder = linebajakil7 #Vamire
+	}
+	6885.4.1515 = {
+		holder = linebajakil9 #Gelesi
+	}
+	6940.4.33 = {
+		holder = linebajakil11 #Kiwani
+	}
+	8000.1.11 = {
+		holder = lineofdegumi1
+		liege = e_mag_tumag
+	}
+	8025.3.1919 = {
+		holder = lineofdegumi2
+	}
+	8070.12.44 = {
+		holder = lineofdegumi4
+	}
+	8103.4.2525 = {
+		holder = lineofdegumi5
+	}
+	8121.11.1111 = {
+		holder = lineofdegumi10
+	}
+	8159.11.2323 = {
+		holder = lineofdegumi14
+	}
+	8179.5.2727 = {
+		holder = lineofdegumi16
+	}
+	8193.1.2121 = {
+		holder = lineofdegumi20
+	}
+	8201.10.1313 = {
+		holder = linesamurier1 #Samure
+	}
+	8262.3.1616 = { #Long winter start date ruler
+		holder = linesamurier3 #Emake
+	}
+	8319.12.1010 = {
+		holder = linesamurier5 #Tenise
+	}
+	8344.3.1010 = {
+		holder = linesamurier7 #Gelesi
+	}
+	8375.5.1818 = {
+		holder = linesamurier9 #Tenise
+	}
+	8410.5.1212 = {
+		holder = linesamurier11 #Samure
+	}
+	8453.12.2525 = {
+		holder = linesamurier13 #Dowali
+	}
+	8495.9.88 = {
+		holder = linesamurier15 #Valeya
+	}
+	8532.8.2626 = {
+		holder = linesamurier17 #Folami
+	}
+	8566.5.2222 = {
+		holder = linesamurier19 #Emake
+	}
+
+}

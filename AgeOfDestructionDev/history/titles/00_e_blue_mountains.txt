@@ -1,0 +1,5568 @@
+#### Empire of Blue Mountains
+
+### Kingdom of Belegost
+
+k_belegost = {
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+	}
+	2070.4.9 = {
+		holder = 0
+	}
+	3453.7.14 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3607.1.18 = {
+		holder = lineofdwalinIII # Dwalin III
+	}
+	3786.1.5 = {
+		holder = lineofdwalin29 # Munin III
+	}
+	3900.12.23 = {
+		holder = lineofdwalin31 # Tholin
+	}
+	4054.5.11 = {
+		holder = lineofdwalin33 # _Ingvi
+	}
+	4091.3.3 = {
+		holder = lineofdwalin33b # _Othin
+	}
+	4099.10.13 = {
+		holder = lineofdwalin35 # Linar I
+	}
+	4272.12.18 = {
+		holder = lineofdwalin37a # Hargrim
+	}
+	4407.3.8 = {
+		holder = lineofdwalin37 # Tholin II
+	}
+	4559.3.8 = {
+		holder = lineofdwalin39 # Gl_oi
+	}
+	4751.9.9 = {
+		holder = lineofdwalin41 # Munin IV
+	}
+	4851.9.14 = {
+		holder = lineofdwalin43 # Dorin
+	}
+	4989.5.19 = {
+		holder = lineofdwalin45 # Tholin III
+	}
+	5036.5.19 = {
+		holder = lineofdwalinIV # Dwalin IV
+	}
+	5285.8.27 = { #Realms-in-exile start date ruler
+		holder = lineofdwalin47 # _Anar I
+	}
+	5422.6.18 = {
+		holder = lineofdwalin49 # Galar
+	}
+	5536.10.22 = {
+		holder = lineofdwalin51 # Linar II
+	}
+	5691.4.17 = {
+		holder = lineofdwalin53a # Gr_uin
+	}
+	5738.3.22 = {
+		holder = lineofdwalin51b # Lonin
+	}
+	5741.10.3 = {
+		holder = lineofdwalin53b # Munin V
+	}
+	5791.11.26 = {
+		holder = lineofdwalin53 # Hannin
+	}
+	5878.3.19 = {
+		holder = lineofdwalin55 # Hannar
+	}
+	6002.3.12 = {
+		holder = lineofdwalin57 # Handin
+	}
+	6121.5.3 = {
+		holder = lineofdwalin59 # Brokkur I
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6360.5.24 = {
+		holder = lineofdwalin61b # N_iri
+	}
+	6418.5.24 = {
+		holder = lineofdwalin63 # Munin VI
+	}
+	6558.4.20 = {
+		holder = lineofdwalin65 # Onin
+	}
+	6640.10.15 = {
+		holder = lineofdwalin67 # Gr_uin
+	}
+	6767.3.22 = {
+		holder = lineofdwalin69 # Tholin IV
+	}
+	6840.11.4 = { #Angmar start date ruler
+		holder = lineofdwalinV # Dwalin V
+	}
+	6942.9.15 = {
+		holder = lineofdwalin73 # B_uin
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b # Thr_uin
+	}
+	7283.4.12 = {
+		holder = lineofdwalin75 # Thekkar
+	}
+	7465.4.8 = {
+		holder = lineofdwalinVI # Dwalin VI
+	}
+	7673.4.7 = {
+		holder = lineofdwalin79 # Brokkur II
+	}
+	7799.5.19 = {
+		holder = lineofdwalin81 # Munin VII
+	}
+	7962.2.12 = {
+		holder = lineofdwalin81b # Aurin
+	}
+	8106.6.19 = {
+		holder = lineofdwalin83 # H_ar
+	}
+	8205.4.19 = { #Long winter start date ruler
+		holder = lineofdwalin85 # Dari
+	}
+	8311.3.21 = {
+		holder = lineofdwalin89 # _Anar II
+	}
+	8415.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalinVII # Dwalin VII
+	}
+}
+
+## Duchy of Belegost
+
+d_belegost = {
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+	}
+	2070.4.9 = {
+		holder = 0
+	}
+	3448.1.23 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+	}
+	3607.1.18 = {
+		holder = lineofdwalinIII # Dwalin III
+	}
+	3786.1.5 = {
+		holder = lineofdwalin29 # Munin III
+	}
+	3900.12.23 = {
+		holder = lineofdwalin31 # Tholin
+	}
+	4054.5.11 = {
+		holder = lineofdwalin33 # _Ingvi
+	}
+	4091.3.3 = {
+		holder = lineofdwalin33b # _Othin
+	}
+	4099.10.13 = {
+		holder = lineofdwalin35 # Linar I
+	}
+	4272.12.18 = {
+		holder = lineofdwalin37a # Hargrim
+	}
+	4407.3.8 = {
+		holder = lineofdwalin37 # Tholin II
+	}
+	4559.3.8 = {
+		holder = lineofdwalin39 # Gl_oi
+	}
+	4751.9.9 = {
+		holder = lineofdwalin41 # Munin IV
+	}
+	4851.9.14 = {
+		holder = lineofdwalin43 # Dorin
+	}
+	4989.5.19 = {
+		holder = lineofdwalin45 # Tholin III
+	}
+	5036.5.19 = {
+		holder = lineofdwalinIV # Dwalin IV
+	}
+	5285.8.27 = { #Realms-in-exile start date ruler
+		holder = lineofdwalin47 # _Anar I
+	}
+	5422.6.18 = {
+		holder = lineofdwalin49 # Galar
+	}
+	5536.10.22 = {
+		holder = lineofdwalin51 # Linar II
+	}
+	5691.4.17 = {
+		holder = lineofdwalin53a # Gr_uin
+	}
+	5738.3.22 = {
+		holder = lineofdwalin51b # Lonin
+	}
+	5741.10.3 = {
+		holder = lineofdwalin53b # Munin V
+	}
+	5791.11.26 = {
+		holder = lineofdwalin53 # Hannin
+	}
+	5878.3.19 = {
+		holder = lineofdwalin55 # Hannar
+	}
+	6002.3.12 = {
+		holder = lineofdwalin57 # Handin
+	}
+	6121.5.3 = {
+		holder = lineofdwalin59 # Brokkur I
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6360.5.24 = {
+		holder = lineofdwalin61b # N_iri
+	}
+	6418.5.24 = {
+		holder = lineofdwalin63 # Munin VI
+	}
+	6558.4.20 = {
+		holder = lineofdwalin65 # Onin
+	}
+	6640.10.15 = {
+		holder = lineofdwalin67 # Gr_uin
+	}
+	6767.3.22 = {
+		holder = lineofdwalin69 # Tholin IV
+	}
+	6840.11.4 = { #Angmar start date ruler
+		holder = lineofdwalinV # Dwalin V
+	}
+	6942.9.15 = {
+		holder = lineofdwalin73 # B_uin
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b # Thr_uin
+	}
+	7283.4.12 = {
+		holder = lineofdwalin75 # Thekkar
+	}
+	7465.4.8 = {
+		holder = lineofdwalinVI # Dwalin VI
+	}
+	7799.5.19 = {
+		holder = lineofdwalin79 # Brokkur II
+	}
+	7777.5.19 = {
+		holder = lineofdwalin81 # Munin VII
+	}
+	7962.2.12 = {
+		holder = lineofdwalin81b # Aurin
+	}
+	8106.6.19 = {
+		holder = lineofdwalin83 # H_ar
+	}
+	8205.4.19 = { #Long winter start date ruler
+		holder = lineofdwalin85 # Dari
+	}
+	8311.3.21 = {
+		holder = lineofdwalin89 # _Anar II
+	}
+	8415.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalinVII # Dwalin VII
+	}
+}
+
+c_azelanduzur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+		government = feudal_government
+		liege = 0
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+		government = feudal_government
+		liege = 0
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_fantekhem = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1751.6.22 = {
+		holder = lineofhargrim1 # Hargrim
+		liege = k_belegost
+		change_development_level = 7
+		government = feudal_government
+	}
+	1900.8.5 = {
+		holder = lineofhargrim3 # Weigur
+		government = feudal_government
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nuid_athak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1751.6.22 = {
+		holder = lineofhargrim1 # Hargrim
+		liege = k_belegost
+		change_development_level = 7
+		government = feudal_government
+	}
+	1900.8.5 = {
+		holder = lineofhargrim3 # Weigur
+		government = feudal_government
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nubhukhub = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1747.5.27 = {
+		holder = lineofmazdul1 #Mazdu_u_l
+		government = feudal_government
+		liege = 0
+	}
+	1905.2.13 = {
+		holder = lineofmazdul3 #_Oli
+		government = feudal_government
+		liege = 0
+	}
+	2025.10.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	2025.10.11 = {
+		holder = lineofmazdul5 #Lofar
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_tuhbuzarrakh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a # Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1747.5.27 = {
+		holder = lineofmazdul1 #Mazdu_u_l
+		government = feudal_government
+		liege = 0
+	}
+	1905.2.13 = {
+		holder = lineofmazdul3 #_Oli
+		government = feudal_government
+		liege = 0
+	}
+	2025.10.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	2025.10.11 = {
+		holder = lineofmazdul5 #Lofar
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_manakhrrukul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a #Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+		government = feudal_government
+		liege = 0
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+		government = feudal_government
+		liege = 0
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = 0
+		government = wastelands_government
+		liege = 0
+	}
+	3453.7.14 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+		change_development_level = 8
+		government = feudal_government
+	}
+	3607.1.18 = {
+		holder = lineofdwalinIII # Dwalin III
+	}
+	3786.1.5 = {
+		holder = lineofdwalin29 # Munin III
+	}
+	3900.12.23 = {
+		holder = lineofdwalin31 # Tholin
+	}
+	4054.5.11 = {
+		holder = lineofdwalin33 # _Ingvi
+	}
+	4091.3.3 = {
+		holder = lineofdwalin33b # _Othin
+	}
+	4099.10.13 = {
+		holder = lineofdwalin35 # Linar I
+	}
+	4272.12.18 = {
+		holder = lineofdwalin37a # Hargrim
+	}
+	4407.3.8 = {
+		holder = lineofdwalin37 # Tholin II
+	}
+	4559.3.8 = {
+		holder = lineofdwalin39 # Gl_oi
+	}
+	4751.9.9 = {
+		holder = lineofdwalin41 # Munin IV
+	}
+	4851.9.14 = {
+		holder = lineofdwalin43 # Dorin
+	}
+	4989.5.19 = {
+		holder = lineofdwalin45 # Tholin III
+	}
+	5036.5.19 = {
+		holder = lineofdwalinIV # Dwalin IV
+	}
+	5285.8.27 = { #Realms-in-exile start date ruler
+		holder = lineofdwalin47 # _Anar I
+	}
+	5422.6.18 = {
+		holder = lineofdwalin49 # Galar
+	}
+	5536.10.22 = {
+		holder = lineofdwalin51 # Linar II
+	}
+	5691.4.17 = {
+		holder = lineofdwalin53a # Gr_uin
+	}
+	5738.3.22 = {
+		holder = lineofdwalin51b # Lonin
+	}
+	5741.10.3 = {
+		holder = lineofdwalin53b # Munin V
+	}
+	5791.11.26 = {
+		holder = lineofdwalin53 # Hannin
+	}
+	5878.3.19 = {
+		holder = lineofdwalin55 # Hannar
+	}
+	6002.3.12 = {
+		holder = lineofdwalin57 # Handin
+	}
+	6121.5.3 = {
+		holder = lineofdwalin59 # Brokkur I
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6360.5.24 = {
+		holder = lineofdwalin61b # N_iri
+	}
+	6418.5.24 = {
+		holder = lineofdwalin63 # Munin VI
+	}
+	6558.4.20 = {
+		holder = lineofdwalin65 # Onin
+	}
+	6640.10.15 = {
+		holder = lineofdwalin67 # Gr_uin
+	}
+	6767.3.22 = {
+		holder = lineofdwalin69 # Tholin IV
+	}
+	6840.11.4 = { #Angmar start date ruler
+		holder = lineofdwalinV # Dwalin V
+	}
+	6942.9.15 = {
+		holder = lineofdwalin73 # B_uin
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b # Thr_uin
+	}
+	7283.4.12 = {
+		holder = lineofdwalin75 # Thekkar
+	}
+	7465.4.8 = {
+		holder = lineofdwalinVI # Dwalin VI
+	}
+	7799.5.19 = {
+		holder = lineofdwalin79 # Brokkur II
+	}
+	7777.5.19 = {
+		holder = lineofdwalin81 # Munin
+	}
+	7962.2.12 = {
+		holder = lineofdwalin81b # Aurin
+	}
+	8106.6.19 = {
+		holder = lineofdwalin83 # H_ar
+	}
+	8205.4.19 = { #Long winter start date ruler
+		holder = lineofdwalin85 # Dari
+	}
+	8415.6.18 = {
+		holder = lineofdwalin89 # _Anar II
+	}
+	8470.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalinVII # Dwalin VII
+	}
+}
+c_rukul_gairul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 12
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a #Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+		government = feudal_government
+		liege = 0
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+		government = feudal_government
+		liege = 0
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3453.7.14 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+		change_development_level = 12
+		government = feudal_government
+	}
+	3607.1.19 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8470.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+		change_development_level = 5
+		government = feudal_government
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalinVII # Dwalin VII
+	}
+}
+c_fahamtekhem = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI # Dwalin I
+		change_development_level = 8
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofdwalin0a #Andin
+	}
+	1300.5.21 = {
+		holder = lineofdwalin0c # Finnur
+	}
+	1450.8.9 = {
+		holder = lineofdwalin1 # Thr_uin
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1754.10.10 = {
+		holder = lineofdwalin3 # _Othin
+		government = feudal_government
+		liege = 0
+	}
+	1874.6.14 = {
+		holder = lineofdwalin5 # Azaghal
+		government = feudal_government
+		liege = 0
+	}
+	1974.3.3 = {
+		holder = lineofdwalinII # Dwalin II
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = k_wastelands_holder
+		change_development_level = 0
+		government = wastelands_government
+		liege = 0
+	}
+	3453.7.14 = {
+		holder = lineofdwalin25 # Munin II 'the Reunifier'
+		change_development_level = 8
+		government = feudal_government
+	}
+	3607.1.18 = {
+		holder = lineofdwalinIII # Dwalin III
+	}
+	3786.1.5 = {
+		holder = lineofdwalin29 # Munin III
+	}
+	3900.12.23 = {
+		holder = lineofdwalin31 # Tholin
+	}
+	4054.5.11 = {
+		holder = lineofdwalin33 # _Ingvi
+	}
+	4091.3.3 = {
+		holder = lineofdwalin33b # _Othin
+	}
+	4099.10.13 = {
+		holder = lineofdwalin35 # Linar I
+	}
+	4272.12.18 = {
+		holder = lineofdwalin37a # Hargrim
+	}
+	4407.3.8 = {
+		holder = lineofdwalin37 # Tholin II
+	}
+	4559.3.8 = {
+		holder = lineofdwalin39 # Gl_oi
+	}
+	4751.9.9 = {
+		holder = lineofdwalin41 # Munin IV
+	}
+	4851.9.14 = {
+		holder = lineofdwalin43 # Dorin
+	}
+	4989.5.19 = {
+		holder = lineofdwalin45 # Tholin III
+	}
+	5036.5.19 = {
+		holder = lineofdwalinIV # Dwalin IV
+	}
+	5285.8.27 = { #Realms-in-exile start date ruler
+		holder = lineofdwalin47 # _Anar I
+	}
+	5422.6.18 = {
+		holder = lineofdwalin49 # Galar
+	}
+	5536.10.22 = {
+		holder = lineofdwalin51 # Linar II
+	}
+	5691.4.17 = {
+		holder = lineofdwalin53a # Gr_uin
+	}
+	5738.3.22 = {
+		holder = lineofdwalin51b # Lonin
+	}
+	5741.10.3 = {
+		holder = lineofdwalin53b # Munin V
+	}
+	5791.11.26 = {
+		holder = lineofdwalin53 # Hannin
+	}
+	5878.3.19 = {
+		holder = lineofdwalin55 # Hannar
+	}
+	6002.3.12 = {
+		holder = lineofdwalin57 # Handin
+	}
+	6121.5.3 = {
+		holder = lineofdwalin59 # Brokkur I
+	}
+	6250.5.8 = {
+		holder = lineofdwalin61 # _Oli
+	}
+	6360.5.24 = {
+		holder = lineofdwalin61b # N_iri
+	}
+	6418.5.24 = {
+		holder = lineofdwalin63 # Munin VI
+	}
+	6558.4.20 = {
+		holder = lineofdwalin65 # Onin
+	}
+	6640.10.15 = {
+		holder = lineofdwalin67 # Gr_uin
+	}
+	6767.3.22 = {
+		holder = lineofdwalin69 # Tholin IV
+	}
+	6840.11.4 = { #Angmar start date ruler
+		holder = lineofdwalinV # Dwalin V
+	}
+	6942.9.15 = {
+		holder = lineofdwalin73 # B_uin
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b # Thr_uin
+	}
+	7283.4.12 = {
+		holder = lineofdwalin75 # Thekkar
+	}
+	7465.4.8 = {
+		holder = lineofdwalinVI # Dwalin VI
+	}
+	7799.5.19 = {
+		holder = lineofdwalin79 # Brokkur II
+	}
+	7777.5.19 = {
+		holder = lineofdwalin81 # Munin VII
+	}
+	7962.2.12 = {
+		holder = lineofdwalin81b # Aurin
+	}
+	8106.6.19 = {
+		holder = lineofdwalin83 # H_ar
+	}
+	8205.4.19 = { #Long winter start date ruler
+		holder = lineofdwalin85 # Dari
+	}
+	8415.6.18 = {
+		holder = lineofdwalin89 # _Anar II
+	}
+	8470.6.18 = {
+		holder = lineofdwalin91 # Brokkur III
+	}
+	8546.5.4 = {
+		holder = lineofdwalin93 # Buri
+	}
+	8644.11.3 = {
+		holder = lineofdwalin103 # B_uin
+	}
+	8732.9.8 = {
+		holder = lineofdwalinVII # Dwalin VII
+	}
+}
+
+## Duchy of Tagakhgershad
+
+d_tagakhgershad = {
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = secondlineofdwalin1 #Linar
+		liege = 0
+	}
+	2304.10.10 = {
+		holder = secondlineofdwalin3 #Aurin
+	}
+	2379.7.9 = {
+		holder = secondlineofdwalin3a #Gl_oi
+	}
+	2495.3.11 = {
+		holder = secondlineofdwalin5 #Golasgil
+	}
+	2580.11.5 = {
+		holder = secondlineofdwalin5a #N_ain
+	}
+	2679.5.14 = {
+		holder = secondlineofdwalin7 #Thorongil
+	}
+	2804.1.6 = {
+		holder = secondlineofdwalin9 #Halberen
+	}
+	2963.10.11 = {
+		holder = secondlineofdwalin11 #Azagha_a_l
+	}
+	3136.6.12 = {
+		holder = secondlineofdwalin13 #Witur
+	}
+	3217.3.7 = {
+		holder = secondlineofdwalin15 #Nendur
+	}
+	3239.1.6 = {
+		holder = secondlineofdwalin17 #Golasgil
+	}
+	3453.7.14 = {
+		holder = lineofmazdul23 #Gamil
+		liege = k_belegost
+	}
+	3534.2.4 = {
+		holder = lineofmazdul25 #Moin
+	}
+	3643.1.25 = {
+		holder = lineofmazdul27 #Nafur
+	}
+	3791.8.11 = {
+		holder = lineofmazdul29 #Haugin
+	}
+	3998.3.21 = {
+		holder = lineofmazdul31 #Northri
+	}
+	4163.8.22 = {
+		holder = lineofmazdul33 #Fulan
+	}
+	4342.6.22 = {
+		holder = lineofmazdul35 #Nithar
+	}
+	4422.10.14 = {
+		holder = lineofmazdul37 #Andwar
+	}
+	4645.7.23 = {
+		holder = lineofmazdul39 #Bofur
+	}
+	4759.8.9 = {
+		holder = lineofmazdul41 #Nefi
+	}
+	4954.11.22 = {
+		holder = lineofmazdul43 #Fr_ar
+	}
+	4995.4.26 = {
+		holder = lineofmazdul45 #D_urnir
+	}
+	5137.11.21 = {
+		holder = lineofmazdul47 #Haugin
+	}
+	5300.6.16 = {
+		holder = lineofmazdul49 #_Oli
+	}
+	5491.12.24 = {
+		holder = lineofmazdul51 #Telchar
+	}
+	5700.12.12 = {
+		holder = lineofmazdul53 #Skirfir
+	}
+	5827.8.26 = {
+		holder = lineofmazdul55 #Wirwir
+	}
+	6056.10.22 = {
+		holder = lineofmazdul57 #Fr_ar
+	}
+	6107.10.18 = {
+		holder = lineofmazdul59 #Dagfin
+	}
+	6326.2.22 = {
+		holder = lineofmazdul61 #_Otur
+	}
+	6422.11.27 = {
+		holder = lineofmazdul63 #Haugar
+	}
+	6569.1.24 = {
+		holder = lineofmazdul65 #Hogur
+	}
+	6726.10.12 = {
+		holder = lineofmazdul67 #F_ar
+	}
+	6978.12.9 = {
+		holder = lineofmazdul69 #Thror
+	}
+	7006.2.22 = {
+		holder = lineofmazdul71 #Gud
+	}
+	7124.6.4 = {
+		holder = lineofmazdul73 #_An
+	}
+	7398.2.12 = {
+		holder = lineofmazdul75 #Rani
+	}
+	7538.8.27 = {
+		holder = lineofmazdul77 #Thrasir
+	}
+	7675.6.14 = {
+		holder = lineofmazdul79 #Brokkur
+	}
+	7916.11.13 = {
+		holder = lineofmazdul81 #Nordri
+	}
+	7925.8.18 = {
+		holder = lineofmazdul83 #Nabbi
+	}
+	8172.4.18 = {
+		holder = lineofmazdul85 #Mondul
+	}
+	8220.12.28 = {
+		holder = lineofmazdul87 #Balin
+	}
+	8382.10.16 = {
+		holder = lineofmazdul89 #_On
+	}
+	8491.4.15 = {
+		holder = lineofmazdul91 #Moin
+	}
+	8616.1.27 = {
+		holder = lineofmazdul93 #Mondul
+	}
+}
+
+c_tagakhgershad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = secondlineofdwalin1 #Linar
+		government = feudal_government
+	}
+	2304.10.10 = {
+		holder = secondlineofdwalin3 #Aurin
+	}
+	2379.7.9 = {
+		holder = secondlineofdwalin3a #Gl_oi
+	}
+	2495.3.11 = {
+		holder = secondlineofdwalin5 #Golasgil
+	}
+	2580.11.5 = {
+		holder = secondlineofdwalin5a #N_ain
+	}
+	2679.5.14 = {
+		holder = secondlineofdwalin7 #Thorongil
+	}
+	2804.1.6 = {
+		holder = secondlineofdwalin9 #Halberen
+	}
+	2963.10.11 = {
+		holder = secondlineofdwalin11 #Azagha_a_l
+	}
+	3136.6.12 = {
+		holder = secondlineofdwalin13 #Witur
+	}
+	3217.3.7 = {
+		holder = secondlineofdwalin15 #Nendur
+	}
+	3239.1.6 = {
+		holder = secondlineofdwalin17 #Golasgil
+	}
+	3453.7.14 = {
+		holder = lineofmazdul23 #Gamil
+		liege = k_belegost
+	}
+	3534.2.4 = {
+		holder = lineofmazdul25 #Moin
+	}
+	3643.1.25 = {
+		holder = lineofmazdul27 #Nafur
+	}
+	3791.8.11 = {
+		holder = lineofmazdul29 #Haugin
+	}
+	3998.3.21 = {
+		holder = lineofmazdul31 #Northri
+	}
+	4163.8.22 = {
+		holder = lineofmazdul33 #Fulan
+	}
+	4342.6.22 = {
+		holder = lineofmazdul35 #Nithar
+	}
+	4422.10.14 = {
+		holder = lineofmazdul37 #Andwar
+	}
+	4645.7.23 = {
+		holder = lineofmazdul39 #Bofur
+	}
+	4759.8.9 = {
+		holder = lineofmazdul41 #Nefi
+	}
+	4954.11.22 = {
+		holder = lineofmazdul43 #Fr_ar
+	}
+	4995.4.26 = {
+		holder = lineofmazdul45 #D_urnir
+	}
+	5137.11.21 = {
+		holder = lineofmazdul47 #Haugin
+	}
+	5300.6.16 = {
+		holder = lineofmazdul49 #_Oli
+	}
+	5491.12.24 = {
+		holder = lineofmazdul51 #Telchar
+	}
+	5700.12.12 = {
+		holder = lineofmazdul53 #Skirfir
+	}
+	5827.8.26 = {
+		holder = lineofmazdul55 #Wirwir
+	}
+	6056.10.22 = {
+		holder = lineofmazdul57 #Fr_ar
+	}
+	6107.10.18 = {
+		holder = lineofmazdul59 #Dagfin
+	}
+	6326.2.22 = {
+		holder = lineofmazdul61 #_Otur
+	}
+	6422.11.27 = {
+		holder = lineofmazdul63 #Haugar
+	}
+	6569.1.24 = {
+		holder = lineofmazdul65 #Hogur
+	}
+	6726.10.12 = {
+		holder = lineofmazdul67 #F_ar
+	}
+	6978.12.9 = {
+		holder = lineofmazdul69 #Thror
+	}
+	7006.2.22 = {
+		holder = lineofmazdul71 #Gud
+	}
+	7124.6.4 = {
+		holder = lineofmazdul73 #_An
+	}
+	7398.2.12 = {
+		holder = lineofmazdul75 #Rani
+	}
+	7538.8.27 = {
+		holder = lineofmazdul77 #Thrasir
+	}
+	7675.6.14 = {
+		holder = lineofmazdul79 #Brokkur
+	}
+	7916.11.13 = {
+		holder = lineofmazdul81 #Nordri
+	}
+	7925.8.18 = {
+		holder = lineofmazdul83 #Nabbi
+	}
+	8172.4.18 = {
+		holder = lineofmazdul85 #Mondul
+	}
+	8220.12.28 = {
+		holder = lineofmazdul87 #Balin
+	}
+	8382.10.16 = {
+		holder = lineofmazdul89 #_On
+	}
+	8491.4.15 = {
+		holder = lineofmazdul91 #Moin
+	}
+	8616.1.27 = {
+		holder = lineofmazdul93 #Mondul
+	}
+}
+
+c_kairshadig = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = secondlineofdwalin1 #Linar
+		government = feudal_government
+	}
+	2304.10.10 = {
+		holder = secondlineofdwalin3 #Aurin
+	}
+	2379.7.9 = {
+		holder = secondlineofdwalin3a #Gl_oi
+	}
+	2495.3.11 = {
+		holder = secondlineofdwalin5 #Golasgil
+	}
+	2580.11.5 = {
+		holder = secondlineofdwalin5a #N_ain
+	}
+	2679.5.14 = {
+		holder = secondlineofdwalin7 #Thorongil
+	}
+	2804.1.6 = {
+		holder = secondlineofdwalin9 #Halberen
+	}
+	2963.10.11 = {
+		holder = secondlineofdwalin11 #Azagha_a_l
+	}
+	3136.6.12 = {
+		holder = secondlineofdwalin13 #Witur
+	}
+	3217.3.7 = {
+		holder = secondlineofdwalin15 #Nendur
+	}
+	3239.1.6 = {
+		holder = secondlineofdwalin17 #Golasgil
+	}
+	3453.7.14 = {
+		holder = lineofmazdul23 #Gamil
+		liege = k_belegost
+	}
+	3534.2.4 = {
+		holder = lineofmazdul25 #Moin
+	}
+	3643.1.25 = {
+		holder = lineofmazdul27 #Nafur
+	}
+	3791.8.11 = {
+		holder = lineofmazdul29 #Haugin
+	}
+	3998.3.21 = {
+		holder = lineofmazdul31 #Northri
+	}
+	4163.8.22 = {
+		holder = lineofmazdul33 #Fulan
+	}
+	4342.6.22 = {
+		holder = lineofmazdul35 #Nithar
+	}
+	4422.10.14 = {
+		holder = lineofmazdul37 #Andwar
+	}
+	4645.7.23 = {
+		holder = lineofmazdul39 #Bofur
+	}
+	4759.8.9 = {
+		holder = lineofmazdul41 #Nefi
+	}
+	4954.11.22 = {
+		holder = lineofmazdul43 #Fr_ar
+	}
+	4995.4.26 = {
+		holder = lineofmazdul45 #D_urnir
+	}
+	5137.11.21 = {
+		holder = lineofmazdul47 #Haugin
+	}
+	5300.6.16 = {
+		holder = lineofmazdul49 #_Oli
+	}
+	5491.12.24 = {
+		holder = lineofmazdul51 #Telchar
+	}
+	5700.12.12 = {
+		holder = lineofmazdul53 #Skirfir
+	}
+	5827.8.26 = {
+		holder = lineofmazdul55 #Wirwir
+	}
+	5828.8.26 = { # Wirwir's greed and arrogance cause him to lose favour with the Dwálin's Folk ruler and he loses one of his titles
+		holder = lineofdourhand1 #Brunin
+	}
+	5855.11.27 = {
+		holder = lineofdourhand3 #Bafur
+	}
+	5939.8.19 = {
+		holder = lineofdourhand5 #Dagur
+	}
+	6221.7.21 = {
+		holder = lineofdourhand7 #B_uin
+	}
+	6292.5.6 = {
+		holder = lineofdourhand9 #Brunin
+	}
+	6476.5.26 = {
+		holder = lineofdourhand11 #Galar
+	}
+	6686.6.8 = {
+		holder = lineofdourhand13 #Bifur
+	}
+	6787.7.21 = {
+		holder = lineofdourhand15 #Hornar
+	}
+	6876.1.16 = { # Skorgrím Dourhand
+		holder = lineofdourhand17
+	}
+	6878.2.26 = { # Skorgim Dourhand attempts to resettle Nogrod and leaves his ancestral delving
+		holder = lineofdourhand24 #Brunin
+	}
+	6942.9.22 = { # Lands seized after the assassination of Dwalin V
+		holder = lineofmazdul67 #F_ar
+	}
+	6978.12.9 = {
+		holder = lineofmazdul69 #Thror
+	}
+	7006.2.22 = {
+		holder = lineofmazdul71 #Gud
+	}
+	7124.6.4 = {
+		holder = lineofmazdul73 #_An
+	}
+	7398.2.12 = {
+		holder = lineofmazdul75 #Rani
+	}
+	7538.8.27 = {
+		holder = lineofmazdul77 #Thrasir
+	}
+	7675.6.14 = {
+		holder = lineofmazdul79 #Brokkur
+	}
+	7916.11.13 = {
+		holder = lineofmazdul81 #Nordri
+	}
+	7925.8.18 = {
+		holder = lineofmazdul83 #Nabbi
+	}
+	8172.4.18 = {
+		holder = lineofmazdul85 #Mondul
+	}
+	8220.12.28 = {
+		holder = lineofmazdul87 #Balin
+	}
+	8382.10.16 = {
+		holder = lineofmazdul89 #_On
+	}
+	8491.4.15 = {
+		holder = lineofmazdul91 #Moin
+	}
+	8616.1.27 = {
+		holder = lineofmazdul93 #Mondul
+	}
+}
+
+c_farakudnu = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = { # Broadbeams move to Khazad-dûm
+		holder = secondlineofdwalin1 #Linar
+		government = feudal_government
+	}
+	2304.10.10 = {
+		holder = secondlineofdwalin3 #Aurin
+	}
+	2379.7.9 = {
+		holder = secondlineofdwalin3a #Gl_oi
+	}
+	2495.3.11 = {
+		holder = secondlineofdwalin5 #Golasgil
+	}
+	2580.11.5 = {
+		holder = secondlineofdwalin5a #N_ain
+	}
+	2679.5.14 = {
+		holder = secondlineofdwalin7 #Thorongil
+	}
+	2804.1.6 = {
+		holder = secondlineofdwalin9 #Halberen
+	}
+	2963.10.11 = {
+		holder = secondlineofdwalin11 #Azagha_a_l
+	}
+	3136.6.12 = {
+		holder = secondlineofdwalin13 #Witur
+	}
+	3217.3.7 = {
+		holder = secondlineofdwalin15 #Nendur
+	}
+	3239.1.6 = {
+		holder = secondlineofdwalin17 #Golasgil
+	}
+	3453.7.14 = {
+		holder = lineofmazdul23 #Gamil
+		liege = k_belegost
+	}
+	3534.2.4 = {
+		holder = lineofmazdul25 #Moin
+	}
+	3643.1.25 = {
+		holder = lineofmazdul27 #Nafur
+	}
+	3791.8.11 = {
+		holder = lineofmazdul29 #Haugin
+	}
+	3998.3.21 = {
+		holder = lineofmazdul31 #Northri
+	}
+	4163.8.22 = {
+		holder = lineofmazdul33 #Fulan
+	}
+	4342.6.22 = {
+		holder = lineofmazdul35 #Nithar
+	}
+	4422.10.14 = {
+		holder = lineofmazdul37 #Andwar
+	}
+	4645.7.23 = {
+		holder = lineofmazdul39 #Bofur
+	}
+	4759.8.9 = {
+		holder = lineofmazdul41 #Nefi
+	}
+	4954.11.22 = {
+		holder = lineofmazdul43 #Fr_ar
+	}
+	4995.4.26 = {
+		holder = lineofmazdul45 #D_urnir
+	}
+	5137.11.21 = {
+		holder = lineofmazdul47 #Haugin
+	}
+	5300.6.16 = {
+		holder = lineofmazdul49 #_Oli
+	}
+	5491.12.24 = {
+		holder = lineofmazdul51 #Telchar
+	}
+	5700.12.12 = {
+		holder = lineofmazdul53 #Skirfir
+	}
+	5827.8.26 = {
+		holder = lineofmazdul55 #Wirwir
+	}
+	6056.10.22 = {
+		holder = lineofmazdul57 #Fr_ar
+	}
+	6107.10.18 = {
+		holder = lineofmazdul59 #Dagfin
+	}
+	6326.2.22 = {
+		holder = lineofmazdul61 #_Otur
+	}
+	6422.11.27 = {
+		holder = lineofmazdul63 #Haugar
+	}
+	6569.1.24 = {
+		holder = lineofmazdul65 #Hogur
+	}
+	6726.10.12 = {
+		holder = lineofmazdul67 #F_ar
+	}
+	6978.12.9 = {
+		holder = lineofmazdul69 #Thror
+	}
+	7006.2.22 = {
+		holder = lineofmazdul71 #Gud
+	}
+	7124.6.4 = {
+		holder = lineofmazdul73 #_An
+	}
+	7398.2.12 = {
+		holder = lineofmazdul75 #Rani
+	}
+	7538.8.27 = {
+		holder = lineofmazdul77 #Thrasir
+	}
+	7675.6.14 = {
+		holder = lineofmazdul79 #Brokkur
+	}
+	7916.11.13 = {
+		holder = lineofmazdul81 #Nordri
+	}
+	7925.8.18 = {
+		holder = lineofmazdul83 #Nabbi
+	}
+	8172.4.18 = {
+		holder = lineofmazdul85 #Mondul
+	}
+	8220.12.28 = {
+		holder = lineofmazdul87 #Balin
+	}
+	8382.10.16 = {
+		holder = lineofmazdul89 #_On
+	}
+	8491.4.15 = {
+		holder = lineofmazdul91 #Moin
+	}
+	8616.1.27 = {
+		holder = lineofmazdul93 #Mondul
+	}
+}
+
+## Duchy of Fahamgathol
+d_fahamgathol = {
+	7199.7.23 = {
+		holder = lineofufham_ashamur1 # F_orwi
+		liege = k_belegost
+	}
+	7494.11.11 = {
+		holder = lineofufham_ashamur4 # Nithin
+	}
+	7659.1.4 = {
+		holder = lineofufham_ashamur7 # Gror
+	}
+	7798.6.7 = {
+		holder = lineofufham_ashamur9 # _Oli
+	}
+	7991.2.4 = {
+		holder = lineofufham_ashamur11 # Thror
+	}
+	8209.7.15 = { #Long winter start date ruler
+		holder = lineofufham_ashamur13 # Thror
+	}
+	8377.5.9 = {
+		holder = lineofufham_ashamur16 # Nithi
+	}
+	8525.12.20 = {
+		holder = lineofufham_ashamur18 # Telchar
+	}
+}
+
+c_fahamgathol = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3505.10.24 = {
+		holder = linekharol1 #Bl_ain
+		liege = k_belegost
+		government = feudal_government
+		change_development_level = 10
+	}
+	3722.4.11 = {
+		holder = linekharol3 #Bl_owur
+	}
+	3855.9.28 = {
+		holder = linekharol5 #R_okur
+	}
+	4001.8.6 = {
+		holder = linekharol7 #Eikur
+	}
+	4125.1.3 = {
+		holder = linekharol9 #Sindri
+	}
+	4264.7.15 = {
+		holder = linekharol11 #Regin
+	}
+	4373.4.22 = {
+		holder = linekharol13 #Hanar
+	}
+	4570.3.10 = {
+		holder = linekharol15 #B_ari
+	}
+	4701.5.27 = {
+		holder = linekharol17 #B_ari
+	}
+	4781.9.22 = {
+		holder = linekharol19 #Hor
+	}
+	4908.11.16 = {
+		holder = linekharol21 #Eikur
+	}
+	5065.10.14 = {
+		holder = linekharol23 #Morgrim
+	}
+	5128.3.11 = {
+		holder = linekharol25 #Br_uni
+	}
+	5324.2.11 = {
+		holder = linekharol27 #Bl_ain
+	}
+	5389.7.28 = { #Realms-in-exile start date ruler
+		holder = linekharol29 #Heri
+	}
+	5448.12.11 = {
+		holder = linekharol31 #Motar
+	}
+	5650.3.11 = {
+		holder = linekharol33 #Heri
+	}
+	5838.11.19 = {
+		holder = linekharol35 #Bl_owur
+	}
+	5929.3.22 = {
+		holder = linekharol37 #_An
+	}
+	6084.11.6 = {
+		holder = linekharol39 #Berling
+	}
+	6217.8.21 = {
+		holder = linekharol41 #R_okur
+	}
+	6367.3.19 = {
+		holder = linekharol43 #F_orwi
+	}
+	6504.2.9 = {
+		holder = linekharol45 #Dolgur
+	}
+	6612.4.19 = {
+		holder = linekharol47 #Farin
+	}
+	6709.12.4 = {
+		holder = linekharol49 #Wigur
+	}
+	6867.2.28 = { #Angmar start date ruler
+		holder = linekharol51 #Hanar
+	}
+	6942.9.22 = {
+		holder = lineofdwalin73 #Held by the Line of Dwálin after the execution of Hanar for his involvement with his fathers death
+	}
+	7156.10.20 = {
+		holder = lineofdwalin73b #Held by the Line of Dwálin after the execution of Hanar for his involvement with his fathers death
+	}
+	7199.7.23 = { #New house takes over after the previous line dies out
+		holder = lineofufham_ashamur1 # F_orwi
+	}
+	7494.11.11 = {
+		holder = lineofufham_ashamur4 # Nithin
+	}
+	7659.1.4 = {
+		holder = lineofufham_ashamur7 # Gror
+	}
+	7798.6.7 = {
+		holder = lineofufham_ashamur9 # _Oli
+	}
+	7991.2.4 = {
+		holder = lineofufham_ashamur11 # Thror
+	}
+	8209.7.15 = { #Long winter start date ruler
+		holder = lineofufham_ashamur13 # Thror
+	}
+	8377.5.9 = {
+		holder = lineofufham_ashamur16 # Nithi
+	}
+	8525.12.20 = {
+		holder = lineofufham_ashamur18 # Telchar
+	}
+}
+c_akhtathol = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3533.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	5387.8.17 = {
+		holder = lineofnain1
+		liege = k_belegost
+		change_development_level = 12
+		government = feudal_government
+	}
+	5593.8.18 = {
+		holder = lineofnain3
+	}
+	5830.4.3 = {
+		holder = lineofnain5
+	}
+	5943.4.10 = {
+		holder = lineofnain7
+	}
+	6162.6.22 = {
+		holder = lineofnain9
+	}
+	6321.2.27 = {
+		holder = lineofnain11
+	}
+	6356.2.14 = {
+		holder = lineofnain13
+	}
+	6611.2.5 = {
+		holder = lineofnain15
+	}
+	6714.6.22 = {
+		holder = lineofnain17
+	}
+	6774.2.19 = {
+		holder = lineofnain19
+	}
+	6821.7.8 = {
+		holder = lineofnain21
+	}
+	7074.9.18 = {
+		holder = lineofnain23
+	}
+	7199.7.23 = {
+		liege = d_fahamgathol
+	}
+	7255.12.11 = {
+		holder = lineofnain25
+	}
+	7386.10.12 = {
+		holder = lineofnain27
+	}
+	7636.9.25 = {
+		holder = lineofnain29
+	}
+	7786.5.19 = {
+		holder = lineofnain31
+	}
+	7888.11.28 = {
+		holder = lineofnain33
+	}
+	7999.2.20 = {
+		holder = lineofnain35
+	}
+	8190.7.17 = {
+		holder = lineofnain37
+	}
+	8323.11.12 = {
+		holder = lineofnain39
+	}
+	8394.7.22 = {
+		holder = lineofnain41
+	}
+	8530.12.27 = {
+		holder = lineofnain43
+	}
+}
+c_buzgathol = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	3533.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Kallzidin
+## d_kallzidin = {}
+
+c_kallkizdin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	3533.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_umganut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	3533.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Hadhodor
+## d_hadhodor = {}
+
+c_intukagla = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3533.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	# 4700.6.7 = {
+		# holder = lineofuni1 # Hor
+		# change_development_level = 5
+		# government = feudal_government
+	# }
+	# 4803.9.13 = {
+		# holder = lineofhor3 # Heri
+	# }
+	# 5039.8.26 = {
+		# holder = lineofhor5 # Galar
+	# }
+	# 5206.4.16 = { #Angmar start date ruler
+		# holder = lineofhor7 # Hor
+	# }
+	# 5394.4.12 = {
+		# holder = lineofhor9 # Bl_owur
+	# }
+	# 5497.1.21 = {
+		# holder = lineofhor11 # _An
+	# }
+	# 5612.1.4 = {
+		# holder = lineofhor13 # Bombur
+	# }
+	# 5768.10.14 = {
+		# #holder = lineofhor15 # Gurer
+	# #}
+	# 5768.10.14 = {
+		# holder = lineofhor17 # Gror
+	# }
+	7573.7.26 = {
+		holder = lineofhor19 # Wirwir
+		change_development_level = 7
+		government = feudal_government
+	}
+	7754.3.11 = {
+		holder = lineofhor21 # Farin
+	}
+	7907.8.11 = {
+		holder = lineofhor23 # Hugi
+	}
+	8043.4.12 = {
+		holder = lineofhor26 # _An
+	}
+	8204.8.22 = { #Long winter start date ruler
+		holder = lineofhor29 # Uni
+	}
+	8359.8.14 = {
+		holder = lineofhor31 # Dari
+	}
+	8361.11.6 = {
+		holder = lineofhor34 # Farin
+	}
+	8660.5.12 = {
+		holder = lineofhor36 # Gr_uin
+	}
+}
+
+c_kheledul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3533.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7564.6.24 = { # Establishes Kheledûl after Durin VI is killed by Durin's Bane and Khazad-dûm is abandoned
+		holder = lineofuni19 # Uni
+		change_development_level = 10
+		government = feudal_government
+	}
+	7758.11.5 = {
+		holder = lineofuni21 # Austri
+	}
+	7895.5.16 = {
+		holder = lineofuni23 # Nipar
+	}
+	8052.2.26 = {
+		holder = lineofuni25 # Uni
+	}
+	8254.8.21 = { #Long Winter start date ruler
+		holder = lineofuni27 # Berling
+	}
+	8364.1.22 = {
+		holder = lineofuni29 # Ginar
+	}
+	8520.8.7 = {
+		holder = lineofuni31 # Heri
+	}
+	8640.6.6 = {
+		holder = lineofuni33 # Andwar
+	}
+}
+
+c_haudh_lin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_iznigumuni = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofdwalinI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+### Kingdom of Nogrod
+k_nogrod = {
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+	}
+	2070.4.9 = {
+		holder = 0
+	}
+}
+
+## Duchy of Nogrod
+d_nogrod = {
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+	}
+	2070.4.9 = {
+		holder = 0
+	}
+}
+
+c_luznakuz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+		government = feudal_government
+		liege = 0
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+		government = feudal_government
+		liege = 0
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zillinakhur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 12
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+		government = feudal_government
+		liege = 0
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+		government = feudal_government
+		liege = 0
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	6878.2.26 = { # Skorgim Dourhand attempts to resettle Nogrod
+		holder = lineofdourhand17
+		change_development_level = 3
+		government = feudal_government
+	}
+	6942.8.11 = { # Scorned by Dwarves refusing aid for his expedition to Nogrod, Skorgrim Dourhand abandons his settlement
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8530.4.11 = {
+		holder = lineofuri122 # Eldberk
+		change_development_level = 5
+		government = feudal_government
+	}
+	8552.2.6 = {
+		liege = k_uris_folk
+	}
+	8579.12.6 = {
+		holder = lineofuri126 # _Oin
+	}
+}
+
+c_zarnailizi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1625.6.17 = {
+		holder = lineofhersarbinshmur0a #Hersar
+		government = feudal_government
+		liege = 0
+	}
+	1810.12.28 = {
+		holder = lineofhersarbinshmur0c #Withur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_nussathmiri = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1637.5.22 = {
+		holder = lineofazganur1 #Ganu_u_r
+		change_development_level = 12
+		government = feudal_government
+		liege = 0
+	}
+	1819.3.1 = {
+		holder = lineofuri3
+		government = feudal_government
+		liege = 0
+	}
+	1819.3.11 = {
+		holder = lineofazganur3 #D_ufar
+		government = feudal_government
+		liege = 0
+	}
+	1887.3.10 = {
+		holder = lineofazganur5 #F_alar
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_marfrolakhbu = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1637.5.22 = {
+		holder = lineofazganur1 #Ganu_u_r
+		change_development_level = 12
+		government = feudal_government
+		liege = 0
+	}
+	1819.3.1 = {
+		holder = lineofuri3
+		government = feudal_government
+		liege = 0
+	}
+	1819.3.11 = {
+		holder = lineofazganur3 #D_ufar
+		government = feudal_government
+		liege = 0
+	}
+	1887.3.10 = {
+		holder = lineofazganur5 #F_alar
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_maruzuk = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+		government = feudal_government
+		liege = 0
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+		government = feudal_government
+		liege = 0
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zukhmengairul = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1755.8.12 = {
+		holder = lineofuri1 # Fragur
+		government = feudal_government
+		liege = 0
+	}
+	1815.4.24 = {
+		holder = lineofuri3 # Naugladur
+		government = feudal_government
+		liege = 0
+	}
+	2005.2.13 = {
+		holder = lineofuri5 # Thrur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+c_mazasluldilin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI # _Uri
+		change_development_level = 10
+		government = feudal_government
+		liege = 0
+	}
+	1200.4.18 = {
+		holder = lineofuri0a # N_ivar
+	}
+	1300.5.21 = {
+		holder = lineofuri0c # N_ali
+	}
+	1450.8.9 = {
+		holder = lineofuri0e # Fini
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1625.6.17 = {
+		holder = lineofhersarbinshmur0a #Hersar
+		government = feudal_government
+		liege = 0
+	}
+	1810.12.28 = {
+		holder = lineofhersarbinshmur0c #Withur
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Hadnul-dum
+## d_hadnul_dum = {}
+
+c_farakgira = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofuri1
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofuri3
+		government = feudal_government
+		liege = 0
+	}
+	2027.1.1 = {
+		holder = lineofuri5
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_asruj_azhar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofuri1
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofuri3
+		government = feudal_government
+		liege = 0
+	}
+	2027.1.1 = {
+		holder = lineofuri5
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_hadnul_dum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1050.1.15 = {
+		holder = lineofuriI
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofuri0e
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofuri1
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofuri3
+		government = feudal_government
+		liege = 0
+	}
+	2027.1.1 = {
+		holder = lineofuri5
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Khaglakhjuruk
+d_khaglakhjuruk = {
+	8552.2.6 = {
+		holder = lineofuri122
+		liege = k_uris_folk
+	}
+	8579.12.6 = {
+		holder = lineofuri126
+	}
+}
+
+c_khagmekh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8540.2.6 = {
+		holder = lineofuri122
+		change_development_level = 5
+		government = feudal_government
+	}
+	8552.2.6 = {
+		liege = k_uris_folk
+	}
+	8579.12.6 = {
+		holder = lineofuri126
+	}
+}
+c_ursmekh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3.1.1 = {
+		holder = fa_settlement_c_ursmekh_broadbeams_0
+		government = feudal_government
+		liege = 0
+		change_development_level = 3
+	}
+	1495.1.1 = {
+		holder = lineofdwalin1
+		government = feudal_government
+		liege = 0
+	}
+	1811.1.1 = {
+		holder = lineofdwalin3
+		government = feudal_government
+		liege = 0
+	}
+	1953.1.1 = {
+		holder = lineofdwalin5
+		government = feudal_government
+		liege = 0
+	}
+	1975.1.1 = {
+		holder = lineofdwalinII
+		government = feudal_government
+		liege = 0
+	}
+	2070.4.9 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8550.6.12 = {
+		holder = lineofuri122
+		change_development_level = 5
+		government = feudal_government
+	}
+	8552.2.6 = {
+		liege = k_uris_folk
+	}
+	8579.12.6 = {
+		holder = lineofuri126
+	}
+}
+
+## Duchy of Mount Dolmed
+
+d_mount_dolmed = {
+	3500.9.15 = {
+		holder = lineofeldran1 #Eldran
+	}
+	3508.1.11 = {
+		change_development_level = 8
+	}
+	3817.11.22 = {
+		holder = lineofeldran3 # N_ir
+	}
+	4036.8.7 = {
+		holder = lineofeldran5 # Halti
+	}
+	4127.8.25 = {
+		holder = lineofeldran7 # Skirfir
+	}
+	4281.3.13 = {
+		holder = lineofeldran9 # Austri
+	}
+	4425.9.16 = {
+		holder = lineofeldran11 # Yngwi
+	}
+	4492.8.18 = {
+		holder = lineofeldran13 # Austri
+	}
+	4704.11.9 = {
+		holder = lineofborri1 #Finar
+	}
+	4834.1.21 = {
+		holder = lineofborri3 #Loftur
+	}
+	5005.9.16 = {
+		holder = lineofborri5 #Balar
+	}
+	5166.9.12 = {
+		holder = lineofborri7 #Eggm_oin
+	}
+	5297.6.22 = {
+		holder = lineofborri9 #Orri
+	}
+	5463.2.18 = {
+		holder = lineofborri11 #Bombin
+	}
+	5599.5.7 = {
+		holder = lineofborri13 #Bor
+	}
+	5700.4.12 = {
+		holder = lineofeldran27 # Augur
+	}
+	5804.4.26 = {
+		holder = lineofeldran29 # Augur
+	}
+	5996.12.23 = {
+		holder = lineofeldran31 #Broehir
+	}
+	6138.7.28 = {
+		holder = lineofeldran33 # Withur
+	}
+	6280.5.4 = {
+		holder = lineofeldran35 #Eldran
+	}
+	6329.12.19 = {
+		holder = lineofeldran37 #Broehir
+	}
+	6572.10.15 = {
+		holder = lineofeldran39 # Thur_or
+	}
+	6591.7.13 = {
+		holder = lineofborri27 #Tori
+	}
+	6761.5.5 = { #Angmar start date ruler
+		holder = lineofborri29 #Borri
+	}
+	6886.6.11 = {
+		holder = lineofborri31 #Sandur
+	}
+	7095.5.6 = {
+		holder = lineofborri33 #Ebbi
+	}
+	7272.6.22 = {
+		holder = lineofborri35 #Frerin
+	}
+	7435.2.25 = {
+		holder = lineofborri37 #Ormur
+	}
+	7546.2.9 = {
+		holder = lineofborri39 #Gor
+	}
+	7714.5.8 = {
+		holder = lineofeldran53 # Sw_iur
+	}
+	7843.5.8 = {
+		holder = lineofeldran55 #Elmericel
+	}
+	8057.12.4 = {
+		holder = lineofeldran57 #Elmericel
+	}
+	8168.1.27 = { #Long winter start date ruler
+		holder = lineofeldran59 # Thur_or
+	}
+	8299.11.19 = {
+		holder = lineofeldran61 #Faramir
+	}
+	8499.12.8 = {
+		holder = lineofeldran63 # Brokkur
+	}
+	8520.3.13 = { # War of the Ring start date rule
+		holder = lineofeldran65 # Eldran
+	}
+	8699.3.3 = {
+		holder = lineofborri54 #Borri
+	}
+}
+
+c_askubenad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+}
+c_uribenad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_lugnaurdsir = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	3500.9.15 = {
+		holder = lineofeldran1 #Eldran
+		change_development_level = 8
+		government = feudal_government
+	}
+	3817.11.22 = {
+		holder = lineofeldran3 # N_ir
+	}
+	4036.8.7 = {
+		holder = lineofeldran5 # Halti
+	}
+	4127.8.25 = {
+		holder = lineofeldran7 # Skirfir
+	}
+	4281.3.13 = {
+		holder = lineofeldran9 # Austri
+	}
+	4425.9.16 = {
+		holder = lineofeldran11 # Yngwi
+	}
+	4492.8.18 = {
+		holder = lineofeldran13 # Austri
+	}
+	4704.11.9 = {
+		holder = lineofborri1 #Borri
+	}
+	4834.1.21 = {
+		holder = lineofborri3 #Loftur
+	}
+	5005.9.16 = {
+		holder = lineofborri5 #Balar
+	}
+	5166.9.12 = {
+		holder = lineofborri7 #Eggm_oin
+	}
+	5297.6.22 = {
+		holder = lineofborri9 #Orri
+	}
+	5463.2.18 = {
+		holder = lineofborri11 #Bombin
+	}
+	5599.5.7 = {
+		holder = lineofborri13 #Bor
+	}
+	5700.4.12 = {
+		holder = lineofeldran27 # Augur
+	}
+	5804.4.26 = {
+		holder = lineofeldran29 # Augur
+	}
+	5996.12.23 = {
+		holder = lineofeldran31 #Broehir
+	}
+	6138.7.28 = {
+		holder = lineofeldran33 # Withur
+	}
+	6280.5.4 = {
+		holder = lineofeldran35 #Eldran
+	}
+	6329.12.19 = {
+		holder = lineofeldran37 #Broehir
+	}
+	6572.10.15 = {
+		holder = lineofeldran39 # Thur_or
+	}
+	6591.7.13 = {
+		holder = lineofborri27 #Tori
+	}
+	6761.5.5 = { #Angmar start date ruler
+		holder = lineofborri29 #Borri
+	}
+	6886.6.11 = {
+		holder = lineofborri31 #Sandur
+	}
+	7095.5.6 = {
+		holder = lineofborri33 #Ebbi
+	}
+	7272.6.22 = {
+		holder = lineofborri35 #Frerin
+	}
+	7435.2.25 = {
+		holder = lineofborri37 #Ormur
+	}
+	7546.2.9 = {
+		holder = lineofborri39 #Borri
+	}
+	7714.5.8 = {
+		holder = lineofeldran53 # Sw_iur
+	}
+	7843.5.8 = {
+		holder = lineofeldran55 #Elmericel
+	}
+	8057.12.4 = {
+		holder = lineofeldran57 #Elmericel
+	}
+	8168.1.27 = { #Long winter start date ruler
+		holder = lineofeldran59 # Thur_or
+	}
+	8299.11.19 = {
+		holder = lineofeldran61 #Faramir
+	}
+	8499.12.8 = {
+		holder = lineofeldran63 # Brokkur
+	}
+	8520.3.13 = { # War of the Ring start date rule
+		holder = lineofeldran65 # Eldran
+	}
+	8699.3.3 = {
+		holder = lineofborri54 #Borri
+	}
+}
+
+c_dwalinad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_dolzelem = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_zegunud = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.9 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+### Kingdom of Buzrâ-dûm
+
+k_buzra_dum = {
+	2070.4.16 = {
+		holder = lineofuri5 # Thrur
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri37a # Ani
+	}
+	4782.10.31 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6533.1.17 = {
+		holder = lineofuri63 # Barin
+	}
+	6620.8.22 = {
+		holder = lineofuri65 # Thrur
+	}
+	6751.5.15 = {
+		holder = lineofuri65b # Farli
+	}
+	6855.9.27 = {
+		holder = lineofuri65c # Fulan
+	}
+	6872.4.10 = { #Angmar start date ruler
+		holder = lineofuri67 # Fror
+	}
+	6942.10.5 = {
+		holder = lineofuri65d # Fl_oi
+	}
+	6974.11.22 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	8017.12.14 = {
+		holder = lineofuri81 # Bombur
+	}
+	8141.5.25 = {
+		holder = lineofuri83 # Austri
+	}
+	8239.3.25 = { #Long winter start date ruler
+		holder = lineofuri85 # F_orwi
+	}
+	8443.10.3 = {
+		holder = lineofuriVI # Uri VI
+	}
+	8554.2.21 = {
+		holder = lineofuri90 # Fr_ain
+	}
+	8723.3.12 = {
+		holder = lineofuri125 # Farli
+	}
+	8796.2.17 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+
+## Duchy of Ursel Zabad
+
+d_ursel_zabad = {
+	2070.4.16 = {
+		holder = lineofuri5
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri37a # Ani
+	}
+	4782.10.31 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6533.1.17 = {
+		holder = lineofuri63 # Barin
+	}
+	6620.8.22 = {
+		holder = lineofuri65 # Thrur
+	}
+	6751.5.15 = {
+		holder = lineofuri65b # Farli
+	}
+	6855.9.27 = {
+		holder = lineofuri65c # Fulan
+	}
+	6872.4.10 = { #Angmar start date ruler
+		holder = lineofuri67 # Fror
+	}
+	6942.10.5 = {
+		holder = lineofuri65d # Fl_oi
+	}
+	6974.11.22 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	8017.12.14 = {
+		holder = lineofuri81 # Bombur
+	}
+	8141.5.25 = {
+		holder = lineofuri83 # Austri
+	}
+	8239.3.25 = { #Long winter start date ruler
+		holder = lineofuri85 # F_orwi
+	}
+	8443.10.3 = {
+		holder = lineofuriVI # Uri VI
+	}
+	8554.2.21 = {
+		holder = lineofuri90 # Fr_ain
+	}
+	8723.3.12 = {
+		holder = lineofuri125 # Farli
+	}
+	8796.2.17 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+
+c_ursel_zabad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofuri5
+		change_development_level = 14
+		government = feudal_government
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri37a # Ani
+	}
+	4782.10.31 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6533.1.17 = {
+		holder = lineofuri63 # Barin
+	}
+	6620.8.22 = {
+		holder = lineofuri65 # Thrur
+	}
+	6751.5.15 = {
+		holder = lineofuri65b # Farli
+	}
+	6855.9.27 = {
+		holder = lineofuri65c # Fulan
+	}
+	6872.4.10 = { #Angmar start date ruler
+		holder = lineofuri67 # Fror
+	}
+	6942.10.5 = {
+		holder = lineofuri65d # Fl_oi
+	}
+	6974.11.22 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	8017.12.14 = {
+		holder = lineofuri81 # Bombur
+	}
+	8141.5.25 = {
+		holder = lineofuri83 # Austri
+	}
+	8239.3.25 = { #Long winter start date ruler
+		holder = lineofuri85 # F_orwi
+	}
+	8443.10.3 = {
+		holder = lineofuriVI # Uri VI
+	}
+	8554.2.21 = {
+		holder = lineofuri90 # Fr_ain
+	}
+	8723.3.12 = {
+		holder = lineofuri125 # Farli
+	}
+	8796.2.17 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+c_mekhem_ursel = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofuri5
+		change_development_level = 14
+		government = feudal_government
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4712.8.7 = {
+		holder = lineofstonewall1 #A_i
+		liege = k_buzra_dum
+	}
+	5009.9.6 = {
+		holder = lineofstonewall3 # R_uni
+	}
+	5168.4.20 = {
+		holder = lineofstonewall5 # N_ali
+	}
+	5338.12.17 = { #Realms-in-exile start date ruler
+		holder = lineofstonewall7 # Thror
+	}
+	5424.11.8 = {
+		holder = lineofstonewall9 # Westri
+	}
+	5665.2.10 = {
+		holder = lineofstonewall11 # Munin
+	}
+	5780.11.4 = {
+		holder = lineofstonewall13 # Ravnur
+	}
+	6000.5.9 = {
+		holder = lineofstonewall15 # Iri
+	}
+	6197.7.6 = {
+		holder = lineofstonewall17 # F_ar
+	}
+	6333.5.9 = {
+		holder = lineofstonewall19 # Wegur
+	}
+	6483.11.22 = {
+		holder = lineofstonewall21 # _Otur
+	}
+	6553.6.14 = {
+		holder = lineofstonewall23 # Borin
+	}
+	6670.11.11 = { #Angmar start date ruler
+		holder = lineofstonewall25 # Thrasir
+	}
+	6893.7.12 = {
+		holder = lineofstonewall27 # Gurer
+	}
+	7064.7.25 = {
+		holder = lineofstonewall29 # F_ili
+	}
+	7265.7.22 = {
+		holder = lineofstonewall32 # Thror
+	}
+	7400.5.10 = {
+		holder = lineofstonewall34 # Wiggur
+	}
+	7551.1.23 = {
+		holder = lineofstonewall36 # Munin
+	}
+	7618.9.28 = {
+		holder = lineofstonewall38 # Heri
+	}
+	7714.5.3 = {
+		holder = lineofstonewall40 # Fr_ar
+	}
+	7885.2.22 = {
+		holder = lineofstonewall42 # Gamil
+	}
+	8187.2.13 = { #Long winter start date ruler
+		holder = lineofstonewall44 # Eiki
+	}
+	8359.5.20 = {
+		holder = lineofstonewall47 # Berling
+	}
+	8456.8.28 = {
+		holder = lineofstonewall49 # Borin
+	}
+	8510.3.16 = {
+		holder = lineofstonewall52 # Gl_oin
+	}
+	8801.3.22 = {
+		holder = lineofstonewall53 # _Olni
+	}
+}
+c_athak_zirin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofhersarbinshmur0c #Withur
+		change_development_level = 10
+		government = feudal_government
+	}
+	2085.9.6 = {
+		holder = lineofhersarbinshmur0e #Marni
+	}
+	2192.8.22 = {
+		holder = lineofhersarbinshmur0g #Gamil
+	}
+	2298.5.17 = {
+		holder = lineofhersarbinshmur1 # Yngwi
+	}
+	2482.10.26 = {
+		holder = lineofhersarbinshmur3 # Nipin
+	}
+	2776.12.28 = {
+		holder = lineofhersarbinshmur5 # _Anar
+	}
+	2990.8.13 = {
+		holder = lineofhersarbinshmur7 # Thrasir
+	}
+	3118.11.21 = {
+		holder = lineofhersarbinshmur11 # Fulan
+	}
+	3392.9.22 = {
+		holder = lineofhersarbinshmur13 # Fafnir
+	}
+	3542.3.27 = {
+		holder = lineofhersarbinshmur15 # T_uta
+	}
+	3740.3.11 = {
+		holder = lineofhersarbinshmur17 # R_ogvi
+		liege = k_buzra_dum
+	}
+	3902.6.10 = {
+		holder = lineofhersarbinshmur19 # Gr_imur
+	}
+	4026.1.14 = {
+		holder = lineofhersarbinshmur21 # B_arthur
+	}
+	4225.10.13 = {
+		holder = lineofhersarbinshmur23 # D_urnir
+	}
+	4384.3.11 = {
+		holder = lineofhersarbinshmur27 # Nipin
+	}
+	4625.3.3 = {
+		holder = lineofhersarbinshmur29 # Bafur
+	}
+	4777.1.20 = {
+		holder = lineofhersarbinshmur31 # R_ogvi
+	}
+	4920.12.3 = {
+		holder = lineofhersarbinshmur33 # Nali
+	}
+	4960.6.4 = {
+		holder = lineofhersarbinshmur35 # Nefi
+	}
+	5233.1.17 = { #Realms-in-exile start date ruler
+		holder = lineofhersarbinshmur37 # Fulan
+	}
+	5428.9.20 = {
+		holder = lineofhersarbinshmur39 # N_ori
+	}
+	5530.12.20 = {
+		holder = lineofhersarbinshmur41 # Moin
+	}
+	5712.3.18 = {
+		holder = lineofhersarbinshmur43 # Farin
+	}
+	5898.4.27 = {
+		holder = lineofhersarbinshmur45 # Gl_oi
+	}
+	5952.8.13 = {
+		holder = lineofhersarbinshmur47 # _Alf
+	}
+	6264.12.22 = {
+		holder = lineofhersarbinshmur49 # N_ori
+	}
+	6375.5.3 = {
+		holder = lineofhersarbinshmur51 # Alfik
+	}
+	6569.1.27 = {
+		holder = lineofhersarbinshmur53 # Iri
+	}
+	6712.10.26 = { #Angmar start date ruler
+		holder = lineofhersarbinshmur55 # Bafur
+	}
+	6904.5.8 = {
+		holder = lineofhersarbinshmur57 # Mithwith
+	}
+	7078.12.27 = {
+		holder = lineofhersarbinshmur59 # Nithi
+	}
+	7279.4.5 = {
+		holder = lineofhersarbinshmur61 #
+	}
+	7293.2.7 = {
+		holder = lineofhersarbinshmur63 #A_i
+	}
+	7560.10.4 = {
+		holder = lineofhersarbinshmur65 # Gustar
+	}
+	7723.7.11 = {
+		holder = lineofhersarbinshmur67 # Thror
+	}
+	7865.7.14 = {
+		holder = lineofhersarbinshmur70 # Thur_ain
+	}
+	7941.9.22 = {
+		holder = lineofhersarbinshmur73 # Skafith
+	}
+	8033.5.7 = {
+		holder = lineofhersarbinshmur76 # Dari
+	}
+	8145.6.16 = {
+		holder = lineofhersarbinshmur79 # Bori
+	}
+	8357.12.18 = {
+		holder = lineofhersarbinshmur81 # Thur_or
+	}
+	8529.5.4 = {
+		holder = lineofhersarbinshmur84 # Witur
+	}
+	8727.8.7 = {
+		holder = lineofhersarbinshmur86 # Gissur
+	}
+}
+c_akhurstarag = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofuri5 # Thrur
+		change_development_level = 8
+		government = feudal_government
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri37a # Ani
+	}
+	4782.10.31 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6454.11.27 = {
+		holder = lineofuri63b # Narin
+	}
+	6628.3.12 = {
+		holder = lineofuri69a # Nafur
+	}
+	6740.8.21 = {
+		holder = lineofuri69b # _On
+	}
+	6855.3.12 = { #Angmar start date ruler
+		holder = lineofuri69c # Bragi
+		liege = k_buzra_dum
+	}
+	6963.3.12 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	7998.11.28 = { # Granted to his second son as was done before with Uri V the Reconciler's second son
+		holder = lineofuri112 # Bilbur
+		liege = k_buzra_dum
+	}
+	8162.6.26 = {
+		holder = lineofuri114 # Suthri
+	}
+	8274.9.27 = {
+		holder = lineofuri85 # F_orwi
+	}
+	8274.10.11 = { # Granted to his cousin to uphold the tradition of the lines of second sons holding this land, Long winter start date ruler
+		holder = lineofuri95 # Tr
+		liege = k_buzra_dum
+	}
+	8328.12.11 = {
+		holder = lineofuri97 # Telchar
+	}
+	8488.3.25 = {
+		holder = lineofuri100 # Thur_or
+	}
+	8637.3.26 = {
+		holder = lineofuri129 # Thrur
+	}
+	8768.10.31 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+c_girazirin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofuri5 # Thrur
+		change_development_level = 10
+		government = feudal_government
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri II
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri III
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4414.4.23 = {
+		holder = lineofuri36 # R_ori
+	}
+	4491.10.17 = {
+		holder = lineofuri37 # _Ari
+	}
+	4634.2.26 = {
+		holder = lineofuri39 # _Ain
+	}
+	4868.5.21 = {
+		holder = lineofuri41 # N_ivar
+	}
+	5007.3.28 = {
+		holder = lineofuri42 # _Othin
+	}
+	5143.1.9 = {
+		holder = lineofuri43 # Garin
+	}
+	5232.3.9 = {
+		holder = lineofuri45 # _Ain
+	}
+	5404.4.3 = { #Realms-in-exile start date ruler
+		holder = lineofuriIV # _Uri IV
+	}
+	5566.11.11 = {
+		holder = lineofuri49 # Duri
+	}
+	5672.9.25 = {
+		holder = lineofuri51 # Ani
+	}
+	5760.8.27 = {
+		holder = lineofuri51b # _Othin
+	}
+	5884.4.22 = {
+		holder = lineofuri53 # Wigur
+	}
+	6026.8.22 = {
+		holder = lineofuri55 # L_oin
+	}
+	6126.9.16 = {
+		holder = lineofuri57 # Fror
+	}
+	6230.4.12 = {
+		holder = lineofuri59 # Nafur
+	}
+	6397.7.19 = {
+		holder = lineofuriV # _Uri V
+	}
+	6533.1.17 = {
+		holder = lineofuri63 # Barin
+	}
+	6620.8.22 = {
+		holder = lineofuri65 # Thrur
+	}
+	6751.5.15 = {
+		holder = lineofuri65b # Farli
+	}
+	6855.9.27 = {
+		holder = lineofuri65c # Fulan
+	}
+	6872.4.10 = { #Angmar start date ruler
+		holder = lineofuri67 # Fror
+	}
+	6942.10.5 = {
+		holder = lineofuri65d # Fl_oi
+	}
+	6974.11.22 = {
+		holder = lineofuri69 # Biling
+	}
+	7133.4.5 = {
+		holder = lineofuri70 # Nafur
+	}
+	7223.1.8 = {
+		holder = lineofuri71 # Farli
+	}
+	7356.1.26 = {
+		holder = lineofuri73a # T_onni
+	}
+	7452.1.9 = {
+		holder = lineofuri73 # T_oki
+	}
+	7502.10.28 = {
+		holder = lineofuri75 # T_ori
+	}
+	7639.1.23 = {
+		holder = lineofuri77 # T_eri
+	}
+	7743.4.11 = {
+		holder = lineofuri77a # Fror
+	}
+	7866.6.16 = {
+		holder = lineofuri79 # Thrur
+	}
+	8017.12.14 = {
+		holder = lineofuri81 # Bombur
+	}
+	8141.5.25 = {
+		holder = lineofuri83 # Austri
+	}
+	8239.3.25 = { #Long winter start date ruler
+		holder = lineofuri85 # F_orwi
+	}
+	8443.10.3 = {
+		holder = lineofuriVI # Uri VI
+	}
+	8554.2.21 = {
+		holder = lineofuri90 # Fr_ain
+	}
+	8723.3.12 = {
+		holder = lineofuri125 # Farli
+	}
+	8796.2.17 = {
+		holder = lineofuriVII # Uri VII
+	}
+}
+
+c_urskub = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofuri5 # Thrur
+		change_development_level = 10
+		government = feudal_government
+	}
+	2108.10.18 = {
+		holder = lineofuriII # _Uri
+	}
+	2270.3.27 = {
+		holder = lineofuri9 # Thur_or
+	}
+	2336.11.12 = {
+		holder = lineofuri11 # Fr_ar
+	}
+	2507.3.22 = {
+		holder = lineofuri11a # N_ain
+	}
+	2596.5.9 = {
+		holder = lineofuri13 # Narin
+	}
+	2742.11.15 = {
+		holder = lineofuri15 # Farin
+	}
+	2896.11.28 = {
+		holder = lineofuri17 # Thrur
+	}
+	3037.4.19 = {
+		holder = lineofuri19 # B_uin
+	}
+	3143.8.5 = {
+		holder = lineofuri20a # Thur_or
+	}
+	3143.10.19 = {
+		holder = lineofuri19a # R_ori
+	}
+	3151.12.13 = {
+		holder = lineofuri19b # Thrur
+	}
+	3282.1.16 = {
+		holder = lineofuri20b # Onur
+	}
+	3385.5.11 = {
+		holder = lineofuri21 # N_ivar
+	}
+	3477.1.3 = {
+		holder = lineofuri23 # _Ori
+	}
+	3608.1.8 = {
+		holder = lineofuri25 # R_ori
+	}
+	3760.7.7 = {
+		holder = lineofuri27 # Thrur
+	}
+	3852.6.23 = {
+		holder = lineofuriIII # _Uri
+	}
+	4123.9.18 = {
+		holder = lineofuri31 # Gamil
+	}
+	4230.10.24 = {
+		holder = lineofuri33 # N_oi
+	}
+	4377.8.15 = {
+		holder = lineofuri35 # Narin
+	}
+	4712.8.7 = {
+		holder = lineofstonewall1 #A_i
+		liege = k_buzra_dum
+	}
+	5009.9.6 = {
+		holder = lineofstonewall3 # R_uni
+	}
+	5168.4.20 = {
+		holder = lineofstonewall5 # N_ali
+	}
+	5338.12.17 = { #Realms-in-exile start date ruler
+		holder = lineofstonewall7 # Thror
+	}
+	5424.11.8 = {
+		holder = lineofstonewall9 # Westri
+	}
+	5665.2.10 = {
+		holder = lineofstonewall11 # Munin
+	}
+	5780.11.4 = {
+		holder = lineofstonewall13 # Ravnur
+	}
+	6000.5.9 = {
+		holder = lineofstonewall15 # Iri
+	}
+	6197.7.6 = {
+		holder = lineofstonewall17 # F_ar
+	}
+	6333.5.9 = {
+		holder = lineofstonewall19 # Wegur
+	}
+	6483.11.22 = {
+		holder = lineofstonewall21 # _Otur
+	}
+	6550.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -10
+		government = wastelands_government
+		liege = 0
+	}
+	#5053.6.14 = {
+	#	holder = lineofstonewall23 # Borin
+	#}
+	#5170.11.1 = { #Angmar start date ruler
+	#	holder = lineofstonewall25 # Thrasir
+	#}
+	#5393.7.12 = {
+	#	holder = lineofstonewall27 # Gurer
+	#}
+	#5564.7.25 = {
+	#	holder = lineofstonewall29 # F_ili
+	#}
+	#5765.7.2 = {
+	#	holder = lineofstonewall32 # Thror
+	#}
+	#5900.5.10 = {
+	#	holder = lineofstonewall34 # Wiggur
+	#}
+	#6051.1.23 = {
+	#	holder = lineofstonewall36 # Munin
+	#}
+	#6068.9.28 = {
+	#	holder = lineofstonewall38 # Heri
+	#}
+	#6214.5.3 = {
+	#	holder = lineofstonewall40 # Fr_ar
+	#}
+	#6385.2.2 = {
+	#	holder = lineofstonewall42 # Gamil
+	#}
+	#6687.2.13 = { #Long winter start date ruler
+	#	holder = lineofstonewall44 # Eiki
+	#}
+	8308.1.11 = { #Reinhabited as Longbeards fleeing Smaug arrive at the Blue Mnts and swell the population. c. 2775
+		holder = lineofstonewall44 # Eiki
+		change_development_level = 8
+		government = feudal_government
+	}
+	8359.5.20 = {
+		holder = lineofstonewall47 # Berling
+	}
+	8456.8.28 = {
+		holder = lineofstonewall49 # Borin
+	}
+	8510.3.16 = {
+		holder = lineofstonewall52 # Gl_oin
+	}
+	8801.3.22 = {
+		holder = lineofstonewall53 # _Olni
+	}
+}
+c_mikil_ashmur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofhersarbinshmur0c #Withur
+		change_development_level = 10
+		government = feudal_government
+	}
+	2085.9.6 = {
+		holder = lineofhersarbinshmur0e #Marni
+	}
+	2192.8.22 = {
+		holder = lineofhersarbinshmur0g #Gamil
+	}
+	2298.5.17 = {
+		holder = lineofhersarbinshmur1 # Yngwi
+	}
+	2482.10.26 = {
+		holder = lineofhersarbinshmur3 # Nipin
+	}
+	2776.12.28 = {
+		holder = lineofhersarbinshmur5 # _Anar
+	}
+	2990.8.13 = {
+		holder = lineofhersarbinshmur7 # Thrasir
+	}
+	3118.11.21 = {
+		holder = lineofhersarbinshmur11 # Fulan
+	}
+	3392.9.22 = {
+		holder = lineofhersarbinshmur13 # Fafnir
+	}
+	3542.3.27 = {
+		holder = lineofhersarbinshmur15 # T_uta
+	}
+	3740.3.11 = {
+		holder = lineofhersarbinshmur17 # R_ogvi
+		liege = k_buzra_dum
+	}
+	3902.6.10 = {
+		holder = lineofhersarbinshmur19 # Gr_imur
+	}
+	4026.1.14 = {
+		holder = lineofhersarbinshmur21 # B_arthur
+	}
+	4225.10.13 = {
+		holder = lineofhersarbinshmur23 # D_urnir
+	}
+	4384.3.11 = {
+		holder = lineofhersarbinshmur27 # Nipin
+	}
+	4625.3.3 = {
+		holder = lineofhersarbinshmur29 # Bafur
+	}
+	4777.1.20 = {
+		holder = lineofhersarbinshmur31 # R_ogvi
+	}
+	4920.12.3 = {
+		holder = lineofhersarbinshmur33 # Nali
+	}
+	4960.6.4 = {
+		holder = lineofhersarbinshmur35 # Nefi
+	}
+	5233.1.17 = { #Realms-in-exile start date ruler
+		holder = lineofhersarbinshmur37 # Fulan
+	}
+	5428.9.20 = {
+		holder = lineofhersarbinshmur39 # N_ori
+	}
+	5530.12.20 = {
+		holder = lineofhersarbinshmur41 # Moin
+	}
+	5712.3.18 = {
+		holder = lineofhersarbinshmur43 # Farin
+	}
+	5898.4.27 = {
+		holder = lineofhersarbinshmur45 # Gl_oi
+	}
+	5952.8.13 = {
+		holder = lineofhersarbinshmur47 # _Alf
+	}
+	6264.12.22 = {
+		holder = lineofhersarbinshmur49 # N_ori
+	}
+	6375.5.3 = {
+		holder = lineofhersarbinshmur51 # Alfik
+	}
+	6569.1.27 = {
+		holder = lineofhersarbinshmur53 # Iri
+	}
+	6712.10.26 = { #Angmar start date ruler
+		holder = lineofhersarbinshmur55 # Bafur
+	}
+	6904.5.8 = {
+		holder = lineofhersarbinshmur57 # Mithwith
+	}
+	7078.12.27 = {
+		holder = lineofhersarbinshmur59 # Nithi
+	}
+	7279.4.5 = {
+		holder = lineofhersarbinshmur61 #
+	}
+	7293.2.7 = {
+		holder = lineofhersarbinshmur63 #A_i
+	}
+	7560.10.4 = {
+		holder = lineofhersarbinshmur65 # Gustar
+	}
+	7723.7.11 = {
+		holder = lineofhersarbinshmur67 # Thror
+	}
+	7865.7.14 = {
+		holder = lineofhersarbinshmur70 # Thur_ain
+	}
+	7941.9.22 = {
+		holder = lineofhersarbinshmur73 # Skafith
+	}
+	8033.5.7 = {
+		holder = lineofhersarbinshmur76 # Dari
+	}
+	8145.6.16 = { #Long winter start date ruler
+		holder = lineofhersarbinshmur79 # Bori
+	}
+	8357.12.18 = {
+		holder = lineofhersarbinshmur81 # Thur_or
+	}
+	8529.5.4 = {
+		holder = lineofhersarbinshmur84 # Witur
+	}
+	8727.8.7 = {
+		holder = lineofhersarbinshmur86 # Gissur
+	}
+}
+c_rinkhalt = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_buzraikil = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of A'Mâkh 'Arasi ##
+
+d_amakharasi = {
+	2070.4.16 = {
+		holder = lineofkhathzaibriz1 # Khathza
+		liege = k_buzra_dum
+	}
+	2081.9.10 = {
+		holder = lineofkhathzaibriz7 # Thorar
+	}
+	2216.11.26 = {
+		holder = lineofkhathzaibriz9 # Siar
+	}
+	2299.2.24 = {
+		holder = lineofkhathzaibriz11 # Fror
+	}
+	2563.5.8 = {
+		holder = lineofkhathzaibriz13 # N_ar
+	}
+	2786.7.27 = {
+		holder = lineofkhathzaibriz15 # Thrasir
+	}
+	2952.12.22 = {
+		holder = lineofkhathzaibriz17 # Fafnir
+	}
+	3002.11.25 = {
+		holder = lineofkhathzaibriz19 # Nipar
+	}
+	3107.6.24 = {
+		holder = lineofkhathzaibriz21 # Gurer
+	}
+	3202.2.21 = {
+		holder = lineofkhathzaibriz23 # Skirfir
+	}
+	3395.7.4 = {
+		holder = lineofkhathzaibriz25 # Uni
+	}
+	3596.6.14 = {
+		holder = lineofkhathzaibriz27 # Andvar
+	}
+	3769.1.27 = {
+		holder = lineofkhathzaibriz31 # Thorar
+	}
+	4003.5.8 = {
+		holder = lineofkhathzaibriz33 # Gl_oni
+	}
+	4150.2.23 = {
+		holder = lineofkhathzaibriz35 # _Uri
+	}
+	4358.9.16 = {
+		holder = lineofkhathzaibriz37 # _Oin
+	}
+	4489.9.24 = {
+		holder = lineofkhathzaibriz39 # D_ori
+	}
+	4657.2.14 = {
+		holder = lineofkhathzaibriz41 # Galar
+	}
+	4828.3.28 = {
+		holder = lineofkhathzaibriz43 # Thrain
+	}
+	5037.8.4 = {
+		holder = lineofkhathzaibriz45 # Gr_imur
+	}
+	5169.12.17 = {
+		holder = lineofkhathzaibriz47 # T_uta
+	}
+	5238.9.27 = { #Realms-in-exile start date ruler
+		holder = lineofkhathzaibriz49 # Ly_omi
+	}
+	5513.7.21 = {
+		holder = lineofkhathzaibriz51 # Brokkar
+	}
+	5630.8.12 = {
+		holder = lineofkhathzaibriz53 # T_uta
+	}
+	5739.9.8 = {
+		holder = lineofkhathzaibriz55 # Eil_if
+	}
+	5953.2.22 = {
+		holder = lineofkhathzaibriz57 # Eil_if
+	}
+	5988.9.28 = {
+		holder = lineofkhathzaibriz59 # Wegur
+	}
+	6260.5.4 = {
+		holder = lineofkhathzaibriz61 # Augur
+	}
+	6276.6.21 = {
+		holder = lineofkhathzaibriz63 # _Ulvur
+	}
+	6470.9.10 = {
+		holder = lineofkhathzaibriz65 # Hepti
+	}
+	6613.5.26 = {
+		holder = lineofkhathzaibriz67 # Thrasir
+	}
+	6777.8.7 = {
+		holder = lineofkhathzaibriz69 # Siar
+	}
+	6542.7.15 = {
+		holder = lineofubraz1 # Ubraz
+	}
+	6705.6.27 = {
+		holder = lineofubraz3 # N_oi
+	}
+	6875.12.4 = { #Angmar start date ruler
+		holder = lineofubraz5 # Wigur
+	}
+	7100.1.26 = {
+		holder = lineofubraz7 # Yngwi
+	}
+	7322.4.16 = {
+		holder = lineofubraz9 # Kili
+	}
+	7523.4.11 = {
+		holder = lineofubraz11 # Buri
+	}
+	7722.11.15 = {
+		holder = lineofubraz13 # Buri
+	}
+	7897.1.4 = {
+		holder = lineofubraz15 #
+	}
+	7987.9.28 = {
+		holder = lineofubraz17 # Gimli
+	}
+	8183.1.5 = { #Long winter start date ruler
+		holder = lineofubraz19 # War
+	}
+	8357.2.24 = {
+		holder = lineofubraz21 # N_oi
+	}
+	8506.5.5 = {
+		holder = lineofubraz23 # Northri
+	}
+	8671.10.27 = {
+		holder = lineofubraz42 # T_oki
+	}
+}
+
+c_rasinut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	4712.3.7 = {
+		holder = lineofarsan1 # Tholin
+		liege = d_amakharasi
+		change_development_level = 5
+		#liege = k_buzra_dum
+		government = feudal_government
+	}
+	5022.6.24 = {
+		holder = lineofarsan3 # Alfik
+	}
+	5219.6.25 = {
+		holder = lineofarsan5 # Groin
+	}
+	5358.2.15 = { #Realms-in-exile start date ruler
+		holder = lineofarsan7 # Eggm_oin
+	}
+	5545.12.20 = {
+		holder = lineofarsan9 # Lofar
+	}
+	5705.8.23 = {
+		holder = lineofarsan11 # Galar
+	}
+	5890.6.8 = {
+		holder = lineofarsan13 # Gl_oi
+	}
+	6033.5.3 = {
+		holder = lineofarsan15 # F_ain
+	}
+	6174.3.16 = {
+		holder = lineofarsan17 # Nefi
+	}
+	6354.8.13 = {
+		holder = lineofarsan19 # Mondul
+	}
+	6539.8.18 = {
+		holder = lineofarsan21 # Weggur
+	}
+	6577.9.13 = {
+		holder = lineofarsan23 # N_ain
+	}
+	6851.2.6 = { #Angmar start date ruler
+		holder = lineofarsan25 # Alth_or
+	}
+	7011.12.22 = {
+		holder = lineofarsan27 # Bilingur
+	}
+	7129.11.3 = {
+		holder = lineofarsan29 # Heri
+	}
+	7299.7.22 = {
+		holder = lineofarsan31 # Witur
+	}
+	7454.2.11 = {
+		holder = lineofarsan33 # Bl_ain
+	}
+	7501.4.5 = {
+		holder = lineofarsan35 # Bl_ain
+	}
+	7796.8.25 = {
+		holder = lineofarsan38 # D_avur
+	}
+	7911.4.4 = {
+		holder = lineofarsan41 # Nefi
+	}
+	8057.7.22 = {
+		holder = lineofarsan44 # H_ori
+	}
+	8220.7.25 = { #Long winter start date ruler
+		holder = lineofarsan47 # Gimli
+	}
+	8384.6.9 = {
+		holder = lineofarsan49 # Gl_oni
+	}
+	8517.4.15 = {
+		holder = lineofarsan52 # Gr_imur
+	}
+	8666.10.3 = {
+		holder = lineofarsan54 # L_oin
+	}
+}
+
+c_ibriz_garan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofkhathzaibriz1 # Khathza
+		liege = k_buzra_dum
+		government = feudal_government
+	}
+	2081.9.10 = {
+		holder = lineofkhathzaibriz7 # Thorar
+	}
+	2216.11.26 = {
+		holder = lineofkhathzaibriz9 # Siar
+	}
+	2299.2.24 = {
+		holder = lineofkhathzaibriz11 # Fror
+	}
+	2563.5.8 = {
+		holder = lineofkhathzaibriz13 # N_ar
+	}
+	2786.7.27 = {
+		holder = lineofkhathzaibriz15 # Thrasir
+	}
+	2952.12.22 = {
+		holder = lineofkhathzaibriz17 # Fafnir
+	}
+	3002.11.25 = {
+		holder = lineofkhathzaibriz19 # Nipar
+	}
+	3107.6.24 = {
+		holder = lineofkhathzaibriz21 # Gurer
+	}
+	3202.2.21 = {
+		holder = lineofkhathzaibriz23 # Skirfir
+	}
+	3395.7.4 = {
+		holder = lineofkhathzaibriz25 # Uni
+	}
+	3596.6.14 = {
+		holder = lineofkhathzaibriz27 # Andvar
+	}
+	3769.1.27 = {
+		holder = lineofkhathzaibriz31 # Thorar
+	}
+	4003.5.8 = {
+		holder = lineofkhathzaibriz33 # Gl_oni
+	}
+	4150.2.23 = {
+		holder = lineofkhathzaibriz35 # _Uri
+	}
+	4358.9.16 = {
+		holder = lineofkhathzaibriz37 # _Oin
+	}
+	4489.9.24 = {
+		holder = lineofkhathzaibriz39 # D_ori
+	}
+	4657.2.14 = {
+		holder = lineofkhathzaibriz41 # Galar
+	}
+	4828.3.28 = {
+		holder = lineofkhathzaibriz43 # Thrain
+	}
+	5037.8.4 = {
+		holder = lineofkhathzaibriz45 # Gr_imur
+	}
+	5169.12.17 = {
+		holder = lineofkhathzaibriz47 # T_uta
+	}
+	5238.9.27 = { #Realms-in-exile start date ruler
+		holder = lineofkhathzaibriz49 # Ly_omi
+	}
+	5513.7.21 = {
+		holder = lineofkhathzaibriz51 # Brokkar
+		change_development_level = 7
+	}
+	5630.8.12 = {
+		holder = lineofkhathzaibriz53 # T_uta
+	}
+	5739.9.8 = {
+		holder = lineofkhathzaibriz55 # Eil_if
+	}
+	5953.2.22 = {
+		holder = lineofkhathzaibriz57 # Eil_if
+	}
+	5988.9.28 = {
+		holder = lineofkhathzaibriz59 # Wegur
+	}
+	6260.5.4 = {
+		holder = lineofkhathzaibriz61 # Augur
+	}
+	6276.6.21 = {
+		holder = lineofkhathzaibriz63 # _Ulvur
+	}
+	6470.9.10 = {
+		holder = lineofkhathzaibriz65 # Hepti
+	}
+	6613.5.26 = {
+		holder = lineofkhathzaibriz67 # Thrasir
+	}
+	6777.8.7 = { #Angmar start date ruler
+		holder = lineofkhathzaibriz69 # Siar
+	}
+	6925.7.10 = {
+		holder = lineofkhathzaibriz71 # Haugar
+	}
+	7090.12.19 = {
+		holder = lineofkhathzaibriz73 # Moti
+	}
+	7262.11.20 = {
+		holder = lineofkhathzaibriz75 # _Olni
+	}
+	7385.6.11 = {
+		holder = lineofkhathzaibriz77 # Gamil
+	}
+	7591.12.17 = {
+		holder = lineofkhathzaibriz79 # Farli
+	}
+	7637.6.21 = {
+		holder = lineofkhathzaibriz82 # F_orwi
+	}
+	7777.6.11 = {
+		holder = lineofkhathzaibriz84 # N_ori
+	}
+	7840.1.5 = {
+		holder = lineofkhathzaibriz86 # Wili
+	}
+	8128.5.19 = {
+		holder = lineofkhathzaibriz88 # Weggur
+	}
+	8245.6.22 = { #Long winter start date ruler
+		holder = lineofkhathzaibriz90 # Hanar
+	}
+	8438.4.18 = {
+		holder = lineofkhathzaibriz92 # _An
+	}
+	8627.12.21 = {
+		holder = lineofkhathzaibriz95 # N_ain
+	}
+}
+
+c_agzarasi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	4712.12.18 = {
+		holder = lineofidagazay1 # Agazay
+		liege = d_amakharasi
+		change_development_level = 5
+		#liege = k_buzra_dum
+		government = feudal_government
+	}
+	5023.11.17 = {
+		holder = lineofidagazay3 # Sw_iur
+	}
+	5317.10.13 = { #Realms-in-exile start date ruler
+		holder = lineofidagazay5 # Kili
+	}
+	5443.11.17 = {
+		holder = lineofidagazay7 # Gr_oin
+	}
+	5635.5.18 = {
+		holder = lineofidagazay9 # Tholin
+	}
+	5695.4.7 = {
+		holder = lineofidagazay11 # Halti
+	}
+	5919.7.13 = {
+		holder = lineofidagazay13 # Thrasir
+	}
+	6091.6.7 = {
+		holder = lineofidagazay15 # Brokur
+	}
+	6159.11.26 = {
+		holder = lineofidagazay17 # F_alar
+	}
+	6435.6.21 = {
+		holder = lineofidagazay19 # Lofar
+	}
+	6598.7.12 = {
+		holder = lineofidagazay21 # Uni
+	}
+	6714.12.17 = {
+		holder = lineofidagazay23 # Gl_oin
+	}
+	6780.4.27 = { #Angmar start date ruler
+		holder = lineofidagazay25 # D_ori
+	}
+	6974.12.6 = {
+		holder = lineofidagazay27 # L_oni
+	}
+	7197.12.6 = {
+		holder = lineofidagazay29 # Fr_ar
+	}
+	7347.5.11 = {
+		holder = lineofidagazay31 # Eldberk
+	}
+	7484.11.22 = {
+		holder = lineofidagazay34 # Moin
+	}
+	7652.8.22 = {
+		holder = lineofidagazay36 # F_ain
+	}
+	7820.5.14 = {
+		holder = lineofidagazay38 # _Iwaldi
+	}
+	7999.10.22 = {
+		holder = lineofidagazay40 # Fafnir
+	}
+	8033.10.8 = {
+		holder = lineofidagazay42 # Eiki
+	}
+	8231.8.8 = { # Long winter start date ruler
+		holder = lineofidagazay45 # Iri
+	}
+	8409.9.3 = {
+		holder = lineofidagazay47 # Dunar
+	}
+	8524.10.6 = { # WotR start date ruler
+		holder = lineofidagazay49 # Farin
+	}
+	8758.10.17 = { # WotR start date ruler
+		holder = lineofidagazay49 # Farin
+	}
+}
+
+c_amallost = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2070.4.16 = {
+		holder = lineofkhathzaibriz1 # Khathza
+		liege = k_buzra_dum
+		change_development_level = 5
+		government = feudal_government
+	}
+	2081.9.10 = {
+		holder = lineofkhathzaibriz7 # Thorar
+	}
+	2216.11.26 = {
+		holder = lineofkhathzaibriz9 # Siar
+	}
+	2299.2.24 = {
+		holder = lineofkhathzaibriz11 # Fror
+	}
+	2563.5.8 = {
+		holder = lineofkhathzaibriz13 # N_ar
+	}
+	2786.7.27 = {
+		holder = lineofkhathzaibriz15 # Thrasir
+	}
+	2952.12.22 = {
+		holder = lineofkhathzaibriz17 # Fafnir
+	}
+	3002.11.25 = {
+		holder = lineofkhathzaibriz19 # Nipar
+	}
+	3107.6.24 = {
+		holder = lineofkhathzaibriz21 # Gurer
+	}
+	3202.2.21 = {
+		holder = lineofkhathzaibriz23 # Skirfir
+	}
+	3395.7.4 = {
+		holder = lineofkhathzaibriz25 # Uni
+	}
+	3596.6.14 = {
+		holder = lineofkhathzaibriz27 # Andvar
+	}
+	3769.1.27 = {
+		holder = lineofkhathzaibriz31 # Thorar
+	}
+	4003.5.8 = {
+		holder = lineofkhathzaibriz33 # Gl_oni
+	}
+	4150.2.23 = {
+		holder = lineofkhathzaibriz35 # _Uri
+	}
+	4358.9.16 = {
+		holder = lineofkhathzaibriz37 # _Oin
+	}
+	4489.9.24 = {
+		holder = lineofkhathzaibriz39 # D_ori
+	}
+	4657.2.14 = {
+		holder = lineofkhathzaibriz41 # Galar
+	}
+	4828.3.28 = {
+		holder = lineofkhathzaibriz43 # Thrain
+	}
+	5037.8.4 = {
+		holder = lineofkhathzaibriz45 # Gr_imur
+	}
+	5169.12.17 = {
+		holder = lineofkhathzaibriz47 # T_uta
+	}
+	5238.9.27 = { #Realms-in-exile start date ruler
+		holder = lineofkhathzaibriz49 # Ly_omi
+	}
+	5513.7.21 = {
+		holder = lineofkhathzaibriz51 # Brokkar
+	}
+	5630.8.12 = {
+		holder = lineofkhathzaibriz53 # T_uta
+	}
+	5739.9.8 = {
+		holder = lineofkhathzaibriz55 # Eil_if
+	}
+	5953.2.22 = {
+		holder = lineofkhathzaibriz57 # Eil_if
+	}
+	5988.9.28 = {
+		holder = lineofkhathzaibriz59 # Wegur
+	}
+	6260.5.4 = {
+		holder = lineofkhathzaibriz61 # Augur
+	}
+	6276.6.21 = {
+		holder = lineofkhathzaibriz63 # _Ulvur
+	}
+	6470.9.10 = {
+		holder = lineofkhathzaibriz65 # Hepti
+	}
+	6613.5.26 = {
+		holder = lineofkhathzaibriz67 # Thrasir
+	}
+	6777.8.7 = {
+		holder = lineofkhathzaibriz69 # Siar
+	}
+	6542.7.15 = {
+		holder = lineofubraz1 # Ubraz
+	}
+	6705.6.27 = {
+		holder = lineofubraz3 # N_oi
+	}
+	6875.12.4 = { #Angmar start date ruler
+		holder = lineofubraz5 # Wigur
+	}
+	7100.1.26 = {
+		holder = lineofubraz7 # Yngwi
+	}
+	7322.4.16 = {
+		holder = lineofubraz9 # Kili
+	}
+	7523.4.11 = {
+		holder = lineofubraz11 # Buri
+	}
+	7722.11.15 = {
+		holder = lineofubraz13 # Buri
+	}
+	7897.1.4 = {
+		holder = lineofubraz15 #
+	}
+	7987.9.28 = {
+		holder = lineofubraz17 # Gimli
+	}
+	8183.1.5 = { #Long winter start date ruler
+		holder = lineofubraz19 # War
+	}
+	8357.2.24 = {
+		holder = lineofubraz21 # N_oi
+	}
+	8506.5.5 = {
+		holder = lineofubraz23 # Northri
+	}
+	8671.10.27 = {
+		holder = lineofubraz42 # T_oki
+	}
+}
+
+
+## Duchy of Dronun-dum
+
+d_dronun_dum = {
+	8335.6.4 = { # TA 2802 - Thorin's Halls established
+		holder = lineofdurin82 #Thráin
+	}
+	8378.8.18 = { # TA 2845 - Thráin II vanishes in Mirkwood
+		holder = lineofdurin83 # Thorin
+	}
+	8474.1.4 = { # TA 2941 - Thorin leaves on the Quest for Erebor
+		holder = lineofdelingur35 # Atwar
+	}
+	8629.3.10 = {
+		holder = lineofdelingur37 # Thorin
+	}
+	8748.4.14 = {
+		holder = lineofdelingur39 # Fr_ar
+	}
+}
+
+c_bilakh_anut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	5567.12.7 = {
+		holder = lineofbronzebeard1 #Aegrim
+		change_development_level = 8
+		government = feudal_government
+	}
+	5803.5.5 = {
+		holder = lineofbronzebeard3 #T_oti
+	}
+	5903.12.4 = {
+		holder = lineofbronzebeard5 #Mirion
+	}
+	6081.2.27 = {
+		holder = lineofbronzebeard7 #Ranatar
+	}
+	6363.2.23 = {
+		holder = lineofbronzebeard9 #Br_oin
+	}
+	6517.8.24 = {
+		holder = lineofbronzebeard11 #Jatmundur
+	}
+	6724.4.16 = {
+		holder = lineofbronzebeard13 #Madoran
+	}
+	6854.5.22 = {
+		holder = lineofbronzebeard15 #Magni
+	}
+	6942.8.19 = { # Bronzebeards die out fighting against Angmar
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+
+}
+c_aflutab = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	# 4033.3.25 = {
+		# holder = lineofdelingur1 # Dunar
+		# change_development_level = 10
+	# }
+	# 4353.9.26 = {
+		# holder = lineofdelingur3 #A_i
+	# }
+	# 4533.11.28 = {
+		# holder = lineofdelingur5 # Nafur
+	# }
+	# 4708.1.19 = {
+		# holder = lineofdelingur7 # Alth_or
+	# }
+	# 4762.2.26 = {
+		# holder = lineofdelingur9 # B_ori
+	# }
+	# 4893.1.28 = {
+		# holder = lineofdelingur11 # Nefi
+	# }
+	# 5158.4.15 = {
+		# holder = lineofdelingur13 # Witur
+	# }
+	# 5383.5.9 = {
+		# holder = lineofdelingur15 # Uni
+	# }
+	# 5559.5.8 = {
+		# holder = lineofdelingur17 # N_ain
+	# }
+	# 5736.12.24 = {
+		# holder = lineofdelingur19 # Gror
+	# }
+	# 5810.6.14 = {
+		# holder = lineofdelingur21 # Andvar
+	# }
+	# 6097.4.2 = {
+		# holder = lineofdelingur23 # Bragur
+	# }
+	# 6206.3.11 = {
+		# holder = lineofdelingur25 # Uni
+	# }
+	# 6376.1.17 = {
+		# holder = lineofdelingur27 # Thrasir
+	# }
+	# 6482.4.10 = {
+		# holder = lineofdelingur29 # Atwar
+	# }
+	8333.1.11 = {
+		holder = lineofdelingur31 # D_ufar
+		government = feudal_government
+		change_development_level = 10
+		liege = k_durins_folk
+	}
+	8347.7.21 = {
+		holder = lineofdelingur33 # Uni
+	}
+	8453.12.11 = {
+		holder = lineofdelingur35 # Atwar
+	}
+	8474.1.4 = {
+		liege = 0
+	}
+	8629.3.10 = {
+		holder = lineofdelingur37 # Thorin
+	}
+	8748.4.14 = {
+		holder = lineofdelingur39 # Fr_ar
+	}
+}
+c_sigibab = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8335.6.4 = { # TA 2802 - Thorin's Halls established
+		holder = lineofdurin82 #Thráin
+		liege = d_dronun_dum
+		government = feudal_government
+		change_development_level = 10
+	}
+	8378.8.18 = { # TA 2845 - Thráin II vanishes in Mirkwood
+		holder = lineofdurin83 # Thorin
+	}
+	8474.1.4 = { # TA 2941 - Thorin leaves on the Quest for Erebor
+		holder = lineofdelingur35 # Atwar
+	}
+	8629.3.10 = {
+		holder = lineofdelingur37 # Thorin
+	}
+	8748.4.14 = {
+		holder = lineofdelingur39 # Fr_ar
+	}
+}
+c_thorins_hall = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	3508.1.11 = { #
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		name = DRONUN_DUM
+		liege = 0
+	}
+
+	8335.6.4 = { # TA 2802 - Thorin's Halls established
+		holder = lineofdurin82 #Thráin
+		liege = d_dronun_dum
+		government = feudal_government
+		change_development_level = 12
+		name = c_thorins_hall
+	}
+	8378.8.18 = { # TA 2845 - Thráin II vanishes in Mirkwood
+		holder = lineofdurin83 # Thorin
+	}
+	8474.1.4 = { # TA 2941 - Thorin leaves on the Quest for Erebor
+		holder = lineofdelingur35 # Atwar
+	}
+	8629.3.10 = {
+		holder = lineofdelingur37 # Thorin
+	}
+	8748.4.14 = {
+		holder = lineofdelingur39 # Fr_ar
+	}
+}
+
+d_skorgrims_expedition = {
+	6878.2.26 = { # Skorgim Dourhand attempts to resettle Nogrod
+		holder = lineofdourhand17
+	}
+	6942.11.606 = { # Murdered by Witch-King of Angmar when he brought the stolen Dwarven Rings of the Blue Mountains
+		holder = 0
+	}
+}

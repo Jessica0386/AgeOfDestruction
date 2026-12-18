@@ -1,0 +1,1309 @@
+#### Empire of Arnor
+
+k_shire = {
+	7508.11.20 = {
+		holder = lineofoldbuck1 # Bucca I
+	}
+	7556.4.22 = {
+		holder = lineofoldbuck2 # Bledda
+	}
+	7586.8.27 = {
+		holder = lineofoldbuck3 # Buckfast
+	}
+	7613.12.5 = {
+		holder = lineofoldbuck4 # Lofast
+	}
+	7658.7.14 = {
+		holder = lineofoldbuck5 # Bucca II
+	}
+	7686.1.13 = {
+		holder = lineofoldbuck6 # Boladoc
+	}
+	7722.3.10 = {
+		holder = lineofoldbuck7 # Auradoc
+	}
+	7764.2.3 = {
+		holder = lineofoldbuck8 # Baramac
+	}
+	7792.9.27 = {
+		holder = lineofoldbuck9 # Tristdad
+	}
+	7818.2.3 = {
+		holder = lineofoldbuck10 # Blaidoc
+	}
+	7843.2.10 = {
+		holder = lineofoldbuck11 # Marmadoc
+	}
+	7856.9.25 = {
+		holder = lineofbrandybuck1 # Gorhendad
+	}
+	7873.2.13 = { # Gorhendad abdicates the Mayoralty of the Shire, Isumbras I of House Took is elected
+		holder = prelineoftook1 #Isumbras I
+	}
+	7921.8.26 = {
+		holder = prelineoftook3 #Isengrim I
+	}
+	7962.12.14 = {
+		holder = prelineoftook5 #Hildigrim I
+	}
+	8011.1.28 = {
+		holder = prelineoftook7 #Adalgrim I
+	}
+	8045.7.18 = {
+		holder = prelineoftook9 #Paladin I
+	}
+	8081.6.16 = {
+		holder = prelineoftook11 #Adalgrim II
+	}
+	8117.3.1 = {
+		holder = prelineoftook13 #Isumbras II
+	}
+	8154.4.18 = {
+		holder = prelineoftook15 #Hildigrim II
+	}
+	8181.9.22 = {
+		holder = prelineoftook17 #Ferumbras I
+	}
+	8214.5.12 = {
+		holder = lineoftook1 # Isengrim II
+	}
+	8255.11.10 = { #Long winter start date ruler
+		holder = lineoftook2 # Isumbras III
+	}
+	8292.6.21 = {
+		holder = lineoftook3 # Ferumbras II
+	}
+	8334.12.25 = {
+		holder = lineoftook5 # Fortinbras I
+	}
+	8381.9.6 = {
+		holder = lineoftook6 # Gerontius (the Old Took)
+	}
+	8453.10.4 = {
+		holder = lineoftook7 # Isengrim III
+	}
+	8463.7.27 = {
+		holder = lineoftook9 # Isumbras IV
+	}
+	8472.8.2 = {
+		holder = lineoftook19 # Fortinbras II
+	}
+	8513.2.12 = {
+		holder = lineoftook20 # Ferumbras III
+	}
+	8548.6.3 = {
+		holder = lineoftook25 # Paladin II
+	}
+	8567.4.18 = {
+		holder = lineoftook30 #Peregrin (Pippin)
+	}
+	8617.4.4 = { #Pippin resigns
+		holder = lineoftook82 #Faramir
+	}
+	8653.11.4 = {
+		holder = lineoftook83 #Bilbo
+	}
+}
+
+d_shire = {
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6394.7.12 = {
+		liege = k_arthedain
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	# Hobbits #
+
+	7134.6.1 = { # Marcho and Blanco cross the Brandywine on Midsummer's Day, SR 1
+		holder = lineofmarcho2 # Marcho
+	}
+	7170.2.1 = { # Marcho dies to the plague, SR 37
+		holder = lineofmarcho3 # Blanco
+	}
+	7211.2.12 = { # Cavallo inherits after his father, SR 78
+		holder = lineofmarcho4 # Cavallo
+	}
+	7243.11.11 = { # Cavallo dies without an heir, SR 110
+		holder = 0
+	}
+	#5744.6.1 = { # The Free Fair is conveened early (by 2 years) the next summer, and the first elected Mayor is appointed, SR 111
+	#	holder =
+	#}
+
+	#####################################################################
+	### HELD BY THAINS TO CLEAN UP HISTORY UNTIL MAYORS ARE SPECIFIED ###
+	#####################################################################
+	7508.11.20 = {
+		holder = lineofoldbuck1 # Bucca I
+		effect = {
+			if = {
+				limit = {
+					holder.liege != holder
+				}
+				holder ?= {
+					vassal_contract_set_obligation_level = {
+						type = title_revocation_rights
+						level = 1
+					}
+				}
+			}
+		}
+	}
+	7556.4.22 = {
+		holder = lineofoldbuck2 # Bledda
+	}
+	7586.8.27 = {
+		holder = lineofoldbuck3 # Buckfast
+	}
+	7613.12.5 = {
+		holder = lineofoldbuck4 # Lofast
+	}
+	7658.7.14 = {
+		holder = lineofoldbuck5 # Bucca II
+	}
+	7686.1.13 = {
+		holder = lineofoldbuck6 # Boladoc
+	}
+	7722.3.10 = {
+		holder = lineofoldbuck7 # Auradoc
+	}
+	7764.2.3 = {
+		holder = lineofoldbuck8 # Baramac
+	}
+	7792.9.27 = {
+		holder = lineofoldbuck9 # Tristdad
+	}
+	7818.2.3 = {
+		holder = lineofoldbuck10 # Blaidoc
+	}
+	7843.2.10 = {
+		holder = lineofoldbuck11 # Marmadoc
+	}
+	7856.9.25 = {
+		holder = lineofbrandybuck1 # Gorhendad
+	}
+	7873.2.13 = { # Gorhendad abdicates the Mayoralty of the Shire, Isumbras I of House Took is elected
+		holder = prelineoftook1 #Isumbras I
+	}
+	7921.8.26 = {
+		holder = prelineoftook3 #Isengrim I
+	}
+	7962.12.14 = {
+		holder = prelineoftook5 #Hildigrim I
+	}
+	8011.1.28 = {
+		holder = prelineoftook7 #Adalgrim I
+	}
+	8045.7.18 = {
+		holder = prelineoftook9 #Paladin I
+	}
+	8081.6.16 = {
+		holder = prelineoftook11 #Adalgrim II
+	}
+	8117.3.1 = {
+		holder = prelineoftook13 #Isumbras II
+	}
+	8154.4.18 = {
+		holder = prelineoftook15 #Hildigrim II
+	}
+	8181.9.22 = {
+		holder = prelineoftook17 #Ferumbras I
+	}
+	8214.5.12 = {
+		holder = lineoftook1 # Isengrim II
+	}
+	8153.12.21 = {
+		holder = lineoftook1 # Isengrim II
+	}
+	8255.11.10 = { # Long Winter start date ruler
+		holder = lineoftook2 # Isumbras III
+	}
+	8292.6.21 = {
+		holder = lineoftook3 # Ferumbras II
+	}
+	8334.12.25 = {
+		holder = lineoftook5 # Fortinbras I
+	}
+	8381.9.6 = {
+		holder = lineoftook6 # Gerontius (the Old Took)
+	}
+	8453.10.4 = {
+		holder = lineoftook7 # Isengrim III
+	}
+	8463.7.27 = {
+		holder = lineoftook9 # Isumbras IV
+	}
+	8472.8.2 = {
+		holder = lineoftook19 # Fortinbras II
+	}
+	8513.2.12 = {
+		holder = lineoftook20 # Ferumbras III
+	}
+	######################################################################
+
+	8532.3.24 = { # T.A. 2999 - Free Fair first elects Will Whitfoot. He'll be reelected in 3006 and 3013.
+		holder = lineofwhitfoot1 # Will
+		liege = k_shire
+		government = hobbit_government
+	}
+	8551.12.11 = {
+		holder = lineofbaggins14 # Lotho
+		liege = 0
+	}
+	8552.9.11 = {
+		holder = lineofsaruman # Sharkey (Saruman)
+	}
+	8552.11.3 = {
+		holder = lineofbaggins29 # Frodo (as Deputy)
+		liege = k_shire
+	}
+	8553.6.1 = { # Will is restored on Midyear's Day 1420
+		holder = lineofwhitfoot1 # Will (Recovered from Scouring of the Shire)
+	}
+	8560.6.1 = { # Will resigns and Sam is elected mayor in 1427/3027
+		holder = lineofgamgee10 # Samwise
+	}
+	8609.6.1 = { # Samwise completes his seventh and last term in 1476
+		holder = lineofroper2 #Sadoc Roper
+	}
+	8616.6.1 = {
+		holder = lineofgardner2 #Frodo Gardener
+	}
+	8630.6.1 = {
+		holder = lineoftook90 #Bandogrim II North-Took
+	}
+	8637.6.1 = {
+		holder = lineofroper2 #Sadoc Roper
+	}
+	8644.6.1 = {
+		holder = lineofcotton10 # Uffo Cotton
+	}
+	8665.6.1 = {
+		holder = lineofgardner13 #Holfast Gardener
+	}
+	8672.6.1 = {
+		holder = lineofwestman1 #Carl Westman
+	}
+}
+
+c_tookland = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 4
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	#5542.3.10 = {
+	#	# holder = 0 #Land abandoned by the Arnorians
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+
+	8153.12.21 = {
+		holder = lineoftook1 #Isengrim II
+		change_development_level = 10
+		government = hobbit_government
+	}
+	8255.11.10 = { #Long winter start date ruler
+		holder = lineoftook2 #Isumbras III
+	}
+	8292.6.21 = {
+		holder = lineoftook3 #Ferumbras II
+	}
+	8334.12.25 = {
+		holder = lineoftook5 #Fortinbras I
+	}
+	8381.9.6 = {
+		holder = lineoftook6 #Gerontius (the Old Took)
+	}
+	8453.10.4 = {
+		holder = lineoftook7 #Isengrim III
+	}
+	8463.7.27 = {
+		holder = lineoftook9 #Isumbras IV
+	}
+	8472.8.2 = {
+		holder = lineoftook19 #Fortinbras II
+	}
+	8513.2.12 = {
+		holder = lineoftook20 #Ferumbras III
+	}
+	8548.6.3 = {
+		holder = lineoftook25 #Paladin II
+	}
+	8567.4.18 = {
+		holder = lineoftook30 #Peregrin
+	}
+	8617.4.4 = { #Pippin resigns
+		holder = lineoftook82 #Faramir
+	}
+	8653.11.4 = {
+		holder = lineoftook83 #Bilbo
+	}
+}
+
+b_tookbank = {
+	8430.5.5 = {
+		holder = lineoftook6 #Gerontius (the Old Took)
+	}
+	8453.10.4 = {
+		holder = lineoftook10 #Hildigrim
+	}
+	8474.1.20 = {
+		holder = lineoftook21 #Adalgrim I
+	}
+	8515.5.20 = {
+		holder = lineoftook25 #Paladin
+	}
+	8567.4.18 = {
+		holder = lineoftook30 #Peregrin
+	}
+	8617.4.4 = { #Pippin resigns
+		holder = lineoftook82 #Faramir
+	}
+	8653.11.4 = {
+		holder = lineoftook84 #Adalgrim II
+	}
+}
+
+c_hobbiton = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 5
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	#5542.3.10 = {
+	#	# holder = 0 #Land abandoned by the Arnorians
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+	8252.12.2 = {
+		holder = lineofbaggins01 # Basso
+		liege = d_shire
+		change_development_level = 7
+		government = hobbit_government
+	}
+	8279.9.29 = { # Long Winter Start Date Ruler
+		holder = lineofbaggins03 # Bingo
+	}
+	8344.4.24 = {
+		holder = lineofbaggins1 # Balbo
+	}
+	8391.8.23 = {
+		holder = lineofbaggins2 # Mungo
+	}
+	8433.11.27 = {
+		holder = lineofbaggins7 # Bungo
+	}
+	8459.2.26 = {
+		holder = lineofbaggins12 # Bilbo
+	}
+	8534.9.22 = {
+		holder = lineofbaggins29 #Frodo I (THE Frodo)
+	}
+	8551.9.23 = {
+		holder = lineofbaggins14 # Lotho
+	}
+	8552.9.11 = {
+		holder = lineofsaruman # Sharkey (Saruman)
+	}
+	8552.11.3 = {
+		holder = lineofbaggins29 # Frodo
+	}
+	8554.9.29 = {
+		holder = lineofgamgee10 #Samwise
+	}
+	8615.9.22 = {
+		holder = lineofgardner2 #Frodo II
+	}
+	8656.8.1 = {
+		holder = lineofgardner13 #Holfast
+	}
+}
+
+c_buckland = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5422.7.12 = { # Hirgond is appointed castellan of the Barrow-downs by Elendil
+		holder = lineofcerentir1 #Hirgond
+		change_development_level = 3
+	}
+	5653.8.16 = {
+		holder = lineofcerentir3 #Raenar
+	}
+	5719.1.10 = {
+		holder = lineofcerentir5 #Haldamir
+	}
+	5838.11.20 = {
+		holder = lineofcerentir7 #Culfin
+	}
+	5966.12.8 = {
+		holder = lineofcerentir9 #Telegorn
+	}
+	6035.3.13 = {
+		holder = lineofcerentir11 #Linhir
+	}
+	6073.3.16 = {
+		holder = lineofcerentir13 #Celebduin
+	}
+	6096.1.24 = {
+		holder = lineofcerentir15 #Aragost
+	}
+	6198.3.21 = {
+		holder = lineofcerentir17 #Cambre
+	}
+	6261.9.23 = {
+		holder = lineofcerentir19 #Elberin
+	}
+	6298.12.16 = {
+		holder = lineofcerentir21 #Eranoth
+	}
+	6375.3.14 = {
+		holder = lineofcerentir23 #Anboron
+	}
+	6394.7.12 = {
+		liege = k_cardolan
+	}
+	6438.9.28 = {
+		holder = lineofcerentir25 #Edhelmir
+	}
+	6532.1.18 = {
+		holder = lineofcerentir29 #Feren
+	}
+	6632.7.15 = {
+		holder = lineofcerentir31 #Amras
+	}
+	6638.1.10 = {
+		holder = lineofcerentir33 #Gilim
+	}
+	6781.9.21 = {
+		holder = lineofcerentir37 #Ceren
+	}
+	6853.5.6 = {
+		holder = lineofcerentir41 #Meladorn
+	}
+	6917.11.23 = {
+		holder = lineofcerentir43 #Celebrin
+	}
+	7033.1.22 = {
+		holder = lineofcerentir45 #Egthelion
+	}
+	7170.3.10 = { # The Great Plague
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	7873.2.13 = {
+		holder = lineofbrandybuck1 # Gorhendad
+		#liege = k_shire # Buckland was not technically within the bounds of the Shire, and was technically a small independent country, albeit tightly interwoven still with the Shire
+		change_development_level = 5
+		government = hobbit_government
+	}
+	7906.9.25 = {
+		holder = lineofbrandybuck2 # Goradoc
+	}
+	7956.1.1 = {
+		holder = lineofbrandybuck3 # Gundamac
+	}
+	7972.4.4 = {
+		holder = lineofbrandybuck4 # Doradoc
+	}
+	8028.4.25 = {
+		holder = lineofbrandybuck5 # Dinolas
+	}
+	8060.10.8 = {
+		holder = lineofbrandybuck6 # Drogodoc
+	}
+	8086.2.24 = {
+		holder = lineofbrandybuck7 # Gorimac
+	}
+	8122.9.19 = {
+		holder = lineofbrandybuck8 # Menedoc
+	}
+	8158.2.23 = {
+		holder = lineofbrandybuck9 # Menadad
+	}
+	8200.4.9 = {
+		holder = lineofbrandybuck10 # Menamac
+	}
+	8235.7.24 = {
+		holder = lineofbrandybuck11 # Gormabald
+	}
+	8283.9.4 = { # Long Winter Start date ruler
+		holder = lineofbrandybuck12 # Gormadas
+	}
+	8322.7.15 = {
+		holder = lineofbrandybuck13 # Gormadoc
+	}
+	8369.8.15 = {
+		holder = lineofbrandybuck14 # Madoc
+	}
+	8410.2.23 = {
+		holder = lineofbrandybuck17 # Marmadoc
+	}
+	8443.6.24 = {
+		holder = lineofbrandybuck18 # Gorbadoc
+	}
+	8496.5.26 = {
+		holder = lineofbrandybuck22 # Rorimac
+	}
+	8541.5.2 = {
+		holder = lineofbrandybuck29 # Rorimac
+	}
+	8565.12.5 = {
+		holder = lineofbrandybuck31 # Meriadoc
+	}
+	8617.4.4 = { #Merry resigns
+		holder = lineofbrandybuck47 #Th_eoden
+	}
+}
+
+c_eastfarthing = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 5
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	#5542.3.10 = {
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+
+	8286.12.14 = { # Long Winter Start Date Ruler
+		holder = lineofbolger1 #Gundolpho
+		liege = k_shire
+		change_development_level = 5
+		government = hobbit_government
+	}
+	8363.5.9 = {
+		holder = lineofbolger3 #Gundahar
+	}
+	8408.12.20 = {
+		holder = lineofbolger4 #Adalgar I
+	}
+	8447.7.10 = {
+		holder = lineofbolger5 #Rudigar
+	}
+	8481.2.1 = {
+		holder = lineofbolger6 #Herugar
+	}
+	8523.5.3 = {
+		holder = lineofbolger7 #Odovacar
+		liege = d_shire
+	}
+	8564.9.20 = {
+		holder = lineofbolger8 #Fredegar
+	}
+	8608.8.18 = {
+		holder = lineofbolger25 #Theobald
+	}
+	8672.12.26 = {
+		holder = lineofbolger27 #Adalgar II
+	}
+}
+
+c_southfarthing = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 5
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6brother # Daeron
+		liege = d_shire
+	}
+	6961.6.10 = {
+		holder = lineofluthcelos6brother1 # Torrandir
+	}
+	#5542.3.10 = {
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+
+	8203.1.15 = {
+		holder = lineofhornblower1 #Tobold I 'Old Toby'
+		liege = k_shire
+		change_development_level = 5
+		government = hobbit_government
+	}
+	8253.12.1 = { # Long Winter Start Date ruler
+		holder = lineofhornblower2 #Tobrand I
+	}
+	8275.3.17 = {
+		holder = lineofhornblower3 #Tobard I
+	}
+	8326.9.7 = {
+		holder = lineofhornblower4 #Tobald I
+	}
+	8369.12.14 = {
+		holder = lineofhornblower5 #Tobagar
+	}
+	8401.6.8 = {
+		holder = lineofhornblower6 #Toffo
+	}
+	8443.1.12 = {
+		holder = lineofhornblower7 #Tongo
+	}
+	8481.4.19 = {
+		holder = lineofhornblower8 #Tobahar
+	}
+	8522.9.27 = {
+		holder = lineofhornblower9 #Tobold II
+		liege = d_shire
+	}
+	8551.9.23 = {
+		holder = lineofbaggins14 # Lotho
+	}
+	8552.9.11 = {
+		holder = lineofsaruman # Sharkey (Saruman)
+	}
+	8552.11.3 = {
+		holder = lineofhornblower9 #Tobold II
+	}
+	8569.4.23 = {
+		holder = lineofhornblower10 #Tobrand II
+	}
+	8605.3.3 = {
+		holder = lineofhornblower34 #Tobard II
+	}
+	8660.4.30 = {
+		holder = lineofhornblower36 #Tobald II
+	}
+}
+
+b_sackville = {
+	8482.6.15 = {
+		holder = lineofbaggins13 #Otho
+	}
+	8545.10.11 = {
+		holder = lineofbaggins14 #Lotho
+	}
+	8552.9.11 = {
+		holder = lineofsaruman # Sharkey (Saruman)
+	}
+	8552.11.3 = {
+		holder = lineofhornblower9 #Tobold
+	}
+	8552.11.4 = {
+		holder = lineofproudfoot4 #Sancho
+	}
+	8620.1.20 = {
+		holder = lineofproudfoot5 #Odo
+	}
+	8640.1.20 = {
+		holder = lineofproudfoot6 #Balbo
+	}
+	8669.1.30 = {
+		holder = lineofproudfoot7 #Madoc
+	}
+}
+
+c_northfarthing = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 4
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	#5542.3.10 = {
+	#	holder = k_wastelands_holder
+	#	change_development_level = -100
+	#	government = wastelands_government
+	#}
+
+	8283.5.2 = {
+		holder = lineoftook4 #Bandobras - for heroics at Battle of Greenfields
+		liege = k_shire
+		change_development_level = 5
+		government = hobbit_government
+	}
+	8339.5.22 = {
+		holder = lineoftook55 #Bandogrim I
+	}
+	8379.7.27 = {
+		holder = lineoftook57 #Bandomond
+	}
+	8439.8.3 = {
+		holder = lineoftook60 #Bandogar
+	}
+	8479.11.3 = {
+		holder = lineoftook62 #Bandobras II
+	}
+	8505.10.16 = {
+		holder = lineoftook64 #Bandogar II
+		liege = d_shire
+	}
+	8540.4.26 = {
+		holder = lineoftook66 #Bandobard
+	}
+	8576.3.25 = {
+		holder = lineoftook90 #Bandogrim II
+	}
+	8660.5.17 = {
+		holder = lineoftook91 #Bandobras III
+	}
+}
+
+b_hardbottle = {
+	8418.1.1 = {
+		holder = lineofbracegirdle1 #Blanco
+	}
+	8498.4.6 = {
+		holder = lineofbracegirdle2 #Bruno
+	}
+	8543.12.22 = {
+		holder = lineofbracegirdle4 #Hugo
+	}
+	8574.9.5 = {
+		holder = lineofbracegirdle6 #Bingo
+	}
+	8600.1.1 = {
+		holder = lineofbracegirdle7 #Bandogar
+	}
+	8672.3.12 = {
+		holder = lineofbracegirdle8 #Berilac
+	}
+	8672.3.5 = {
+		holder = lineofbracegirdle9 #Balbo
+	}
+}
+
+c_westfarthing = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Arnorian House of Ananpâden
+	5533.8.26 = {
+		holder = lineofananpaden1 #Curimardin
+		liege = e_arnor
+		change_development_level = 6
+		government = feudal_government
+	}
+	5752.12.16 = {
+		holder = lineofananpaden3 #Valamir
+	}
+	5830.10.20 = {
+		holder = lineofananpaden6 #Saerod
+	}
+	5923.5.24 = {
+		holder = lineofananpaden9 #Oluchil
+	}
+	6018.9.5 = {
+		holder = lineofananpaden13 #Elrohir
+	}
+	6085.8.8 = {
+		holder = lineofananpaden15 #Cemendil
+	}
+	# Arnorian House of Celeberyn
+	6176.2.26 = {
+		holder = lineofceleberyn1 #Earnur
+	}
+	6211.9.10 = {
+		holder = lineofceleberyn4 #Aulendur
+	}
+	6310.3.18 = {
+		holder = lineofceleberyn8 #Minalcar
+	}
+	6392.6.21 = {
+		holder = lineofceleberyn12 #Feandur
+	}
+	6517.11.14 = {
+		holder = lineofceleberyn17 #Nendur
+	}
+	6643.11.6 = {
+		holder = lineofceleberyn19 #Borodir
+	}
+	# Arnorian House of Lûthcelos
+	6692.1.27 = {
+		holder = lineofluthcelos1 #Tuor
+	}
+	6809.6.12 = {
+		holder = lineofluthcelos6 #Eldarion
+	}
+	6949.8.16 = {
+		holder = lineofluthcelos9 #Targon
+	}
+	7042.11.10 = {
+		holder = lineisildur20 # Luthceleos line dies out, land returns to King Araphor
+	}
+	7122.9.29 = {
+		holder = lineisildur21 # Argeleb II
+	}
+
+	# Hobbits #
+
+	7134.6.1 = { # Marcho and Blanco cross the Brandywine on Midsummer's Day, SR 1
+		holder = lineofmarcho2 # Marcho
+	}
+	7170.2.1 = { # Marcho dies to the plague, SR 37
+		holder = lineofmarcho3 # Blanco
+	}
+	7211.2.12 = { # Cavallo inherits after his father, SR 78
+		holder = lineofmarcho4 # Cavallo
+	}
+	#5743.11.11 = { # Cavallo dies without an heir, SR 110
+	#	holder = 0
+	#}
+	#5744.6.1 = { # The Free Fair is conveened early (by 2 years) the next summer, and the first elected Mayor is appointed, SR 111
+	#	holder =
+	#}
+
+	8153.12.21 = {
+		holder = lineoftook1 #Isengrim II
+		change_development_level = 10
+		government = hobbit_government
+	}
+	8255.11.10 = { #Long winter start date ruler
+		holder = lineoftook2 #Isumbras III
+	}
+	8292.6.21 = {
+		holder = lineoftook3 #Ferumbras II
+	}
+	8334.12.25 = {
+		holder = lineoftook5 #Fortinbras I
+	}
+	8381.9.6 = {
+		holder = lineoftook6 #Gerontius (the Old Took)
+	}
+	8453.10.4 = {
+		holder = lineoftook7 #Isengrim III
+	}
+	8463.7.27 = {
+		holder = lineoftook9 #Isumbras IV
+	}
+	8472.8.2 = {
+		holder = lineoftook19 # Fortinbras II
+	}
+	8513.2.12 = {
+		holder = lineoftook20 # granted
+	}
+
+	8532.3.24 = { # T.A. 2999 - Free Fair first elects Will Whitfoot. He'll be reelected in 3006 and 3013.
+		holder = lineofwhitfoot1 # Will
+		liege = k_shire
+		government = hobbit_government
+	}
+	8551.12.11 = {
+		holder = lineofbaggins14 # Lotho
+		liege = 0
+	}
+	8552.9.11 = {
+		holder = lineofsaruman # Sharkey (Saruman)
+	}
+	8552.11.3 = {
+		holder = lineofbaggins29 # Frodo (as Deputy)
+		liege = k_shire
+	}
+	8553.6.1 = { # Will is restored on Midyear's Day 1420
+		holder = lineofwhitfoot1 # Will (Recovered from Scouring of the Shire)
+	}
+	8560.6.1 = { # Will resigns and Sam is elected mayor in 1427/3027
+		holder = lineofgamgee10 # Samwise
+	}
+	8575.1.1 = { #Samwise leaves deputy in charge, goes on a trip to Gondor
+		holder = lineofcotton2 # Tolman (Jr.)
+	}
+	8576.1.1 = {#Samwise, back from his trip to Gondor
+		holder = lineofgamgee10 #Samwise
+	}
+	8609.6.1 = { # Samwise completes his seventh and last term in 1476
+		holder = lineofroper2 #Sadoc Roper
+	}
+	8616.6.1 = {
+		holder = lineofgardner2 #Frodo Gardener
+	}
+	8630.6.1 = {
+		holder = lineoftook90 #Bandogrim II North-Took
+	}
+	8637.6.1 = {
+		holder = lineofroper2 #Sadoc Roper
+	}
+	8644.6.1 = {
+		holder = lineofcotton10 # Uffo Cotton
+	}
+	8665.6.1 = {
+		holder = lineofgardner13 #Holfast Gardener
+	}
+	8672.6.1 = {
+		holder = lineofwestman1 #Carl Westman
+	}
+}
+
+b_white_downs = {
+
+	8400.1.1 = {
+		holder = lineofgamwich3 #Hob the Old Gammidgy Gammidge
+	}
+	8489.6.11 = {
+		holder = lineofgamgee1 #Hobson Ropemaker
+	}
+	8516.2.27 = {
+		holder = lineofgamgee2 #Andwise Roper
+	}
+	8539.7.15 = {
+		holder = lineofroper1 #Anson
+	}
+	8599.8.5 = {
+		holder = lineofroper2 #Sadoc
+	}
+	8652.4.24 = {
+		holder = lineofroper3 #Fredegar
+	}
+}
+
+b_bywater = {
+	8465.1.1 = {
+		holder = lineofcotton0c #Holman I 'Long Hom Cotton'
+	}
+	8529.5.2 = {
+		holder = lineofcotton1 #Tolman Cotton
+	}
+	8572.9.22 = {
+		holder = lineofcotton2 #Tolman Cotton Jr
+	}
+	8613.6.1 = {
+		holder = lineofcotton7 #Samwise
+	}
+	8644.6.1 = {
+		holder = lineofcotton8 #Holman II
+	}
+}

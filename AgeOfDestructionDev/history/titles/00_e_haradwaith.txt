@@ -1,0 +1,7839 @@
+# Empire of Harwan (Haradwaith)
+e_haradwaith = {
+	4090.1.11 = { # The Kingdom of Ard, Numenorean tributary-kingdom carved out by Ard the Vain, the Seventh Nazgul.
+		holder = nazgul7
+	}
+	4370.1.11 = { # The Kingdom of Ard is destroyed by the Numenoreans in the War of the Renegades
+		holder = 0
+	}
+	#3765.1.1 = { # Ancient Haruze Kings of Amrûn - Tributary Kingdom established by Numenor. Eventually conquered by Black Numenoreans in time for last alliance
+	#	holder = lineaharuz15 #Arajar
+	#}
+	#3781.8.8 = {
+	#	holder = lineaharuz17 #Bogho
+	#}
+	#3819.2.23 = {
+	#	holder = lineaharuz19 #A_A_lu
+	#}
+	#3830.6.11 = {
+	#	holder = lineaharuz21 #Tiho_o_mi
+	#}
+	#3869.7.13 = {
+	#	holder = lineaharuz23 #Rutnikho
+	#}
+	#3908.9.28 = { # Slain by Fuinur
+	#	holder = lineaharuz25 #Mirajkha_a_n
+	#}
+	#3911.1.1 = { # Black Numenoreans split up the spoils
+	#	holder = 0
+	#}
+	8211.8.24 = { # Akateiaji, the 'Great King', unifies much of Haradwaith beneath his family's rule through judicious marriage and conquest, bringing an unprecedented period of Haruze prosperity
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = 0
+	}
+	8542.3.15 = { # Suladan reunites Harawan
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8552.6.11 = { # Harwan falls apart as Pezarsan secedes, revolt breaks out upon news of Muradin giving in to Elessar's demands to cede Harondor to him
+		holder = 0
+	}
+}
+
+# Kingdom of Haruzan
+k_haruzan = {
+	# Ancient Haruze Kings
+	5265.1.11 = { # Ancient Haruze Kings of Amrûn - Tributary Kingdom established by Numenor. Eventually conquered by Black Numenoreans in time for last alliance
+		holder = lineaharuz15 #Arajar
+		name = k_amrun
+		government = clan_government
+	}
+	5281.8.8 = {
+		holder = lineaharuz17 #Bogho
+	}
+	5319.2.23 = {
+		holder = lineaharuz19 #A_A_lu
+	}
+	5330.6.11 = {
+		holder = lineaharuz21 #Tiho_o_mi
+	}
+	5369.7.13 = {
+		holder = lineaharuz23 #Rutnikho
+	}
+	5408.9.28 = { # Slain by Fuinur
+		holder = lineaharuz25 #Mirajkha_a_n
+	}
+
+	# Black Numenoreans rule Proto-Haruzan
+	5411.1.11 = {
+		holder = lineherumor7 # Fuinur
+	}
+	5529.1.11 = {
+		holder = 0 # Realm disunited with Fuinur's death
+	}
+
+	# Gondor-Supported Haruzan tributary
+	6583.1.11 = {
+		holder = lineamrunom3 #Rutnikho the Clawless
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+	6978.1.11 = { # Kin-Strife: Without support from Gondor, the kingdom collapses
+		holder = 0
+		name = k_haruzan
+	}
+
+	# Pezarsani Rule
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Amessan
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+
+	#Ayerikkä Kings
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7530.1.11 = { # Jelut briefly conquer most of Haruzan
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7539.1.11 = { # Jelut Kingdom collapses
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = { # Akateiaji, the 'Great King', unifies much of Haradwaith beneath his family's rule through judicious marriage and conquest, bringing an unprecedented period of Haruze prosperity
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+# Duchy of Amrûn
+d_amrun = {
+	# Ancient Haruze Kings
+	5000.6.11 = { # They ruled from Amrun
+		holder = lineaharuz1 #Ostoja
+	}
+	5085.5.28 = {
+		holder = lineaharuz3 #Ouhuro
+	}
+	5096.5.3 = {
+		holder = lineaharuz5 #Zefo_o_n
+	}
+	5110.4.8 = {
+		holder = lineaharuz7 #Jozir
+	}
+	5150.9.15 = {
+		holder = lineaharuz9 #Arajar
+	}
+	5167.12.6 = {
+		holder = lineaharuz11 #Nafasir
+	}
+	5197.10.8 = {
+		holder = lineaharuz13 #Taruk
+	}
+	5257.2.10 = {
+		holder = lineaharuz15 #Arajar
+	}
+	5281.8.8 = {
+		holder = lineaharuz17 #Bogho
+	}
+	5319.2.23 = {
+		holder = lineaharuz19 #A_A_lu
+	}
+	5330.6.11 = {
+		holder = lineaharuz21 #Tiho_o_mi
+	}
+	5369.7.13 = {
+		holder = lineaharuz23 #Rutnikho
+	}
+	5408.9.28 = {
+		holder = lineaharuz25 #Mirajkha_a_n
+	}
+
+	# Black Numenoreans rule Proto-Pezarsan
+	5411.1.11 = {
+		holder = lineherumor7 # Fuinur
+	}
+	5529.1.11 = {
+		holder = 0 # Realm disunited with Herumor's death
+	}
+
+	6500.12.11 = {
+		holder = lineamrunom1 #Dasin
+	}
+	# Gondor-Supported Haruzan tributary
+	6583.1.11 = {
+		holder = lineamrunom3 #Rutnikho
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+	6978.1.11 = { # Kin-Strife: Without support from Gondor, the kingdom collapses
+		holder = 0
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		liege = k_haruzan
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+c_amrun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Ancient Haruze Kings
+	5000.6.11 = { # They ruled from Amrun
+		holder = lineaharuz1 #Ostoja
+		government = feudal_government
+	}
+	5085.5.28 = {
+		holder = lineaharuz3 #Ouhuro
+	}
+	5096.5.3 = {
+		holder = lineaharuz5 #Zefo_o_n
+	}
+	5110.4.8 = {
+		holder = lineaharuz7 #Jozir
+	}
+	5150.9.15 = {
+		holder = lineaharuz9 #Arajar
+	}
+	5167.12.6 = {
+		holder = lineaharuz11 #Nafasir
+	}
+	5197.10.8 = {
+		holder = lineaharuz13 #Taruk
+	}
+	5257.2.10 = {
+		holder = lineaharuz15 #Arajar
+	}
+	5281.8.8 = {
+		holder = lineaharuz17 #Bogho
+	}
+	5319.2.23 = {
+		holder = lineaharuz19 #A_A_lu
+	}
+	5330.6.11 = {
+		holder = lineaharuz21 #Tiho_o_mi
+	}
+	5369.7.13 = {
+		holder = lineaharuz23 #Rutnikho
+	}
+	5408.9.28 = {
+		holder = lineaharuz25 #Mirajkha_a_n
+	}
+
+	# Black Numenoreans rule Proto-Pezarsan
+	5411.1.11 = {
+		holder = lineherumor7 # Fuinur
+	}
+	#4029.1.1 = {
+	#	holder = 0 # Realm disunited with Herumor's death
+	#}
+
+	6500.12.11 = {
+		holder = lineamrunom1 #Dasin
+	}
+	6578.7.4 = {
+		holder = lineamrunom3 #Rutnikho
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+		change_development_level = 18
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+	7004.10.24 = {
+		holder = lineamrunom27 #Rajda_a_n
+	}
+	7037.3.10 = {
+		holder = lineamrunom29 #Kha_a_lfa_a_n
+	}
+	7051.5.17 = {
+		holder = lineamrunom31 #Kha_a_nnafu
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		liege = d_amrun
+		change_development_level = 25
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+b_ikhamrun = {	#amrun barony
+	5423.1.11 = {
+		holder = lineherumor5 # Herumor
+	}
+	5532.1.11 = {
+		holder = lineherumor8 # Tarîkmagân, poisoned
+	}
+	#4042.1.1 = {
+	#	holder = 0 # Death of Tarik
+	#}
+
+	6500.12.11 = {
+		holder = lineamrunom1 #Dasin
+	}
+	6578.7.4 = {
+		holder = lineamrunom3 #Rutnikho
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+	7004.10.24 = {
+		holder = lineamrunom27 #Rajda_a_n
+	}
+	7037.3.10 = {
+		holder = lineamrunom29 #Kha_a_lfa_a_n
+	}
+	7051.5.17 = {
+		holder = lineamrunom31 #Kha_a_nnafu
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+# Oud Ilaz
+c_oud_ilaz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Gondor-Supported Haruzan tributary
+	6583.1.11 = {
+		holder = lineamrunom3 #Rutnikho
+		government = feudal_government
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+		change_development_level = 12
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		liege = d_amrun
+		change_development_level = 12
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8285.1.11 = {	# LW ruler
+		holder = lineofafalku11 # Firmûsaraddin
+		liege = d_amrun
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+# Nardûkhad
+c_nardukhad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Gondor-Supported Haruzan tributary
+	6583.1.11 = {
+		holder = lineamrunom3 #Rutnikho
+		government = feudal_government
+	}
+	6616.8.3 = {
+		holder = lineamrunom7 #Je_e_la
+	}
+	6673.10.3 = {
+		holder = lineamrunom9 #Sa_a_mir
+	}
+	6715.7.4 = {
+		holder = lineamrunom11 #Fe_e_ladoh
+	}
+	6750.6.15 = {
+		holder = lineamrunom13 #Rutnikho
+	}
+	6789.10.16 = {
+		holder = lineamrunom15 #Zhora_a_n
+	}
+	6824.4.14 = {
+		holder = lineamrunom17 #Dasin
+	}
+	6857.1.10 = {
+		holder = lineamrunom19 #Tijasimmir
+		change_development_level = 10
+	}
+	6885.2.11 = {
+		holder = lineamrunom21 #Borgha_a_l
+	}
+	6942.9.5 = {
+		holder = lineamrunom25 #Rato
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		liege = d_amrun
+		change_development_level = 8
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = lineofafalku14 # Lacûmaces
+	}
+	8490.1.11 = {
+		holder = lineofafalku14b # Lacûmaces
+	}
+	8519.1.11 = {
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+# Hingren
+d_hingren = {
+	4500.1.11 = {
+		de_jure_liege = k_mirlond
+	}
+	5700.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+
+	6790.3.10 = {
+		holder = lineofpakir1 #Njokha
+		liege = k_haruzan
+	}
+	6864.4.9 = {
+		holder = lineofpakir3 #Ozre_e_n
+	}
+	6886.4.26 = {
+		holder = lineofpakir5 #Bozidar
+	}
+	6920.1.23 = {
+		holder = lineofpakir7 #Kha_a_ngho
+	}
+	6937.10.6 = {
+		holder = 0
+	}
+
+
+	7956.10.23 = { # Granted to second son
+		holder = lineofafalku56 #Krukho
+	}
+	8029.1.16 = {
+		holder = lineofafalku58 #Torna
+	}
+	8069.5.8 = {
+		holder = 0
+	}
+
+	8265.6.8 = {
+		holder = lineofikendaka6 #Mileg
+		liege = k_haruzan
+	}
+	8325.5.18 = {
+		holder = lineofikendaka8 #De_e_lasimmir
+	}
+	8364.8.24 = {
+		holder = lineofikendaka10 #Ozho
+	}
+	8403.6.22 = {
+		holder = lineofikendaka13 #Radofa_a_n
+	}
+	8425.1.11 = { # Partially conquered in the anarchy after the fall of Harwan
+		holder = 0
+		liege = 0
+	}
+}
+
+#Athrad Hingren
+c_athrad_hingren = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6790.3.10 = {
+		holder = lineofpakir1 #Njokha
+		government = feudal_government
+	}
+	6864.4.9 = {
+		holder = lineofpakir3 #Ozre_e_n
+		change_development_level = 14
+	}
+	6886.4.26 = {
+		holder = lineofpakir5 #Bozidar
+	}
+	6920.1.23 = {
+		holder = lineofpakir7 #Kha_a_ngho
+	}
+
+	7956.10.23 = { # Granted to second son
+		holder = lineofafalku56 #Krukho
+		liege = k_haruzan
+		change_development_level = 14
+	}
+	8029.1.16 = {
+		holder = lineofafalku58 #Torna
+	}
+	8069.5.8 = { # Became High Priest of Khäz-Gramaze, founded his Great Temple at Khäz-Ilaz
+		holder = lineofafalku60 #Arat
+	}
+	#6577.12.7 = {
+	#	holder = 0
+	#}
+
+	8265.6.8 = {
+		holder = lineofikendaka6 #Mileg
+	}
+	8325.5.18 = {
+		holder = lineofikendaka8 #De_e_lasimmir
+	}
+	8364.8.24 = {
+		holder = lineofikendaka10 #Ozho
+	}
+	8403.6.22 = {
+		holder = lineofikendaka13 #Radofa_a_n
+	}
+	8428.5.14 = {
+		holder = lineofikendaka15 #Borgha_a_l
+	}
+	8467.1.11 = {
+		holder = lineofikendaka1 # Menzû
+		liege = k_haruzan
+	}
+	8491.1.11 = {
+		holder = lineofikendaka2 # Abdûllah
+	}
+	8533.1.11 = {
+		holder = lineofikendaka3 # Abûbakr
+	}
+}
+
+#Harnen
+c_harnen = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6790.3.10 = {
+		holder = lineofpakir1 #Njokha
+		government = feudal_government
+	}
+	6864.4.9 = {
+		holder = lineofpakir3 #Ozre_e_n
+		change_development_level = 13
+	}
+	6886.4.26 = {
+		holder = lineofpakir5 #Bozidar
+	}
+	6920.1.23 = {
+		holder = lineofpakir7 #Kha_a_ngho
+	}
+
+	7956.10.23 = { # Granted to second son
+		holder = lineofafalku56 #Krukho
+		liege = k_haruzan
+		change_development_level = 16
+	}
+	8029.1.16 = {
+		holder = lineofafalku58 #Torna
+	}
+	8069.5.8 = {
+		holder = lineofafalku60 #Arat
+	}
+	#6577.12.7 = {
+	#	holder = 0
+	#}
+	8265.6.8 = { # Granted to the dukes of the area
+		holder = lineofikendaka6 #Mileg
+		liege = k_haruzan
+	}
+	8325.5.18 = {
+		holder = lineofikendaka8 #De_e_lasimmir
+	}
+	8364.8.24 = {
+		holder = lineofikendaka10 #Ozho
+	}
+	8403.6.22 = {
+		holder = lineofikendaka13 #Radofa_a_n
+	}
+
+	8425.1.11 = { # Conquered in the anarchy after the fall of Harwan
+		holder = newlineofprochalomin8 #Sut
+		liege = 0
+	}
+	8434.4.11 = {
+		holder = newlineofprochalomin11 #Fatrad
+	}
+	8479.3.12 = { # Submit to Haruzan, political marriage with Lacûmanes II
+		liege = k_haruzan
+	}
+	8481.6.18 = {
+		holder = newlineofprochalomin13 #Kjatikhar
+	}
+	8495.12.11 = {
+		holder = newlineofprochalomin15 #Mek
+	}
+	8501.1.24 = {
+		holder = newlineofprochalomin17 #Pakir
+	}
+	8516.11.6 = { # Inherited through his mothers side
+		holder = lineofafalku15 # Sûladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofdraghutinin1 # Draghutin
+	}
+	8595.6.17 = {
+		holder = lineofdraghutinin2 # Tajari
+	}
+	8605.3.26 = {
+		holder = lineofdraghutinin3 # A_A_ndrija
+	}
+	8644.7.6 = {
+		holder = lineofdraghutinin4 # Jozir
+	}
+	8663.12.27 = {
+		holder = lineofdraghutinin6 # Arat
+	}
+}
+
+# Foropende
+c_foropende = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6790.3.10 = {
+		holder = lineofpakir1 #Njokha
+		government = feudal_government
+	}
+	6864.4.9 = {
+		holder = lineofpakir3 #Ozre_e_n
+		change_development_level = 11
+	}
+	6886.4.26 = {
+		holder = lineofpakir5 #Bozidar
+	}
+	6920.1.23 = {
+		holder = lineofpakir7 #Kha_a_ngho
+	}
+
+	7956.10.23 = { # Granted to second son
+		holder = lineofafalku56 #Krukho
+		liege = k_haruzan
+		change_development_level = 12
+	}
+	8029.1.16 = {
+		holder = lineofafalku58 #Torna
+	}
+	8069.5.8 = { # Became High Priest of Khäz-Gramaze, founded his Great Temple at Khäz-Ilaz
+		holder = lineofafalku60 #Arat
+	}
+
+	8265.6.8 = {
+		holder = lineofikendaka6 #Mileg
+		liege = k_haruzan
+	}
+	8325.5.18 = {
+		holder = lineofikendaka8 #De_e_lasimmir
+	}
+	8364.8.24 = {
+		holder = lineofikendaka10 #Ozho
+	}
+	8403.6.22 = {
+		holder = lineofikendaka13 #Radofa_a_n
+	}
+	8428.5.14 = {
+		holder = lineofikendaka15 #Borgha_a_l
+	}
+	8441.11.12 = {
+		holder = lineofikendaka1 # Menzû
+		liege = k_haruzan
+	}
+	8491.1.11 = {
+		holder = lineofikendaka2 # Abdûllah
+	}
+	8515.1.11 = {
+		liege = k_haruzan
+		holder = serpentcult1
+	}
+}
+
+#Rhuntir
+d_rhuntir = {
+	4500.1.11 = {
+		de_jure_liege = k_mirlond
+	}
+	5700.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+
+	6800.7.22 = {
+		holder = lineofdarikka1 #Gjorad
+		liege = k_haruzan
+	}
+	6867.12.6 = {
+		holder = lineofdarikka3 #Bra_a_limar
+	}
+	6883.9.10 = {
+		holder = lineofdarikka5 #Pedag
+	}
+	6905.12.12 = {
+		holder = lineofdarikka7 #Raduji
+	}
+	6935.11.25 = {
+		holder = 0
+	}
+
+	8190.8.7 = {
+		holder = lineofjozir1 #Jozir
+		liege = k_haruzan
+	}
+	8243.8.4 = {
+		holder = lineofjozir3 #Jakhubu
+	}
+	8286.1.23 = {
+		holder = lineofjozir5 #Raduji
+	}
+	8291.6.24 = {	### Lord dies during the Gondorian Campaign and has only daughters
+		holder = 0
+	}
+	8425.1.11 = { # Proclaimed in the anarchy after the fall of Harwan
+		holder = newlineofprochalomin8 #Sut
+		liege = 0
+	}
+	8434.4.11 = { # Split between two quarrelling sons
+		holder = 0
+	}
+	8510.3.8 = { # Recreated by eastern branch, submit to Lacûmanes II, marriage between Sûladan and rulers daughter
+		holder = newlineofprochalomin45
+		liege = k_haruzan
+	}
+	8547.6.27 = {
+		holder = newlineofprochalomin47
+	}
+
+}
+
+#Rhuntêg
+c_rhunteg = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.7.22 = {
+		holder = lineofdarikka1 #Gjorad
+		government = feudal_government
+	}
+	6867.12.6 = {
+		holder = lineofdarikka3 #Bra_a_limar
+		change_development_level = 10
+	}
+	6883.9.10 = {
+		holder = lineofdarikka5 #Pedag
+	}
+	6905.12.12 = {
+		holder = lineofdarikka7 #Raduji
+	}
+
+	8190.8.7 = {
+		holder = lineofjozir1 #Jozir
+		change_development_level = 12
+	}
+	8243.8.4 = {
+		holder = lineofjozir3 #Jakhubu
+	}
+	8286.1.23 = {
+		holder = lineofjozir5 #Raduji
+	}
+	8368.3.9 = {
+		holder = newlineofprochalomin6 #Mitar
+	}
+	8401.7.11 = {
+		holder = newlineofprochalomin8 #Sut
+	}
+	8434.4.11 = {
+		holder = newlineofprochalomin40
+	}
+	8470.3.27 = {
+		holder = newlineofprochalomin42
+	}
+	8503.3.21 = {
+		holder = newlineofprochalomin45
+	}
+	8547.6.27 = {
+		holder = newlineofprochalomin47
+	}
+}
+
+#Kupsha
+c_kupsha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.7.22 = {
+		holder = lineofdarikka1 #Gjorad
+		government = tribal_government
+	}
+	6867.12.6 = {
+		holder = lineofdarikka3 #Bra_a_limar
+		change_development_level = 8
+	}
+	6883.9.10 = {
+		holder = lineofdarikka5 #Pedag
+	}
+	6905.12.12 = {
+		holder = lineofdarikka7 #Raduji
+	}
+
+	8190.8.7 = {
+		holder = lineofjozir1 #Jozir
+		change_development_level = 9
+	}
+	8243.8.4 = {
+		holder = lineofjozir3 #Jakhubu
+	}
+	8286.1.23 = {
+		holder = lineofjozir5 #Raduji
+	}
+	8415.1.11 = { # Conquered from Donan
+		holder = newlineofprochalomin8 #Sut
+		liege = k_haruzan
+	}
+	8434.4.11 = {
+		holder = newlineofprochalomin40
+	}
+	8470.3.27 = {
+		holder = newlineofprochalomin42
+	}
+	8503.3.21 = {
+		holder = newlineofprochalomin45
+	}
+	8547.6.27 = {
+		holder = newlineofprochalomin47
+	}
+}
+
+#Tallath Parch
+c_tallath_parch = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.7.22 = {
+		holder = lineofdarikka1 #Gjorad
+		government = feudal_government
+	}
+	6867.12.6 = {
+		holder = lineofdarikka3 #Bra_a_limar
+		change_development_level = 8
+	}
+	6883.9.10 = {
+		holder = lineofdarikka5 #Pedag
+	}
+	6905.12.12 = {
+		holder = lineofdarikka7 #Raduji
+	}
+
+	8250.8.7 = {
+		holder = newlineofprochalomin1 #Drahar
+		liege = d_rhuntir
+		change_development_level = 12
+	}
+	8291.6.24 = { # Liege dies during Gondorian Campaign vassal inherited by the lord of Haruzan
+		liege = k_haruzan
+	}
+	8334.2.12 = {
+		holder = newlineofprochalomin3 #Ra_a_nkho
+	}
+	8368.3.9 = {
+		holder = newlineofprochalomin6 #Mitar
+	}
+	8401.7.11 = {
+		holder = newlineofprochalomin8 #Sut
+	}
+	8434.4.11 = {
+		holder = newlineofprochalomin11 #Fatrad
+	}
+	8479.3.12 = { # Submit to Haruzan, political marriage with Lacûmanes II
+		liege = k_haruzan
+	}
+	8481.6.18 = {
+		holder = newlineofprochalomin30
+	}
+	8487.9.16 = {
+		holder = newlineofprochalomin32
+	}
+	8526.4.22 = {
+		holder = newlineofprochalomin34
+		liege = d_rhuntir
+	}
+}
+
+#Ramlond
+d_ramlond = {
+	4500.1.11 = {
+		de_jure_liege = k_mirlond
+	}
+	5411.1.11 = {
+		holder = lineherumor5 # Herumor
+	}
+	5532.1.11 = {
+		holder = lineherumor8 # Tarîkmagân, poisoned
+	}
+	5542.1.11 = {
+		holder = 0 # Death of Tarik
+	}
+	5700.1.11 = {
+		de_jure_liege = k_umbar
+	}
+	6583.1.11 = {
+		holder = lineofearendur # Maethon
+		government = administrative_government
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 2 } # Military
+		}
+		liege = e_gondor
+	}
+	6583.1.22 = {
+		liege = k_umbar
+	}
+	6680.7.22 = {
+		holder = lineofearendur1 # Seregon
+	}
+	6731.7.18 = {
+		holder = lineofearendurdaughter # Amarie
+	}
+	6777.6.3 = {
+		holder = lineofearendur4 # Maratar
+	}
+	6820.10.11 = {
+		holder = lineofearendur5 # Virinehtar
+	}
+	6822.3.8 = {
+		holder = lineofearendur7 # Edhelion
+	}
+	6882.1.11 = {
+		liege = e_gondor
+	}
+	6882.2.11 = {
+		liege = k_umbar
+	}
+	6910.8.24 = {
+		holder = lineofearendur8 # Mallor
+	}
+	6980.8.22 = {
+		holder = lineofcastamir1 # Castarion
+		liege = e_umbar
+		change_development_level = 12
+	}
+	7108.9.6 = {
+		holder = lineofcastamir44 # Castariel
+		liege = e_umbar
+	}
+	7244.9.11 = {
+		holder = lineofcastamir46 # Calimon
+		liege = e_umbar
+	}
+	7265.7.19 = {
+		holder = lineofcastamir51 # Anardil
+		liege = e_umbar
+	}
+	7328.4.23 = {
+		holder = lineofcastamir52 # Arandil
+	}
+	7343.7.23 = {
+		holder = lineofanarion38 # Telumehtar Umbardacil
+	}
+	#5895 - 6650 Ruled by Minor Corsairs/Haradrim
+	7395.1.11 = { # Seized by rising Jelut Kingdom
+		holder = linezhajomin3 #Sha_a_lirik
+		de_jure_liege = k_haruzan
+		government = clan_government
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7539.1.11 = { # Jelut Kingdom collapses
+		holder = 0
+	}
+	8095.10.8 = { # Falls under Harwani control
+		holder = lineyonires1 #Je_e_ngho
+		liege = k_haruzan
+	}
+	8163.8.18 = {
+		holder = lineyonires3 #Bozidar
+	}
+	8188.6.21 = {
+		holder = lineyonires5 #Bra_a_limar
+	}
+	8234.1.5 = {
+		holder = lineyonires7 #Gjorad
+	}
+	8266.12.13 = {
+		holder = lineyonires9 #Borgha_a_l
+	}
+	8284.8.11 = {
+		holder = lineyonires11 #Brajkho
+	}
+	8333.9.18 = {
+		holder = lineyonires13 #A_A_mbar
+	}
+	8350.1.23 = {
+		holder = lineyonires15 #Arajar
+	}
+	8425.1.11 = { # Umbar seizes Ramlond and Mirlond during the collapse of Harwan
+		holder = lineofcalmacil7 # Calmacil
+		government = feudal_government
+		liege = 0
+	}
+	8434.1.11 = {
+		holder = lineofcalmacil9 # Castamir
+	}
+	8456.1.11 = {
+		holder = lineofcalmacil9a
+	}
+	8500.1.11 = {
+		holder = lineofcalmacil10 # Abrazân
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = 0 # TEMP, replace with Elessar's RK lord of Ramlond
+	}
+	8563.9.12 = { # Elessar's Conquest of Umbar
+		de_jure_liege = k_umbar
+		liege = k_umbar
+	}
+}
+
+#Ramlond
+c_ramlond = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5411.1.11 = {
+		holder = lineherumor5 # Herumor
+		government = feudal_government
+	}
+	5532.1.11 = {
+		holder = lineherumor8 # Tarîkmagân, poisoned
+	}
+	6583.1.14 = {
+		holder = lineofearendur #Maethon
+	}
+	6680.7.22 = {
+		holder = lineofearendur1 # Seregon
+	}
+	6731.7.18 = {
+		holder = lineofearendurdaughter # Amarie
+	}
+	6777.6.3 = {
+		holder = lineofearendur4 # Maratar
+	}
+	6820.10.11 = {
+		holder = lineofearendur5 # Virinehtar
+	}
+	6822.3.8 = {
+		holder = lineofearendur7 # Edhelion
+		change_development_level = 18
+	}
+	6910.8.24 = {
+		holder = lineofearendur8 # Mallor
+	}
+	6980.8.22 = {
+		holder = lineofcastamir1 # Castarion
+		liege = e_umbar
+	}
+	7108.9.6 = {
+		holder = lineofcastamir44 # Castariel
+		liege = e_umbar
+	}
+	7224.1.11 = {
+		holder = lineofcastamir46 # Calimon
+		liege = e_umbar
+	}
+	7319.1.11 = {
+		holder = lineofcastamir51 # Zabathan
+		liege = e_umbar
+	}
+	7343.7.23 = {
+		holder = lineofanarion38 # Telumehtar Umbardacil
+		government = feudal_government
+	}
+	#5895 - 6650 Ruled by Minor Corsairs/Haradrim
+	7395.1.11 = { # Seized by rising Jelut Kingdom
+		holder = linezhajomin3 #Sha_a_lirik
+		government = clan_government
+		change_development_level = 12
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	8095.10.8 = { # Falls under Harwani control
+		holder = lineyonires1 #Je_e_ngho
+	}
+	8163.8.18 = {
+		holder = lineyonires3 #Bozidar
+	}
+	8188.6.21 = {
+		holder = lineyonires5 #Bra_a_limar
+	}
+	8234.1.5 = {
+		holder = lineyonires7 #Gjorad
+	}
+	8266.12.13 = {
+		holder = lineyonires9 #Borgha_a_l
+	}
+	8284.8.11 = {
+		holder = lineyonires11 #Brajkho
+	}
+	8333.9.18 = {
+		holder = lineyonires13 #A_A_mbar
+	}
+	8350.1.23 = {
+		holder = lineyonires15 #Arajar
+	}
+	8425.1.11 = { # Umbar seizes Ramlond and Mirlond during the collapse of Harwan
+		holder = lineofcalmacil7 # Calmacil
+	}
+	8434.1.11 = {
+		holder = lineofcalmacil9 # Castamir
+	}
+	8456.1.11 = {
+		holder = lineofcalmacil9a
+	}
+	8500.1.11 = {
+		holder = lineofcalmacil10 # Abrazân
+	}
+}
+
+#Kiba
+c_kiba = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	#4919.1.1 = {
+	#	holder = lineofvardur24 # Gimilzor
+	#	liege = d_ramlond
+	#}
+	6583.1.14 = {
+		holder = lineofearendur #Maethon
+		government = feudal_government
+	}
+	6680.7.22 = {
+		holder = lineofearendur1 # Seregon
+	}
+	6731.7.18 = {
+		holder = lineofearendurdaughter # Amarie
+	}
+	6777.6.3 = {
+		holder = lineofearendur4 # Maratar
+	}
+	6820.10.11 = {
+		holder = lineofearendur5 # Virinehtar
+	}
+	6822.3.8 = {
+		holder = lineofearendur7 # Edhelion
+		change_development_level = 12
+	}
+	6910.8.24 = {
+		holder = lineofearendur8 # Mallor
+	}
+	6980.8.22 = {
+		holder = lineofcastamir1 # Castarion
+		liege = d_ramlond
+	}
+	7108.9.6 = {
+		holder = lineofcastamir44 # Castariel
+	}
+	7224.1.11 = {
+		holder = lineofcastamir46 # Calimon
+	}
+	7319.1.11 = {
+		holder = lineofcastamir51 # Zabathan
+	}
+	7343.7.23 = {
+		holder = lineofanarion38 # Telumehtar Umbardacil
+	}
+	8095.10.8 = { # Falls under Harwani control
+		holder = lineyonires1 #Je_e_ngho
+	}
+	8163.8.18 = {
+		holder = lineyonires3 #Bozidar
+	}
+	8188.6.21 = {
+		holder = lineyonires5 #Bra_a_limar
+	}
+	8234.1.5 = {
+		holder = lineyonires7 #Gjorad
+	}
+	8266.12.13 = {
+		holder = lineyonires9 #Borgha_a_l
+	}
+	8284.8.11 = {
+		holder = lineyonires11 #Brajkho
+	}
+	8333.9.18 = {
+		holder = lineyonires13 #A_A_mbar
+	}
+	8350.1.23 = {
+		holder = lineyonires15 #Arajar
+	}
+	8342.1.11 = {
+		holder = lineofcalmacil7 # Calmacil
+	}
+	8430.1.11 = {
+		holder = lineofcalmacil9 # Castamir
+	}
+	8456.1.11 = {
+		holder = lineofcalmacil9a
+	}
+	8500.1.11 = {
+		holder = lineofcalmacil10 # Abrazân
+	}
+}
+
+#Celebiant
+c_celebiant = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5411.1.11 = {
+		holder = lineherumor5 # Herumor
+		government = feudal_government
+	}
+	5532.1.11 = {
+		holder = lineherumor8 # Tarîkmagân, poisoned
+	}
+	6583.1.14 = {
+		holder = lineofearendur #Maethon
+	}
+	6680.7.22 = {
+		holder = lineofearendur1 # Seregon
+	}
+	6731.7.18 = {
+		holder = lineofearendurdaughter # Amarie
+	}
+	6777.6.3 = {
+		holder = lineofearendur4 # Maratar
+	}
+	6820.10.11 = {
+		holder = lineofearendur5 # Virinehtar
+	}
+	6822.3.8 = {
+		holder = lineofearendur7 # Edhelion
+		change_development_level = 10
+	}
+	6910.8.24 = {
+		holder = lineofearendur8 # Mallor
+	}
+	6980.8.22 = {
+		holder = lineofcastamir1 # Castarion
+		liege = e_umbar
+	}
+	7108.9.6 = {
+		holder = lineofcastamir44 # Castariel
+		liege = e_umbar
+	}
+	7224.1.11 = {
+		holder = lineofcastamir46 # Calimon
+		liege = e_umbar
+	}
+	7319.1.11 = {
+		holder = lineofcastamir51 # Zabathan
+		liege = e_umbar
+	}
+	7343.7.23 = {
+		holder = lineofanarion38 # Telumehtar Umbardacil
+		government = feudal_government
+	}
+	#5895 - 6650 Ruled by Minor Corsairs/Haradrim
+	7395.1.11 = { # Seized by rising Jelut Kingdom
+		holder = linezhajomin3 #Sha_a_lirik
+		government = clan_government
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+
+	8286.1.11 = {
+		holder = lineofkamal9 # Nizar
+		liege = d_harnendor
+		change_development_level = 14
+	}
+	8352.1.11 = {
+		holder = lineofkamal16 # Agdûn
+	}
+	8430.1.11 = {
+		holder = lineofkamal17 # Kûssil
+	}
+	8463.1.11 = {
+		holder = lineofkamal18 # Mezwar
+		liege = k_haruzan
+	}
+	8514.1.11 = {
+		holder = lineofkamal19 # Malik
+	}
+}
+
+#Harnendor
+d_harnendor = {
+	4500.1.11 = {
+		de_jure_liege = k_mirlond
+	}
+	5700.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+
+	6860.1.11 = {
+		holder = linemisin1 #Ima_a_n
+		liege = k_haruzan
+	}
+	6900.2.11 = {
+		holder = linemisin3 #Safarh
+	}
+	6949.9.8 = {
+		holder = linemisin7 #Qia_a_no
+	}
+	6973.11.20 = {
+		holder = linemisin10 #Harrat
+	}
+	7015.8.25 = {
+		holder = linemisin12 #Qa_a_linarh
+	}
+	7040.11.15 = {
+		holder = 0
+	}
+
+	7999.1.11 = {
+		holder = lineofkamal7 # Kamal
+		liege = k_haruzan
+	}
+	8093.1.11 = {
+		holder = lineofkamal8 # Sisso
+	}
+	8145.1.11 = {
+		holder = lineofkamal10 # Qûtaiba
+	}
+	8211.1.11 = {
+		holder = lineofkamal11 # Shamsaddin
+	}
+	8282.1.11 = {
+		holder = lineofkamal12 # Hemmû
+	}
+	8368.1.11 = {
+		holder = lineofkamal13 # Mûrad
+	}
+	8427.1.11 = {
+		holder = lineofkamal14 # Akaday
+	}
+	8463.1.11 = {
+		holder = lineofkamal15 # Igmi
+		liege = k_haruzan
+	}
+}
+
+#Anacalimon
+c_anacalimon = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.1.11 = {
+		holder = linemisin1 #Ima_a_n
+		liege = k_haruzan
+		change_development_level = 15
+		government = feudal_government
+	}
+	6900.2.11 = {
+		holder = linemisin3 #Safarh
+	}
+	6949.9.8 = {
+		holder = linemisin7 #Qia_a_no
+	}
+	6973.11.20 = {
+		holder = linemisin10 #Harrat
+	}
+	7015.8.25 = {
+		holder = linemisin12 #Qa_a_linarh
+	}
+
+	7349.1.11 = {
+		holder = lineofcassimir1 # Adûm
+		change_development_level = 15
+		liege = k_haruzan
+	}
+	7391.1.11 = {
+		holder = lineofcassimir3 # Yûba
+	}
+	7501.1.11 = {
+		holder = lineofcassimir40 # Qûtaiba
+	}
+	7566.1.11 = {
+		holder = lineofcassimir41 # Kamal
+		liege = d_harnendor
+	}
+	7631.1.11 = {
+		holder = lineofkamal1 # Hemmû
+	}
+	7691.1.11 = {
+		holder = lineofkamal2 # Hamad
+	}
+	7761.1.11 = {
+		holder = lineofkamal3 # Hemmû
+	}
+	7824.3.5 = {
+		holder = lineofkamal3a # Yu_u_ba
+	}
+	7847.2.4 = {
+		holder = lineofkamal4 # Akaday
+	}
+	7877.1.11 = {
+		holder = lineofkamal5 # Mazigh
+	}
+	7932.1.11 = {
+		holder = lineofkamal6 # Kamal
+	}
+	7999.1.11 = {
+		holder = lineofkamal7 # Kamal
+	}
+	8093.1.11 = {
+		holder = lineofkamal8 # Sisso
+	}
+	8145.1.11 = {
+		holder = lineofkamal10 # Qûtaiba
+	}
+	8211.1.11 = {
+		holder = lineofkamal11 # Shamsaddin
+		liege = k_haruzan
+	}
+	8282.1.11 = {
+		holder = lineofkamal12 # Hemmû
+	}
+	8368.1.11 = {
+		holder = lineofkamal13 # Mûrad
+	}
+	8427.1.11 = {
+		holder = lineofkamal14 # Akaday
+	}
+	8463.1.11 = {
+		holder = lineofkamal15 # Igmi
+	}
+}
+
+#Ardrista
+c_ardrista = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6780.11.4 = {
+		holder = lineofkrejir1 #Rajlo
+		government = feudal_government
+	}
+	6864.8.27 = {
+		holder = lineofkrejir3 #Mu_u_la_a_no
+		change_development_level = 7
+	}
+	6884.10.20 = {
+		holder = lineofkrejir5 #Isa_a_lin
+	}
+	6918.4.17 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		liege = k_narak
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linemisin7 #Qia_a_no
+	}
+	6973.11.20 = {
+		holder = linemisin10 #Harrat
+	}
+	7015.8.25 = {
+		holder = linemisin12 #Qa_a_linarh
+	}
+
+	7349.1.11 = {
+		change_development_level = 10
+	}
+	7631.1.11 = {
+		holder = lineofkamal1 # Hemmû
+	}
+	7691.1.11 = {
+		holder = lineofkamal2 # Hamad
+	}
+	7761.1.11 = {
+		holder = lineofkamal3 # Hemmû
+	}
+	7824.3.5 = {
+		holder = lineofkamal3a # Yu_u_ba
+	}
+	7847.2.4 = {
+		holder = lineofkamal4 # Akaday
+	}
+	7877.1.11 = {
+		holder = lineofkamal5 # Mazigh
+	}
+	7932.1.11 = {
+		holder = lineofkamal6 # Kamal
+	}
+	7999.1.11 = {
+		holder = lineofkamal7 # Kamal
+	}
+	8093.1.11 = {
+		holder = lineofkamal8 # Sisso
+	}
+	8145.1.11 = {
+		holder = lineofkamal10 # Qûtaiba
+	}
+	8211.1.11 = {
+		holder = lineofkamal11 # Shamsaddin
+	}
+	8282.1.11 = {
+		holder = lineofkamal12 # Hemmû
+	}
+	8368.1.11 = {
+		holder = lineofkamal13 # Mûrad
+	}
+	8427.1.11 = {
+		holder = lineofkamal14 # Akaday
+	}
+	8463.1.11 = {
+		holder = lineoftacfimin1 # Buxtûc
+	}
+	8470.1.11 = {
+		holder = lineoftacfimin2 # Kûssil
+	}
+	8501.1.11 = {
+		holder = lineoftacfimin3 # Yaghmûrasen
+		liege = d_kes_jelut
+	}
+	8528.1.11 = {
+		holder = lineoftacfimin5 # Nizar
+	}
+	8549.8.9 = {
+		holder = lineofkamal15 #Igmi
+	}
+}
+
+#Abârrim
+c_abarrim = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6860.1.11 = {
+		holder = linemisin1 #Ima_a_n
+		liege = k_haruzan
+		change_development_level = 12
+		government = feudal_government
+	}
+	6900.2.11 = {
+		holder = linemisin3 #Safarh
+	}
+	6949.9.8 = {
+		holder = linemisin7 #Qia_a_no
+	}
+	6973.11.20 = {
+		holder = linemisin10 #Harrat
+	}
+	7015.8.25 = {
+		holder = linemisin12 #Qa_a_linarh
+	}
+
+	7349.1.11 = {
+		holder = lineofcassimir1 # Adûm
+		change_development_level = 14
+	}
+	7391.1.11 = {
+		holder = lineofcassimir3 # Yûba
+	}
+	7501.1.11 = {
+		holder = lineofcassimir40 # Qûtaiba
+	}
+	7566.1.11 = {
+		holder = lineofcassimir41 # Kamal
+		liege = d_harnendor
+	}
+	7631.1.11 = {
+		holder = lineofkamal1 # Hemmû
+	}
+	7691.1.11 = {
+		holder = lineofkamal2 # Hamad
+	}
+	7761.1.11 = {
+		holder = lineofkamal3 # Hemmû
+	}
+	7824.3.5 = {
+		holder = lineofkamal3a # Yu_u_ba
+	}
+	7847.2.4 = {
+		holder = lineofkamal4 # Akaday
+	}
+	7877.1.11 = {
+		holder = lineofkamal5 # Mazigh
+	}
+	7932.1.11 = {
+		holder = lineofkamal6 # Kamal
+	}
+	7999.1.11 = {
+		holder = lineofkamal7 # Kamal
+	}
+	8093.1.11 = {
+		holder = lineofkamal8 # Sisso
+	}
+	8145.1.11 = {
+		holder = lineofkamal10 # Qûtaiba
+	}
+	8211.1.11 = {
+		holder = lineofkamal11 # Shamsaddin
+		liege = k_haruzan
+	}
+	8282.1.11 = {
+		holder = lineofkamal12 # Hemmû
+	}
+	8368.1.11 = {
+		holder = lineofkamal13 # Mûrad
+	}
+	8427.1.11 = {
+		holder = lineofkamal14 # Akaday
+	}
+	8463.1.11 = {
+		holder = lineofkamal15 # Igmi
+	}
+}
+
+#Haruzan
+d_haruzan = {
+	6800.9.19 = {
+		holder = lineofdasin1 #Dragiji
+		liege = k_haruzan
+	}
+	6860.9.6 = {
+		holder = lineofdasin3 #Jerek
+	}
+	6894.9.3 = {
+		holder = lineofdasin5 #Pakir
+	}
+	6917.11.28 = {
+		holder = lineofdasin7 #Laforaz
+	}
+	6935.6.24 = {
+		holder = 0
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8423.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan, Micipsaddin dies
+		holder = 0
+	}
+	8446.1.11 = {
+		holder = lineofafalku35 # Sâloân
+	}
+	8477.1.11 = {
+		holder = lineofafalku36 # Zâinabên
+	}
+	8518.1.11 = {
+		holder = lineofafalku37 # Balkuthôr
+	}
+	8539.1.11 = {
+		holder = lineofafalku15 #Su_u_ladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Allowed to keep some holdings if he converts and disavows the house of Ayerikka
+		liege = k_haruzan
+	}
+	8625.3.11 = {
+		holder = lineofkhasilakka2 # Bozhat
+	}
+	8673.12.3 = {
+		holder = lineofkhasilakka4 # Sut
+	}
+}
+
+# Argon
+c_argon = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.9.19 = {
+		holder = lineofdasin1 #Dragiji
+		government = feudal_government
+	}
+	6860.9.6 = {
+		holder = lineofdasin3 #Jerek
+		change_development_level = 13
+	}
+	6894.9.3 = {
+		holder = lineofdasin5 #Pakir
+	}
+	6917.11.28 = {
+		holder = lineofdasin7 #Laforaz
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		change_development_level = 10
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+		change_development_level = 12
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+
+	8446.1.11 = {
+		holder = lineofafalku35 # Sâloân
+		liege = d_haruzan
+		change_development_level = 14
+	}
+	8477.1.11 = {
+		holder = lineofafalku36 # Zâinabên
+	}
+	8518.1.11 = {
+		holder = lineofafalku37 # Balkuthôr
+	}
+	8539.1.11 = {
+		holder = lineofafalku15 #Su_u_ladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Allowed to keep some holdings if he converts and disavows the house of Ayerikka
+		liege = k_haruzan
+	}
+	8625.3.11 = {
+		holder = lineofkhasilakka2 # Bozhat
+	}
+	8673.12.3 = {
+		holder = lineofkhasilakka4 # Sut
+	}
+}
+
+# Nîthagasag
+c_nithagasag = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.9.19 = {
+		holder = lineofdasin1 #Dragiji
+		government = feudal_government
+	}
+	6860.9.6 = {
+		holder = lineofdasin3 #Jerek
+		change_development_level = 10
+	}
+	6894.9.3 = {
+		holder = lineofdasin5 #Pakir
+	}
+	6917.11.28 = {
+		holder = lineofdasin7 #Laforaz
+	}
+
+	7320.1.11 = {
+		holder = lineofafalku40 # Ayer
+		change_development_level = 10
+	}
+	7399.1.11 = {
+		holder = lineofafalku41 # Adalkû
+	}
+	7445.1.11 = {
+		holder = lineofafalku42 # Khalid
+	}
+	7465.1.11 = {
+		holder = lineofafalku43 # Akli
+	}
+	7539.1.11 = {
+		holder = lineofafalku44 # Masnsen
+	}
+	7592.1.11 = {
+		holder = lineofafalku45 # Masmûd
+	}
+	7609.1.11 = {
+		holder = lineofafalku46 # Yûba
+	}
+	7677.1.11 = {
+		holder = lineofafalku1 # Adalkû
+	}
+	7740.1.11 = {
+		holder = lineofafalku2 # Ayerasan
+	}
+	7793.1.11 = {
+		holder = lineofafalku3 # Adergazûz
+	}
+	7850.1.11 = {
+		holder = lineofafalku4 # Aderkhâd
+	}
+	7910.1.11 = {
+		holder = lineofafalku5 # Sûladan
+	}
+	7967.1.11 = {
+		holder = lineofafalku6 # Gulûsa
+	}
+	8049.1.11 = {
+		holder = lineofafalku7 # Ikshifânsan
+	}
+	8102.1.11 = {
+		holder = lineofafalku8 # Ikshifserka
+		change_development_level = 13
+	}
+	8161.1.11 = {
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = {
+		holder = lineofafalku10 # Mûzaffarranâm
+	}
+	8280.1.11 = {
+		holder = lineofafalku11a # Hûssammâkir
+	}
+	8296.1.11 = {
+		holder = lineofafalku11 # Firmûsaraddin
+	}
+	8351.1.11 = {
+		holder = lineofafalku12 # Amessaddin
+	}
+	8400.1.11 = {
+		holder = lineofafalku13 # Micipsaddin
+	}
+	8446.1.11 = {
+		holder = lineofafalku35 # Sâloân
+		liege = d_haruzan
+	}
+	8477.1.11 = {
+		holder = lineofafalku36 # Zâinabên
+	}
+	8518.1.11 = {
+		holder = lineofafalku37 # Balkuthôr
+	}
+	8539.1.11 = {
+		holder = lineofafalku15 #Su_u_ladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku18 # Mu_u_radin
+	}
+	8562.5.30 = { # Radicals and Zealots win war, install Suladan's grandson as a puppet
+		holder = lineofkhasilakka1 # Khasila_a_n
+	}
+	8562.10.24 = { # Allowed to keep some holdings if he converts and disavows the house of Ayerikka
+		liege = k_haruzan
+	}
+	8625.3.11 = {
+		holder = lineofkhasilakka2 # Bozhat
+	}
+	8673.12.3 = {
+		holder = lineofkhasilakka4 # Sut
+	}
+}
+
+# Chelkar
+k_chelkar = {
+	5265.1.11 = { # Ancient Haruze Kings of Amrun — Tributary Kingdom established by Numenor. Eventually conquered by Black Numenoreans in time for last alliance
+		holder = lineaharuz15 #Arajar
+	}
+	5281.8.8 = {
+		holder = lineaharuz17 #Bogho
+	}
+	5319.2.23 = {
+		holder = lineaharuz19 #A_A_lu
+	}
+	5330.6.11 = {
+		holder = lineaharuz21 #Tiho_o_mi
+	}
+	5369.7.13 = {
+		holder = lineaharuz23 #Rutnikho
+	}
+	5408.9.28 = { # Slain by Fuinur
+		holder = lineaharuz25 #Mirajkha_a_n
+	}
+	5411.1.11 = { # Black Numenoreans split up the spoils
+		holder = 0
+	}
+
+	6700.7.15 = {
+		holder = lineofakhubarikka1
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	6772.6.101 = {
+		holder = lineofakhubarikka3
+	}
+	6789.9.606 = {
+		holder = lineofakhubarikka4
+	}
+	6834.7.909 = {
+		holder = lineofakhubarikka5
+	}
+	6868.11.22 = {
+		holder = lineofakhubarikka7
+	}
+	6881.8.28 = {
+		holder = lineofakhubarikka10
+	}
+	6903.4.909 = {
+		holder = lineofakhubarikka13
+	}
+	6949.3.15 = {
+		holder = lineofakhubarikka15
+	}
+	6969.6.27 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	7499.1.12 = { # In the wake of the coalition's defeat by King Earnil, Ôvatha VI unifies Khand, taking advantage of the weakened Haradrim and Easterlings, beginning a golden age of Khand
+		holder = lineofskakali1
+		government = clan_government
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_varadia }
+		}
+	}
+	7550.8.22 = {
+		holder = lineofskakali4
+	}
+	7612.7.12 = { # Children of Ôvatha VII cannot chose who should be high-king. Khand's golden age continues due to an informal alliance between the Khandish realms, but the realm of Khand is broken
+		holder = lineofskakali45
+	}
+	7655.9.20 = {
+		holder = lineofskakali49
+	}
+	7708.7.25 = {
+		holder = lineofskakali53
+	}
+	7744.9.9 = {
+		holder = lineofskakali57
+	}
+	7759.9.18 = {
+		holder = lineofskakali59
+	}
+	7760.10.12 = {
+		holder = 0
+	}
+	#6705.1.1 = { # Akateiaji, the 'Great King'
+	#	holder = lineofafalku9 # Akateiaji
+	#}
+	#6731.1.1 = {
+	#	holder = lineofafalku10 # Mûzaffarranâm
+	#}
+	#6790.1.1 = {
+	#	holder = lineofafalku11 # Firmûsaraddin
+	#}
+	#6851.1.1 = {
+	#	holder = lineofafalku12 # Amessaddin
+	#}
+	8420.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	8437.3.6 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.12.20 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8542.3.15 = { # Suladan reunites Harawan
+		holder = 0
+	}
+	8562.10.24 = { # Elessar's Pacification of Haruzan
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8587.4.8 = {
+		holder = lineofkhadnom9 # Fe_e_ladoh
+	}
+	8610.3.4 = {
+		holder = lineofkhadnom11 # Nafasir
+	}
+	8634.4.14 = {
+		holder = lineofkhadnom12 # Lasim
+	}
+	8670.1.29 = {
+		holder = lineofkhadnom14 # Nenad
+	}
+}
+
+#Hûk Saromís
+d_huk_saromis = {
+	6700.7.15 = {
+		holder = lineofakhubarikka1
+	}
+	6772.6.101 = {
+		holder = lineofakhubarikka3
+	}
+	6789.9.606 = {
+		holder = lineofakhubarikka4
+	}
+	6834.7.909 = {
+		holder = lineofakhubarikka5
+	}
+	6868.11.22 = {
+		holder = lineofakhubarikka7
+	}
+	6881.8.28 = {
+		holder = lineofakhubarikka10
+	}
+	6903.4.909 = {
+		holder = lineofakhubarikka13
+	}
+	6949.3.15 = {
+		holder = lineofakhubarikka15
+	}
+	6969.6.27 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	7499.1.12 = { # In the wake of the coalition's defeat by King Earnil, Ôvatha VI unifies Khand, taking advantage of the weakened Haradrim and Easterlings, beginning a golden age of Khand
+		holder = lineofskakali1
+		government = clan_government
+	}
+	7550.8.22 = {
+		holder = lineofskakali4
+	}
+	7612.7.12 = { # Children of Ôvatha VII cannot chose who should be high-king. Khand's golden age continues due to an informal alliance between the Khandish realms, but the realm of Khand is broken
+		holder = lineofskakali45
+	}
+	7655.9.20 = {
+		holder = lineofskakali49
+	}
+	7708.7.25 = {
+		holder = lineofskakali53
+	}
+	7744.9.9 = {
+		holder = lineofskakali57
+	}
+	7759.9.18 = {
+		holder = lineofskakali59
+	}
+	7760.10.12 = {
+		holder = 0
+	}
+
+	8153.3.18 = {
+		holder = lineofyahyaka9 #Khado_o_mejar
+	}
+	8226.8.11 = {
+		holder = lineofyahyaka13 #Nuru
+	}
+	8279.11.18 = {
+		holder = lineofyahyaka15 #Dar
+		liege = e_haradwaith
+	}
+	8312.4.13 = {
+		holder = lineofyahyaka17 #Mu_u_la_a_no
+	}
+	8332.9.28 = {
+		holder = lineofyahyaka19 #Ima_a_n
+	}
+	8360.11.11 = {
+		holder = lineofyahyaka21 #Isa_a_lin
+	}
+	8413.7.7 = {
+		holder = lineofyahyaka23 #Zha_a_latkho
+	}
+
+	8420.1.11 = { # Haruze Rulers slaughtered in Chelkari Revolt
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		government = feudal_government
+	}
+	8437.3.6 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.12.20 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8587.4.8 = {
+		holder = lineofkhadnom9 # Fe_e_ladoh
+	}
+	8610.3.4 = {
+		holder = lineofkhadnom11 # Nafasir
+	}
+	8634.4.14 = {
+		holder = lineofkhadnom12 # Lasim
+	}
+	8670.1.29 = {
+		holder = lineofkhadnom14 # Nenad
+	}
+}
+
+#Muzeida
+c_muzeida = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.7.15 = {
+		holder = lineofakhubarikka1
+		government = feudal_government
+	}
+	6772.6.101 = {
+		holder = lineofakhubarikka3
+	}
+	6789.9.606 = {
+		holder = lineofakhubarikka4
+	}
+	6834.7.909 = {
+		holder = lineofakhubarikka5
+	}
+	6868.11.22 = {
+		holder = lineofakhubarikka7
+		change_development_level = 10
+	}
+	6881.8.28 = {
+		holder = lineofakhubarikka10
+	}
+	6903.4.909 = {
+		holder = lineofakhubarikka13
+	}
+	6949.3.15 = {
+		holder = lineofakhubarikka15
+	}
+	6969.6.27 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	7499.1.12 = { # In the wake of the coalition's defeat by King Earnil, Ôvatha VI unifies Khand, taking advantage of the weakened Haradrim and Easterlings, beginning a golden age of Khand
+		holder = lineofskakali1
+		government = clan_government
+	}
+	7550.8.22 = {
+		holder = lineofskakali4
+	}
+	7612.7.12 = { # Children of Ôvatha VII cannot chose who should be high-king. Khand's golden age continues due to an informal alliance between the Khandish realms, but the realm of Khand is broken
+		holder = lineofskakali45
+	}
+	7655.9.20 = {
+		holder = lineofskakali49
+	}
+	7708.7.25 = {
+		holder = lineofskakali53
+	}
+	7744.9.9 = {
+		holder = lineofskakali57
+	}
+	7759.9.18 = {
+		holder = lineofskakali59
+	}
+	#6260.10.12 = {
+	#	holder = 0
+	#}
+
+	8153.3.18 = {
+		holder = lineofyahyaka9 #Khado_o_mejar
+		change_development_level = 9
+	}
+	8226.8.11 = {
+		holder = lineofyahyaka13 #Nuru
+	}
+	8279.11.18 = {
+		holder = lineofyahyaka15 #Dar
+	}
+	8312.4.13 = {
+		holder = lineofyahyaka17 #Mu_u_la_a_no
+	}
+	8332.9.28 = {
+		holder = lineofyahyaka19 #Ima_a_n
+	}
+	8360.11.11 = {
+		holder = lineofyahyaka21 #Isa_a_lin
+	}
+	8413.7.7 = {
+		holder = lineofyahyaka23 #Zha_a_latkho
+	}
+
+	8420.1.11 = { # Haruze Rulers slaughtered in Chelkari Revolt
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		change_development_level = 15
+		government = clan_government
+	}
+	8437.3.6 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.12.20 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8587.4.8 = {
+		holder = lineofkhadnom9 # Fe_e_ladoh
+	}
+	8610.3.4 = {
+		holder = lineofkhadnom11 # Nafasir
+	}
+	8634.4.14 = {
+		holder = lineofkhadnom12 # Lasim
+	}
+	8670.1.29 = {
+		holder = lineofkhadnom14 # Nenad
+	}
+}
+
+#Khelkar
+c_khelkar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.7.15 = {
+		holder = lineofakhubarikka1
+		government = feudal_government
+	}
+	6772.6.101 = {
+		holder = lineofakhubarikka3
+	}
+	6789.9.606 = {
+		holder = lineofakhubarikka4
+	}
+	6834.7.909 = {
+		holder = lineofakhubarikka5
+	}
+	6868.11.22 = {
+		holder = lineofakhubarikka7
+		change_development_level = 9
+	}
+	6881.8.28 = {
+		holder = lineofakhubarikka10
+	}
+	6903.4.909 = {
+		holder = lineofakhubarikka13
+	}
+	6949.3.15 = {
+		holder = lineofakhubarikka15
+	}
+	6969.6.27 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	8153.3.18 = {
+		holder = lineofyahyaka9 #Khado_o_mejar
+		change_development_level = 9
+	}
+	8226.8.11 = {
+		holder = lineofyahyaka13 #Nuru
+	}
+	8279.11.18 = {
+		holder = lineofyahyaka15 #Dar
+	}
+	8312.4.13 = {
+		holder = lineofyahyaka17 #Mu_u_la_a_no
+	}
+	8332.9.28 = {
+		holder = lineofyahyaka19 #Ima_a_n
+	}
+	8360.11.11 = {
+		holder = lineofyahyaka21 #Isa_a_lin
+	}
+	8413.7.7 = {
+		holder = lineofyahyaka23 #Zha_a_latkho
+	}
+
+	8420.1.11 = { # Haruze Rulers slaughtered in Chelkari Revolt
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		change_development_level = 13
+	}
+	8437.3.6 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.12.20 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8587.4.8 = {
+		holder = lineofkhadnom9 # Fe_e_ladoh
+	}
+	8610.3.4 = {
+		holder = lineofkhadnom11 # Nafasir
+	}
+	8634.4.14 = {
+		holder = lineofkhadnom12 # Lasim
+	}
+	8670.1.29 = {
+		holder = lineofkhadnom14 # Nenad
+	}
+}
+
+#Karghila
+c_karghila = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.7.15 = {
+		holder = lineofakhubarikka1
+		government = feudal_government
+	}
+	6772.6.101 = {
+		holder = lineofakhubarikka3
+	}
+	6789.9.606 = {
+		holder = lineofakhubarikka4
+	}
+	6834.7.909 = {
+		holder = lineofakhubarikka5
+	}
+	6868.11.22 = {
+		holder = lineofakhubarikka7
+		change_development_level = 8
+	}
+	6881.8.28 = {
+		holder = lineofakhubarikka10
+	}
+	6903.4.909 = {
+		holder = lineofakhubarikka13
+	}
+	6949.3.15 = {
+		holder = lineofakhubarikka15
+	}
+	6969.6.27 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	8153.3.18 = {
+		holder = lineofyahyaka9 #Khado_o_mejar
+		change_development_level = 10
+	}
+	8226.8.11 = {
+		holder = lineofyahyaka13 #Nuru
+	}
+	8279.11.18 = {
+		holder = lineofyahyaka15 #Dar
+	}
+	8312.4.13 = {
+		holder = lineofyahyaka17 #Mu_u_la_a_no
+	}
+	8332.9.28 = {
+		holder = lineofyahyaka19 #Ima_a_n
+	}
+	8360.11.11 = {
+		holder = lineofyahyaka21 #Isa_a_lin
+	}
+	8413.7.7 = {
+		holder = lineofyahyaka23 #Zha_a_latkho
+	}
+
+	8420.1.11 = { # Haruze Rulers slaughtered in Chelkari Revolt
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		change_development_level = 12
+	}
+	8437.3.6 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.12.20 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofkhadnom5 # Kalafar the Gilded-Blade
+	}
+	8587.4.8 = {
+		holder = lineofkhadnom9 # Fe_e_ladoh
+	}
+	8610.3.4 = {
+		holder = lineofkhadnom11 # Nafasir
+	}
+	8634.4.14 = {
+		holder = lineofkhadnom12 # Lasim
+	}
+	8670.1.29 = {
+		holder = lineofkhadnom14 # Nenad
+	}
+}
+
+#Kharga
+c_kharga = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6705.10.24 = {
+		holder = lineoffejasikkä1
+		liege = k_chelkar
+		government = feudal_government
+	}
+	6798.8.21 = {
+		holder = lineoffejasikkä8
+	}
+	6840.10.28 = {
+		holder = lineoffejasikkä20
+		change_development_level = 6
+	}
+	6884.1.13 = {
+		holder = lineoffejasikkä22
+	}
+	6890.1.15 = {
+		holder = lineoffejasikkä26
+	}
+	6914.5.15 = {
+		holder = lineoffejasikkä29
+	}
+	6962.9.505 = {
+		holder = lineofzhajikkä33
+	}
+	6980.9.13 = {
+		holder = lineofzhajikkä36
+	}
+	8153.3.18 = {
+		holder = lineofyahyaka9 #Khado_o_mejar
+		change_development_level = 6
+	}
+	8226.8.11 = {
+		holder = lineofyahyaka13 #Nuru
+	}
+	8279.11.18 = {
+		holder = lineofyahyaka15 #Dar
+	}
+	8312.4.13 = {
+		holder = lineofyahyaka17 #Mu_u_la_a_no
+	}
+	8332.9.28 = {
+		holder = lineofyahyaka19 #Ima_a_n
+	}
+	8360.11.11 = {
+		holder = lineofyahyaka21 #Isa_a_lin
+	}
+	8413.7.7 = {
+		holder = lineofyahyaka23 #Zha_a_latkho
+	}
+	8420.1.11 = { # Haruze Rulers slaughtered in Chelkari Revolt
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		change_development_level = 7
+	}
+	8437.1.11 = {
+		holder = lineofkhadnom2 # Safal the Stalwart
+	}
+	8507.1.11 = {
+		holder = lineofkhadnom3 # Sagalion the Strangled
+	}
+	8529.2.5 = {
+		holder = lineofkhadnom6 #Sinil the Silent
+		liege = k_chelkar
+		change_development_level = 8
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofkhadnom6 #Sinil the Silent
+	}
+}
+
+#Kajbah
+d_kajbah = {
+	6701.12.202 = {
+		holder = lineoftajarikkä1
+		liege = k_chelkar
+	}
+	6790.1.606 = {
+		holder = lineoftajarikkä3
+	}
+	6805.7.27 = {
+		holder = lineoftajarikkä7
+	}
+	6867.12.10 = {
+		holder = lineoftajarikkä9
+	}
+	6897.3.606 = {
+		holder = lineoftajarikkä16
+	}
+	6918.5.23 = {
+		holder = lineoftajarikkä20
+	}
+	6949.6.24 = {
+		holder = lineoftajarikkä24
+	}
+	6980.9.14 = {
+		holder = lineoftajarikkä30
+	}
+	6980.10.26 = {
+		holder = lineofakhubarikka18
+	}
+	7010.7.11 = {
+		holder = 0
+	}
+}
+
+#Kajbah
+c_kajbah = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6701.12.202 = {
+		holder = lineoftajarikkä1
+	}
+	6790.1.606 = {
+		holder = lineoftajarikkä3
+	}
+	6805.7.27 = {
+		holder = lineoftajarikkä7
+	}
+	6867.12.10 = {
+		holder = lineoftajarikkä9
+		change_development_level = 7
+	}
+	6897.3.606 = {
+		holder = lineoftajarikkä16
+	}
+	6918.5.23 = {
+		holder = lineoftajarikkä20
+	}
+	6949.6.24 = {
+		holder = lineoftajarikkä24
+	}
+	6980.9.14 = {
+		holder = lineoftajarikkä30
+	}
+	6980.10.26 = {
+		holder = lineofakhubarikka18
+	}
+
+	7860.1.11 = { #Malâd I
+		holder = lineofmalaad1
+	}
+	7930.1.11 = { #Mabâr
+		holder = lineofmalaad2
+	}
+	7938.12.6 = { #Dâmir
+		holder = lineofmalaad3
+	}
+	8000.1.11 = { #Râmor I
+		holder = lineofmalaad4
+	}
+	8029.12.6 = { #Maltök
+		holder = lineofmalaad5
+	}
+	8053.12.11 = { #Rânko
+		holder = lineofmalaad6
+	}
+	8101.4.18 = { #Rakhûmir
+		holder = lineofmalaad7
+	}
+	8103.12.7 = { #Râmor II
+		holder = lineofmalaad8
+	}
+	8141.3.12 = { #Dâmor
+		holder = lineofmalaad9
+	}
+	8192.4.18 = { #Namârrut I Nadi-aya
+		holder = lineofnadiaya1
+		liege = d_azran
+	}
+	8233.12.29 = { #Nâmiz
+		holder = lineofnadiaya2
+		change_development_level = 5
+	}
+	8301.4.18 = { #Nafasir
+		holder = lineofnadiaya3
+	}
+	8330.4.18 = { #Namârrut II
+		holder = lineofnadiaya4
+	}
+	8369.3.13 = { #Râmor (II)
+		holder = lineofnadiaya5
+	}
+	8370.1.11 = { # Confiscated by Maksîn
+		holder = lineofmalaad13 # Maksîn
+		change_development_level = 4
+	}
+	8350.12.11 = {
+		holder = lineofmalaad14 # Maksîn
+	}
+	8420.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+	}
+	8421.1.11 = { # Granted to a loyal warrior
+		holder = lineofiman1 # Ima_a_n
+		liege = k_chelkar
+	}
+	8453.11.22 = {
+		holder = lineofiman2 # Ozho
+	}
+	8473.10.23 = {
+		holder = lineofiman3 # Ne_e_nad
+	}
+	8510.8.10 = {
+		holder = lineofiman4 # Dar
+	}
+	8537.11.15 = {
+		holder = lineofiman6 # Asu_u_ma_a_ni
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofiman6 # Asu_u_ma_a_ni
+	}
+}
+
+#Pazaran
+c_pazaran = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6701.12.202 = {
+		holder = lineoftajarikkä1
+	}
+	6790.1.606 = {
+		holder = lineoftajarikkä3
+	}
+	6805.7.27 = {
+		holder = lineoftajarikkä7
+	}
+	6867.12.10 = {
+		holder = lineoftajarikkä9
+		change_development_level = 5
+	}
+	6897.3.606 = {
+		holder = lineoftajarikkä16
+	}
+	6918.5.23 = {
+		holder = lineoftajarikkä20
+	}
+	6949.6.24 = {
+		holder = lineoftajarikkä24
+	}
+	6980.9.14 = {
+		holder = lineoftajarikkä30
+	}
+	6980.10.26 = {
+		holder = lineofakhubarikka18
+	}
+
+	7860.1.11 = { #Malâd I
+		holder = lineofmalaad1
+	}
+	7930.1.11 = { #Mabâr
+		holder = lineofmalaad2
+	}
+	7938.12.6 = { #Dâmir
+		holder = lineofmalaad3
+	}
+	8000.1.11 = { #Râmor I
+		holder = lineofmalaad4
+	}
+	8029.12.6 = { #Maltök
+		holder = lineofmalaad5
+	}
+	8053.12.11 = { #Rânko
+		holder = lineofmalaad6
+	}
+	8101.4.18 = { #Rakhûmir
+		holder = lineofmalaad7
+	}
+	8103.12.7 = { #Râmor II
+		holder = lineofmalaad8
+	}
+	8141.3.12 = { #Dâmor
+		holder = lineofmalaad9
+	}
+	8192.4.18 = { #Namârrut I Nadi-aya
+		holder = lineofnadiaya1
+	}
+	8233.12.29 = { #Nâmiz
+		holder = lineofnadiaya2
+		change_development_level = 6
+	}
+	8301.4.18 = { #Nafasir
+		holder = lineofnadiaya3
+	}
+	8330.4.18 = { #Namârrut II
+		holder = lineofnadiaya4
+	}
+	8369.3.13 = { #Râmor (II)
+		holder = lineofnadiaya5
+	}
+	8370.1.11 = { # Confiscated by Maksîn
+		holder = lineofmalaad13 # Maksîn
+		change_development_level = 5
+	}
+	8350.12.11 = {
+		holder = lineofmalaad14 # Maksîn
+	}
+	8420.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+	}
+	8421.1.11 = { # Granted to a loyal warrior
+		holder = lineofiman1 # Ima_a_n
+		liege = k_chelkar
+	}
+	8453.11.22 = {
+		holder = lineofiman2 # Ozho
+	}
+	8473.10.23 = {
+		holder = lineofiman3 # Ne_e_nad
+	}
+	8510.8.10 = {
+		holder = lineofiman4 # Dar
+	}
+	8537.11.15 = {
+		holder = lineofiman6 # Asu_u_ma_a_ni
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofiman6 # Asu_u_ma_a_ni
+	}
+}
+
+#Kath
+c_khath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6707.6.23 = {
+		holder = lineoftimmirikkä1
+		liege = d_kajbah
+		government = feudal_government
+	}
+	6787.8.101 = {
+		holder = lineoftimmirikkä3
+	}
+	6809.6.404 = {
+		holder = lineoftimmirikkä13
+	}
+	6860.4.202 = {
+		holder = lineoftimmirikkä19
+		change_development_level = 6
+	}
+	6890.8.17 = {
+		holder = lineoftimmirikkä28
+	}
+	6921.6.24 = {
+		holder = lineoftimmirikkä37
+	}
+	6930.6.707 = {
+		holder = lineoftimmirikkä41
+	}
+	#5480.06.04 = {
+	#	holder = 0
+	#}
+
+	8243.6.27 = { # Long Winter start date ruler
+		holder = lineoftajhayyi1 #Zimboh
+		liege = e_haradwaith
+		change_development_level = 8
+	}
+	8317.10.16 = {
+		holder = lineoftajhayyi3 #Sa_a_lu
+	}
+	8328.7.24 = {
+		holder = lineoftajhayyi5 #Fejas
+	}
+	8378.10.27 = {
+		holder = lineoftajhayyi7 #Khaba_a_li
+	}
+	8398.11.11 = {
+		holder = lineoftajhayyi9 #Fese_e_lkho
+	}
+	8429.9.3 = {
+		holder = lineoftajhayyi11 #Rajda_a_n
+	}
+	8442.9.9 = {
+		holder = lineoftajhayyi13 #Kija_a_no
+	}
+	8479.12.10 = {
+		holder = lineoftajhayyi15 #Kjetikha_a_nd
+	}
+	8520.6.17 = {
+		holder = lineoftajhayyi17 #Sa_a_milha_a_n
+	}
+	8528.6.12 = {
+		liege = k_lower_khand
+	}
+	8535.9.10 = {
+		holder = lineoftajhayyi19 #Fruk
+	}
+}
+
+#Mirashar
+c_mirashar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6705.11.26 = {
+		holder = lineofzhajikkä1
+		liege = d_kajbah
+		government = feudal_government
+	}
+	6773.11.22 = {
+		holder = lineofzhajikkä4
+	}
+	6802.2.11 = {
+		holder = lineofzhajikkä10
+	}
+	6843.11.909 = {
+		holder = lineofzhajikkä13
+	}
+	6874.10.17 = {
+		holder = lineofzhajikkä19
+		change_development_level = 7
+	}
+	6914.10.24 = {
+		holder = lineofzhajikkä22
+	}
+	6931.3.808 = {
+		holder = lineofzhajikkä25
+	}
+	6961.6.11 = {
+		holder = lineofzhajikkä30
+	}
+	6980.3.101 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	8243.6.27 = { # Long winter start date ruler
+		holder = lineoftajhayyi1 #Zimboh
+		change_development_level = 9
+		government = clan_government
+	}
+	8317.10.16 = {
+		holder = lineoftajhayyi3 #Sa_a_lu
+	}
+	8328.7.24 = {
+		holder = lineoftajhayyi5 #Fejas
+	}
+	8378.10.27 = {
+		holder = lineoftajhayyi7 #Khaba_a_li
+	}
+	8398.11.11 = {
+		holder = lineoftajhayyi9 #Fese_e_lkho
+	}
+	8429.9.3 = {
+		holder = lineoftajhayyi11 #Rajda_a_n
+	}
+	8442.9.9 = {
+		holder = lineoftajhayyi13 #Kija_a_no
+	}
+	8479.12.10 = {
+		holder = lineoftajhayyi15 #Kjetikha_a_nd
+	}
+	8520.6.17 = {
+		holder = lineoftajhayyi17 #Sa_a_milha_a_n
+	}
+	8528.6.12 = {
+		liege = k_lower_khand
+	}
+	8535.9.10 = {
+		holder = lineoftajhayyi19 #Fruk
+	}
+}
+
+c_nafajta = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6705.11.26 = {
+		holder = lineofzhajikkä1
+		liege = d_kajbah
+		government = feudal_government
+	}
+	6773.11.22 = {
+		holder = lineofzhajikkä4
+	}
+	6802.2.11 = {
+		holder = lineofzhajikkä10
+	}
+	6843.11.909 = {
+		holder = lineofzhajikkä13
+	}
+	6874.10.17 = {
+		holder = lineofzhajikkä19
+		change_development_level = 8
+	}
+	6914.10.24 = {
+		holder = lineofzhajikkä22
+	}
+	6931.3.808 = {
+		holder = lineofzhajikkä25
+	}
+	6961.6.11 = {
+		holder = lineofzhajikkä30
+	}
+	6980.3.101 = {
+		holder = lineofakhubarikka21
+	}
+	#5480.07.11 = {
+	#	holder = 0
+	#}
+
+	8243.6.27 = {
+		holder = lineoftajhayyi1 #Zimboh
+		change_development_level = 10
+	}
+	8317.10.16 = {
+		holder = lineoftajhayyi3 #Sa_a_lu
+	}
+	8328.7.24 = {
+		holder = lineoftajhayyi5 #Fejas
+	}
+	8358.10.27 = {
+		holder = lineoftajhayyi7 #Khaba_a_li
+	}
+	8398.11.11 = {
+		holder = lineoftajhayyi9 #Fese_e_lkho
+	}
+	8429.9.3 = {
+		holder = lineoftajhayyi11 #Rajda_a_n
+	}
+	8442.9.9 = {
+		holder = lineoftajhayyi13 #Kija_a_no
+	}
+	8479.12.10 = {
+		holder = lineoftajhayyi15 #Kjetikha_a_nd
+	}
+	8520.6.17 = {
+		holder = lineoftajhayyi17 #Sa_a_milha_a_n
+	}
+	8528.6.12 = {
+		liege = k_lower_khand
+	}
+	8535.9.10 = {
+		holder = lineoftajhayyi19 #Fruk
+	}
+}
+
+#Azran
+d_azran = {
+	6702.2.10 = {
+		holder = lineofnafasirikkä1
+		liege = k_chelkar
+	}
+	6782.8.21 = {
+		holder = lineofnafasirikkä4
+	}
+	6802.3.28 = {
+		holder = lineofnafasirikkä8
+	}
+	6824.11.17 = {
+		holder = lineofnafasirikkä9
+	}
+	6839.4.202 = {
+		holder = lineofnafasirikkä16
+	}
+	6876.5.505 = {
+		holder = lineofnafasirikkä19
+	}
+	6905.4.21 = {
+		holder = lineofnafasirikkä24
+	}
+	6931.9.404 = {
+		holder = lineofnafasirikkä27
+	}
+	6954.11.16 = {
+		holder = lineofnafasirikkä29
+	}
+	6980.11.14 = {
+		holder = lineofnafasirikkä36
+	}
+
+	7638.1.11 = {
+		holder = lineofskakali75
+		government = clan_government
+	}
+	7692.9.8 = {
+		holder = lineofskakali80
+	}
+	7721.8.27 = {
+		holder = lineofskakali82
+	}
+	7749.4.22 = {
+		holder = lineofskakali84
+	}
+	7751.10.3 = {
+		holder = 0
+	}
+
+	7860.1.11 = { #Malâd I
+		holder = lineofmalaad1
+	}
+	7930.1.11 = { #Mabâr
+		holder = lineofmalaad2
+	}
+	7938.12.6 = { #Dâmir
+		holder = lineofmalaad3
+	}
+	8000.1.11 = { #Râmor I
+		holder = lineofmalaad4
+	}
+	8029.12.6 = { #Maltök
+		holder = lineofmalaad5
+	}
+	8053.12.11 = { #Rânko
+		holder = lineofmalaad6
+	}
+	8101.4.18 = { #Rakhûmir
+		holder = lineofmalaad7
+	}
+	8103.12.7 = { #Râmor II
+		holder = lineofmalaad8
+	}
+	8141.3.12 = { #Dâmor
+		holder = lineofmalaad9
+	}
+	8192.4.18 = { #Dâlijrut
+		holder = lineofmalaad10
+	}
+	8228.3.14 = { #Drahar
+		holder = lineofmalaad11
+	}
+	8281.3.14 = { #Malâd II
+		holder = lineofmalaad12
+		liege = e_haradwaith
+	}
+	8319.4.18 = {
+		holder = lineofmalaad13 # Mânnân
+	}
+	8350.12.11 = {
+		holder = lineofmalaad14 # Maksîn
+	}
+
+	8380.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+	}
+	8421.1.11 = { # Granted to his father in-law
+		holder = lineofdrahar1 # Drahar
+		liege = k_chelkar
+	}
+	8433.6.17 = {
+		holder = lineofdrahar4 # Kho_o_lo_o_nkha_a_n
+	}
+	8486.8.11 = {
+		holder = lineofdrahar5 # Lasim
+	}
+	8501.8.28 = {
+		holder = lineofdrahar6 # Je_e_ngho
+	}
+	8514.12.22 = {
+		holder = lineofdrahar7 # Keto
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofdrahar7 # Keto
+	}
+	8576.12.7 = {
+		holder = lineofdrahar10 # Mek
+	}
+}
+
+#Auchel
+c_auchel = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.2.10 = {
+		holder = lineofnafasirikkä1
+		government = feudal_government
+	}
+	6782.8.21 = {
+		holder = lineofnafasirikkä4
+	}
+	6802.3.28 = {
+		holder = lineofnafasirikkä8
+	}
+	6824.11.17 = {
+		holder = lineofnafasirikkä9
+	}
+	6839.4.202 = {
+		holder = lineofnafasirikkä16
+	}
+	6876.5.505 = {
+		holder = lineofnafasirikkä19
+		change_development_level = 8
+	}
+	6905.4.21 = {
+		holder = lineofnafasirikkä24
+	}
+	6931.9.404 = {
+		holder = lineofnafasirikkä27
+	}
+	6954.11.16 = {
+		holder = lineofnafasirikkä29
+	}
+	6980.11.14 = {
+		holder = lineofnafasirikkä36
+	}
+
+	7860.1.11 = { #Malâd I
+		holder = lineofmalaad1
+	}
+	7930.1.11 = { #Mabâr
+		holder = lineofmalaad2
+	}
+	7938.12.6 = { #Dâmir
+		holder = lineofmalaad3
+	}
+	8000.1.11 = { #Râmor I
+		holder = lineofmalaad4
+	}
+	8029.12.6 = { #Maltök
+		holder = lineofmalaad5
+	}
+	8053.12.11 = { #Rânko
+		holder = lineofmalaad6
+	}
+	8101.4.18 = { #Rakhûmir
+		holder = lineofmalaad7
+	}
+	8103.12.7 = { #Râmor II
+		holder = lineofmalaad8
+	}
+	8141.3.12 = { #Dâmor
+		holder = lineofmalaad9
+	}
+	8192.4.18 = { #Dâlijrut
+		holder = lineofmalaad10
+	}
+	8228.3.14 = { #Drahar
+		holder = lineofmalaad11
+	}
+	8281.3.14 = { #Malâd II
+		holder = lineofmalaad12
+		change_development_level = 8
+	}
+	8319.4.18 = {
+		holder = lineofmalaad13 # Mânnân
+	}
+	8350.12.11 = {
+		holder = lineofmalaad14 # Maksîn
+	}
+	8420.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+		change_development_level = 12
+	}
+	8421.1.11 = { # Granted to his father in-law
+		holder = lineofdrahar1 # Drahar
+	}
+	8433.6.17 = {
+		holder = lineofdrahar4 # Kho_o_lo_o_nkha_a_n
+	}
+	8486.8.11 = {
+		holder = lineofdrahar5 # Lasim
+	}
+	8501.8.28 = {
+		holder = lineofdrahar6 # Je_e_ngho
+	}
+	8514.12.22 = {
+		holder = lineofdrahar7 # Keto
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofdrahar7 # Keto
+	}
+	8576.12.7 = {
+		holder = lineofdrahar10 # Mek
+	}
+}
+
+#Bogath
+c_bogath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.2.10 = {
+		holder = lineofnafasirikkä1
+		government = feudal_government
+	}
+	6782.8.21 = {
+		holder = lineofnafasirikkä4
+	}
+	6802.3.28 = {
+		holder = lineofnafasirikkä8
+	}
+	6824.11.17 = {
+		holder = lineofnafasirikkä9
+	}
+	6839.4.202 = {
+		holder = lineofnafasirikkä16
+	}
+	6876.5.505 = {
+		holder = lineofnafasirikkä19
+		change_development_level = 7
+	}
+	6905.4.21 = {
+		holder = lineofnafasirikkä24
+	}
+	6931.9.404 = {
+		holder = lineofnafasirikkä27
+	}
+	6954.11.16 = {
+		holder = lineofnafasirikkä29
+	}
+	6980.11.14 = {
+		holder = lineofnafasirikkä36
+	}
+
+	7860.1.11 = { #Malâd I
+		holder = lineofmalaad1
+	}
+	7930.1.11 = { #Mabâr
+		holder = lineofmalaad2
+	}
+	7938.12.6 = { #Dâmir
+		holder = lineofmalaad3
+	}
+	8000.1.11 = { #Râmor I
+		holder = lineofmalaad4
+	}
+	8029.12.6 = { #Maltök
+		holder = lineofmalaad5
+	}
+	8053.12.11 = { #Rânko
+		holder = lineofmalaad6
+	}
+	8101.4.18 = { #Rakhûmir
+		holder = lineofmalaad7
+	}
+	8103.12.7 = { #Râmor II
+		holder = lineofmalaad8
+	}
+	8141.3.12 = { #Dâmor
+		holder = lineofmalaad9
+	}
+	8192.4.18 = { #Dâlijrut
+		holder = lineofmalaad10
+	}
+	8228.3.14 = { #Drahar
+		holder = lineofmalaad11
+	}
+	8281.3.14 = { #Malâd II
+		holder = lineofmalaad12
+		change_development_level = 8
+	}
+	8319.4.18 = {
+		holder = lineofmalaad13 # Mânnân
+	}
+	8350.12.11 = {
+		holder = lineofmalaad14 # Maksîn
+	}
+	8420.1.11 = {
+		holder = lineofkhadnom1 # Khadnom, leader of the Chelkar Revolt
+	}
+	8421.1.11 = { # Granted to his father in-law
+		holder = lineofdrahar1 # Drahar
+	}
+	8433.6.17 = {
+		holder = lineofdrahar4 # Kho_o_lo_o_nkha_a_n
+	}
+	8486.8.11 = {
+		holder = lineofdrahar5 # Lasim
+	}
+	8501.8.28 = {
+		holder = lineofdrahar6 # Je_e_ngho
+	}
+	8514.12.22 = {
+		holder = lineofdrahar7 # Keto
+	}
+	#7042.3.15 = { # Suladan reunites Harawan
+	#	holder =
+	#}
+	8562.10.24 = {
+		holder = lineofdrahar7 # Keto
+	}
+	8576.12.7 = {
+		holder = lineofdrahar10 # Mek
+	}
+}
+
+### The Kingdom of Pezarsan ###
+k_pezarsan = {
+	# Founding of Pezarsan
+	6711.3.16 = { # Pezar unites surrounding tribes
+		holder = linepesasikka1 #Pezar I
+		government = clan_government
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n I
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+	6960.4.11 = {
+		holder = linepesasikka15 #Da_a_lijrut
+	}
+	6997.9.11 = {
+		holder = linepesasikka19 #Khaba_a_li
+	}
+	7035.3.24 = {
+		holder = linepesasikka21 #Milhe_e_nkho
+	}
+	7083.12.20 = {
+		holder = linepesasikka23 #Mitar
+	}
+	7103.9.20 = {
+		holder = linepesasikka25 #Laforaz
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar II
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Nija
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+	7329.6.17 = {
+		holder = linepesasikka39 #Re_e_lkho
+	}
+	7359.10.23 = {
+		holder = linepesasikka41 #Bijorna
+	}
+	7360.5.5 = {
+		holder = linepesasikka43 #Pezar III
+	}
+	7424.9.25 = {
+		holder = linepesasikka45 #Kharne_e_n II
+	}
+	7465.9.9 = { # Kingdom disbands
+		holder = 0
+	}
+
+	# Under Harwan
+	8205.1.11 = { # Akateiaji, the 'Great King'
+		holder = lineofafalku9 #Akateiaji
+	}
+	8231.1.11 = { # Vassal Kingdom to Harwan
+		holder = lineofafalku52 #Kha_a_ngho
+	}
+	8284.12.25 = {
+		holder = lineofafalku54 #Fe_e_ladoh
+	}
+	# Granted to popular general related to the previous king
+	8286.11.4 = { # Long Winter start date ruler
+		holder = lineofarzagarnom1 # Arzagar
+		liege = e_haradwaith
+	}
+	8335.1.11 = {
+		holder = lineofarzagarnom2 #Azim
+	}
+	8342.1.11 = {
+		holder = lineofarzagarnom3 #Gildûn
+	}
+	8394.1.11 = { # The Chelkar Revolt shatters the Realm of Harwan
+		liege = 0
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 #Dasin I
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 #Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 #Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 #Dasin II
+	}
+	8539.1.11 = {
+		holder = lineofafalku15 #Su_u_ladan
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+## Duchy of Pezarsan ##
+d_pezarsan = {
+	4500.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+
+	# Black Numenoreans rule Proto-Pezarsan
+	5411.1.11 = {
+		holder = lineherumor7 # Fuinur
+	}
+	5529.1.11 = {
+		holder = 0 # Realm disunited with Herumor's death
+	}
+
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+		de_jure_liege = k_pezarsan
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+	6960.4.11 = {
+		holder = linepesasikka15 #Da_a_lijrut
+	}
+	6997.9.11 = {
+		holder = linepesasikka19 #Khaba_a_li
+	}
+	7035.3.24 = {
+		holder = linepesasikka21 #Milhe_e_nkho
+	}
+	7083.12.20 = {
+		holder = linepesasikka23 #Mitar
+	}
+	7103.9.20 = {
+		holder = linepesasikka25 #Laforaz
+	}
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Amessan
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+	7329.6.17 = {
+		holder = linepesasikka39 #Re_e_lkho
+	}
+	7359.10.23 = {
+		holder = linepesasikka41 #Bijorna
+	}
+	7360.5.5 = {
+		holder = linepesasikka43 #Pezar
+	}
+	7424.9.25 = {
+		holder = linepesasikka45 #Kharne_e_n
+	}
+	7465.9.9 = {
+		holder = linepesasikka47 #Rajlo
+	}
+	7480.3.21 = {
+		holder = linepesasikka49 #Boja_a_n
+	}
+	7492.1.5 = {
+		holder = linepesasikka51 #Fese_e_lkho
+	}
+	7559.7.23 = {
+		holder = linepesasikka53 #Fejo_o_nno_o_mir
+	}
+	7588.5.22 = {
+		holder = linepesasikka55 #Kjetikha_a_nd
+	}
+	7632.5.27 = {
+		holder = linepesasikka57 #Tiho_o_mmo
+	}
+	7674.7.7 = {
+		holder = linepesasikka59 #Kha_a_ngho
+	}
+	7689.10.8 = { # Pezarsan dynasty goes extinct
+		holder = 0
+	}
+
+	# Under Harwan
+	8205.1.11 = { # Akateiaji, the 'Great King'
+		holder = lineofafalku9 # Akateiaji
+	}
+	8231.1.11 = { # Vassal Kingdom to Harwan
+		holder = lineofafalku52 # Kha_a_ngho
+	}
+	8284.12.25 = {
+		holder = lineofafalku54 # Fe_e_ladoh
+	}
+	# Granted to popular general related to the previous king
+	8286.11.4 = { # Long Winter start date ruler
+		holder = lineofarzagarnom1 # Arzagar
+		liege = e_haradwaith
+	}
+	8335.1.11 = {
+		holder = lineofarzagarnom2 # Azim
+	}
+	8342.1.11 = {
+		holder = lineofarzagarnom3 # Gildûn
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Hannan
+c_hannan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+		government = feudal_government
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+		change_development_level = 12
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+	6960.4.11 = {
+		holder = linepesasikka15 #Da_a_lijrut
+	}
+	6997.9.11 = {
+		holder = linepesasikka19 #Khaba_a_li
+	}
+	7035.3.24 = {
+		holder = linepesasikka21 #Milhe_e_nkho
+	}
+	7083.12.20 = {
+		holder = linepesasikka23 #Mitar
+	}
+	7103.9.20 = {
+		holder = linepesasikka25 #Laforaz
+	}
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Amessan
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+	7329.6.17 = {
+		holder = linepesasikka39 #Re_e_lkho
+	}
+	7359.10.23 = {
+		holder = linepesasikka41 #Bijorna
+	}
+	7360.5.5 = {
+		holder = linepesasikka43 #Pezar
+	}
+	7424.9.25 = {
+		holder = linepesasikka45 #Kharne_e_n
+	}
+	7465.9.9 = {
+		holder = linepesasikka47 #Rajlo
+	}
+	7480.3.21 = {
+		holder = linepesasikka49 #Boja_a_n
+	}
+	7492.1.5 = {
+		holder = linepesasikka51 #Fese_e_lkho
+	}
+	7559.7.23 = {
+		holder = linepesasikka53 #Fejo_o_nno_o_mir
+	}
+	7588.5.22 = {
+		holder = linepesasikka55 #Kjetikha_a_nd
+	}
+	7632.5.27 = {
+		holder = linepesasikka57 #Tiho_o_mmo
+	}
+	7674.7.7 = {
+		holder = linepesasikka59 #Kha_a_ngho
+	}
+
+	# Under Harwan
+	8205.1.11 = { # Akateiaji, the 'Great King'
+		holder = lineofafalku9 # Akateiaji
+		change_development_level = 13
+	}
+	8231.1.11 = { # Vassal Kingdom to Harwan
+		holder = lineofafalku52 # Kha_a_ngho
+	}
+	8284.12.25 = {
+		holder = lineofafalku54 # Fe_e_ladoh
+	}
+	# Granted to popular general related to the previous king
+	8286.11.4 = {
+		holder = lineofarzagarnom1 # Arzagar
+		liege = e_haradwaith
+	}
+	8335.1.11 = {
+		holder = lineofarzagarnom2 # Azim
+	}
+	8342.1.11 = {
+		holder = lineofarzagarnom3 # Gildûn
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Rakha
+c_rakha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+		government = feudal_government
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+		change_development_level = 6
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+	6960.4.11 = {
+		holder = linepesasikka15 #Da_a_lijrut
+	}
+	6997.9.11 = {
+		holder = linepesasikka19 #Khaba_a_li
+	}
+	7035.3.24 = {
+		holder = linepesasikka21 #Milhe_e_nkho
+	}
+	7083.12.20 = {
+		holder = linepesasikka23 #Mitar
+	}
+	7103.9.20 = {
+		holder = linepesasikka25 #Laforaz
+	}
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Amessan
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+	7329.6.17 = {
+		holder = linepesasikka39 #Re_e_lkho
+	}
+	7359.10.23 = {
+		holder = linepesasikka41 #Bijorna
+	}
+	7360.5.5 = {
+		holder = linepesasikka43 #Pezar
+	}
+	7424.9.25 = {
+		holder = linepesasikka45 #Kharne_e_n
+	}
+	7465.9.9 = {
+		holder = linepesasikka47 #Rajlo
+	}
+	7480.3.21 = {
+		holder = linepesasikka49 #Boja_a_n
+	}
+	7492.1.5 = {
+		holder = linepesasikka51 #Fese_e_lkho
+	}
+	7559.7.23 = {
+		holder = linepesasikka53 #Fejo_o_nno_o_mir
+	}
+	7588.5.22 = {
+		holder = linepesasikka55 #Kjetikha_a_nd
+	}
+	7632.5.27 = {
+		holder = linepesasikka57 #Tiho_o_mmo
+	}
+	7674.7.7 = {
+		holder = linepesasikka59 #Kha_a_ngho
+	}
+
+	# Under Harwan
+	8205.1.11 = { # Akateiaji, the 'Great King'
+		holder = lineofafalku9 # Akateiaji
+		change_development_level = 4
+	}
+	8231.1.11 = { # Vassal Kingdom to Harwan
+		holder = lineofafalku52 # Kha_a_ngho
+	}
+	8284.12.25 = {
+		holder = lineofafalku54 # Fe_e_ladoh
+	}
+	# Granted to popular general related to the previous king
+	8286.11.4 = {
+		holder = lineofarzagarnom1 # Arzagar
+		liege = e_haradwaith
+	}
+	8335.1.11 = {
+		holder = lineofarzagarnom2 # Azim
+	}
+	8342.1.11 = {
+		holder = lineofarzagarnom3 # Gildûn
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofmedjanom1 # Medjan
+		liege = k_chelkar
+		change_development_level = 5
+	}
+	8535.8.27 = {
+		holder = lineofmedjanom2 # Nazar
+	}
+	8535.10.11 = {
+		holder = lineofmedjanom3 # Sapazi_i_r
+	}
+	8542.3.15 = { # Suladan reunites Harawan
+		holder = lineofafalku38 # Su_u_ltan
+		liege = k_pezarsan
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	#7052.4.16 = {
+	#	holder = ? # Capussa's BFF
+	#}
+}
+
+#Arakh
+c_arakh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6820.11.19 = {
+		holder = lineofjerek1 #Rajlo
+		liege = k_pezarsan
+		change_development_level = 6
+		government = tribal_government
+	}
+	6895.1.25 = {
+		holder = lineofjerek3 #Na_a_loa_a_n
+	}
+	6932.9.11 = {
+		holder = lineofjerek5 #Kijlu
+	}
+	8286.11.4 = {
+		holder = lineofarzagarnom1 # Arzagar
+		change_development_level = 5
+	}
+	8335.1.11 = {
+		holder = lineofarzagarnom2 # Azim
+	}
+	8342.1.11 = {
+		holder = lineofarzagarnom3 # Gildûn
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofmedjanom1 # Medjan
+		liege = k_chelkar
+	}
+	8535.8.27 = {
+		holder = lineofmedjanom2 # Nazar
+	}
+	8535.10.11 = {
+		holder = lineofmedjanom3 # Sapazi_i_r
+	}
+	8542.3.15 = { # Suladan reunites Harawan
+		holder = lineofafalku38 # Su_u_ltan
+		liege = k_pezarsan
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	#7052.4.16 = {
+	#	holder = ? # Capussa's BFF
+	#}
+}
+
+## Duchy of Khumar ##
+d_khumar = {
+	4500.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+	6711.3.16 = {
+		de_jure_liege = k_pezarsan
+	}
+
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+
+	6956.7.11 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+	}
+	6989.9.5 = {
+		holder = linekawuan25 #Gyorruad
+	}
+	7015.7.17 = {
+		holder = 0
+	}
+
+	8155.10.22 = {
+		holder = linekhumares1 #Jasikho
+	}
+	8229.3.4 = {
+		holder = linekhumares3 #Gjorad
+	}
+	8246.10.21 = { # Long Winter start date ruler
+		holder = linekhumares5 #Bra_a_nkho
+	}
+	8286.11.4 = {
+		liege = k_pezarsan
+	}
+	8318.4.27 = {
+		holder = linekhumares7 #De_e_lasimmir
+	}
+	8333.12.25 = {
+		holder = linekhumares9 #Bogho
+	}
+	8369.10.16 = {
+		holder = linekhumares11 #Jasikho
+	}
+	8397.8.6 = {
+		holder = linekhumares13 #Jerek
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Khumar
+c_khumar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+		government = feudal_government
+	}
+	6743.3.21 = {
+		holder = linepesasikka3 #Kharne_e_n
+	}
+	6800.4.7 = {
+		holder = linepesasikka5 #Jasikho
+	}
+	6838.7.5 = {
+		holder = linepesasikka7 #Bilagho
+	}
+	6873.10.5 = {
+		holder = linepesasikka9 #Mutimmir
+		change_development_level = 9
+	}
+	6916.2.12 = {
+		holder = linepesasikka11 #Jargize_e_n
+	}
+	6941.7.11 = {
+		holder = linepesasikka13 #Raduji
+	}
+	6960.4.11 = {
+		holder = linepesasikka15 #Da_a_lijrut
+	}
+	6997.9.11 = {
+		holder = linepesasikka19 #Khaba_a_li
+	}
+	7035.3.24 = {
+		holder = linepesasikka21 #Milhe_e_nkho
+	}
+	7083.12.20 = {
+		holder = linepesasikka23 #Mitar
+	}
+	7103.9.20 = {
+		holder = linepesasikka25 #Laforaz
+	}
+	7136.1.26 = {
+		holder = linepesasikka27 #Pezar
+	}
+	7140.10.12 = {
+		holder = linepesasikka29 #Ouhuro
+	}
+	7197.6.5 = {
+		holder = linepesasikka31 #Sa_a_milha_a_n
+	}
+	7236.8.24 = {
+		holder = linepesasikka33 #Je_e_ngho
+	}
+	7276.8.28 = {
+		holder = linepesasikka35 #Amessan
+	}
+	7309.10.6 = {
+		holder = linepesasikka37 #Njokha
+	}
+	7329.6.17 = {
+		holder = linepesasikka39 #Re_e_lkho
+	}
+	7359.10.23 = {
+		holder = linepesasikka41 #Bijorna
+	}
+	7360.5.5 = {
+		holder = linepesasikka43 #Pezar
+	}
+	7424.9.25 = {
+		holder = linepesasikka45 #Kharne_e_n
+	}
+	7465.9.9 = {
+		holder = linepesasikka47 #Rajlo
+	}
+	7480.3.21 = {
+		holder = linepesasikka49 #Boja_a_n
+	}
+	7492.1.5 = {
+		holder = linepesasikka51 #Fese_e_lkho
+	}
+	7559.7.23 = {
+		holder = linepesasikka53 #Fejo_o_nno_o_mir
+	}
+	7588.5.22 = {
+		holder = linepesasikka55 #Kjetikha_a_nd
+	}
+	7632.5.27 = {
+		holder = linepesasikka57 #Tiho_o_mmo
+	}
+	7674.7.7 = {
+		holder = linepesasikka59 #Kha_a_ngho
+	}
+
+
+	8155.10.22 = {
+		holder = linekhumares1 #Jasikho
+		change_development_level = 6
+	}
+	8229.3.4 = {
+		holder = linekhumares3 #Gjorad
+	}
+	8246.10.21 = { # Long Winter start date ruler
+		holder = linekhumares5 #Bra_a_nkho
+	}
+	8318.4.27 = {
+		holder = linekhumares7 #De_e_lasimmir
+	}
+	8333.12.25 = {
+		holder = linekhumares9 #Bogho
+	}
+	8369.10.16 = {
+		holder = linekhumares11 #Jasikho
+	}
+	8397.8.6 = {
+		holder = linekhumares13 #Jerek
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Zakakha
+c_zakakha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6810.1.7 = {
+		holder = lineofozho1 #Nuru
+		liege = k_pezarsan
+		change_development_level = 5
+		government = tribal_government
+	}
+	6894.12.8 = {
+		holder = lineofozho3 #Zhajd
+	}
+	6915.2.4 = {
+		holder = lineofozho5 #Lijadikir
+	}
+
+	6925.6.8 = { # Jelut conquer parts of Pezarsan
+		holder = linekawuan7 #Za_a_l
+		liege = k_narak
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		liege = d_kes_jelut
+	}
+	6948.7.12 = {
+		holder = linekawuan20 #Safarh
+	}
+	6949.5.26 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+		liege = 0
+	}
+	6989.9.5 = {
+		holder = linekawuan25 #Gyorruad
+	}
+	7015.7.17 = {
+		liege = 0
+	}
+
+	8155.10.22 = {
+		holder = linekhumares1 #Jasikho
+		change_development_level = 7
+	}
+	8229.3.4 = {
+		holder = linekhumares3 #Gjorad
+	}
+	8246.10.21 = { # Long Winter start date ruler
+		holder = linekhumares5 #Bra_a_nkho
+	}
+	8318.4.27 = {
+		holder = linekhumares7 #De_e_lasimmir
+	}
+	8333.12.25 = {
+		holder = linekhumares9 #Bogho
+	}
+	8369.10.16 = {
+		holder = linekhumares11 #Jasikho
+	}
+	8397.8.6 = {
+		holder = linekhumares13 #Jerek
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8515.1.11 = {
+		holder = lineofgjoradka3
+		change_development_level = 6
+		liege = 0
+	}
+	8532.5.11 = {	# awesome haradrim warrior lady
+		holder = lineofgjoradka5
+	}
+}
+
+#Tajama
+c_tajama = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6810.1.7 = {
+		holder = lineofozho1 #Nuru
+		liege = k_pezarsan
+		change_development_level = 6
+		government = tribal_government
+	}
+	6894.12.8 = {
+		holder = lineofozho3 #Zhajd
+	}
+	6915.2.4 = {
+		holder = lineofozho5 #Lijadikir
+	}
+	6925.6.8 = { # Jelut conquer parts of Pezarsan
+		holder = linekawuan7 #Za_a_l
+		liege = k_narak
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		liege = d_kes_jelut
+	}
+	6948.7.12 = {
+		holder = linekawuan20 #Safarh
+	}
+	6949.5.26 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+		liege = 0
+	}
+	6989.9.5 = {
+		holder = linekawuan25 #Gyorruad
+	}
+	7015.7.17 = {
+		liege = 0
+	}
+
+	8155.10.22 = {
+		holder = linekhumares1 #Jasikho
+		change_development_level = 7
+	}
+	8229.3.4 = {
+		holder = linekhumares3 #Gjorad
+	}
+	8246.10.21 = { # Long Winter start date ruler
+		holder = linekhumares5 #Bra_a_nkho
+	}
+	8318.4.27 = {
+		holder = linekhumares7 #De_e_lasimmir
+	}
+	8333.12.25 = {
+		holder = linekhumares9 #Bogho
+	}
+	8369.10.16 = {
+		holder = linekhumares11 #Jasikho
+	}
+	8397.8.6 = {
+		holder = linekhumares13 #Jerek
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8515.1.11 = {
+		holder = lineofgjoradka3
+		change_development_level = 6
+		liege = 0
+	}
+	8532.5.11 = {	# awesome haradrim warrior lady
+		holder = lineofgjoradka5
+	}
+}
+
+#Khabazh
+c_khabazh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6810.1.7 = {
+		holder = lineofozho1 #Nuru
+		liege = k_pezarsan
+		change_development_level = 5
+		government = tribal_government
+	}
+	6894.12.8 = {
+		holder = lineofozho3 #Zhajd
+	}
+	6915.2.4 = {
+		holder = lineofozho5 #Lijadikir
+	}
+	6925.6.8 = { # Jelut conquer parts of Pezarsan
+		holder = linekawuan7 #Za_a_l
+		liege = k_narak
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		liege = d_kes_jelut
+	}
+	6948.7.12 = {
+		holder = linekawuan20 #Safarh
+	}
+	6949.5.26 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+		liege = 0
+	}
+	6989.9.5 = {
+		holder = linekawuan25 #Gyorruad
+	}
+	7015.7.17 = {
+		liege = 0
+	}
+
+	8155.10.22 = {
+		holder = linekhumares1 #Jasikho
+		change_development_level = 6
+	}
+	8229.3.4 = {
+		holder = linekhumares3 #Gjorad
+	}
+	8246.10.21 = { # Long Winter start date ruler
+		holder = linekhumares5 #Bra_a_nkho
+	}
+	8318.4.27 = {
+		holder = linekhumares7 #De_e_lasimmir
+	}
+	8333.12.25 = {
+		holder = linekhumares9 #Bogho
+	}
+	8369.10.16 = {
+		holder = linekhumares11 #Jasikho
+	}
+	8397.8.6 = {
+		holder = linekhumares13 #Jerek
+	}
+	8415.1.11 = {
+		holder = lineofarzagarnom4 # Dasin
+	}
+	8427.1.11 = {
+		holder = lineofarzagarnom5 # Hashim
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8515.1.11 = {
+		holder = lineofgjoradka3
+		change_development_level = 6
+		liege = 0
+	}
+	8532.5.11 = {	# awesome haradrim warrior lady
+		holder = lineofgjoradka5
+	}
+}
+
+## Duchy of Parzee ##
+d_parzee = {
+	4500.1.11 = {
+		de_jure_liege = k_haruzan
+	}
+	6711.3.16 = {
+		holder = linepesasikka1 #Pezar
+		de_jure_liege = k_pezarsan
+	}
+	6743.3.21 = {
+		holder = 0
+	}
+
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+	}
+	8241.5.18 = {
+		holder = lineparzenid3 #A_A_mbar
+		liege = k_pezarsan
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Parzee
+c_parzee = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6820.11.19 = {
+		holder = lineofjerek1 #Rajlo
+		liege = k_pezarsan
+		change_development_level = 10
+		government = tribal_government
+	}
+	6895.1.25 = {
+		holder = lineofjerek3 #Na_a_loa_a_n
+	}
+	6932.9.11 = {
+		holder = lineofjerek5 #Kijlu
+	}
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+		change_development_level = 12
+	}
+	8241.5.18 = {
+		holder = lineparzenid3 #A_A_mbar
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Mahûr
+c_mahur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6820.11.19 = {
+		holder = lineofjerek1 #Rajlo
+		liege = k_pezarsan
+		change_development_level = 9
+		government = feudal_government
+	}
+	6895.1.25 = {
+		holder = lineofjerek3 #Na_a_loa_a_n
+	}
+	6932.9.11 = {
+		holder = lineofjerek5 #Kijlu
+	}
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+		change_development_level = 11
+	}
+	8241.5.18 = {
+		holder = lineparzenid3 #A_A_mbar
+		liege = k_pezarsan
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8528.1.11 = {
+		holder = lineofarzagarnom7 # Dasin
+	}
+	8539.1.11 = {
+		holder = lineofafalku37 #Balkutho_o_r
+	}
+	8552.3.15 = {
+		holder = lineofafalku19 #Capu_u_ssa
+	}
+	8580.11.16 = {
+		holder = lineofpezerikka1 #Kha_a_ndoro
+	}
+	8609.6.11 = {
+		holder = lineofpezerikka2 #Pezar IV
+	}
+	8640.7.18 = {
+		holder = lineofpezerikka3 #Kharne_e_n III
+	}
+	8658.8.18 = {
+		holder = lineofpezerikka4 #De_e_lasimmir
+	}
+}
+
+#Tafas
+c_tafas = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6812.5.4 = {
+		holder = lineofarat1 #Timbah
+		liege = k_pezarsan
+		change_development_level = 6
+		government = feudal_government
+	}
+	6893.5.16 = {
+		holder = lineofarat3 #Kha_a_nnafu
+	}
+	6922.12.13 = {
+		holder = lineofarat5 #Bogho
+	}
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+		change_development_level = 9
+	}
+	8241.5.18 = {
+		holder = lineparzenid3 #A_A_mbar
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8507.1.11 = {
+		holder = lineofmaltokka1 # Maysar
+		change_development_level = 8
+		liege = k_pezarsan
+	}
+}
+
+#Enmahadh
+c_enmahadh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6812.5.4 = {
+		holder = lineofarat1 #Timbah
+		liege = k_pezarsan
+		change_development_level = 8
+		government = feudal_government
+	}
+	6893.5.16 = {
+		holder = lineofarat3 #Kha_a_nnafu
+	}
+	6922.12.13 = {
+		holder = lineofarat5 #Bogho
+	}
+	# Under Harwan
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+		change_development_level = 8
+	}
+	8241.5.18 = { # Long winter start date ruler
+		holder = lineparzenid3 #A_A_mbar
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+		change_development_level = 4
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8507.1.11 = {
+		holder = lineofmaltokka1 # Maysar
+	}
+}
+
+#Bojadla
+c_bojadla = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6812.5.4 = {
+		holder = lineofarat1 #Timbah
+		liege = k_pezarsan
+		change_development_level = 6
+		government = feudal_government
+	}
+	6893.5.16 = {
+		holder = lineofarat3 #Kha_a_nnafu
+	}
+	6922.12.13 = {
+		holder = lineofarat5 #Bogho
+	}
+	8175.7.24 = {
+		holder = lineparzenid1 #Pakir
+		change_development_level = 9
+	}
+	8241.5.18 = { # Long Winter start date ruler
+		holder = lineparzenid3 #A_A_mbar
+	}
+	8296.4.12 = {
+		holder = lineparzenid5 #Rajlo
+	}
+	8319.3.22 = {
+		holder = lineparzenid7 #Bogho
+	}
+	8353.5.18 = {
+		holder = lineparzenid9 #Darijkho
+	}
+	8403.12.22 = {
+		holder = lineparzenid11 #Ozho
+	}
+	8435.12.22 = {
+		holder = lineparzenid13 #Radofa_a_n
+	}
+	8484.1.11 = {
+		holder = lineofarzagarnom6 # Jamal
+	}
+	8507.1.11 = {
+		holder = lineofmaltokka1 # Maysar
+		change_development_level = 7
+	}
+}
+
+## High Kingdom of Narakawan (Jelut Empire)
+e_jelut = {
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = 0
+	}
+
+	7391.1.11 = { # Jelut invade Umbar
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = { #conquers haruzan briefly
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7539.1.11 = { # Jelut Kingdom collapses
+		holder = 0
+	}
+}
+
+### Kingdom of Narak ###
+k_narak = {
+	2500.1.11 = {
+		name = k_karna
+		de_jure_liege = e_umbar
+	}
+
+	5800.1.11 = { # First Tedjin Migration
+		effect = { # The City of Kârna falls to the Tedjin
+			lotr_move_dejure_capital_effect = { COUNTY = c_karagmir }
+		}
+	}
+
+	# Umbarean Vassal Kings
+	6283.8.13 = {
+		holder = linenarghan1 #Pakirh
+		liege = e_umbar
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_adunaic_umbar }
+		}
+	}
+	6360.11.11 = {
+		holder = linenarghan3 #Pe_e_nharh
+	}
+	6372.2.8 = {
+		holder = linenarghan5 #Vauk
+	}
+	6393.12.16 = {
+		holder = linenarghan8 #Ra_a_nko
+	}
+	6420.2.7 = {
+		holder = linenarghan11 #Ima_a_n
+	}
+	6447.11.7 = {
+		holder = linenarghan13 #Pravak
+	}
+	6456.6.24 = {
+		holder = linenarghan16 #Zasarra
+	}
+	6465.9.17 = {
+		holder = linenarghan26 #Zayd
+	}
+	6466.1.11 = { # Gondorian Conquest of Umbar under King Eärnil I
+		de_jure_liege = e_dune_sea
+		liege = 0
+	}
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = 0
+	}
+
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = linedesarrhan1 #Uhurro
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_northern_apysaic }
+		}
+	}
+	6855.3.4 = {
+		holder = linedesarrhan4 #Uhurro
+	}
+	6886.2.15 = {
+		holder = linedesarrhan6 #Akubarh
+	}
+	6890.4.13 = {
+		holder = linedesarrhan8 #Su_u_luadahn
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		name = k_narak
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_harsan }
+		}
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7040.2.14 = {
+		holder = 0
+	}
+
+	7350.1.11 = {
+		holder = linezhajomin1 #Da_a_mir
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_jelut }
+		}
+	}
+	7381.7.22 = {
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7539.1.11 = { # Jelut Kingdom collapses
+		de_jure_liege = e_haradwaith
+		holder = 0
+	}
+}
+
+## Duchy of Kes Jelut ##
+d_kes_jelut = {
+	2500.1.11 = {
+		name = cn_kes_sirran
+	}
+
+
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = 0
+	}
+
+	6728.10.23 = {
+		holder = linetijit1 #Maksin
+	}
+	6778.11.11 = {
+		holder = linetijit3 #To_o_mo
+	}
+	6798.12.22 = {
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = linetijit7 #Kyetika_a_nd
+	}
+	6834.2.8 = {
+		holder = linetijit17 #Boa_a_n
+	}
+	6836.4.4 = {
+		holder = linetijit19 #Da_a_liyaut
+	}
+	6844.1.11 = { # Haruze seize northern oasis
+		holder = 0
+		liege = 0
+	}
+
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		liege = k_narak
+		name = d_kes_jelut
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+		liege = 0
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+	6982.7.15 = {
+		holder = 0
+	}
+
+	6992.6.4 = { # Reestablished
+		holder = linekawuan31 #Terko
+	}
+	7000.7.3 = {
+		holder = linekawuan33 #Timirh
+	}
+	7037.7.5 = {
+		holder = 0
+	}
+
+	8322.11.11 = {
+		holder = lineofboghomin1 #Bogho
+	}
+	8405.8.22 = {
+		holder = lineofboghomin3 #Rutnikho
+	}
+	8430.11.27 = {
+		holder = lineofboghomin6 #Kho_o_lo_o_nkha_a_n
+	}
+	8470.8.28 = {
+		holder = lineofboghomin15 #Mutimmir
+	}
+	8520.4.20 = {
+		holder = lineofboghomin17 #Gjorad
+	}
+	8542.6.4 = {
+		holder = lineofboghomin26 #Krukho
+	}
+	8565.6.27 = {
+		holder = lineofboghomin48 #Ailuk
+	}
+	8595.9.24 = {
+		holder = lineofboghomin50 #Zirra_a_na
+	}
+	8633.6.10 = {
+		holder = lineofboghomin52 #Gyorruad
+	}
+	8668.4.27 = {
+		holder = lineofboghomin55 #Kuesh
+	}
+}
+c_harsan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6780.11.4 = {
+		holder = lineofkrejir1 #Rajlo
+		liege = d_harnendor
+		government = feudal_government
+	}
+	6864.8.27 = {
+		holder = lineofkrejir3 #Mu_u_la_a_no
+		change_development_level = 8
+	}
+	6884.10.20 = {
+		holder = lineofkrejir5 #Isa_a_lin
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		liege = d_kes_jelut
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+	}
+	6949.5.26 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+		liege = 0
+	}
+	6989.9.5 = {
+		holder = linekawuan31 #Terko
+	}
+	7000.7.3 = {
+		holder = linekawuan33 #Timirh
+	}
+	7950.1.11 = {
+		holder = lineofizrissin1
+	}
+	7996.3.21 = {
+		holder = lineofizrissin2
+	}
+	8017.6.7 = {
+		holder = lineofizrissin3
+	}
+	8075.3.15 = {
+		holder = lineofizrissin7
+	}
+	8113.8.17 = {
+		holder = lineofizrissin10
+	}
+	8131.9.7 = {
+		holder = lineofhuagos1 #Huagos
+		change_development_level = 7
+	}
+	8203.1.10 = {
+		holder = lineofhuagos3 #Bogo
+	}
+	8242.11.5 = {
+		holder = lineofhuagos5 #Reta
+	}
+	8261.2.25 = { # Long winter start date ruler
+		holder = lineofhuagos7 #Sa_a_lavisa
+		liege = e_haradwaith
+	}
+	8309.4.10 = {
+		holder = lineofhuagos9 #Pe_e_nharh
+	}
+	8322.11.11 = {
+		holder = lineofboghomin1 #Bogho
+		change_development_level = 5
+	}
+	8405.8.22 = {
+		holder = lineofboghomin3 #Rutnikho
+	}
+	8430.11.27 = {
+		holder = lineofboghomin6 #Kho_o_lo_o_nkha_a_n
+	}
+	8470.8.28 = {
+		holder = lineofboghomin15 #Mutimmir
+	}
+	8520.4.20 = {
+		holder = lineofboghomin17 #Gjorad
+	}
+	8542.6.4 = {
+		holder = lineofboghomin26 #Krukho
+	}
+	8565.6.27 = {
+		holder = lineofboghomin48 #Ailuk
+	}
+	8595.9.24 = {
+		holder = lineofboghomin50 #Zirra_a_na
+	}
+	8633.6.10 = {
+		holder = lineofboghomin52 #Gyorruad
+	}
+	8668.4.27 = {
+		holder = lineofboghomin55 #Kuesh
+	}
+}
+c_yazat = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6728.10.23 = {
+		holder = linetijit1 #Maksin
+		government = tribal_government
+	}
+	6778.11.11 = {
+		holder = linetijit3 #To_o_mo
+	}
+	6798.12.22 = {
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = linetijit7 #Kyetika_a_nd
+	}
+	6834.2.8 = {
+		holder = linetijit17 #Boa_a_n
+	}
+	6836.4.4 = {
+		holder = linetijit19 #Da_a_liyaut
+	}
+	6845.1.11 = { # Subjugated by Kârna
+		liege = k_narak
+	}
+	6879.1.6 = {
+		holder = linetijit21
+		change_development_level = 5
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		liege = d_kes_jelut
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+	6982.7.15 = { # Conquered post-death of Biorna
+		holder = linekawuan22 #Asu_u_ma_a_ni
+	}
+	6989.9.5 = {
+		holder = linekawuan31 #Terko
+	}
+	7000.7.3 = {
+		holder = linekawuan33 #Timirh
+	}
+	7950.1.11 = {
+		holder = lineofacammes1
+	}
+	7984.2.5 = {
+		holder = lineofacammes2
+	}
+	8025.12.23 = {
+		holder = lineofacammes3
+	}
+	8044.3.10 = {
+		holder = lineofacammes5
+	}
+	8079.11.3 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 5
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana19 #Shalin
+		liege = d_kes_aluk
+	}
+	8311.10.12 = {
+		holder = lineofnatana13 #Rakumirh
+	}
+	8322.11.11 = {
+		holder = lineofboghomin1 #Bogho
+		change_development_level = 6
+	}
+	8405.8.22 = {
+		holder = lineofboghomin3 #Rutnikho
+	}
+	8430.11.27 = {
+		holder = lineofboghomin6 #Kho_o_lo_o_nkha_a_n
+	}
+	8470.8.28 = {
+		holder = lineofboghomin15 #Mutimmir
+	}
+	8520.4.20 = {
+		holder = lineofboghomin17 #Gjorad
+	}
+	8542.6.4 = {
+		holder = lineofboghomin26 #Krukho
+	}
+	8565.6.27 = {
+		holder = lineofboghomin48 #Ailuk
+	}
+	8595.9.24 = {
+		holder = lineofboghomin50 #Zirra_a_na
+	}
+	8633.6.10 = {
+		holder = lineofboghomin52 #Gyorruad
+	}
+	8668.4.27 = {
+		holder = lineofboghomin55 #Kuesh
+	}
+}
+c_lasirrat = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6728.10.23 = {
+		holder = linetijit1 #Maksin
+		government = feudal_government
+	}
+	6778.11.11 = {
+		holder = linetijit3 #To_o_mo
+	}
+	6798.12.22 = {
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = linetijit7 #Kyetika_a_nd
+	}
+	6834.2.8 = {
+		holder = linetijit17 #Boa_a_n
+	}
+	6836.4.4 = {
+		holder = linetijit19 #Da_a_liyaut
+	}
+	6845.1.11 = { # Subjugated by Kârna
+		liege = k_narak
+	}
+	6879.1.6 = {
+		holder = linetijit21
+		change_development_level = 5
+	}
+
+
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		liege = k_narak
+		name = d_kes_jelut
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+		liege = 0
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+	6971.4.7 = {
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7950.1.11 = {
+		holder = lineofkhuarseg1
+	}
+	7991.6.27 = {
+		holder = lineofkhuarseg2
+	}
+	8030.2.11 = {
+		holder = lineofkhuarseg5
+	}
+	8039.10.28 = {
+		holder = lineofkhuarseg7
+	}
+	8047.3.17 = {
+		holder = lineofkhuarseg12
+	}
+	8090.4.23 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 6
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = {
+		holder = lineofnatana31 #Krierh
+		liege = d_kes_aluk
+	}
+	8285.8.11 = { # Long winter start date ruler
+		holder = lineofnatana33 #Sela
+	}
+	8420.4.27 = {
+		holder = lineofisakin0 #Isak
+		liege = 0
+	}
+	8463.2.19 = {
+		holder = lineofisakin1 #Isak
+	}
+	8520.3.9 = {
+		holder = lineofisakin3 #Pinak
+	}
+	8528.9.9 = {
+		holder = lineofisakin5 #Jargize_e_n
+	}
+	8548.4.21 = {
+		liege = d_kes_jelut
+	}
+	8606.10.15 = {
+		holder = lineofisakin28 #Asu_u_ma_a_ni
+	}
+	8612.9.25 = {
+		holder = lineofisakin30 #Pastaz
+	}
+	8637.12.7 = {
+		holder = lineofisakin32 #Biorna
+	}
+	8658.6.19 = {
+		holder = lineofisakin34 #Nediyko
+	}
+}
+c_ben = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6780.11.4 = {
+		holder = lineofkrejir1 #Rajlo
+		liege = d_harnendor
+		government = tribal_government
+	}
+	6864.8.27 = {
+		holder = lineofkrejir3 #Mu_u_la_a_no
+		change_development_level = 6
+	}
+	6884.10.20 = {
+		holder = lineofkrejir5 #Isa_a_lin
+	}
+	6918.11.22 = {
+		holder = linekawuan7 #Za_a_l
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		liege = d_kes_jelut
+	}
+	6948.7.12 = {
+		holder = linekawuan20 #Safarh
+	}
+	6949.5.26 = {
+		holder = linekawuan22 #Asu_u_ma_a_ni
+		liege = 0
+	}
+	6989.9.5 = {
+		holder = linekawuan25 #Gyorruad
+	}
+	7015.7.17 = {
+		liege = 0
+	}
+	7950.1.11 = {
+		holder = lineofizrissin1
+	}
+	7996.3.21 = {
+		holder = lineofizrissin2
+	}
+	8017.6.7 = {
+		holder = lineofizrissin3
+	}
+	8075.3.15 = {
+		holder = lineofizrissin7
+	}
+	8113.8.17 = {
+		holder = lineofizrissin10
+	}
+	8131.9.7 = {
+		holder = lineofhuagos1 #Huagos
+		change_development_level = 8
+	}
+	8203.1.10 = {
+		holder = lineofhuagos3 #Bogo
+	}
+	8242.11.5 = {
+		holder = lineofhuagos5 #Reta
+	}
+	8261.2.25 = { # Long winter start date ruler
+		holder = lineofhuagos7 #Sa_a_lavisa
+		liege = e_haradwaith
+	}
+	8309.4.10 = {
+		holder = lineofhuagos9 #Pe_e_nharh
+	}
+	8322.11.11 = {
+		holder = lineofboghomin1 #Bogho
+		change_development_level = 5
+	}
+	8405.8.22 = {
+		holder = lineofboghomin3 #Rutnikho
+	}
+	8430.11.27 = {
+		holder = lineofboghomin6 #Kho_o_lo_o_nkha_a_n
+	}
+	8470.8.28 = {
+		holder = lineofboghomin15 #Mutimmir
+	}
+	8520.4.20 = {
+		holder = lineofboghomin17 #Gjorad
+	}
+	8542.6.4 = {
+		holder = lineofboghomin26 #Krukho
+	}
+	8565.6.27 = {
+		holder = lineofboghomin48 #Ailuk
+	}
+	8595.9.24 = {
+		holder = lineofboghomin50 #Zirra_a_na
+	}
+	8633.6.10 = {
+		holder = lineofboghomin52 #Gyorruad
+	}
+	8668.4.27 = {
+		holder = lineofboghomin55 #Kuesh
+	}
+}
+
+## Duchy of Zar Uran ##
+d_zar_uran = {
+	4500.1.11 = {
+		de_jure_liege = k_umbar
+	}
+	6583.1.11 = {
+		holder = sakalgovernor30
+	}
+	6610.1.11 = {
+		holder = sakalgovernor31
+	}
+	6632.1.11 = {
+		holder = sakalgovernor32
+	}
+	6698.1.11 = {
+		holder = sakalgovernor33
+	}
+	6737.1.11 = {
+		holder = sakalgovernor34
+	}
+	6791.1.11 = {
+		holder = sakalgovernor35
+	}
+	6821.1.11 = {
+		holder = sakalgovernor36
+	}
+	6885.1.11 = {
+		holder = sakalgovernor37
+	}
+	6898.5.7 = { # Jelut Conquest
+		de_jure_liege = k_narak
+		holder = 0
+	}
+
+	6945.5.3 = { # Karrani Rump State established after Gondor-Jelut War
+		holder = linedesarrhan34
+		liege = 0
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+
+
+	7060.1.11 = { # Last of the Karrani cities failed
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_ialut }
+		}
+	}
+
+	8063.7.8 = {
+		holder = lineofnatana1 #Natana
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana11 #Milye_e_nko
+	}
+	8305.2.12 = {
+		holder = lineofnatana13 #Gyorruad
+	}
+	8348.9.13 = {
+		holder = 0
+	}
+	8412.1.11 = {
+		holder = lineizrissas1 # Keraja
+	}
+	8447.1.11 = {
+		holder = lineizrissas2 # Yugerten
+	}
+	8490.1.11 = {
+		holder = lineizrissas4 # Amessan
+	}
+	8523.1.11 = {
+		holder = lineizrissas5 # Aksel
+	}
+	8552.12.13 = {
+		holder = lineizrissas6 # Tiljad
+	}
+	8581.2.11 = {
+		holder = lineizrissas15 # O_O_latarh
+	}
+	8608.5.12 = {
+		holder = lineizrissas17 # Kuan
+	}
+	8634.2.27 = {
+		holder = lineizrissas19 # Yozirh
+	}
+}
+c_pharim = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6583.1.11 = {
+		holder = sakalgovernor30
+		government = feudal_government
+	}
+	6610.1.11 = {
+		holder = sakalgovernor31
+	}
+	6632.1.11 = {
+		holder = sakalgovernor32
+	}
+	6698.1.11 = {
+		holder = sakalgovernor33
+	}
+	6737.1.11 = {
+		holder = sakalgovernor34
+	}
+	6791.1.11 = {
+		holder = sakalgovernor35
+	}
+	6821.1.11 = {
+		holder = sakalgovernor36
+		change_development_level = 7
+	}
+	6885.1.11 = {
+		holder = sakalgovernor37
+	}
+	6902.1.11 = {
+		holder = sakalgovernor38
+	}
+	6924.1.11 = {
+		holder = sakalgovernor39
+	}
+	6938.1.11 = {
+		holder = linedesarrhan34
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+	7950.1.11 = {
+		holder = lineofteferias1
+	}
+	7973.10.5 = {
+		holder = lineofteferias2
+	}
+	8005.10.16 = {
+		holder = lineofteferias3
+	}
+	8066.2.26 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 5
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana11 #Milye_e_nko
+	}
+	8305.2.12 = {
+		holder = lineofnatana13 #Gyorruad
+	}
+	8412.1.11 = {
+		holder = lineizrissas1 # Keraja
+		change_development_level = 7
+	}
+	8447.1.11 = {
+		holder = lineizrissas2 # Yugerten
+	}
+	8490.1.11 = {
+		holder = lineizrissas4 # Amessan
+	}
+	8523.1.11 = {
+		holder = lineizrissas5 # Aksel
+	}
+	8552.12.13 = {
+		holder = lineizrissas6 # Tiljad
+	}
+	8581.2.11 = {
+		holder = lineizrissas15 # O_O_latarh
+	}
+	8608.5.12 = {
+		holder = lineizrissas17 # Kuan
+	}
+	8634.2.27 = {
+		holder = lineizrissas19 # Yozirh
+	}
+}
+c_ialut = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6583.1.11 = {
+		holder = sakalgovernor30
+		government = feudal_government
+	}
+	6610.1.11 = {
+		holder = sakalgovernor31
+	}
+	6632.1.11 = {
+		holder = sakalgovernor32
+	}
+	6698.1.11 = {
+		holder = sakalgovernor33
+	}
+	6737.1.11 = {
+		holder = sakalgovernor34
+	}
+	6791.1.11 = {
+		holder = sakalgovernor35
+	}
+	6821.1.11 = {
+		holder = sakalgovernor36
+		change_development_level = 6
+	}
+	6885.1.11 = {
+		holder = sakalgovernor37
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linekawuan13
+		liege = k_narak
+	}
+	6905.9.24 = {
+		holder = linekawuan16
+	}
+	6944.8.15 = { # Dies in Gondor-Jelut war
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Karrani Rump State established after Gondor-Jelut War
+		holder = linedesarrhan34
+		liege = 0
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+	7950.1.11 = {
+		holder = lineofigiderag1
+	}
+	7980.9.22 = {
+		holder = lineofigiderag2
+	}
+	8027.5.24 = {
+		holder = lineofigiderag3
+	}
+	8048.6.9 = {
+		holder = lineofigiderag7
+	}
+	8074.6.9 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 6
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana7a1 # Aniri_i_k
+		liege = d_ramlond
+	}
+	8292.3.13 = {
+		holder = lineofnatana7a2 # Ailuk
+	}
+	8312.3.13 = {
+		holder = lineofnatana7a1b1 # Akhubar
+	}
+	8333.9.17 = {
+		holder = lineofnatana7a1b2 # Akubarh
+	}
+
+	8521.1.11 = {
+		holder = lineizrissas5 # Aksel
+	}
+	8552.12.13 = {
+		holder = lineizrissas6 # Tiljad
+	}
+	8581.2.11 = {
+		holder = lineizrissas15 # O_O_latarh
+	}
+	8608.5.12 = {
+		holder = lineizrissas17 # Kuan
+	}
+	8634.2.27 = {
+		holder = lineizrissas19 # Yozirh
+	}
+}
+
+## Duchy of Kes Aluk
+d_kes_aluk = {
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = linekarzhan3 #Za_a_latko
+	}
+	6614.1.14 = {
+		holder = linekarzhan7 #Dobarruadish
+	}
+	6635.12.22 = {
+		holder = linekarzhan9 #Mirre_e_no
+	}
+	6663.5.11 = {
+		holder = linekarzhan11 #Qo_o_lo_o_nka_a_n
+	}
+	6668.8.27 = {
+		holder = linekarzhan13
+	}
+	6672.10.7 = {
+		holder = linekarzhan15
+	}
+	6686.2.21 = {
+		holder = linekarzhan18 #Brayko
+	}
+	6710.12.26 = {
+		holder = linekarzhan20 #Tarri
+	}
+	6754.6.26 = {
+		holder = linekarzhan23
+	}
+	6773.8.23 = {
+		holder = linekarzhan29
+	}
+	6801.3.27 = { # Arani tribes seize Kes Âluk from native Karrani
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = lineluazhar1 #Quaba_a_li
+		liege = k_narak
+	}
+	6846.4.10 = {
+		holder = lineluazhar3 #Ozo
+	}
+	6878.5.10 = {
+		holder = lineluazhar6 #Sa_a_mirh
+	}
+	6898.5.7 = { # Jelut Conquest
+		name = d_kes_aluk
+		holder = linekawuan13
+		liege = k_narak
+	}
+	6905.9.24 = {
+		holder = linekawuan16
+	}
+	6944.8.15 = { # Dies in Gondor-Jelut war
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7040.2.14 = {
+		holder = 0
+		liege = 0
+	}
+
+	8063.7.8 = {
+		holder = lineofnatana1 #Natana
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana11 #Milye_e_nko
+	}
+	8305.2.12 = {
+		holder = lineofnatana13 #Gyorruad
+	}
+	8401.1.24 = {
+		holder = lineofmisrakim1 #Misrak
+	}
+	8461.12.22 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+	}
+	8478.1.14 = { # Seized by Vassals
+		holder = lineofozhomin3 #Raduji
+	}
+	8478.7.10 = {
+		holder = lineofozhomin6 #Safar
+	}
+	8513.2.27 = {
+		holder = lineofozhomin8 #Borgha_a_l
+	}
+	8539.2.10 = {
+		holder = lineofozhomin14 #Bilagho
+	}
+	8539.2.19 = {
+		holder = lineofozhomin16 #Zhajik
+	}
+	8605.6.16 = {
+		holder = lineofozhomin24 #Boa_a_n
+	}
+	8627.12.27 = {
+		holder = lineofozhomin26 #Za_a_latko
+	}
+	8644.5.5 = {
+		holder = lineofozhomin28 #Ruadova_a_n
+	}
+}
+c_aluk = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+		government = feudal_government
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = linekarzhan3 #Za_a_latko
+	}
+	6614.1.14 = {
+		holder = linekarzhan7 #Dobarruadish
+	}
+	6635.12.22 = {
+		holder = linekarzhan9 #Mirre_e_no
+	}
+	6663.5.11 = {
+		holder = linekarzhan11 #Qo_o_lo_o_nka_a_n
+	}
+	6668.8.27 = {
+		holder = linekarzhan13
+	}
+	6672.10.7 = {
+		holder = linekarzhan15
+	}
+	6686.2.21 = {
+		holder = linekarzhan18 #Brayko
+	}
+	6710.12.26 = {
+		holder = linekarzhan20 #Tarri
+	}
+	6754.6.26 = {
+		holder = linekarzhan23
+	}
+	6773.8.23 = {
+		holder = linekarzhan29
+	}
+	6801.3.27 = { # Arani tribes seize Kes Âluk from native Karrani
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = lineluazhar1 #Quaba_a_li
+		liege = k_narak
+	}
+	6846.4.10 = {
+		holder = lineluazhar3 #Ozo
+	}
+	6878.5.10 = {
+		holder = lineluazhar6 #Sa_a_mirh
+		change_development_level = 5
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linekawuan13
+		liege = k_narak
+	}
+	6905.9.24 = {
+		holder = linekawuan16
+	}
+	6944.8.15 = { # Dies in Gondor-Jelut war
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7950.1.11 = {
+		holder = lineofmasgavassin1
+	}
+	7963.9.3 = {
+		holder = lineofmasgavassin5
+	}
+	7998.11.5 = {
+		holder = lineofmasgavassin6
+	}
+	8027.10.3 = {
+		holder = lineofmasgavassin11
+	}
+	8047.1.14 = {
+		holder = lineofmasgavassin18
+	}
+	8100.3.6 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 5
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana11 #Milye_e_nko
+	}
+	8305.2.12 = {
+		holder = lineofnatana13 #Gyorruad
+	}
+	8401.1.24 = {
+		holder = lineofmisrakim1 #Misrak
+		change_development_level = 4
+	}
+	8461.12.22 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+	}
+	8478.1.14 = { # Seized by Vassals
+		holder = lineofozhomin3 #Raduji
+	}
+	8478.7.10 = {
+		holder = lineofozhomin6 #Safar
+	}
+	8513.2.27 = {
+		holder = lineofozhomin8 #Borgha_a_l
+	}
+	8539.2.10 = {
+		holder = lineofozhomin14 #Bilagho
+	}
+	8539.2.19 = {
+		holder = lineofozhomin16 #Zhajik
+	}
+	8605.6.16 = {
+		holder = lineofozhomin24 #Boa_a_n
+	}
+	8627.12.27 = {
+		holder = lineofozhomin26 #Za_a_latko
+	}
+	8644.5.5 = {
+		holder = lineofozhomin28 #Ruadova_a_n
+	}
+}
+c_zaynen = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+		government = feudal_government
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = linekarzhan3 #Za_a_latko
+	}
+	6614.1.14 = {
+		holder = linekarzhan7 #Dobarruadish
+	}
+	6635.12.22 = {
+		holder = linekarzhan9 #Mirre_e_no
+	}
+	6663.5.11 = {
+		holder = linekarzhan11 #Qo_o_lo_o_nka_a_n
+	}
+	6668.8.27 = {
+		holder = linekarzhan13
+	}
+	6672.10.7 = {
+		holder = linekarzhan15
+	}
+	6686.2.21 = {
+		holder = linekarzhan18 #Brayko
+	}
+	6710.12.26 = {
+		holder = linekarzhan20 #Tarri
+	}
+	6754.6.26 = {
+		holder = linekarzhan23
+	}
+	6773.8.23 = {
+		holder = linekarzhan29
+	}
+	6801.3.27 = { # Arani tribes seize Kes Âluk from native Karrani
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = lineluazhar1 #Quaba_a_li
+		liege = k_narak
+	}
+	6846.4.10 = {
+		holder = lineluazhar3 #Ozo
+	}
+	6878.5.10 = {
+		holder = lineluazhar6 #Sa_a_mirh
+		change_development_level = 6
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linekawuan13
+		liege = k_narak
+	}
+	6905.9.24 = {
+		holder = linekawuan16
+	}
+	6944.8.15 = { # Dies in Gondor-Jelut war
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7950.1.11 = {
+		holder = lineofyerrag1
+	}
+	7971.3.3 = {
+		holder = lineofyerrag2
+	}
+	8021.9.3 = {
+		holder = lineofyerrag3
+	}
+	8052.9.27 = {
+		holder = lineofyerrag9
+	}
+	8073.7.8 = {
+		holder = lineofyerrag7
+	}
+	8081.8.9 = {
+		holder = lineofyerrag15
+	}
+	8136.9.11 = {
+		holder = lineofhuagos1 #Huagos
+		change_development_level = 8
+	}
+	8203.1.10 = {
+		holder = lineofhuagos3 #Bogo
+	}
+	8242.11.5 = {
+		holder = lineofhuagos5 #Reta
+	}
+	8261.2.25 = { # Long winter start date ruler
+		holder = lineofhuagos7 #Sa_a_lavisa
+		liege = e_haradwaith
+	}
+	8309.4.10 = {
+		holder = lineofhuagos9 #Pe_e_nharh
+	}
+	8383.1.4 = {
+		holder = lineofozhomin1 #Ozho
+		change_development_level = 6
+	}
+	8444.7.24 = {
+		holder = lineofozhomin3 #Raduji
+	}
+	8478.7.10 = {
+		holder = lineofozhomin6 #Safar
+	}
+	8513.2.27 = {
+		holder = lineofozhomin8 #Borgha_a_l
+	}
+	8539.2.10 = {
+		holder = lineofozhomin14 #Bilagho
+	}
+	8539.2.19 = {
+		holder = lineofozhomin16 #Zhajik
+	}
+	8605.6.16 = {
+		holder = lineofozhomin24 #Boa_a_n
+	}
+	8627.12.27 = {
+		holder = lineofozhomin26 #Za_a_latko
+	}
+	8644.5.5 = {
+		holder = lineofozhomin28 #Ruadova_a_n
+	}
+}
+c_zakik = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6469.6.8 = { # Some Nobles from Umbar flee to the desert
+		holder = lineumbar19
+		government = feudal_government
+	}
+	6548.12.8 = { # Adunaic Exiles siege Umbar
+		holder = linekarzhan3 #Za_a_latko
+	}
+	6614.1.14 = {
+		holder = linekarzhan7 #Dobarruadish
+	}
+	6635.12.22 = {
+		holder = linekarzhan9 #Mirre_e_no
+	}
+	6663.5.11 = {
+		holder = linekarzhan11 #Qo_o_lo_o_nka_a_n
+	}
+	6668.8.27 = {
+		holder = linekarzhan13
+	}
+	6672.10.7 = {
+		holder = linekarzhan15
+	}
+	6686.2.21 = {
+		holder = linekarzhan18 #Brayko
+	}
+	6710.12.26 = {
+		holder = linekarzhan20 #Tarri
+	}
+	6754.6.26 = {
+		holder = linekarzhan23
+	}
+	6773.8.23 = {
+		holder = linekarzhan29
+	}
+	6801.3.27 = { # Arani tribes seize Kes Âluk from native Karrani
+		holder = linetijit5 #Ma_a_na_a_n
+	}
+	6825.5.13 = { # Kes Âluk retaken from Arani, Uhurro is crowned King of Kârna
+		holder = lineluazhar1 #Quaba_a_li
+	}
+	6846.4.10 = {
+		holder = lineluazhar3 #Ozo
+	}
+	6878.5.10 = {
+		holder = lineluazhar6 #Sa_a_mirh
+		change_development_level = 4
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linekawuan13
+		liege = k_narak
+	}
+	6905.9.24 = {
+		holder = linekawuan16
+	}
+	6944.8.15 = { # Dies in Gondor-Jelut war
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7950.1.11 = {
+		holder = lineofyerrag1
+	}
+	7971.3.3 = {
+		holder = lineofyerrag2
+	}
+	8021.9.3 = {
+		holder = lineofyerrag3
+	}
+	8052.9.27 = {
+		holder = lineofyerrag9
+	}
+	8073.7.8 = {
+		holder = lineofyerrag7
+	}
+	8081.8.9 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 5
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana43 #Desa
+		liege = d_kes_aluk
+	}
+	8326.12.26 = {
+		holder = lineofnatana45 #Pakirh
+	}
+	8420.4.27 = {
+		holder = lineofisakin0 #Isak
+		liege = 0
+		change_development_level = 4
+	}
+	8463.2.19 = {
+		holder = lineofisakin1 #Isak
+	}
+	8520.3.9 = {
+		holder = lineofisakin3 #Pinak
+	}
+	8528.9.9 = {
+		holder = lineofisakin5 #Jargize_e_n
+	}
+	8548.4.21 = {
+		holder = lineofozhomin16 #Zhajik
+	}
+	8605.6.16 = {
+		holder = lineofozhomin24 #Boa_a_n
+	}
+	8627.12.27 = {
+		holder = lineofozhomin26 #Za_a_latko
+	}
+	8644.5.5 = {
+		holder = lineofozhomin28 #Ruadova_a_n
+	}
+}
+
+## Duchy of Kes Karrak ##
+d_kes_karrak = {
+	# Umbarean Vassal Kings
+	6283.8.13 = {
+		holder = linenarghan1 #Pakirh
+	}
+	6360.11.11 = {
+		holder = linenarghan3 #Pe_e_nharh
+	}
+	6372.2.8 = {
+		holder = linenarghan5 #Vauk
+	}
+	6393.12.16 = {
+		holder = linenarghan8 #Ra_a_nko
+	}
+	6420.2.7 = {
+		holder = linenarghan11 #Ima_a_n
+	}
+	6447.11.7 = {
+		holder = linenarghan13 #Pravak
+	}
+	6456.6.24 = {
+		holder = linenarghan16 #Zasarra
+	}
+	# Gondorian Tributary period
+	6465.9.17 = {
+		holder = linenarghan26 #Zayd
+	}
+	6474.10.20 = {
+		holder = linenarghan30 #Quado_o_mearh
+	}
+	6494.4.25 = {
+		holder = linenarghan32
+	}
+	6500.9.25 = {
+		holder = linenarghan34
+	}
+	6545.8.25 = { # Umbarean Exiles seize Kes Karrak
+		holder = 0
+	}
+
+	# Gondorian Tributary Dukes
+	6549.2.15 = { # Takes charge of her people
+		holder = linedarrhan1
+	}
+	6653.5.6 = {
+		holder = linedarrhan3 #Isak
+	}
+	6711.10.8 = {
+		holder = linedarrhan6 #Asu_u_ma_a_ni
+	}
+	6716.7.11 = {
+		holder = linedarrhan9 #Saut
+	}
+	6779.1.7 = {
+		holder = linedarrhan11 #Uhurro
+	}
+	6801.1.11 = {
+		holder = linedarrhan18 #Zirrinko
+	}
+	6820.8.7 = {
+		holder = linedesarrhan1 #Uhurro
+	}
+	6855.3.4 = {
+		holder = linedesarrhan4 #Uhurro
+	}
+	6886.2.15 = {
+		holder = linedesarrhan6 #Akubarh
+	}
+	6890.4.13 = {
+		holder = linedesarrhan8 #Su_u_luadahn
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linejelut1 #Kuan
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_murraz }
+		}
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+	7040.2.14 = {
+		holder = 0
+	}
+
+	7350.1.11 = {
+		holder = linezhajomin1 #Da_a_mir
+	}
+	7381.7.22 = {
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7553.12.15 = {
+		holder = linezhajomin13 #Fejas
+	}
+	7605.7.20 = {
+		holder = linezhajomin15 #Tabu
+	}
+	7636.3.20 = {
+		holder = linezhajomin17 #Radofa_a_n
+	}
+	7648.2.27 = {
+		holder = 0
+	}
+	8420.1.11 = {
+		holder = linemelenkoud1 # Ptolemee
+	}
+	8450.1.11 = {
+		holder = linemelenkoud2 # Agdun
+	}
+	8489.1.11 = {
+		holder = linemelenkoud3 # Kenan
+	}
+	8529.1.11 = {
+		holder = linemelenkoud4 # Mezwar
+	}
+	8549.1.11 = {
+		holder = linemelenkoud5 # Gildun
+	}
+	8580.1.11 = {
+		holder = linemelenkoud12 # Lasim
+	}
+	8602.1.11 = {
+		holder = linemelenkoud14 # Ruadova_a_n
+	}
+	8659.12.19 = {
+		holder = linemelenkoud16 # Boa_a_n
+	}
+}
+c_karagmir = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Umbarean Vassal Kings
+	6283.8.13 = {
+		holder = linenarghan1 #Pakirh
+		government = feudal_government
+	}
+	6360.11.11 = {
+		holder = linenarghan3 #Pe_e_nharh
+	}
+	6372.2.8 = {
+		holder = linenarghan5 #Vauk
+	}
+	6393.12.16 = {
+		holder = linenarghan8 #Ra_a_nko
+	}
+	6420.2.7 = {
+		holder = linenarghan11 #Ima_a_n
+	}
+	6447.11.7 = {
+		holder = linenarghan13 #Pravak
+	}
+	6456.6.24 = {
+		holder = linenarghan16 #Zasarra
+	}
+	# Gondorian Tributary period
+	6465.9.17 = {
+		holder = linenarghan26 #Zayd
+	}
+	6474.10.20 = {
+		holder = linenarghan30 #Quado_o_mearh
+	}
+	6494.4.25 = {
+		holder = linenarghan32
+	}
+	6500.9.25 = {
+		holder = linenarghan34
+	}
+	#5045.8.25 = { # Umbarean Exiles seize Kes Karrak
+
+	# Gondorian Tributary Dukes
+	6549.2.15 = { # Takes charge of her people
+		holder = linedarrhan1
+	}
+	6653.5.6 = {
+		holder = linedarrhan3 #Isak
+	}
+	6711.10.8 = {
+		holder = linedarrhan6 #Asu_u_ma_a_ni
+	}
+	6716.7.11 = {
+		holder = linedarrhan9 #Saut
+	}
+	6779.1.7 = {
+		holder = linedarrhan11 #Uhurro
+	}
+	6801.1.11 = {
+		holder = linedarrhan18 #Zirrinko
+	}
+	6820.8.7 = {
+		holder = linedesarrhan1 #Uhurro
+	}
+	6855.3.4 = {
+		holder = linedesarrhan4 #Uhurro
+		change_development_level = 9
+	}
+	6886.2.15 = {
+		holder = linedesarrhan6 #Akubarh
+	}
+	6890.4.13 = {
+		holder = linedesarrhan8 #Su_u_luadahn
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linedesarrhan21
+		liege = k_narak
+	}
+	6909.5.7 = {
+		holder = linedesarrhan31
+	}
+	6919.6.14 = {
+		holder = linedesarrhan34
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+	7950.1.11 = {
+		holder = lineofqarsatig2
+	}
+	7976.1.21 = {
+		holder = lineofqarsatig3
+	}
+	8015.11.28 = {
+		holder = lineofqarsatig4
+	}
+	8047.1.21 = {
+		holder = lineofqarsatig6
+	}
+	8085.5.18 = {
+		holder = lineofqarsatig8
+	}
+	8094.5.7 = {
+		holder = lineofqarsatig13
+	}
+	8122.10.27 = {
+		holder = lineofqarsatig20
+	}
+	8164.9.27 = {
+		holder = lineofsuabel1 #Suabe_e_l
+		change_development_level = 6
+	}
+	8207.4.6 = {
+		holder = lineofsuabel3 #Isa_a_lin
+	}
+	8228.5.14 = { # Long winter start date ruler
+		holder = lineofsuabel5 #Vese_e_lko
+	}
+	8291.2.14 = {
+		holder = lineofsuabel7 #Zae
+	}
+	8305.5.22 = {
+		holder = lineofsuabel9 #Qa_a_lfa_a_n
+	}
+	8432.1.11 = {
+		holder = lineaglarbalak1 # Aglarbal
+		change_development_level = 8
+	}
+	8473.1.11 = {
+		holder = lineaglarbalak2 # Isildûr
+	}
+	8498.1.11 = {
+		holder = lineaglarbalak3 # Ârukhûrân
+	}
+	8530.1.11 = {
+		holder = lineaglarbalak4 # Nâloân
+		government = feudal_government
+		liege = k_umbar
+	}
+	8552.1.11 = {
+		holder = lineaglarbalak6 #Sapazûr
+	}
+	8563.9.12 = {
+		liege = d_kes_karrak
+	}
+	8569.1.11 = {
+		holder = lineaglarbalak12 #Abatâryk
+	}
+	8601.8.26 = {
+		holder = lineaglarbalak14 #Sapazûr
+	}
+	8643.11.19 = {
+		holder = lineaglarbalak16 #Balkumagâ
+	}
+}
+c_murraz = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Umbarean Vassal Kings
+	6283.8.13 = {
+		holder = linenarghan1 #Pakirh
+		government = feudal_government
+	}
+	6360.11.11 = {
+		holder = linenarghan3 #Pe_e_nharh
+	}
+	6372.2.8 = {
+		holder = linenarghan5 #Vauk
+	}
+	6393.12.16 = {
+		holder = linenarghan8 #Ra_a_nko
+	}
+	6420.2.7 = {
+		holder = linenarghan11 #Ima_a_n
+	}
+	6447.11.7 = {
+		holder = linenarghan13 #Pravak
+	}
+	6456.6.24 = {
+		holder = linenarghan16 #Zasarra
+	}
+	# Gondorian Tributary period
+	6465.9.17 = {
+		holder = linenarghan26 #Zayd
+	}
+	6474.10.20 = {
+		holder = linenarghan30 #Quado_o_mearh
+	}
+	6494.4.25 = {
+		holder = linenarghan32
+	}
+	6500.9.25 = {
+		holder = linenarghan34
+	}
+	#5045.8.25 = { # Umbarean Exiles seize Kes Karrak
+
+	# Gondorian Tributary Dukes
+	6549.2.15 = { # Takes charge of her people
+		holder = linedarrhan1
+	}
+	6653.5.6 = {
+		holder = linedarrhan3 #Isak
+	}
+	6711.10.8 = {
+		holder = linedarrhan6 #Asu_u_ma_a_ni
+	}
+	6716.7.11 = {
+		holder = linedarrhan9 #Saut
+	}
+	6779.1.7 = {
+		holder = linedarrhan11 #Uhurro
+	}
+	6801.1.11 = {
+		holder = linedarrhan18 #Zirrinko
+	}
+	6820.8.7 = {
+		holder = linedesarrhan1 #Uhurro
+	}
+	6855.3.4 = {
+		holder = linedesarrhan4 #Uhurro
+		change_development_level = 8
+	}
+	6886.2.15 = {
+		holder = linedesarrhan6 #Akubarh
+	}
+	6890.4.13 = {
+		holder = linedesarrhan8 #Su_u_luadahn
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linedesarrhan21
+		liege = k_narak
+	}
+	6909.5.7 = {
+		holder = linedesarrhan31
+	}
+	6919.6.14 = {
+		holder = linedesarrhan34
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+	7350.1.11 = {
+		holder = linezhajomin1 #Da_a_mir
+	}
+	7381.7.22 = {
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7553.12.15 = {
+		holder = linezhajomin13 #Fejas
+	}
+	7605.7.20 = {
+		holder = linezhajomin15 #Tabu
+	}
+	7636.3.20 = {
+		holder = linezhajomin17 #Radofa_a_n
+	}
+	7950.1.11 = {
+		holder = lineofsarbig1
+	}
+	7960.12.14 = {
+		holder = lineofsarbig4
+	}
+	7995.8.22 = {
+		holder = lineofsarbig5
+	}
+	8009.12.28 = {
+		holder = lineofsarbig9
+	}
+	8072.7.19 = {
+		holder = lineofsarbig10
+	}
+	8073.3.19 = {
+		holder = lineofsarbig13
+	}
+	8111.4.5 = {
+		holder = lineofsarbig18
+	}
+	8149.2.22 = {
+		holder = lineofsuabel1 #Suabe_e_l
+		change_development_level = 6
+	}
+	8207.4.6 = {
+		holder = lineofsuabel3 #Isa_a_lin
+	}
+	8228.5.14 = { # Long winter start date ruer
+		holder = lineofsuabel5 #Vese_e_lko
+	}
+	8291.2.14 = {
+		holder = lineofsuabel7 #Zae
+	}
+	8305.5.22 = {
+		holder = lineofsuabel9 #Qa_a_lfa_a_n
+	}
+	8420.1.11 = {
+		holder = linemelenkoud1 # Ptolemee
+	}
+	8450.1.11 = {
+		holder = linemelenkoud2 # Agdun
+	}
+	8489.1.11 = {
+		holder = linemelenkoud3 # Kenan
+	}
+	8529.1.11 = {
+		holder = linemelenkoud4 # Mezwar
+	}
+	8549.1.11 = {
+		holder = linemelenkoud5 # Gildun
+	}
+	8580.1.11 = {
+		holder = linemelenkoud12 # Lasim
+	}
+	8602.1.11 = {
+		holder = linemelenkoud14 # Ruadova_a_n
+	}
+	8659.12.19 = {
+		holder = linemelenkoud16 # Boa_a_n
+	}
+}
+c_zerrak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Umbarean Vassal Kings
+	6283.8.13 = {
+		holder = linenarghan1 #Pakirh
+		government = feudal_government
+	}
+	6360.11.11 = {
+		holder = linenarghan3 #Pe_e_nharh
+	}
+	6372.2.8 = {
+		holder = linenarghan5 #Vauk
+	}
+	6393.12.16 = {
+		holder = linenarghan8 #Ra_a_nko
+	}
+	6420.2.7 = {
+		holder = linenarghan11 #Ima_a_n
+	}
+	6447.11.7 = {
+		holder = linenarghan13 #Pravak
+	}
+	6456.6.24 = {
+		holder = linenarghan16 #Zasarra
+	}
+	# Gondorian Tributary period
+	6465.9.17 = {
+		holder = linenarghan26 #Zayd
+	}
+	6474.10.20 = {
+		holder = linenarghan30 #Quado_o_mearh
+	}
+	6494.4.25 = {
+		holder = linenarghan32
+	}
+	6500.9.25 = {
+		holder = linenarghan34
+	}
+	#5045.8.25 = { # Umbarean Exiles seize Kes Karrak
+
+	# Gondorian Tributary Dukes
+	6549.2.15 = { # Takes charge of her people
+		holder = linedarrhan1
+	}
+	6653.5.6 = {
+		holder = linedarrhan3 #Isak
+	}
+	6711.10.8 = {
+		holder = linedarrhan6 #Asu_u_ma_a_ni
+	}
+	6716.7.11 = {
+		holder = linedarrhan9 #Saut
+	}
+	6779.1.7 = {
+		holder = linedarrhan11 #Uhurro
+	}
+	6801.1.11 = {
+		holder = linedarrhan18 #Zirrinko
+	}
+	6820.8.7 = {
+		holder = linedesarrhan1 #Uhurro
+	}
+	6855.3.4 = {
+		holder = linedesarrhan4 #Uhurro
+		change_development_level = 5
+	}
+	6886.2.15 = {
+		holder = linedesarrhan6 #Akubarh
+	}
+	6890.4.13 = {
+		holder = linedesarrhan8 #Su_u_luadahn
+	}
+	6898.5.7 = { # Jelut Conquest
+		holder = linedesarrhan21
+		liege = k_narak
+	}
+	6909.5.7 = {
+		holder = linedesarrhan31
+	}
+	6919.6.14 = {
+		holder = linedesarrhan34
+	}
+	6984.8.11 = {
+		holder = linedesarrhan36
+	}
+	7350.1.11 = {
+		holder = linezhajomin1 #Da_a_mir
+	}
+	7381.7.22 = {
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7553.12.15 = {
+		holder = linezhajomin13 #Fejas
+	}
+	7605.7.20 = {
+		holder = linezhajomin15 #Tabu
+	}
+	7636.3.20 = {
+		holder = linezhajomin17 #Radofa_a_n
+	}
+	7950.1.11 = {
+		holder = lineofubruag1
+	}
+	7980.7.12 = {
+		holder = lineofubruag2
+	}
+	8020.10.5 = {
+		holder = lineofubruag3
+	}
+	8034.11.20 = {
+		holder = lineofubruag8
+	}
+	8058.3.24 = {
+		holder = lineofnatana1 #Natana
+		change_development_level = 4
+	}
+	8133.10.26 = {
+		holder = lineofnatana3 #Asu_u_ma_a_ni
+	}
+	8143.2.15 = {
+		holder = lineofnatana5 #Ve_e_luado
+	}
+	8221.6.11 = {
+		holder = lineofnatana7 #Quado_o_mearh
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofnatana55 #Nurru
+		liege = d_kes_aluk
+	}
+	8330.10.28 = {
+		holder = lineofnatana57 #Yela
+	}
+	8420.1.11 = {
+		holder = linemelenkoud1 # Ptolemee
+	}
+	8450.1.11 = {
+		holder = linemelenkoud2 # Agdun
+	}
+	8489.1.11 = {
+		holder = linemelenkoud3 # Kenan
+	}
+	8529.1.11 = {
+		holder = linemelenkoud4 # Mezwar
+	}
+	8549.1.11 = {
+		holder = linemelenkoud5 # Gildun
+	}
+	8580.1.11 = {
+		holder = linemelenkoud12 # Lasim
+	}
+	8602.1.11 = {
+		holder = linemelenkoud14 # Ruadova_a_n
+	}
+	8659.12.19 = {
+		holder = linemelenkoud16 # Boa_a_n
+	}
+}

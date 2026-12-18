@@ -1,0 +1,10870 @@
+﻿#################################
+#################################
+########## STIFFBEARDS ##########
+#################################
+#################################
+
+### In order:
+#
+# Line of Thúlin the Swift
+# Line of Thúlinul Murthûnin ~ second line of Thúlin that establishes in Murthûnin
+# Line of Dharâm ~ Holders of the iron rich hold of Kheled-dûm
+# House of Rathkh-Biraimzirî
+
+################################
+### Line of Thúlin the Swift ###
+################################
+
+lineofthulinI = { # Thúlin the Swift, born and died in the years of the Trees
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	# Base stats assigned through lotr_posthistory_effects because character dies during Years of the Trees
+	diplomacy = 0
+	martial = 0
+	stewardship = 0
+	intrigue = 0
+	learning = 0
+	prowess = 0
+
+	trait = education_stewardship_5
+	trait = dwarf_father
+	trait = depressed_genetic
+
+	1050.1.15 = {
+		birth = yes
+		give_nickname = nick_the_swift_dwarf
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	1150.3.15 = {
+		add_spouse = lineofthulinIwife
+	}
+
+	1200.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinIwife = { # Born and died in the years of the Trees
+	name = Dhishe_e_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	trait = honest
+	trait = humble
+	trait = temperate
+
+	trait = education_diplomacy_2
+
+	1060.2.8 = {
+		birth = yes
+	}
+
+	1159.3.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0a = { # Born and died in the years of the Trees
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thuan_son_of_thulin_I_dna
+
+	father = lineofthulinI
+	mother = lineofthulinIwife
+
+	trait = humble
+	trait = honest
+	trait = impatient
+
+	trait = education_stewardship_2
+	trait = lifestyle_miner
+
+	1121.3.3 = {
+		birth = yes
+	}
+
+	1178.4.3 = {
+		death = { death_reason = death_mining_accident }
+	}
+}
+
+lineofthulin0abrother = { # Born and died in the years of the Trees
+	name = Tha_a_maka_a_
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinI
+	mother = lineofthulinIwife
+
+	trait = calm
+	trait = generous
+	trait = forgiving
+
+	trait = education_diplomacy_4
+
+	1129.3.6 = {
+		birth = yes
+	}
+
+	1150.3.15 = {
+		add_spouse = lineofthulin0b
+	}
+
+	1300.5.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0b = { # Born and died in the years of the Trees
+	name = Khlea_a_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	trait = arrogant
+	trait = lazy
+	trait = vengeful
+
+	trait = education_learning_1
+
+	1156.3.19 = {
+		birth = yes
+	}
+
+	1282.5.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0c = { # Born and died in the years of the Trees
+	name = Thara_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin0abrother
+	mother = lineofthulin0b
+
+	trait = brave
+	trait = honest
+	trait = patient
+
+	trait = education_martial_2
+
+	1199.4.17 = {
+		birth = yes
+	}
+
+	1318.6.15 = {
+		add_spouse = lineofthulin0d
+	}
+
+	1450.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0cbrother = { # Born and died in the years of the Trees
+	name = Thala_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thalan_of_kheled_dum_dna
+
+	father = lineofthulin0abrother
+	mother = lineofthulin0b
+
+	trait = wrathful
+	trait = ambitious
+	trait = cynical
+
+	trait = education_learning_3
+	trait = lifestyle_miner
+
+	1203.4.19 = {
+		birth = yes
+	}
+
+	1318.6.15 = {
+		add_spouse = lineofthulin0c1
+	}
+
+	1340.7.21 = { # Stiffbeard prince dies in events leading up to the War of Iron
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofthulin0c1 = { # Born and died in the years of the Trees
+	name = Ondri_i_n
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	trait = patient
+	trait = lazy
+	trait = wrathful
+
+	trait = education_stewardship_2
+
+	1212.4.22 = {
+		birth = yes
+	}
+
+	1454.8.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0c2 = { # Born in the years of the Trees
+	name = Thara_a_th
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin0cbrother
+	mother = lineofthulin0c1
+
+	trait = ambitious
+	trait = vengeful
+	trait = gregarious
+
+	trait = education_diplomacy_3
+
+	1319.6.17 = {
+		birth = yes
+	}
+
+	1767.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0d = { # Born and died in the years of the Trees
+	name = Arizha
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	trait = wrathful
+	trait = ambitious
+	trait = cynical
+
+	trait = education_stewardship_3
+
+	1203.4.19 = {
+		birth = yes
+	}
+
+	1451.8.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0e = { # Born and died in the years of the Trees
+	name = Throme_e_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin0c
+	mother = lineofthulin0d
+
+	trait = brave
+	trait = gregarious
+	trait = deceitful
+
+	trait = education_intrigue_1
+
+	1339.7.20 = {
+		birth = yes
+	}
+
+	1609.3.20 = {
+		add_spouse = lineofthulin0f
+	}
+
+	1779.7.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin0f = {
+	name = D_ama
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	trait = honest
+	trait = humble
+	trait = temperate
+
+	trait = education_diplomacy_3
+
+	1339.7.19 = {
+		birth = yes
+	}
+
+	1756.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin1 = {
+	name = Khodid
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin0e
+	mother = lineofthulin0f
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	1631.8.23 = {
+		birth = yes
+	}
+
+	1788.9.12 = {
+		add_spouse = lineofthulin2
+	}
+
+	1843.10.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin2 = {
+	name = Be_e_gh
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = zealous
+	trait = craven
+	trait = callous
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 6
+	intrigue = 2
+	learning = 5
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	1771.10.24 = {
+		birth = yes
+	}
+
+	1998.1.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin3 = {
+	name = Dhru_u_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin1
+	mother = lineofthulin2
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = paranoid
+	trait = humble
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 5
+	intrigue = 10
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	1842.2.22 = {
+		birth = yes
+		effect = {
+			add_character_flag = historically_conceived_dorfdad # Much more likely to sire dwarven father
+		}
+	}
+
+	1925.6.5 = {
+		add_spouse = lineofthulin4
+	}
+
+	2044.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin4 = {
+	name = D_ama
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 3
+	intrigue = 2
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_2
+
+	1845.9.9 = {
+		birth = yes
+	}
+
+	2038.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinII = { # Thulin II
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	father = lineofthulin3
+	mother = lineofthulin4
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	trait = education_diplomacy_4
+	trait = family_first
+	trait = dwarf_father
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	1964.7.4 = {
+		birth = yes
+		give_nickname = nick_the_prolific_thulin_II
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	2067.6.25 = {
+		trait = depressed_genetic
+	}
+
+	2076.9.13 = {
+		add_spouse = lineofthulin6
+	}
+
+	2266.5.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin6 = {
+	name = Varhal
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = gluttonous
+	trait = vengeful
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 5
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	2002.1.5 = {
+		birth = yes
+	}
+
+	2227.3.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin7 = {
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thuan_I_son_of_thulin_II_dna
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = deceitful
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	2083.3.3 = {
+		birth = yes
+	}
+
+	2154.11.19 = {
+		add_spouse = lineofthulin8
+	}
+
+	2307.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin8 = {
+	name = Anzruth
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = calm
+	trait = vengeful
+	trait = shy
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_intrigue_4
+
+	2085.9.1 = {
+		birth = yes
+	}
+
+	2345.6.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin9 = {
+	name = Kwa_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin7
+	mother = lineofthulin8
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 1
+	intrigue = 4
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_2
+
+	2173.11.28 = {
+		birth = yes
+	}
+
+	2303.1.18 = {
+		add_spouse = lineofthulin10
+	}
+
+	2396.5.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin10 = {
+	name = Lhyi_i_n
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = deceitful
+	trait = trusting
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 3
+
+	trait = education_stewardship_3
+
+	2174.6.26 = {
+		birth = yes
+	}
+
+	2422.8.17 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofthulin11 = {
+	name = Khurubra
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin7
+	mother = lineofthulin8
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = generous
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 2
+	intrigue = 5
+	learning = 2
+	prowess = 8
+
+	trait = education_intrigue_1
+
+	2176.6.28 = {
+		birth = yes
+	}
+
+	2234.7.5 = {
+		add_spouse = lineofthulin12
+	}
+
+	2397.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin12 = {
+	name = Ulthuzha
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = temperate
+	trait = lazy
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 2
+	intrigue = 2
+	learning = 3
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	2177.7.2 = {
+		birth = yes
+	}
+
+	2448.6.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin13 = {
+	name = Azzan
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin7
+	mother = lineofthulin8
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = craven
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 5
+	intrigue = 6
+	learning = 7
+	prowess = 4
+
+	trait = education_martial_2
+
+	2191.11.18 = {
+		birth = yes
+	}
+
+	2402.4.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin14 = {
+	name = Vharta_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = chaste
+	trait = arrogant
+
+	trait = cannot_marry
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 10
+	prowess = 3
+
+	trait = education_learning_1
+
+	2099.4.18 = {
+		birth = yes
+	}
+
+	2292.6.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin15 = {
+	name = Vakhreven
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = generous
+	trait = paranoid
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 5
+	intrigue = 11
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	2103.2.5 = {
+		birth = yes
+	}
+
+	2343.2.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin16 = {
+	name = Thanu_u_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thanul_brother_of_thulin_II_dna
+
+	father = lineofthulin3
+	mother = lineofthulin4
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = honest
+	trait = generous
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 4
+	intrigue = 6
+	learning = 7
+	prowess = 4
+
+	trait = education_learning_2
+
+	1976.1.23 = {
+		birth = yes
+	}
+
+	2057.5.2 = {
+		add_spouse = lineofthulin17
+	}
+
+	2087.6.25 = {
+		death = { death_reason = death_crushed }
+	}
+}
+
+lineofthulin17 = {
+	name = Nazonith
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = ambitious
+	trait = humble
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 4
+	intrigue = 3
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_3
+
+	1979.9.10 = {
+		birth = yes
+	}
+
+	2257.12.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin18 = {
+	name = Songhu_u_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = calm
+	trait = gluttonous
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 2
+	intrigue = 3
+	learning = 1
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	2125.6.24 = {
+		birth = yes
+	}
+
+	2310.12.2 = {
+		add_spouse = lineofthulin19
+	}
+
+	2376.2.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin19 = {
+	name = Neiven
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = temperate
+	trait = vengeful
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 2
+	intrigue = 6
+	learning = 5
+	prowess = 1
+
+	trait = education_diplomacy_2
+
+	2145.8.10 = {
+		birth = yes
+	}
+
+	2424.11.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin20 = {
+	name = Bai_i_s
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin18
+	mother = lineofthulin19
+
+	sexuality = asexual
+
+	trait = trusting
+	trait = patient
+	trait = generous
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 4
+	intrigue = 8
+	learning = 2
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	2322.2.1 = {
+		birth = yes
+	}
+
+	2576.10.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin21 = {
+	name = Hargrai
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin7
+	mother = lineofthulin8
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = callous
+	trait = honest
+
+	diplomacy = 4
+	martial = 9
+	stewardship = 3
+	intrigue = 4
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_2
+
+	2162.3.16 = {
+		birth = yes
+	}
+
+	2381.8.24 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+lineofthulin22 = {
+	name = Dhara_a_m
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = cynical
+	trait = arbitrary
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 2
+	intrigue = 6
+	learning = 5
+	prowess = 5
+
+	trait = education_martial_1
+
+	2132.7.18 = {
+		birth = yes
+	}
+
+	2300.11.2 = {
+		add_spouse = lineofthulin22wife
+	}
+
+	2418.12.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin22wife = {
+	name = Dhara_a_m
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = temperate
+	trait = honest
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 2
+	intrigue = 6
+	learning = 5
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	2132.7.18 = {
+		birth = yes
+	}
+
+	2418.12.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin24 = {
+	name = Hwe_e_n
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin18
+	mother = lineofthulin19
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	2325.2.27 = {
+		birth = yes
+	}
+
+	2577.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin25 = {
+	name = Khami_i_s
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin18
+	mother = lineofthulin19
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = zealous
+	trait = honest
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 7
+	prowess = 4
+
+	trait = education_learning_4
+	trait = cannot_marry
+
+	2332.7.13 = {
+		birth = yes
+	}
+
+	2577.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin26 = {
+	name = Rhanzi_i_
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin22
+	mother = lineofthulin22wife
+
+	sexuality = asexual
+
+	trait = gluttonous
+	trait = lazy
+	trait = content
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 7
+	prowess = 4
+
+	trait = education_martial_2
+	trait = cannot_marry
+
+	2312.7.13 = {
+		birth = yes
+	}
+
+	2545.6.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin37 = {
+	name = Oran
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin9
+	mother = lineofthulin10
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = temperate
+	trait = generous
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 3
+	intrigue = 3
+	learning = 5
+	prowess = 3
+
+	trait = education_learning_4
+
+	2307.4.10 = {
+		birth = yes
+	}
+
+	2359.3.3 = {
+		add_spouse = lineofthulin38
+	}
+
+	2559.3.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin38 = {
+	name = Khurini
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = temperate
+	trait = lazy
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 2
+	intrigue = 2
+	learning = 3
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	2342.5.10 = {
+		birth = yes
+	}
+
+	2550.3.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin39 = {
+	name = Wha_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin37
+	mother = lineofthulin38
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = craven
+	trait = gregarious
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 5
+	intrigue = 8
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	2501.11.18 = {
+		birth = yes
+	}
+
+	2592.8.1 = {
+		add_spouse = lineofthulin40
+	}
+
+	2680.8.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin40 = {
+	name = Khurini
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = chaste
+	trait = arrogant
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 10
+	prowess = 3
+
+	trait = education_learning_1
+
+	2501.12.11 = {
+		birth = yes
+	}
+
+	2742.5.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin41 = {
+	name = Ia_a_x
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin39
+	mother = lineofthulin40
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = generous
+	trait = paranoid
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 10
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_3
+
+	2626.7.16 = {
+		birth = yes
+	}
+
+	2795.1.1 = {
+		add_spouse = lineofthulin42
+	}
+
+	2886.5.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin42 = {
+	name = Khora_a_i
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = trusting
+	trait = generous
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 7
+
+	trait = education_stewardship_2
+
+	2626.1.19 = {
+		birth = yes
+	}
+
+	2828.12.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin43 = {
+	name = Khorthu_u_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin41
+	mother = lineofthulin42
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = ambitious
+	trait = humble
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	2810.2.2 = {
+		birth = yes
+		effect = {
+			add_character_flag = historically_conceived_dorfdad # Much more likely to sire dwarven father
+		}
+	}
+
+	2885.10.5 = {
+		add_spouse = lineofthulin44
+	}
+
+	3083.5.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin44 = {
+	name = Kho_o_d
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = callous
+	trait = calm
+
+	diplomacy = 1
+	martial = 7
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_1
+
+	2808.6.12 = {
+		birth = yes
+	}
+
+	3103.1.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinIII = { # Thulin III
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	father = lineofthulin43
+	mother = lineofthulin44
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_4
+	trait = dwarf_father
+	trait = unyielding_defender
+
+	2892.1.21 = {
+		birth = yes
+		give_nickname = nick_the_steadfast_thulin_III
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	3092.9.7 = {
+		add_spouse = lineofthulin46
+	}
+
+	3174.3.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin46 = {
+	name = Phei_i_t
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = sadistic
+	trait = trusting
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_4
+
+	2970.12.20 = {
+		birth = yes
+	}
+
+	3277.11.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin47 = {
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinIII
+	mother = lineofthulin46
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = content
+	trait = greedy
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	3095.8.7 = {
+		birth = yes
+	}
+
+	3209.6.4 = {
+		add_spouse = lineofthulin48
+	}
+
+	3321.11.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin47a = {
+	name = Hu_u_rm
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinIII
+	mother = lineofthulin46
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = honest
+	trait = wrathful
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_martial_3
+
+	3099.11.16 = {
+		birth = yes
+	}
+
+	3343.10.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin47b = {
+	name = Dhru_u_s
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinIII
+	mother = lineofthulin46
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = generous
+	trait = forgiving
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	3108.8.7 = {
+		birth = yes
+	}
+
+	3354.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin48 = {
+	name = O_O_lani_i_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = callous
+	trait = cynical
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 2
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	3095.10.16 = {
+		birth = yes
+	}
+
+	3324.10.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin49 = {
+	name = Azev
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin47
+	mother = lineofthulin48
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = honest
+	trait = temperate
+
+	diplomacy = 3
+	martial = 9
+	stewardship = 6
+	intrigue = 6
+	learning = 7
+	prowess = 7
+
+	trait = education_martial_2
+
+	3232.12.20 = {
+		birth = yes
+	}
+
+	3377.6.4 = {
+		add_spouse = lineofthulin50
+	}
+
+	3387.1.20 = {
+		death = { death_reason = death_murder }
+	}
+}
+
+lineofthulin50 = {
+	name = Sakhal
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = generous
+	trait = brave
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 4
+
+	trait = education_intrigue_3
+
+	3232.1.11 = {
+		birth = yes
+	}
+
+	3440.8.23 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+lineofthulin51 = {
+	name = Nikath
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin49
+	mother = lineofthulin50
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = vengeful
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 3
+	intrigue = 7
+	learning = 5
+	prowess = 4
+
+	trait = education_intrigue_2
+
+	3385.9.3 = {
+		birth = yes
+	}
+
+	3431.5.27 = {
+		add_spouse = lineofthulin52
+	}
+
+	3686.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin52 = {
+	name = Vra_a_ngi
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = compassionate
+	trait = honest
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 3
+	learning = 3
+	prowess = 1
+
+	trait = education_diplomacy_3
+
+	3386.7.20 = {
+		birth = yes
+	}
+
+	3661.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin53 = {
+	name = Bhalri_i_m
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin51
+	mother = lineofthulin52
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = trusting
+	trait = impatient
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_intrigue_1
+
+	3503.11.22 = {
+		birth = yes
+	}
+
+	3561.11.2 = {
+		add_spouse = lineofthulin54
+	}
+
+	3810.2.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin54 = {
+	name = Khomoi_i_m
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = diligent
+	trait = compassionate
+	trait = chaste
+
+	diplomacy = 9
+	martial = 6
+	stewardship = 5
+	intrigue = 8
+	learning = 4
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	3506.7.23 = {
+		birth = yes
+	}
+
+	3715.4.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin55 = {
+	name = Taroven
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin53
+	mother = lineofthulin54
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = vengeful
+	trait = honest
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 3
+	intrigue = 2
+	learning = 7
+	prowess = 3
+
+	trait = education_learning_3
+
+	3608.7.6 = {
+		birth = yes
+	}
+
+	3791.4.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin56 = { # Receives the Stiffbeard Ring of Power
+	name = Whoma_a_r
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = whomar_I_dna
+
+	father = lineofthulin53
+	mother = lineofthulin54
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = shy
+	trait = temperate
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 3
+	intrigue = 5
+	learning = 2
+	prowess = 6
+
+	trait = education_intrigue_1
+
+	3632.10.13 = {
+		birth = yes
+	}
+
+	3754.7.17 = {
+		add_spouse = lineofthulin57
+	}
+
+	3910.6.5 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+lineofthulin57 = {
+	name = Vazenith
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = content
+	trait = sadistic
+
+	diplomacy = 4
+	martial = 1
+	stewardship = 4
+	intrigue = 4
+	learning = 5
+	prowess = 8
+
+	trait = education_learning_4
+
+	3633.11.8 = {
+		birth = yes
+	}
+
+	3846.12.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin58 = {
+	name = Khundai
+	female = yes
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin53
+	mother = lineofthulin54
+
+	sexuality = heterosexual
+
+	trait = vengeful
+	trait = content
+	trait = sadistic
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 5
+	intrigue = 3
+	learning = 3
+	prowess = 1
+
+	trait = education_diplomacy_4
+
+	3640.6.25 = {
+		birth = yes
+	}
+
+	3799.12.12 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofthulin59 = {
+	name = O_O_vathar
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin56
+	mother = lineofthulin57
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	3762.2.7 = {
+		birth = yes
+	}
+
+	3829.11.23 = {
+		add_spouse = lineofthulin60
+	}
+
+	4062.11.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin60 = {
+	name = Rhani_i_t
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = zealous
+	trait = craven
+	trait = callous
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 6
+	intrigue = 2
+	learning = 5
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	3812.7.23 = {
+		birth = yes
+	}
+
+	4081.12.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin61 = {
+	name = Nazrog
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin59
+	mother = lineofthulin60
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = paranoid
+	trait = humble
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 5
+	intrigue = 10
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	3954.6.10 = {
+		birth = yes
+	}
+
+	4090.12.22 = {
+		add_spouse = lineofthulin62
+	}
+
+	4166.6.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin62 = {
+	name = Dhruni_i_n
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 3
+	intrigue = 2
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_2
+
+	3956.12.24 = {
+		birth = yes
+	}
+
+	4142.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin63 = {
+	name = U_U_sriev
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin61
+	mother = lineofthulin62
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = lustful
+	trait = just
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_3
+
+	4125.11.15 = {
+		birth = yes
+	}
+
+	4170.2.21 = {
+		add_spouse = lineofthulin64
+	}
+
+	4326.2.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin64 = {
+	name = Ulthuzha
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = gluttonous
+	trait = vengeful
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 5
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	4125.5.27 = {
+		birth = yes
+	}
+
+	4417.5.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin65 = {
+	name = Lu_u_thku
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin63
+	mother = lineofthulin64
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = deceitful
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	4195.3.25 = {
+		birth = yes
+	}
+
+	4260.3.28 = {
+		add_spouse = lineofthulin66
+	}
+
+	4446.6.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin66 = {
+	name = Raizha_a_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = calm
+	trait = vengeful
+	trait = shy
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_intrigue_4
+
+	4195.4.13 = {
+		birth = yes
+	}
+
+	4471.9.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin67 = {
+	name = Khurubra
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin65
+	mother = lineofthulin66
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 1
+	intrigue = 4
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_2
+
+	4308.12.10 = {
+		birth = yes
+	}
+
+	4389.8.23 = {
+		add_spouse = lineofthulin68
+	}
+
+	4589.10.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin68 = {
+	name = O_O_vaizha
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = deceitful
+	trait = trusting
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 3
+
+	trait = education_stewardship_3
+
+	4307.3.7 = {
+		birth = yes
+	}
+
+	4473.2.27 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofthulin69 = {
+	name = Ste_e_
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin67
+	mother = lineofthulin68
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = generous
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 2
+	intrigue = 5
+	learning = 2
+	prowess = 8
+
+	trait = education_intrigue_1
+
+	4408.12.12 = {
+		birth = yes
+		effect = {
+			add_character_flag = historically_conceived_dorfdad # Much more likely to sire dwarven father
+		}
+	}
+
+	4500.4.25 = {
+		add_spouse = lineofthulin70
+	}
+
+	4674.6.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin70 = {
+	name = Pe_e_ka
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = temperate
+	trait = lazy
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 2
+	intrigue = 2
+	learning = 3
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	4409.10.12 = {
+		birth = yes
+	}
+
+	4701.5.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinIV = { # Thulin IV
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	father = lineofthulin69
+	mother = lineofthulin70
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_stewardship_4
+	trait = dwarf_father
+	trait = avaricious
+
+	4575.6.19 = {
+		birth = yes
+		effect = {
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	4633.10.4 = {
+		add_spouse = lineofthulin72
+	}
+
+	4853.5.19 = {
+		trait = burned
+		add_trait_xp = {
+			trait = burned
+			value = trait_third_level
+		}
+		give_nickname = nick_the_charred_thulin_IV
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+		death = { death_reason = death_dragon }
+	}
+}
+
+lineofthulin72 = {
+	name = Rhani_i_t
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = chaste
+	trait = arrogant
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 10
+	prowess = 3
+
+	trait = education_learning_1
+
+	4576.6.6 = {
+		birth = yes
+	}
+
+	4871.10.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin73 = {
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinIV
+	mother = lineofthulin72
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = generous
+	trait = paranoid
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 10
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_3
+
+	4698.12.20 = {
+		birth = yes
+	}
+
+	4780.2.28 = {
+		add_spouse = lineofthulin74
+	}
+
+	5001.7.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin74 = {
+	name = Babu_u_la_a_n
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = trusting
+	trait = generous
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 7
+
+	trait = education_stewardship_2
+
+	4701.11.6 = {
+		birth = yes
+	}
+
+	4914.12.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin75 = {
+	name = O_O_van
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = ovan_grandson_of_thulin_IV_dna
+
+	father = lineofthulin73
+	mother = lineofthulin74
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = ambitious
+	trait = humble
+
+	trait = twin
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	4785.8.25 = {
+		birth = yes
+	}
+
+	4925.12.11 = {
+		add_spouse = lineofthulin76
+	}
+
+	5005.10.27 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofthulin75a = {
+	name = O_O_rag
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = orag_grandson_of_thulin_IV_dna
+
+	father = lineofthulin73
+	mother = lineofthulin74
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = vengeful
+	trait = just
+
+	trait = twin
+	trait = loyal
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 3
+	intrigue = 3
+	learning = 3
+	prowess = 8
+
+	trait = education_martial_4
+
+	4785.8.25 = {
+		birth = yes
+	}
+
+	4855.8.25 = {
+		trait = cannot_marry
+	}
+
+	5065.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin76 = {
+	name = Omini
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = callous
+	trait = calm
+
+	diplomacy = 1
+	martial = 7
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_1
+
+	4817.4.18 = {
+		birth = yes
+	}
+
+	5012.8.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin77 = {
+	name = Zor
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin75
+	mother = lineofthulin76
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = ambitious
+	trait = gregarious
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 7
+	intrigue = 6
+	learning = 2
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	4957.2.2 = {
+		birth = yes
+	}
+
+	5100.1.26 = {
+		add_spouse = lineofthulin78
+	}
+
+	5230.7.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin78 = {
+	name = Vangaril
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = sadistic
+	trait = trusting
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_4
+
+	4957.7.8 = {
+		birth = yes
+	}
+
+	5163.10.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin79 = {
+	name = Ya_a_rkh
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin77
+	mother = lineofthulin78
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = content
+	trait = greedy
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	5111.2.4 = {
+		birth = yes
+	}
+
+	5160.12.18 = {
+		add_spouse = lineofthulin80
+	}
+
+	5351.3.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin80 = {
+	name = Uli_i_s
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = callous
+	trait = cynical
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 2
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	5112.7.24 = {
+		birth = yes
+	}
+
+	5391.6.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin81 = {
+	name = Alau_u_ph
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin79
+	mother = lineofthulin80
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = honest
+	trait = temperate
+
+	diplomacy = 3
+	martial = 9
+	stewardship = 6
+	intrigue = 6
+	learning = 7
+	prowess = 7
+
+	trait = education_martial_2
+
+	5246.4.22 = {
+		birth = yes
+	}
+
+	5313.1.15 = {
+		add_spouse = lineofthulin82
+	}
+
+	5378.11.12 = {
+		death = { death_reason = death_murder }
+	}
+}
+
+lineofthulin82 = {
+	name = Druha_a_r
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = generous
+	trait = brave
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 4
+
+	trait = education_intrigue_3
+
+	5245.2.7 = {
+		birth = yes
+	}
+
+	5482.1.18 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+lineofthulin83 = {
+	name = Balkha_a_
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin81
+	mother = lineofthulin82
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = vengeful
+	trait = stubborn
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 3
+	intrigue = 7
+	learning = 5
+	prowess = 4
+
+	trait = education_intrigue_2
+
+	5334.8.22 = {
+		birth = yes
+	}
+
+	5431.11.25 = {
+		add_spouse = lineofthulin84
+	}
+
+	5526.11.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin84 = {
+	name = Oldahal
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = compassionate
+	trait = honest
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 3
+	learning = 3
+	prowess = 1
+
+	trait = education_diplomacy_3
+
+	5335.6.13 = {
+		birth = yes
+	}
+
+	5521.1.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin85 = {
+	name = Mhura_a_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin83
+	mother = lineofthulin84
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = trusting
+	trait = impatient
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_intrigue_1
+
+	5479.3.28 = {
+		birth = yes
+	}
+
+	5536.3.18 = {
+		add_spouse = lineofthulin86
+	}
+
+	5677.11.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin86 = {
+	name = Mashad
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = diligent
+	trait = compassionate
+	trait = chaste
+
+	diplomacy = 9
+	martial = 6
+	stewardship = 5
+	intrigue = 8
+	learning = 4
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	5479.8.12 = {
+		birth = yes
+	}
+
+	5693.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin87 = {
+	name = Harva_a_l
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin85
+	mother = lineofthulin86
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = shy
+	trait = temperate
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 3
+	intrigue = 5
+	learning = 2
+	prowess = 6
+
+	trait = education_intrigue_1
+
+	5616.6.17 = {
+		birth = yes
+	}
+
+	5755.12.19 = {
+		add_spouse = lineofthulin88
+	}
+
+	5865.8.27 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+lineofthulin88 = {
+	name = Luthrai
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = content
+	trait = sadistic
+
+	diplomacy = 4
+	martial = 1
+	stewardship = 4
+	intrigue = 4
+	learning = 5
+	prowess = 8
+
+	trait = education_learning_4
+
+	5613.12.16 = {
+		birth = yes
+	}
+
+	5908.5.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin89 = {
+	name = Va_a_rlog
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin87
+	mother = lineofthulin88
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = sadistic
+	trait = diligent
+
+	diplomacy = 5
+	martial = 9
+	stewardship = 4
+	intrigue = 2
+	learning = 6
+	prowess = 3
+
+	trait = education_martial_2
+
+	5776.10.2 = {
+		birth = yes
+	}
+
+	5830.7.13 = {
+		add_spouse = lineofthulin90
+	}
+
+	6045.4.3 = {
+		death = { death_reason = death_attempted_treatment }
+	}
+}
+
+lineofthulin90 = {
+	name = Thara_a_th
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = compassionate
+	trait = temperate
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 4
+	intrigue = 5
+	learning = 1
+	prowess = 2
+
+	trait = education_martial_2
+
+	5813.7.14 = {
+		birth = yes
+	}
+
+	6034.7.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin91 = {
+	name = Tha_a_maka_a_
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin89
+	mother = lineofthulin90
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = greedy
+	trait = lustful
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 6
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_stewardship_4
+
+	5924.4.26 = {
+		birth = yes
+		effect = {
+			add_character_flag = historically_conceived_dorfdad # Much more likely to sire dwarven father
+		}
+	}
+
+	5990.5.24 = {
+		add_spouse = lineofthulin92
+	}
+
+	6106.1.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin92 = {
+	name = Phri_i_d
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = cynical
+	trait = compassionate
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 4
+	intrigue = 5
+	learning = 6
+	prowess = 6
+
+	trait = education_martial_4
+
+	5924.1.14 = {
+		birth = yes
+	}
+
+	6221.11.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinV = { # Thulin V
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	father = lineofthulin91
+	mother = lineofthulin92
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_diplomacy_5
+	trait = dwarf_father
+	trait = diplomat
+
+	6092.11.14 = {
+		birth = yes
+		effect = {
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	6192.8.16 = {
+		add_spouse = lineofthulin94
+	}
+
+	6376.1.19 = {
+		give_nickname = nick_the_pragmatic_thulin_V
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6396.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin94 = {
+	name = Othazha
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = shy
+	trait = greedy
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 2
+	intrigue = 7
+	learning = 5
+	prowess = 7
+
+	trait = education_intrigue_3
+
+	6089.6.16 = {
+		birth = yes
+	}
+
+	6288.9.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin95 = {
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulinV
+	mother = lineofthulin94
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = ambitious
+	trait = lazy
+
+	diplomacy = 7
+	martial = 10
+	stewardship = 3
+	intrigue = 5
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_2
+
+	6196.5.26 = {
+		birth = yes
+	}
+
+	6303.10.20 = {
+		add_spouse = lineofthulin96
+	}
+
+	6437.6.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin96 = {
+	name = Baltarid
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = wrathful
+	trait = ambitious
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 3
+	intrigue = 7
+	learning = 3
+	prowess = 9
+
+	trait = education_intrigue_2
+
+	6199.7.16 = {
+		birth = yes
+	}
+
+	6487.7.12 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+lineofthulin97 = {
+	name = Adhara_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin95
+	mother = lineofthulin96
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = humble
+	trait = arbitrary
+
+	diplomacy = 1
+	martial = 7
+	stewardship = 1
+	intrigue = 3
+	learning = 3
+	prowess = 5
+
+	trait = education_martial_2
+
+	6359.7.11 = {
+		birth = yes
+	}
+
+	6436.1.21 = {
+		add_spouse = lineofthulin98
+	}
+
+	6615.6.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin98 = {
+	name = Daurith
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = diligent
+	trait = craven
+
+	diplomacy = 6
+	martial = 2
+	stewardship = 2
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	6357.4.15 = {
+		birth = yes
+	}
+
+	6568.3.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin99 = {
+	name = O_O_davith
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin97
+	mother = lineofthulin98
+
+	sexuality = heterosexual
+
+	trait = arrogant
+	trait = wrathful
+	trait = callous
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 7
+	intrigue = 5
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	6444.7.15 = {
+		birth = yes
+	}
+
+	6613.1.1 = {
+		add_spouse = lineofthulin100
+	}
+
+	6623.1.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin100 = {
+	name = Khionet
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = gregarious
+	trait = deceitful
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 5
+	intrigue = 4
+	learning = 3
+	prowess = 4
+
+	trait = education_stewardship_2
+
+	6441.2.11 = {
+		birth = yes
+	}
+
+	6710.3.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin101 = {
+	name = Varid
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin99
+	mother = lineofthulin100
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = temperate
+	trait = fickle
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 4
+	learning = 5
+	prowess = 3
+
+	trait = education_diplomacy_4
+
+	6618.6.1 = {
+		birth = yes
+	}
+
+	6753.6.9 = {
+		add_spouse = lineofthulin102
+	}
+
+	6795.10.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin102 = {
+	name = Khionan
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = shy
+	trait = craven
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 3
+	intrigue = 5
+	learning = 4
+	prowess = 1
+
+	trait = education_martial_3
+
+	6621.2.13 = {
+		birth = yes
+	}
+
+	6908.4.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin103 = {
+	name = Babhu_u_ta
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofthulin101
+	mother = lineofthulin102
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = patient
+	trait = content
+
+	diplomacy = 8
+	martial = 6
+	stewardship = 6
+	intrigue = 3
+	learning = 2
+	prowess = 4
+
+	trait = education_diplomacy_1
+
+	6771.10.7 = {
+		birth = yes
+	}
+
+	6931.2.12 = {
+		add_spouse = lineofthulin104
+	}
+
+	6978.7.11 = {
+		death = { death_reason = death_crushed }
+	}
+}
+
+lineofthulin104 = {
+	name = Oriven
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = patient
+	trait = paranoid
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 6
+	intrigue = 3
+	learning = 2
+	prowess = 6
+
+	trait = education_martial_1
+
+	6768.2.7 = {
+		birth = yes
+	}
+
+	7051.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin105 = {
+	name = Shirra_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = shirran_dna
+
+	father = lineofthulin103
+	mother = lineofthulin104
+
+	sexuality = homosexual
+
+	trait = content
+	trait = fickle
+	trait = arrogant
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 1
+	intrigue = 9
+	learning = 5
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	6951.9.16 = {
+		birth = yes
+	}
+
+	7057.6.1 = {
+		add_spouse = lineofthulin106
+	}
+
+	7206.12.27 = {
+		trait = burned
+		death = { death_reason = death_dragon }
+	}
+}
+
+lineofthulin106 = {
+	name = Dhemi_i_s
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = patient
+	trait = vengeful
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 3
+	intrigue = 2
+	learning = 6
+	prowess = 7
+
+	trait = education_learning_2
+
+	6951.6.18 = {
+		birth = yes
+	}
+
+	7195.10.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin107 = {
+	name = Verakh
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulin105
+	mother = lineofthulin106
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = paranoid
+	trait = stubborn
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 6
+	intrigue = 6
+	learning = 3
+	prowess = 9
+
+	trait = education_diplomacy_2
+
+	7129.5.3 = {
+		birth = yes
+	}
+
+	7233.12.25 = {
+		add_spouse = lineofthulin108
+	}
+
+	7317.1.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin108 = {
+	name = Baluril
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = cynical
+	trait = wrathful
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 7
+	intrigue = 6
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_4
+
+	7130.10.17 = {
+		birth = yes
+	}
+
+	7393.6.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin109 = {
+	name = Kho_o_nebra
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulin107
+	mother = lineofthulin108
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = calm
+	trait = craven
+
+	diplomacy = 9
+	martial = 1
+	stewardship = 5
+	intrigue = 9
+	learning = 2
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	7295.6.5 = {
+		birth = yes
+		effect = {
+			add_character_flag = historically_conceived_dorfdad # Much more likely to sire dwarven father
+		}
+	}
+
+	7346.1.22 = {
+		add_spouse = lineofthulin110
+	}
+
+	7567.6.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin110 = {
+	name = Sonkho_o_
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = just
+	trait = ambitious
+
+	diplomacy = 1
+	martial = 8
+	stewardship = 4
+	intrigue = 6
+	learning = 2
+	prowess = 1
+
+	trait = education_martial_4
+
+	7294.11.20 = {
+		birth = yes
+	}
+
+	7517.11.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulinVI = { # Thulin VI
+	name = Th_ulin
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = thulin_dna
+
+	father = lineofthulin109
+	mother = lineofthulin110
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_4
+	trait = dwarf_father
+	trait = organizer
+	trait = depressed_genetic
+
+	7475.9.9 = {
+		birth = yes
+		give_nickname = nick_the_forlorn_thulin_VI
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+			lotr_set_signature_weapon_history_effect = { WEAPON = flag:longaxe }
+		}
+	}
+
+	7618.1.11 = {
+		add_spouse = lineofthulin112
+	}
+
+	7770.4.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin112 = {
+	name = Azesha
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = stubborn
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 5
+	intrigue = 6
+	learning = 2
+	prowess = 2
+
+	trait = education_martial_2
+
+	7474.11.26 = {
+		birth = yes
+	}
+
+	7713.8.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin113 = {
+	name = Thua_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = thuan_V_dna
+
+	father = lineofthulinVI
+	mother = lineofthulin112
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = cynical
+	trait = honest
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 4
+	intrigue = 3
+	learning = 4
+	prowess = 3
+
+	trait = education_diplomacy_2
+
+	7657.5.13 = {
+		birth = yes
+	}
+
+	7762.2.18 = {
+		add_spouse = lineofthulin114
+	}
+
+	7922.5.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin113a = {
+	name = Lakhi_i_r
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulinVI
+	mother = lineofthulin112
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = greedy
+	trait = brave
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 4
+	intrigue = 3
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_2
+
+	7666.1.18 = {
+		birth = yes
+	}
+
+	7916.7.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin114 = {
+	name = Baluril
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = deceitful
+	trait = diligent
+
+	diplomacy = 1
+	martial = 4
+	stewardship = 8
+	intrigue = 2
+	learning = 6
+	prowess = 2
+
+	trait = education_stewardship_3
+
+	7659.9.25 = {
+		birth = yes
+	}
+
+	7858.5.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin115 = {
+	name = Whoma_a_r
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = whomar_II_dna
+
+	father = lineofthulin113
+	mother = lineofthulin114
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = shy
+	trait = zealous
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 2
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_2
+
+	7785.5.28 = {
+		birth = yes
+	}
+
+	7891.3.13 = {
+		add_spouse = lineofthulin116
+	}
+
+	8005.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin115a = {
+	name = Vharta_a_n
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulin113
+	mother = lineofthulin114
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = gregarious
+	trait = trusting
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 2
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_2
+
+	7785.5.28 = {
+		birth = yes
+	}
+
+	7891.3.13 = {
+		add_spouse = lineofthulin116
+	}
+
+	8005.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin115b = {
+	name = Vhu_u_r
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulin113
+	mother = lineofthulin114
+
+	sexuality = heterosexual
+
+	trait = arrogant
+	trait = ambitious
+	trait = gluttonous
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 2
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_2
+
+	7785.5.28 = {
+		birth = yes
+	}
+
+	7891.3.13 = {
+		add_spouse = lineofthulin116
+	}
+
+	8005.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin116 = {
+	name = Verangi
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = patient
+	trait = shy
+
+	diplomacy = 9
+	martial = 7
+	stewardship = 2
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_diplomacy_3
+
+	7788.12.22 = {
+		birth = yes
+	}
+
+	8008.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin117 = {
+	name = Thu_u_nin
+
+	dynasty = dynasty_thulin
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofthulin115
+	mother = lineofthulin116
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = fickle
+	trait = wrathful
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 6
+	intrigue = 8
+	learning = 3
+	prowess = 3
+
+	trait = education_intrigue_3
+
+	7965.6.15 = {
+		birth = yes
+	}
+
+	8072.7.22 = {
+		add_spouse = lineofthulin118
+	}
+
+	8208.11.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthulin118 = {
+	name = Mhateshe_e_
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = gluttonous
+	trait = vengeful
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 4
+	intrigue = 5
+	learning = 5
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	7965.12.15 = {
+		birth = yes
+	}
+
+	8256.9.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+#######################
+### Line of Hevdrok ###
+#######################
+
+lineofhevdrok = { # Hevdrok, the Hero
+	name = Hevdrok
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 4
+	intrigue = 7
+	learning = 4
+	prowess = 8
+
+	trait = patient
+	trait = stubborn
+	trait = brave
+
+	trait = education_martial_3
+	trait = maimed
+	trait = aggressive_attacker
+
+	3756.5.21 = {
+		birth = yes
+		dynasty = dynasty_hevdrok
+		give_nickname = nick_the_hero_hevdrok
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	3907.6.3 = {
+		trait = burned
+		death = { death_reason = death_dragon }
+	}
+}
+
+###################################
+### House of Thúlinul Murthûnin ###
+###################################
+
+secondlineofthulin1 = {
+	name = Thu_u_nin
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	dna = thunin_I_son_of_thulin_II_dna
+
+	father = lineofthulinII
+	mother = lineofthulin6
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = honest
+	trait = temperate
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 8
+	intrigue = 7
+	learning = 5
+	prowess = 8
+
+	trait = education_stewardship_4
+
+	2140.5.14 = {
+		birth = yes
+	}
+
+	2220.11.2 = {
+		add_spouse = secondlineofthulin2
+	}
+
+	2398.4.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin2 = {
+	name = Dhara_a_m
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = wrathful
+	trait = arbitrary
+
+	diplomacy = 6
+	martial = 3
+	stewardship = 2
+	intrigue = 5
+	learning = 5
+	prowess = 5
+
+	trait = education_diplomacy_3
+
+	2132.7.18 = {
+		birth = yes
+	}
+
+	2418.12.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin3 = {
+	name = Thu_u_nin
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin1
+	mother = secondlineofthulin2
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = diligent
+	trait = zealous
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 7
+	prowess = 4
+
+	trait = education_learning_1
+	trait = cannot_marry
+
+	2232.7.13 = {
+		birth = yes
+	}
+
+	2321.9.12 = {
+		add_spouse = secondlineofthulin4
+	}
+
+	2517.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin4 = {
+	name = Hurnen
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = temperate
+	trait = humble
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 2
+	learning = 7
+	prowess = 4
+
+	trait = education_learning_1
+
+	2232.7.13 = {
+		birth = yes
+	}
+
+	2517.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin5 = {
+	name = Bhormu_u_l
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin1
+	mother = secondlineofthulin2
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = just
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 6
+	intrigue = 2
+	learning = 4
+	prowess = 4
+
+	trait = education_stewardship_3
+
+	2301.8.10 = {
+		birth = yes
+	}
+
+	2537.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin6 = {
+	name = Thu_u_nin
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin3
+	mother = secondlineofthulin4
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = paranoid
+	trait = humble
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 5
+	intrigue = 10
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	2425.6.20 = {
+		birth = yes
+	}
+
+	2515.9.28 = {
+		add_spouse = secondlineofthulin7
+	}
+
+	2691.11.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin7 = {
+	name = Khonenith
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = humble
+	trait = wrathful
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 3
+	intrigue = 2
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_2
+
+	2477.10.13 = {
+		birth = yes
+	}
+
+	2761.8.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin8 = {
+	name = Thu_u_nin
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin6
+	mother = secondlineofthulin7
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = lustful
+	trait = just
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_3
+
+	2644.11.21 = {
+		birth = yes
+	}
+
+	2726.11.8 = {
+		add_spouse = secondlineofthulin9
+	}
+
+	2938.10.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin9 = {
+	name = Kashal
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = gluttonous
+	trait = vengeful
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 5
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	2645.5.22 = {
+		birth = yes
+	}
+
+	2926.11.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin10 = {
+	name = Thu_u_nin
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin8
+	mother = secondlineofthulin9
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = deceitful
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	2816.5.18 = {
+		birth = yes
+	}
+
+	2894.5.10 = {
+		add_spouse = secondlineofthulin11
+	}
+
+	3109.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin11 = {
+	name = Drani_i_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = calm
+	trait = vengeful
+	trait = shy
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_intrigue_4
+
+	2712.10.10 = {
+		birth = yes
+	}
+
+	2934.7.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin12 = {
+	name = Khomo_o_n
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin8
+	mother = secondlineofthulin9
+
+	sexuality = heterosexual
+
+	trait = arrogant
+	trait = wrathful
+	trait = vengeful
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 3
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	2832.8.20 = {
+		birth = yes
+	}
+
+	2924.5.10 = {
+		add_spouse = secondlineofthulin13
+	}
+
+	3119.1.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin13 = {
+	name = Khuri_i_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = bisexual
+
+	trait = lustful
+	trait = gluttonous
+	trait = greedy
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_intrigue_4
+
+	2897.9.10 = {
+		birth = yes
+	}
+
+	3159.7.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin14 = {
+	name = Tukrai
+	female = yes
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin10
+	mother = secondlineofthulin11
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = deceitful
+	trait = trusting
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 3
+
+	trait = education_stewardship_3
+
+	2934.6.21 = {
+		birth = yes
+	}
+
+	3204.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+secondlineofthulin15 = {
+	name = Hu_u_rm
+	female = yes
+
+	dynasty_house = house_thulin_murthunin
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = secondlineofthulin12
+	mother = secondlineofthulin13
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 1
+	intrigue = 4
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_2
+
+	2929.2.14 = {
+		birth = yes
+	}
+
+	3184.8.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+######################
+### Line of Dharâm ###
+######################
+
+lineofdharam1 = {
+	name = Dhara_a_m
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = zealous
+	trait = trusting
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 5
+	intrigue = 2
+	learning = 2
+	prowess = 8
+
+	trait = education_martial_2
+
+	1503.12.26 = {
+		birth = yes
+	}
+
+	1603.2.24 = {
+		add_spouse = lineofthulin0c2
+	}
+
+	1728.8.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam3 = {
+	name = Nazog
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam1
+	mother = lineofthulin0c2
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = diligent
+	trait = compassionate
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 5
+	intrigue = 8
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_3
+
+	1631.8.13 = {
+		birth = yes
+	}
+
+	1788.12.10 = {
+		add_spouse = lineofdharam4
+	}
+
+	1928.2.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam4 = {
+	name = Laidan
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = ambitious
+	trait = forgiving
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 4
+	learning = 4
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	1664.12.5 = {
+		birth = yes
+	}
+
+	1874.1.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam5 = {
+	name = Tha_a_nselo_o_
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam3
+	mother = lineofdharam4
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = humble
+	trait = stubborn
+
+	diplomacy = 1
+	martial = 7
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 3
+
+	trait = education_martial_3
+
+	1822.7.4 = {
+		birth = yes
+	}
+
+	1946.6.15 = {
+		add_spouse = lineofdharam6
+	}
+
+	2087.10.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam6 = {
+	name = Ovala
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = asexual
+
+	trait = compassionate
+	trait = cynical
+	trait = paranoid
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 6
+	intrigue = 4
+	learning = 4
+	prowess = 7
+
+	trait = education_diplomacy_4
+
+	1819.10.8 = {
+		birth = yes
+	}
+
+	2071.6.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam7 = {
+	name = Akul
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam5
+	mother = lineofdharam6
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = chaste
+	trait = brave
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	1980.3.27 = {
+		birth = yes
+	}
+
+	2048.6.15 = {
+		add_spouse = lineofdharam8
+	}
+
+	2196.6.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam8 = {
+	name = Shakaven
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = stubborn
+	trait = forgiving
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 5
+
+	trait = education_diplomacy_4
+
+	1983.11.2 = {
+		birth = yes
+	}
+
+	2222.5.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam9 = {
+	name = Arkish
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam7
+	mother = lineofdharam8
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = wrathful
+	trait = trusting
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 1
+	intrigue = 9
+	learning = 5
+	prowess = 4
+
+	trait = education_intrigue_2
+
+	2066.12.7 = {
+		birth = yes
+	}
+
+	2206.6.28 = {
+		add_spouse = lineofdharam10
+	}
+
+	2270.9.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam10 = {
+	name = Tha_a_niki_i_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = zealous
+	trait = ambitious
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 2
+	intrigue = 3
+	learning = 4
+	prowess = 7
+
+	trait = education_martial_3
+
+	2069.10.11 = {
+		birth = yes
+	}
+
+	2330.3.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam11 = {
+	name = Kwa_a_n
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam9
+	mother = lineofdharam10
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = gluttonous
+	trait = content
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 4
+	intrigue = 5
+	learning = 4
+	prowess = 5
+
+	trait = education_martial_3
+
+	2212.2.5 = {
+		birth = yes
+	}
+
+	2345.6.9 = {
+		add_spouse = lineofdharam12
+	}
+
+	2470.9.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofdharam12 = {
+	name = Lho_o_rante_e_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = lustful
+	trait = cynical
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 5
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	2210.12.21 = {
+		birth = yes
+	}
+
+	2514.8.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam13 = {
+	name = Rhanzi_i_
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam11
+	mother = lineofdharam12
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = brave
+	trait = just
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 7
+	intrigue = 5
+	learning = 4
+	prowess = 3
+
+	trait = education_stewardship_3
+
+	2362.7.20 = {
+		birth = yes
+	}
+
+	2434.2.26 = {
+		add_spouse = lineofdharam14
+	}
+
+	2648.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam14 = {
+	name = Omini
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = craven
+	trait = deceitful
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 6
+
+	trait = education_intrigue_4
+
+	2363.5.9 = {
+		birth = yes
+	}
+
+	2672.7.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam15 = {
+	name = U_U_vathar
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam13
+	mother = lineofdharam14
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = forgiving
+	trait = humble
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 3
+	intrigue = 4
+	learning = 2
+	prowess = 4
+
+	trait = education_martial_4
+
+	2514.2.24 = {
+		birth = yes
+	}
+
+	2568.11.25 = {
+		add_spouse = lineofdharam16
+	}
+
+	2737.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam16 = {
+	name = Lhi_i_ana_a_l
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = arrogant
+	trait = just
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 2
+	intrigue = 6
+	learning = 2
+	prowess = 3
+
+	trait = education_intrigue_1
+
+	2513.3.13 = {
+		birth = yes
+	}
+
+	2656.8.15 = {
+		death = { death_reason = death_fall }
+	}
+}
+
+lineofdharam17 = {
+	name = Mhua_a_r
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam15
+	mother = lineofdharam16
+
+	sexuality = heterosexual
+
+	trait = just
+	trait = impatient
+	trait = gregarious
+
+	diplomacy = 5
+	martial = 11
+	stewardship = 4
+	intrigue = 3
+	learning = 6
+	prowess = 3
+
+	trait = education_martial_1
+
+	2633.12.8 = {
+		birth = yes
+	}
+
+	2750.3.6 = {
+		add_spouse = lineofdharam18
+	}
+
+	2854.8.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam18 = {
+	name = Zha_a_d
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = gregarious
+	trait = wrathful
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 3
+	intrigue = 3
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_4
+
+	2635.5.21 = {
+		birth = yes
+	}
+
+	2832.1.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam19 = {
+	name = Throme_e_l
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam17
+	mother = lineofdharam18
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = chaste
+	trait = calm
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 2
+	intrigue = 6
+	learning = 4
+	prowess = 4
+
+	trait = education_intrigue_3
+
+	2757.1.4 = {
+		birth = yes
+	}
+
+	2876.11.26 = {
+		add_spouse = lineofdharam20
+	}
+
+	3000.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam20 = {
+	name = Ysandha_a_
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = humble
+	trait = cynical
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 10
+	intrigue = 4
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	2755.7.5 = {
+		birth = yes
+	}
+
+	3043.8.17 = {
+		death = { death_reason = death_disappearance }
+	}
+}
+
+lineofdharam21 = {
+	name = Khrae_e_z
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam19
+	mother = lineofdharam20
+
+	sexuality = heterosexual
+
+	trait = calm
+	trait = ambitious
+	trait = craven
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 5
+	intrigue = 8
+	learning = 6
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	2877.9.19 = {
+		birth = yes
+	}
+
+	2945.10.20 = {
+		add_spouse = lineofdharam22
+	}
+
+	3006.12.13 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofdharam22 = {
+	name = Vazenith
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = fickle
+	trait = humble
+	trait = callous
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 3
+	intrigue = 3
+	learning = 4
+	prowess = 2
+
+	trait = education_diplomacy_2
+
+	2886.2.10 = {
+		birth = yes
+	}
+
+	3126.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam23 = {
+	name = Vrakhril
+	female = yes
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam19
+	mother = lineofdharam20
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = calm
+	trait = forgiving
+
+	diplomacy = 6
+	martial = 9
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_3
+
+	2880.4.24 = {
+		birth = yes
+	}
+
+	3041.1.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam24 = {
+	name = O_O_rig
+
+	dynasty = dynasty_dharam
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	father = lineofdharam19
+	mother = lineofdharam20
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = lazy
+	trait = gregarious
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 5
+	intrigue = 7
+	learning = 3
+	prowess = 4
+
+	trait = education_intrigue_4
+
+	2901.10.10 = {
+		birth = yes
+	}
+
+	2979.11.24 = {
+		add_spouse = lineofdharam25
+	}
+
+	3163.2.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofdharam25 = {
+	name = Lhora_a_kh
+	female = yes
+
+	religion = faith_eastern_khazad
+	culture = stiffbeards
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = patient
+	trait = shy
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 2
+	intrigue = 4
+	learning = 6
+	prowess = 2
+
+	trait = education_martial_2
+
+	2904.6.4 = {
+		birth = yes
+	}
+
+	3149.3.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+##################################
+### House of Rathkh-Biraimzirî ###
+##################################
+
+lineofsnail1 = {
+	name = F_ili
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = snail_founder_dna
+
+	trait = paranoid
+	trait = greedy
+	trait = shy
+	trait = intellect_bad_1
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 4
+	intrigue = 3
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_4
+
+	4069.7.15 = {
+		birth = yes
+
+	}
+
+	4159.7.15 = {
+		give_nickname = nick_the_slug_unique
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	4169.12.16 = {
+		add_spouse = lineofsnail2
+	}
+
+	4337.5.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail2 = {
+	name = Erna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = arbitrary
+	trait = humble
+	trait = cynical
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 6
+	intrigue = 5
+	learning = 3
+	prowess = 4
+
+	trait = education_stewardship_2
+
+	4152.1.6 = {
+		birth = yes
+	}
+
+	4427.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail3 = {
+	name = Atwar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail1
+	mother = lineofsnail2
+
+	trait = gregarious
+	trait = trusting
+	trait = chaste
+
+	diplomacy = 7
+	martial = 2
+	stewardship = 1
+	intrigue = 3
+	learning = 7
+	prowess = 3
+
+	trait = education_diplomacy_1
+
+	4194.5.5 = {
+		birth = yes
+	}
+
+	4284.9.3 = {
+		add_spouse = lineofsnail4
+	}
+
+	4465.10.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail4 = {
+	name = Betta
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = stubborn
+	trait = ambitious
+	trait = arrogant
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 2
+	learning = 7
+	prowess = 8
+
+	trait = education_learning_2
+
+	4214.9.8 = {
+		birth = yes
+	}
+
+	4496.10.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail5 = {
+	name = Siar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail3
+	mother = lineofsnail4
+
+	trait = trusting
+	trait = arrogant
+	trait = shy
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 5
+	intrigue = 3
+	learning = 6
+	prowess = 7
+
+	trait = education_martial_2
+
+	4303.1.22 = {
+		birth = yes
+	}
+
+	4488.5.12 = {
+		add_spouse = lineofsnail6
+	}
+
+	4582.6.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail6 = {
+	name = A_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = diligent
+	trait = deceitful
+	trait = callous
+
+	diplomacy = 1
+	martial = 6
+	stewardship = 4
+	intrigue = 4
+	learning = 4
+	prowess = 4
+
+	trait = education_martial_3
+
+	4294.1.28 = {
+		birth = yes
+	}
+
+	4581.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail7 = {
+	name = N_ori
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail5
+	mother = lineofsnail6
+
+	trait = vengeful
+	trait = arrogant
+	trait = deceitful
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 9
+
+	trait = education_diplomacy_4
+
+	4490.9.8 = {
+		birth = yes
+	}
+
+	4661.12.27 = {
+		add_spouse = lineofsnail8
+	}
+
+	4671.12.14 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofsnail8 = {
+	name = Ester
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = impatient
+	trait = ambitious
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 6
+	prowess = 4
+
+	trait = education_learning_2
+
+	4487.3.26 = {
+		birth = yes
+	}
+
+	4749.8.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail9 = {
+	name = Hil_otholf
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail7
+	mother = lineofsnail8
+
+	trait = impatient
+	trait = diligent
+	trait = humble
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 7
+	intrigue = 8
+	learning = 2
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	4662.9.5 = {
+		birth = yes
+	}
+
+	4749.6.24 = {
+		add_spouse = lineofsnail10
+	}
+
+	4826.4.3 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+lineofsnail10 = {
+	name = Erna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = deceitful
+	trait = stubborn
+	trait = generous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 4
+	intrigue = 2
+	learning = 6
+	prowess = 8
+
+	trait = education_diplomacy_4
+
+	4659.11.3 = {
+		birth = yes
+	}
+
+	4937.8.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail11 = {
+	name = Wili
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail9
+	mother = lineofsnail10
+
+	trait = sadistic
+	trait = temperate
+	trait = wrathful
+
+	diplomacy = 3
+	martial = 9
+	stewardship = 8
+	intrigue = 6
+	learning = 7
+	prowess = 1
+
+	trait = education_martial_3
+
+	4778.4.16 = {
+		birth = yes
+	}
+
+	4868.10.10 = {
+		add_spouse = lineofsnail12
+	}
+
+	4983.12.19 = {
+		death = { death_reason = death_heart_ripped_out }
+	}
+}
+
+lineofsnail12 = {
+	name = Oddv_a
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = callous
+	trait = patient
+	trait = diligent
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 1
+	intrigue = 5
+	learning = 6
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	4779.8.5 = {
+		birth = yes
+	}
+
+	5071.5.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail13 = {
+	name = Hreithmar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail11
+	mother = lineofsnail12
+
+	trait = zealous
+	trait = arbitrary
+	trait = compassionate
+
+	diplomacy = 3
+	martial = 1
+	stewardship = 3
+	intrigue = 7
+	learning = 6
+	prowess = 9
+
+	trait = education_intrigue_3
+
+	4877.11.16 = {
+		birth = yes
+	}
+
+	5043.11.18 = {
+		add_spouse = lineofsnail14
+	}
+
+	5141.1.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail14 = {
+	name = Sald_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = sadistic
+	trait = arbitrary
+	trait = cynical
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 5
+	prowess = 5
+
+	trait = education_intrigue_3
+
+	4888.3.7 = {
+		birth = yes
+	}
+
+	5174.9.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail15 = {
+	name = _Oin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail13
+	mother = lineofsnail14
+
+	trait = cynical
+	trait = arbitrary
+	trait = patient
+
+	diplomacy = 3
+	martial = 1
+	stewardship = 4
+	intrigue = 3
+	learning = 4
+	prowess = 4
+
+	trait = education_stewardship_2
+
+	5043.7.12 = {
+		birth = yes
+	}
+
+	5163.4.17 = {
+		add_spouse = lineofsnail16
+	}
+
+	5319.2.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail16 = {
+	name = Ingun
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = ambitious
+	trait = wrathful
+	trait = trusting
+
+	diplomacy = 3
+	martial = 1
+	stewardship = 5
+	intrigue = 8
+	learning = 2
+	prowess = 5
+
+	trait = education_intrigue_4
+
+	5024.9.27 = {
+		birth = yes
+	}
+
+	5173.8.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail17 = {
+	name = Fror
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail15
+	mother = lineofsnail16
+
+	trait = greedy
+	trait = honest
+	trait = arbitrary
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 6
+	intrigue = 2
+	learning = 3
+	prowess = 5
+
+	trait = education_stewardship_3
+
+	5164.12.6 = {
+		birth = yes
+	}
+
+	5330.2.26 = {
+		add_spouse = lineofsnail18
+	}
+
+	5430.1.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail18 = {
+	name = Eina
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = gregarious
+	trait = gluttonous
+	trait = patient
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 5
+	intrigue = 6
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_3
+
+	5174.2.11 = {
+		birth = yes
+	}
+
+	5445.7.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail19 = {
+	name = Golmawil
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail17
+	mother = lineofsnail18
+
+	trait = vengeful
+	trait = shy
+	trait = sadistic
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 5
+	prowess = 3
+
+	trait = education_diplomacy_1
+
+	5333.1.6 = {
+		birth = yes
+	}
+
+	5446.4.26 = {
+		add_spouse = lineofsnail20
+	}
+
+	5523.1.27 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofsnail20 = {
+	name = Ata
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = wrathful
+	trait = compassionate
+	trait = temperate
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 6
+	intrigue = 1
+	learning = 4
+	prowess = 5
+
+	trait = education_martial_2
+
+	5318.1.14 = {
+		birth = yes
+	}
+
+	5617.7.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail21 = {
+	name = Sw_iur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail19
+	mother = lineofsnail20
+
+	trait = just
+	trait = lustful
+	trait = honest
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 8
+	intrigue = 7
+	learning = 1
+	prowess = 3
+
+	trait = education_stewardship_2
+
+	5492.8.18 = {
+		birth = yes
+	}
+
+	5670.6.1 = {
+		add_spouse = lineofsnail22
+	}
+
+	5680.12.20 = {
+		death = { death_reason = death_torture }
+	}
+}
+
+lineofsnail22 = {
+	name = Geira
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = sadistic
+	trait = deceitful
+	trait = trusting
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 4
+	intrigue = 3
+	learning = 2
+	prowess = 7
+
+	trait = education_martial_2
+
+	5503.9.8 = {
+		birth = yes
+	}
+
+	5764.5.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail23 = {
+	name = Dolgur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail21
+	mother = lineofsnail22
+
+	trait = sadistic
+	trait = arrogant
+	trait = honest
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 4
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	5672.10.8 = {
+		birth = yes
+	}
+
+	5761.7.26 = {
+		add_spouse = lineofsnail24
+	}
+
+	5771.2.25 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofsnail24 = {
+	name = S_olrun
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = gregarious
+	trait = sadistic
+	trait = forgiving
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 3
+	intrigue = 1
+	learning = 4
+	prowess = 6
+
+	trait = education_martial_2
+
+	5681.12.26 = {
+		birth = yes
+	}
+
+	5915.9.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail25 = {
+	name = Nali
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail23
+	mother = lineofsnail24
+
+	trait = arbitrary
+	trait = forgiving
+	trait = sadistic
+
+	diplomacy = 2
+	martial = 1
+	stewardship = 3
+	intrigue = 4
+	learning = 2
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	5765.11.26 = {
+		birth = yes
+	}
+
+	5879.5.15 = {
+		add_spouse = lineofsnail26
+	}
+
+	6065.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail26 = {
+	name = Sanna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = ambitious
+	trait = callous
+	trait = vengeful
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 4
+	intrigue = 6
+	learning = 3
+	prowess = 9
+
+	trait = education_martial_3
+
+	5754.8.24 = {
+		birth = yes
+	}
+
+	6038.2.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail27 = {
+	name = M_oklituth
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail25
+	mother = lineofsnail26
+
+	trait = forgiving
+	trait = craven
+	trait = ambitious
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 4
+	intrigue = 1
+	learning = 6
+	prowess = 5
+
+	trait = education_learning_1
+
+	5952.5.22 = {
+		birth = yes
+	}
+
+	6068.3.21 = {
+		add_spouse = lineofsnail28
+	}
+
+	6212.11.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail28 = {
+	name = Svanna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = calm
+	trait = callous
+	trait = ambitious
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 1
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_intrigue_2
+
+	5969.4.9 = {
+		birth = yes
+	}
+
+	6243.8.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail29 = {
+	name = Siar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail27
+	mother = lineofsnail28
+
+	trait = vengeful
+	trait = callous
+	trait = ambitious
+
+	diplomacy = 5
+	martial = 11
+	stewardship = 3
+	intrigue = 6
+	learning = 3
+	prowess = 4
+
+	trait = education_martial_1
+
+	6106.12.8 = {
+		birth = yes
+	}
+
+	6274.11.19 = {
+		add_spouse = lineofsnail30
+	}
+
+	6406.9.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail30 = {
+	name = R_o
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = brave
+	trait = shy
+	trait = compassionate
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 6
+	intrigue = 4
+	learning = 5
+	prowess = 4
+
+	trait = education_stewardship_3
+
+	6115.5.12 = {
+		birth = yes
+	}
+
+	6404.11.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail31 = {
+	name = Heri
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail29
+	mother = lineofsnail30
+
+	trait = gregarious
+	trait = lazy
+	trait = sadistic
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 4
+	intrigue = 8
+	learning = 5
+	prowess = 1
+
+	trait = education_intrigue_1
+
+	6293.3.18 = {
+		birth = yes
+	}
+
+	6403.8.26 = {
+		add_spouse = lineofsnail32
+	}
+
+	6582.12.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail32 = {
+	name = Beinta
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = fickle
+	trait = brave
+	trait = trusting
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 6
+	intrigue = 6
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_1
+
+	6275.4.17 = {
+		birth = yes
+	}
+
+	6561.7.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail33 = {
+	name = Hiletholf
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail31
+	mother = lineofsnail32
+
+	trait = generous
+	trait = gregarious
+	trait = paranoid
+
+	diplomacy = 4
+	martial = 8
+	stewardship = 4
+	intrigue = 4
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_4
+
+	6409.3.2 = {
+		birth = yes
+	}
+
+	6524.4.21 = {
+		add_spouse = lineofsnail34
+	}
+
+	6702.6.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail34 = {
+	name = T_orun
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = humble
+	trait = calm
+	trait = paranoid
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 5
+	intrigue = 6
+	learning = 7
+	prowess = 3
+
+	trait = education_learning_1
+
+	6391.6.15 = {
+		birth = yes
+	}
+
+	6544.10.12 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+lineofsnail35 = {
+	name = F_alar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail33
+	mother = lineofsnail34
+
+	trait = gluttonous
+	trait = impatient
+	trait = cynical
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 6
+	intrigue = 5
+	learning = 6
+	prowess = 7
+
+	trait = education_martial_4
+
+	6533.11.19 = {
+		birth = yes
+	}
+
+	6617.1.25 = {
+		add_spouse = lineofsnail36
+	}
+
+	6805.10.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail36 = {
+	name = Arnina
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = lazy
+	trait = just
+	trait = honest
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	6529.10.27 = {
+		birth = yes
+	}
+
+	6801.2.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail37 = {
+	name = Delingur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail35
+	mother = lineofsnail36
+
+	trait = humble
+	trait = patient
+	trait = sadistic
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 4
+	intrigue = 6
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_3
+
+	6636.5.11 = {
+		birth = yes
+	}
+
+	6753.5.25 = {
+		add_spouse = lineofsnail38
+	}
+
+	6924.12.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail38 = {
+	name = Vald_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = arrogant
+	trait = content
+	trait = cynical
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 8
+	intrigue = 3
+	learning = 3
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	6624.9.17 = {
+		birth = yes
+	}
+
+	6915.10.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail39 = {
+	name = Hornbori
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail37
+	mother = lineofsnail38
+
+	trait = stubborn
+	trait = compassionate
+	trait = vengeful
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 7
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_stewardship_2
+
+	6809.4.17 = {
+		birth = yes
+	}
+
+	6987.4.13 = {
+		add_spouse = lineofsnail40
+	}
+
+	7069.12.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail40 = {
+	name = D_ogg
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = forgiving
+	trait = shy
+	trait = honest
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 1
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	6791.5.24 = {
+		birth = yes
+	}
+
+	7091.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail41 = {
+	name = Northri
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail39
+	mother = lineofsnail40
+
+	trait = craven
+	trait = honest
+	trait = wrathful
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 4
+	intrigue = 6
+	learning = 7
+	prowess = 6
+
+	trait = education_learning_3
+
+	6991.11.1 = {
+		birth = yes
+	}
+
+	7091.5.18 = {
+		add_spouse = lineofsnail42
+	}
+
+	7146.5.7 = {
+		death = { death_reason = death_raid }
+	}
+}
+
+lineofsnail42 = {
+	name = Metta
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = calm
+	trait = ambitious
+	trait = temperate
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 3
+	intrigue = 8
+	learning = 4
+	prowess = 7
+
+	trait = education_intrigue_2
+
+	6997.6.11 = {
+		birth = yes
+	}
+
+	7257.2.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail43 = {
+	name = Ly_omi
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail41
+	mother = lineofsnail42
+
+	trait = generous
+	trait = cynical
+	trait = gregarious
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 3
+	intrigue = 5
+	learning = 6
+	prowess = 5
+
+	trait = education_martial_2
+
+	7142.3.22 = {
+		birth = yes
+	}
+
+	7324.5.15 = {
+		add_spouse = lineofsnail44
+	}
+
+	7415.2.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail44 = {
+	name = Ida
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = trusting
+	trait = compassionate
+	trait = humble
+
+	diplomacy = 3
+	martial = 8
+	stewardship = 6
+	intrigue = 5
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_2
+
+	7132.10.25 = {
+		birth = yes
+	}
+
+	7427.6.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail45 = {
+	name = Berling
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail43
+	mother = lineofsnail44
+
+	trait = ambitious
+	trait = calm
+	trait = just
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 1
+	intrigue = 7
+	learning = 8
+	prowess = 8
+
+	trait = education_learning_2
+
+	7332.12.26 = {
+		birth = yes
+	}
+
+	7408.1.19 = {
+		add_spouse = lineofsnail46
+	}
+
+	7600.9.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail46 = {
+	name = Torn_i
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = ambitious
+	trait = stubborn
+	trait = temperate
+
+	diplomacy = 9
+	martial = 7
+	stewardship = 8
+	intrigue = 1
+	learning = 8
+	prowess = 6
+
+	trait = education_diplomacy_4
+
+	7315.11.26 = {
+		birth = yes
+	}
+
+	7594.2.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail47 = {
+	name = Atwar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail45
+	mother = lineofsnail46
+
+	trait = ambitious
+	trait = lazy
+	trait = calm
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 8
+	intrigue = 6
+	learning = 8
+	prowess = 11
+
+	trait = education_stewardship_2
+
+	7505.8.4 = {
+		birth = yes
+	}
+
+	7674.12.15 = {
+		add_spouse = lineofsnail48
+	}
+
+	7767.11.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail48 = {
+	name = Dania
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = impatient
+	trait = paranoid
+	trait = arbitrary
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 6
+	intrigue = 7
+	learning = 1
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	7515.6.22 = {
+		birth = yes
+	}
+
+	7792.4.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail49 = {
+	name = Gror
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail47
+	mother = lineofsnail48
+
+	trait = diligent
+	trait = vengeful
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 1
+	intrigue = 1
+	learning = 4
+	prowess = 8
+
+	trait = education_learning_2
+
+	7691.10.13 = {
+		birth = yes
+	}
+
+	7784.10.27 = {
+		add_spouse = lineofsnail50
+	}
+
+	7952.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail50 = {
+	name = Ingun
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = brave
+	trait = paranoid
+	trait = arbitrary
+
+	diplomacy = 8
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 8
+	prowess = 8
+
+	trait = education_diplomacy_4
+
+	7709.8.21 = {
+		birth = yes
+	}
+
+	7993.10.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail51 = {
+	name = Dagfin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail49
+	mother = lineofsnail50
+
+	trait = lazy
+	trait = lustful
+	trait = ambitious
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 2
+	intrigue = 9
+	learning = 7
+	prowess = 4
+
+	trait = education_intrigue_3
+
+	7900.2.15 = {
+		birth = yes
+	}
+
+	8023.7.14 = {
+		add_spouse = lineofsnail52
+	}
+
+	8183.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail52 = {
+	name = Fr_oia
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = arrogant
+	trait = content
+	trait = deceitful
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 4
+	intrigue = 6
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	7920.6.8 = {
+		birth = yes
+	}
+
+	8188.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail53 = {
+	name = Skirfir
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail51
+	mother = lineofsnail52
+
+	trait = deceitful
+	trait = paranoid
+	trait = temperate
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 3
+	intrigue = 5
+	learning = 5
+	prowess = 5
+
+	trait = education_diplomacy_3
+
+	8073.6.1 = {
+		birth = yes
+	}
+
+	8203.3.27 = {
+		add_spouse = lineofsnail54
+	}
+
+	8213.9.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail54 = {
+	name = V_ar
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = zealous
+	trait = calm
+	trait = forgiving
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 10
+
+	trait = education_diplomacy_4
+
+	8087.9.12 = {
+		birth = yes
+	}
+
+	8386.8.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail55 = {
+	name = Dagfin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail53
+	mother = lineofsnail54
+
+	trait = lustful
+	trait = patient
+	trait = honest
+	trait = generous
+	trait = twin
+
+	diplomacy = 9
+	martial = 1
+	stewardship = 15
+	intrigue = 5
+	learning = 4
+	prowess = 4
+
+	trait = education_stewardship_1
+
+	8203.11.18 = {
+		birth = yes
+	}
+
+	8381.4.3 = {
+		add_spouse = lineofsnail56
+	}
+
+	8480.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail55brother = {
+	name = N_ori
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail53
+	mother = lineofsnail54
+
+	trait = patient
+	trait = calm
+	trait = gregarious
+	trait = twin
+
+	diplomacy = 7
+	martial = 2
+	stewardship = 13
+	intrigue = 3
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	8203.11.18 = {
+		birth = yes
+	}
+
+	8321.4.3 = {
+		add_spouse = lineofsnail59
+	}
+
+	8480.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail55sister = {
+	name = Duruta
+	female = yes
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail53
+	mother = lineofsnail54
+
+	trait = patient
+	trait = honest
+	trait = calm
+
+	diplomacy = 5
+	martial = 0
+	stewardship = 3
+	intrigue = 2
+	learning = 6
+	prowess = 3
+
+	trait = education_learning_2
+
+	8213.11.18 = {
+		birth = yes
+	}
+
+	8283.11.18 = {
+		trait = cannot_marry
+	}
+
+	8480.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail56 = {
+	name = _Asla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = lustful
+	trait = stubborn
+	trait = vengeful
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 9
+
+	trait = education_diplomacy_2
+
+	8209.12.17 = {
+		birth = yes
+	}
+
+	8417.3.24 = {
+		death = { death_reason = death_dungeon }
+	}
+}
+
+lineofsnail57 = { # Main vanity char
+	name = Gudmund
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = gudmund_of_caverns_of_farewell_dna
+
+	father = lineofsnail55
+	mother = lineofsnail56
+
+	trait = forgiving
+	trait = patient
+	trait = diligent
+	trait = intellect_good_1
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 7
+	intrigue = 1
+	learning = 3
+	prowess = 7
+
+	trait = education_stewardship_3
+
+	8382.6.9 = {
+		birth = yes
+		effect = {
+			add_character_flag = do_not_generate_starting_family
+#			learn_language = language_westron
+		}
+	}
+
+	8507.1.11 = {
+		add_spouse = lineofsnail58
+	}
+
+	8494.1.1 = {
+		effect = {
+			set_relation_friend = character:lineofsnail57sister2
+		}
+	}
+
+	8529.1.1 = { # Meets a young Jauffre in Dorwinion during a business travel, later becomes friends with him
+		effect = {
+			set_relation_friend = character:lineofjauffre33
+		}
+		}
+
+	8532.12.30 = {
+		start_tributary = { # The Stiffbeards pledge loyalty to the lords of the king of Durin's Folk
+			contract_group = tributary_subjugated
+			suzerain = character:lineofdurin90
+		}
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail57sister = {
+	name = Inna
+	female = yes
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail55
+	mother = lineofsnail56
+
+	trait = fickle
+	trait = trusting
+	trait = content
+
+	diplomacy = 0
+	martial = 1
+	stewardship = 3
+	intrigue = 1
+	learning = 7
+	prowess = 1
+
+	trait = education_learning_2
+
+	8412.6.9 = {
+		birth = yes
+		effect = { add_character_flag = do_not_generate_starting_family }
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail57sister2 = {
+	name = Herv_or
+	female = yes
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail55
+	mother = lineofsnail56
+
+	trait = compassionate
+	trait = temperate
+	trait = diligent
+
+	diplomacy = 5
+	martial = 1
+	stewardship = 6
+	intrigue = 1
+	learning = 3
+	prowess = 1
+
+	trait = education_stewardship_4
+
+	8367.6.9 = {
+		birth = yes
+		effect = { add_character_flag = do_not_generate_starting_family }
+	}
+
+	8437.6.9 = {
+		trait = cannot_marry
+	}
+
+	8532.1.1 = { # Gudmund asks Jauffre to help his sister with the merchantile way
+		employer = lineofjauffre33
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail57brother1 = {
+	name = Eikar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail55
+	mother = lineofsnail56
+
+	trait = content
+	trait = impatient
+	trait = trusting
+
+	diplomacy = 6
+	martial = 2
+	stewardship = 4
+	intrigue = 0
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	8397.6.9 = {
+		birth = yes
+		effect = { add_character_flag = do_not_generate_starting_family }
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail57brother2 = {
+	name = Dagfin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail55
+	mother = lineofsnail56
+
+	trait = callous
+	trait = stubborn
+	trait = diligent
+
+	diplomacy = 0
+	martial = 6
+	stewardship = 3
+	intrigue = 0
+	learning = 4
+	prowess = 9
+
+	trait = education_martial_3
+
+	8357.6.9 = {
+		birth = yes
+		effect = { add_character_flag = do_not_generate_starting_family }
+	}
+	8427.6.9 = {
+		trait = cannot_marry
+		trait = disinherited
+	}
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail58 = {
+	name = Elsba
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = compassionate
+	trait = calm
+	trait = impatient
+
+	diplomacy = 6
+	martial = 1
+	stewardship = 7
+	intrigue = 3
+	learning = 6
+	prowess = 2
+
+	trait = education_learning_4
+
+	8370.1.17 = {
+		birth = yes
+	}
+
+	8650.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail59 = {
+	name = Marna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = temperate
+	trait = calm
+	trait = impatient
+
+	trait = education_learning_2
+
+	8215.1.17 = {
+		birth = yes
+	}
+
+	8490.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail60 = {
+	name = Gr_imur
+
+	father = lineofsnail55brother
+	mother = lineofsnail59
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = fickle
+	trait = honest
+	trait = impatient
+
+	trait = education_learning_1
+
+	8401.4.3 = {
+		birth = yes
+	}
+
+	8401.4.3 = {
+		trait = cannot_marry
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail61 = {
+	name = Vinn_i
+	female = yes
+
+	father = lineofsnail55brother
+	mother = lineofsnail59
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = ambitious
+	trait = lazy
+	trait = patient
+
+	trait = education_diplomacy_2
+
+	8411.4.3 = {
+		birth = yes
+	}
+
+	8481.4.3 = {
+		trait = cannot_marry
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail62 = {
+	name = Oiv_or
+	female = yes
+
+	father = lineofsnail55brother
+	mother = lineofsnail59
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = temperate
+	trait = calm
+	trait = impatient
+
+	trait = education_learning_3
+
+	8421.4.3 = {
+		birth = yes
+	}
+
+	8669.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail63 = {
+	name = Farli
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail51
+	mother = lineofsnail52
+
+	trait = patient
+	trait = paranoid
+	trait = diligent
+
+	trait = education_martial_2
+
+	8093.6.1 = {
+		birth = yes
+	}
+
+	8253.9.27 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofsnail64 = {
+	name = Dagfin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail63
+
+	trait = patient
+	trait = honest
+	trait = generous
+
+	trait = education_stewardship_1
+
+	8203.11.18 = {
+		birth = yes
+	}
+
+	8480.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail65 = {
+	name = Rekkur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail64
+
+	trait = temperate
+	trait = diligent
+	trait = gregarious
+
+	trait = education_stewardship_2
+
+	8393.11.18 = {
+		birth = yes
+	}
+
+	8545.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail66 = {
+	name = L_oin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail64
+
+	trait = diligent
+	trait = lustful
+	trait = honest
+
+	trait = education_intrigue_2
+
+	8403.11.18 = {
+		birth = yes
+	}
+
+	8473.11.18 = {
+		trait = cannot_marry
+	}
+
+	8553.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail67 = {
+	name = Torv_or
+	female = yes
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail63
+
+	trait = compassionate
+	trait = honest
+	trait = trusting
+
+	trait = education_diplomacy_3
+
+	8203.11.18 = {
+		birth = yes
+	}
+
+	8480.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail68 = {
+	name = M_otsognir
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	mother = lineofsnail67
+
+	trait = lustful
+	trait = diligent
+	trait = honest
+
+	trait = education_diplomacy_3
+
+	8383.11.18 = {
+		birth = yes
+	}
+
+	8453.11.18 = {
+		trait = cannot_marry
+	}
+
+	8585.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail69 = {
+	name = Skafith
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	mother = lineofsnail67
+
+	trait = diligent
+	trait = patient
+	trait = chaste
+
+	trait = education_learning_4
+
+	8396.11.18 = {
+		birth = yes
+	}
+
+	8593.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail70 = {
+	name = Herauthur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail41
+	mother = lineofsnail42
+
+	trait = greedy
+	trait = diligent
+	trait = forgiving
+
+	diplomacy = 6
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_1
+
+	7144.11.5 = {
+		birth = yes
+	}
+
+	7256.7.23 = {
+		add_spouse = lineofsnail148
+	}
+
+	7458.4.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail72 = {
+	name = _Alf
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail70
+	mother = lineofsnail148
+
+	trait = diligent
+	trait = craven
+	trait = wrathful
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 2
+	intrigue = 8
+	learning = 5
+	prowess = 7
+
+	trait = education_martial_2
+
+	7266.4.11 = {
+		birth = yes
+	}
+
+	7354.11.2 = {
+		add_spouse = lineofsnail73
+	}
+
+	7549.4.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail73 = {
+	name = N_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = humble
+	trait = calm
+	trait = shy
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 7
+	intrigue = 7
+	learning = 5
+	prowess = 5
+
+	trait = education_stewardship_1
+
+	7271.11.28 = {
+		birth = yes
+	}
+
+	7554.5.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail74 = {
+	name = Fafnir
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail72
+	mother = lineofsnail73
+
+	trait = honest
+	trait = diligent
+	trait = impatient
+
+	diplomacy = 9
+	martial = 4
+	stewardship = 1
+	intrigue = 7
+	learning = 6
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	7460.2.6 = {
+		birth = yes
+	}
+
+	7585.9.13 = {
+		add_spouse = lineofsnail75
+	}
+
+	7763.9.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail75 = {
+	name = Malla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = wrathful
+	trait = arbitrary
+	trait = trusting
+
+	diplomacy = 1
+	martial = 6
+	stewardship = 8
+	intrigue = 5
+	learning = 6
+	prowess = 6
+
+	trait = education_stewardship_2
+
+	7470.9.2 = {
+		birth = yes
+	}
+
+	7756.2.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail76 = {
+	name = Rekkur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail74
+	mother = lineofsnail75
+
+	trait = arrogant
+	trait = shy
+	trait = temperate
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 3
+	intrigue = 6
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	7594.6.16 = {
+		birth = yes
+	}
+
+	7680.1.17 = {
+		add_spouse = lineofsnail77
+	}
+
+	7911.10.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail77 = {
+	name = Ulla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = forgiving
+	trait = ambitious
+	trait = arbitrary
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 5
+	intrigue = 8
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_4
+
+	7597.3.9 = {
+		birth = yes
+	}
+
+	7899.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail78 = {
+	name = Telchar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail76
+	mother = lineofsnail77
+
+	trait = diligent
+	trait = content
+	trait = gluttonous
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 6
+	prowess = 8
+
+	trait = education_learning_3
+
+	7725.2.2 = {
+		birth = yes
+	}
+
+	7887.1.17 = {
+		add_spouse = lineofsnail79
+	}
+
+	8020.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail79 = {
+	name = Lovisa
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = cynical
+	trait = arrogant
+	trait = paranoid
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 6
+	intrigue = 2
+	learning = 6
+	prowess = 3
+
+	trait = education_stewardship_1
+
+	7740.7.12 = {
+		birth = yes
+	}
+
+	8043.7.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail80 = {
+	name = Iri
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail78
+	mother = lineofsnail79
+
+	trait = craven
+	trait = arbitrary
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 4
+	intrigue = 4
+	learning = 5
+	prowess = 7
+
+	trait = education_martial_4
+
+	7930.7.22 = {
+		birth = yes
+	}
+
+	8084.11.18 = {
+		add_spouse = lineofsnail81
+	}
+
+	8218.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail81 = {
+	name = V_on
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = callous
+	trait = impatient
+	trait = fickle
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 4
+	intrigue = 3
+	learning = 2
+	prowess = 4
+
+	trait = education_martial_3
+
+	7937.5.5 = {
+		birth = yes
+	}
+
+	8224.4.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail82 = {
+	name = Br_isingur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail80
+	mother = lineofsnail81
+
+	trait = ambitious
+	trait = calm
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 1
+	stewardship = 3
+	intrigue = 5
+	learning = 6
+	prowess = 3
+
+	trait = education_learning_1
+
+	8086.9.18 = {
+		birth = yes
+	}
+
+	8185.10.26 = {
+		add_spouse = lineofsnail83
+	}
+
+	8388.11.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail83 = {
+	name = Alda
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = compassionate
+	trait = temperate
+	trait = zealous
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 4
+	intrigue = 7
+	learning = 5
+	prowess = 4
+
+	trait = education_intrigue_4
+
+	8106.3.15 = {
+		birth = yes
+	}
+
+	8400.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail84 = {
+	name = Hildur
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail82
+	mother = lineofsnail83
+
+	trait = trusting
+	trait = just
+	trait = diligent
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 7
+	learning = 9
+	prowess = 5
+
+	trait = education_learning_4
+
+	8219.8.7 = {
+		birth = yes
+	}
+
+	8289.8.7 = {
+		trait = cannot_marry
+	}
+
+	8502.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail85 = {
+	name = Wirwir
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail82
+	mother = lineofsnail83
+
+	trait = callous
+	trait = trusting
+	trait = temperate
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 8
+	intrigue = 6
+	learning = 4
+	prowess = 2
+
+	trait = education_stewardship_4
+
+	8228.1.21 = {
+		birth = yes
+	}
+
+	8380.8.19 = {
+		add_spouse = lineofsnail86
+	}
+
+	8516.12.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail86 = {
+	name = Sv_i
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = ambitious
+	trait = wrathful
+	trait = humble
+
+	diplomacy = 8
+	martial = 2
+	stewardship = 2
+	intrigue = 5
+	learning = 5
+	prowess = 7
+
+	trait = education_diplomacy_3
+
+	8222.3.14 = {
+		birth = yes
+	}
+
+	8399.12.9 = {
+		death = { death_reason = death_ended_on_feast_table }
+	}
+}
+
+lineofsnail87 = {
+	name = Mira
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail85
+	mother = lineofsnail86
+
+	trait = generous
+	trait = callous
+	trait = honest
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 6
+	intrigue = 4
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_1
+
+	8394.11.9 = {
+		birth = yes
+	}
+
+	8688.6.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail88 = {
+	name = Dagfin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	dna = dagfin_of_mekhem_nad_hanad_dna
+
+	father = lineofsnail85
+	mother = lineofsnail86
+
+	trait = gluttonous
+	trait = humble
+	trait = calm
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 2
+	intrigue = 7
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_1
+
+	8396.6.23 = {
+		birth = yes
+	}
+
+	8491.7.11 = {
+		add_spouse = lineofsnail89
+		set_relation_rival = {
+			target = character:lineofsnail57
+			reason = rival_revoked_title_reversed
+		}
+	}
+
+	8532.12.30 = {
+		start_tributary = { # The Stiffbeards pledge loyalty to the lords of the king of Durin's Folk
+			contract_group = tributary_subjugated
+			suzerain = character:lineofdurin90
+		}
+	}
+
+	8674.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_protectorate
+				suzerain = character:lineofdurin91
+			}
+		}
+	}
+
+	8674.5.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail89 = {
+	name = An_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = cynical
+	trait = gluttonous
+	trait = gregarious
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 7
+	intrigue = 9
+	learning = 3
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	8398.1.11 = {
+		birth = yes
+	}
+
+	8679.7.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail91 = {
+	name = Naina
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail80
+	mother = lineofsnail81
+
+	trait = patient
+	trait = honest
+	trait = just
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 3
+
+	trait = education_martial_2
+
+	8107.12.22 = {
+		birth = yes
+	}
+
+	8177.12.22 = {
+		trait = cannot_marry
+	}
+
+	8387.2.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail92 = {
+	name = Nabbi
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail13
+	mother = lineofsnail14
+
+	trait = patient
+	trait = cynical
+	trait = calm
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 4
+	intrigue = 7
+	learning = 2
+	prowess = 5
+
+	trait = education_intrigue_1
+
+	5063.5.24 = {
+		birth = yes
+	}
+
+	5134.5.24 = {
+		add_spouse = lineofsnail93
+	}
+
+	5350.8.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail93 = {
+	name = Henn_i
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = greedy
+	trait = compassionate
+	trait = trusting
+
+	diplomacy = 8
+	martial = 6
+	stewardship = 4
+	intrigue = 3
+	learning = 3
+	prowess = 2
+
+	trait = education_diplomacy_2
+
+	5117.3.14 = {
+		birth = yes
+	}
+
+	5399.5.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail94 = {
+	name = Regin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail92
+	mother = lineofsnail93
+
+	trait = impatient
+	trait = brave
+	trait = wrathful
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 5
+	intrigue = 7
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	5247.3.27 = {
+		birth = yes
+	}
+
+	5325.4.28 = {
+		add_spouse = lineofsnail95
+	}
+
+	5557.8.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail95 = {
+	name = L_oa
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = cynical
+	trait = ambitious
+	trait = craven
+
+	diplomacy = 8
+	martial = 2
+	stewardship = 4
+	intrigue = 4
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_4
+
+	5267.5.4 = {
+		birth = yes
+	}
+
+	5585.8.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail96 = {
+	name = Weigur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail94
+	mother = lineofsnail95
+
+	trait = gluttonous
+	trait = paranoid
+	trait = lustful
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 8
+	intrigue = 8
+	learning = 1
+	prowess = 7
+
+	trait = education_stewardship_2
+
+	5350.2.18 = {
+		birth = yes
+	}
+
+	5446.6.24 = {
+		add_spouse = lineofsnail97
+	}
+
+	5654.12.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail97 = {
+	name = Dagr_un
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = wrathful
+	trait = generous
+	trait = zealous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 4
+	prowess = 4
+
+	trait = education_stewardship_2
+
+	5343.9.5 = {
+		birth = yes
+	}
+
+	5650.11.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail98 = {
+	name = Weigur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail96
+	mother = lineofsnail97
+
+	trait = cynical
+	trait = lazy
+	trait = compassionate
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 4
+	intrigue = 5
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_2
+
+	5540.12.16 = {
+		birth = yes
+	}
+
+	5704.11.11 = {
+		add_spouse = lineofsnail99
+	}
+
+	5820.1.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail99 = {
+	name = B_orka
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = lazy
+	trait = zealous
+	trait = honest
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 5
+	intrigue = 3
+	learning = 4
+	prowess = 2
+
+	trait = education_stewardship_1
+
+	5542.9.26 = {
+		birth = yes
+	}
+
+	5762.5.11 = {
+		death = { death_reason = death_drowned }
+	}
+}
+
+lineofsnail100 = {
+	name = H_ar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail98
+	mother = lineofsnail99
+
+	trait = stubborn
+	trait = cynical
+	trait = trusting
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 3
+	intrigue = 7
+	learning = 1
+	prowess = 7
+
+	trait = education_intrigue_1
+
+	5705.3.15 = {
+		birth = yes
+	}
+
+	5855.4.2 = {
+		add_spouse = lineofsnail101
+	}
+
+	6006.12.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail101 = {
+	name = Enna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = generous
+	trait = paranoid
+	trait = cynical
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 4
+	intrigue = 6
+	learning = 2
+	prowess = 6
+
+	trait = education_martial_2
+
+	5699.2.11 = {
+		birth = yes
+	}
+
+	5977.7.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail102 = {
+	name = Hor
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail100
+	mother = lineofsnail101
+
+	trait = callous
+	trait = honest
+	trait = humble
+
+	diplomacy = 1
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 7
+	prowess = 1
+
+	trait = education_learning_3
+
+	5856.8.15 = {
+		birth = yes
+	}
+
+	6031.9.1 = {
+		add_spouse = lineofsnail103
+	}
+
+	6175.9.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail103 = {
+	name = Fr_ai
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = lustful
+	trait = fickle
+	trait = craven
+
+	diplomacy = 2
+	martial = 10
+	stewardship = 4
+	intrigue = 6
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_3
+
+	5857.11.13 = {
+		birth = yes
+	}
+
+	6142.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail104 = {
+	name = Dari
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail102
+	mother = lineofsnail103
+
+	trait = temperate
+	trait = deceitful
+	trait = humble
+
+	diplomacy = 8
+	martial = 6
+	stewardship = 5
+	intrigue = 5
+	learning = 4
+	prowess = 3
+
+	trait = education_diplomacy_3
+
+	6038.9.25 = {
+		birth = yes
+	}
+
+	6152.9.23 = {
+		add_spouse = lineofsnail105
+	}
+
+	6325.6.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail105 = {
+	name = Herv_or
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = stubborn
+	trait = content
+	trait = cynical
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 6
+	intrigue = 8
+	learning = 3
+	prowess = 6
+
+	trait = education_intrigue_1
+
+	6030.5.1 = {
+		birth = yes
+	}
+
+	6330.12.19 = {
+		death = { death_reason = death_feast_accident }
+	}
+}
+
+lineofsnail106 = {
+	name = Hor
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail104
+	mother = lineofsnail105
+
+	trait = deceitful
+	trait = just
+	trait = vengeful
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 8
+	intrigue = 4
+	learning = 2
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	6160.10.14 = {
+		birth = yes
+	}
+
+	6328.1.28 = {
+		add_spouse = lineofsnail107
+	}
+
+	6475.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail107 = {
+	name = B_ara
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = greedy
+	trait = paranoid
+	trait = compassionate
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 6
+	intrigue = 6
+	learning = 5
+	prowess = 3
+
+	trait = education_stewardship_2
+
+	6142.12.21 = {
+		birth = yes
+	}
+
+	6422.6.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail108 = {
+	name = Hil_ewangur
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail106
+	mother = lineofsnail107
+
+	trait = wrathful
+	trait = callous
+	trait = forgiving
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 5
+	intrigue = 6
+	learning = 4
+	prowess = 3
+
+	trait = education_diplomacy_2
+
+	6329.1.21 = {
+		birth = yes
+	}
+
+	6486.7.20 = {
+		add_spouse = lineofsnail109
+	}
+
+	6596.8.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail109 = {
+	name = Mila
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = vengeful
+	trait = fickle
+	trait = craven
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 4
+	intrigue = 10
+	learning = 4
+	prowess = 7
+
+	trait = education_intrigue_3
+
+	6326.10.20 = {
+		birth = yes
+	}
+
+	6556.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail110 = {
+	name = Nithi
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail108
+	mother = lineofsnail109
+
+	trait = arbitrary
+	trait = cynical
+	trait = greedy
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 8
+	intrigue = 2
+	learning = 3
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	6494.11.19 = {
+		birth = yes
+	}
+
+	6620.10.4 = {
+		add_spouse = lineofsnail111
+	}
+
+	6781.8.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail111 = {
+	name = Saln_i
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = callous
+	trait = temperate
+	trait = stubborn
+
+	diplomacy = 7
+	martial = 8
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_3
+
+	6494.12.13 = {
+		birth = yes
+	}
+
+	6777.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail112 = {
+	name = Thorin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail110
+	mother = lineofsnail111
+
+	trait = chaste
+	trait = calm
+	trait = compassionate
+
+	diplomacy = 6
+	martial = 1
+	stewardship = 6
+	intrigue = 5
+	learning = 8
+	prowess = 6
+
+	trait = education_learning_3
+
+	6655.7.25 = {
+		birth = yes
+	}
+
+	6831.11.15 = {
+		add_spouse = lineofsnail113
+	}
+
+	6841.12.23 = {
+		death = { death_reason = death_attacked }
+	}
+}
+
+lineofsnail113 = {
+	name = Havd_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = deceitful
+	trait = arbitrary
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 7
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_stewardship_3
+
+	6642.8.28 = {
+		birth = yes
+	}
+
+	6913.12.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail114 = {
+	name = Balin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail112
+	mother = lineofsnail113
+
+	trait = arbitrary
+	trait = craven
+	trait = chaste
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 3
+	intrigue = 9
+	learning = 7
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	6837.6.5 = {
+		birth = yes
+	}
+
+	6918.9.10 = {
+		add_spouse = lineofsnail115
+	}
+
+	7156.11.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail115 = {
+	name = Agda
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = generous
+	trait = cynical
+	trait = fickle
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 2
+	intrigue = 6
+	learning = 5
+	prowess = 1
+
+	trait = education_intrigue_2
+
+	6845.11.21 = {
+		birth = yes
+	}
+
+	7161.4.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail116 = {
+	name = _Ain
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail114
+	mother = lineofsnail115
+
+	trait = shy
+	trait = honest
+	trait = content
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 4
+	learning = 2
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	6983.9.13 = {
+		birth = yes
+	}
+
+	7096.11.28 = {
+		add_spouse = lineofsnail145
+	}
+
+	7266.7.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail118 = {
+	name = Wegdrasil
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail116
+	mother = lineofsnail145
+
+	trait = lazy
+	trait = paranoid
+	trait = wrathful
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 1
+	intrigue = 8
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	7120.12.14 = {
+		birth = yes
+	}
+
+	7296.12.12 = {
+		add_spouse = lineofsnail119
+	}
+
+	7392.1.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail119 = {
+	name = F_ola
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = patient
+	trait = shy
+	trait = callous
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 6
+	intrigue = 6
+	learning = 5
+	prowess = 8
+
+	trait = education_diplomacy_4
+
+	7115.7.6 = {
+		birth = yes
+	}
+
+	7386.8.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail120 = {
+	name = D_ain
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail118
+	mother = lineofsnail119
+
+	trait = ambitious
+	trait = arbitrary
+	trait = temperate
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 2
+	intrigue = 8
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_4
+
+	7306.11.4 = {
+		birth = yes
+	}
+
+	7474.10.17 = {
+		add_spouse = lineofsnail121
+	}
+
+	7613.3.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail121 = {
+	name = Oiv_or
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = paranoid
+	trait = content
+	trait = deceitful
+
+	diplomacy = 5
+	martial = 9
+	stewardship = 5
+	intrigue = 1
+	learning = 8
+	prowess = 4
+
+	trait = education_martial_2
+
+	7324.10.14 = {
+		birth = yes
+	}
+
+	7631.4.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail122 = {
+	name = Gimli
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail120
+	mother = lineofsnail121
+
+	trait = gregarious
+	trait = callous
+	trait = fickle
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 3
+
+	trait = education_martial_4
+
+	7509.12.8 = {
+		birth = yes
+	}
+
+	7681.1.2 = {
+		add_spouse = lineofsnail123
+	}
+
+	7829.5.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail123 = {
+	name = R_una
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = chaste
+	trait = impatient
+	trait = ambitious
+
+	diplomacy = 2
+	martial = 7
+	stewardship = 7
+	intrigue = 5
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_4
+
+	7521.3.3 = {
+		birth = yes
+	}
+
+	7830.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail124 = {
+	name = M_oklituth
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail122
+	mother = lineofsnail123
+
+	trait = shy
+	trait = cynical
+	trait = brave
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 7
+	intrigue = 4
+	learning = 4
+	prowess = 5
+
+	trait = education_stewardship_1
+
+	7705.7.25 = {
+		birth = yes
+	}
+
+	7809.12.11 = {
+		add_spouse = lineofsnail125
+	}
+
+	7954.8.7 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofsnail125 = {
+	name = Duruta
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = diligent
+	trait = patient
+	trait = content
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 1
+	prowess = 6
+
+	trait = education_intrigue_4
+
+	7691.2.21 = {
+		birth = yes
+	}
+
+	7976.6.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail126 = {
+	name = Dari
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail124
+	mother = lineofsnail125
+
+	trait = calm
+	trait = trusting
+	trait = cynical
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 4
+	learning = 6
+	prowess = 6
+
+	trait = education_learning_3
+
+	7839.12.18 = {
+		birth = yes
+	}
+
+	7999.4.28 = {
+		add_spouse = lineofsnail127
+	}
+
+	8126.9.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail127 = {
+	name = Ragna
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = gluttonous
+	trait = ambitious
+	trait = impatient
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 5
+	intrigue = 3
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_2
+
+	7857.11.28 = {
+		birth = yes
+	}
+
+	8156.2.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail128 = {
+	name = F_alar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail126
+	mother = lineofsnail127
+
+	trait = impatient
+	trait = forgiving
+	trait = diligent
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 5
+	intrigue = 7
+	learning = 3
+	prowess = 4
+
+	trait = education_intrigue_4
+
+	8003.11.9 = {
+		birth = yes
+	}
+
+	8103.12.6 = {
+		add_spouse = lineofsnail129
+	}
+
+	8281.1.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail129 = {
+	name = N_ai
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = deceitful
+	trait = callous
+	trait = greedy
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 4
+	intrigue = 7
+	learning = 3
+	prowess = 3
+
+	trait = education_intrigue_3
+
+	8022.6.26 = {
+		birth = yes
+	}
+
+	8113.7.20 = {
+		death = { death_reason = death_fall }
+	}
+}
+
+lineofsnail130 = {
+	name = Eil_if
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail128
+	mother = lineofsnail129
+
+	trait = lustful
+	trait = arrogant
+	trait = paranoid
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 6
+	intrigue = 7
+	learning = 2
+	prowess = 6
+
+	trait = education_intrigue_4
+
+	8111.6.2 = {
+		birth = yes
+	}
+
+	8224.5.24 = {
+		add_spouse = lineofsnail131
+	}
+
+	8421.7.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail131 = {
+	name = Ann_i
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = deceitful
+	trait = arbitrary
+	trait = gregarious
+
+	diplomacy = 3
+	martial = 3
+	stewardship = 6
+	intrigue = 5
+	learning = 5
+	prowess = 2
+
+	trait = education_stewardship_3
+
+	8097.2.15 = {
+		birth = yes
+	}
+
+	8405.10.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail132 = {
+	name = Andwar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail130
+	mother = lineofsnail131
+
+	trait = patient
+	trait = calm
+	trait = arrogant
+
+	diplomacy = 1
+	martial = 3
+	stewardship = 2
+	intrigue = 7
+	learning = 3
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	8264.8.23 = {
+		birth = yes
+	}
+
+	8380.10.15 = {
+		add_spouse = lineofsnail133
+		employer = lineofuni29
+	}
+
+	8541.6.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail133 = {
+	name = Ida
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = wrathful
+	trait = content
+	trait = arbitrary
+
+	diplomacy = 7
+	martial = 4
+	stewardship = 7
+	intrigue = 2
+	learning = 2
+	prowess = 6
+
+	trait = education_diplomacy_2
+
+	8255.9.6 = {
+		birth = yes
+	}
+
+	8430.10.20 = {
+		death = { death_reason = death_hunting_accident }
+	}
+}
+
+lineofsnail134 = {
+	name = Arnd_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+	dynasty = dynasty_snail
+
+	father = lineofsnail85
+	mother = lineofsnail86
+
+	trait = temperate
+	trait = diligent
+	trait = just
+	trait = twin
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 5
+	intrigue = 6
+	learning = 7
+	prowess = 2
+
+	trait = education_learning_2
+
+	8386.1.1 = {
+		birth = yes
+	}
+	8500.1.1 = { # A Grudgin'
+		set_relation_rival = {
+			target = character:lineofsnail57
+			reason = rival_was_kept_in_jail
+		}
+	}
+	8501.3.11 = {
+		add_spouse = lineofhunduzir67
+	}
+	8520.8.8 = {
+		employer = lineofhunduzir47
+	}
+	8705.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail135 = {
+	name = L_is
+	female = yes
+	dynasty = dynasty_snail
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail132
+	mother = lineofsnail133
+
+	trait = ambitious
+	trait = wrathful
+	trait = twin
+	trait = arbitrary
+
+	trait = education_intrigue_4
+
+	8429.5.7 = {
+		birth = yes
+	}
+	8499.6.8 = {
+		set_relation_rival = {
+			target = character:lineofsnail57
+			reason = rival_spurned_advances
+		}
+	}
+	8502.1.1 = {
+		add_spouse = lineoftherrel77
+	}
+	8520.8.8 = {
+		employer = lineoftherrel71
+	}
+	8665.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail136 = {
+	name = F_alar
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail106
+	mother = lineofsnail107
+
+	trait = patient
+	trait = content
+	trait = arbitrary
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 7
+	intrigue = 4
+	learning = 2
+	prowess = 7
+
+	trait = education_stewardship_1
+
+	6339.4.15 = {
+		birth = yes
+	}
+
+	6492.9.27 = {
+		add_spouse = lineofsnail137
+	}
+
+	6634.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail137 = {
+	name = Mina
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = forgiving
+	trait = deceitful
+	trait = impatient
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 6
+	prowess = 4
+
+	trait = education_learning_3
+
+	6474.2.26 = {
+		birth = yes
+	}
+
+	6788.9.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail138 = {
+	name = Durathr_or
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail136
+	mother = lineofsnail137
+
+	trait = just
+	trait = vengeful
+	trait = wrathful
+
+	diplomacy = 3
+	martial = 1
+	stewardship = 2
+	intrigue = 4
+	learning = 5
+	prowess = 2
+
+	trait = education_learning_3
+
+	6503.11.9 = {
+		birth = yes
+	}
+
+	6660.1.9 = {
+		add_spouse = lineofsnail139
+	}
+
+	6789.2.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail139 = {
+	name = B_olla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = vengeful
+	trait = just
+	trait = gregarious
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 6
+	intrigue = 6
+	learning = 8
+	prowess = 8
+
+	trait = education_diplomacy_2
+
+	6512.9.1 = {
+		birth = yes
+	}
+
+	6825.12.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail140 = {
+	name = Vald_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail138
+	mother = lineofsnail139
+
+	trait = paranoid
+	trait = greedy
+	trait = vengeful
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 7
+	learning = 1
+	prowess = 4
+
+	trait = education_intrigue_2
+
+	6672.1.26 = {
+		birth = yes
+	}
+
+	6949.5.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail141 = {
+	name = Moin
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail138
+	mother = lineofsnail139
+
+	trait = stubborn
+	trait = vengeful
+	trait = lustful
+
+	diplomacy = 7
+	martial = 1
+	stewardship = 2
+	intrigue = 6
+	learning = 4
+	prowess = 5
+
+	trait = education_diplomacy_3
+
+	6689.6.5 = {
+		birth = yes
+	}
+
+	6848.2.3 = {
+		add_spouse = lineofsnail142
+	}
+
+	6963.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail142 = {
+	name = Embla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = chaste
+	trait = stubborn
+	trait = craven
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 5
+	intrigue = 1
+	learning = 6
+	prowess = 3
+
+	trait = education_martial_1
+
+	6702.12.13 = {
+		birth = yes
+	}
+
+	7016.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail143 = {
+	name = Suthri
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail141
+	mother = lineofsnail142
+
+	trait = stubborn
+	trait = impatient
+	trait = humble
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 6
+	intrigue = 8
+	learning = 3
+	prowess = 2
+
+	trait = education_martial_3
+
+	6850.3.25 = {
+		birth = yes
+	}
+
+	6951.3.7 = {
+		add_spouse = lineofsnail144
+	}
+
+	7159.12.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail144 = {
+	name = S_olva
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = compassionate
+	trait = content
+	trait = patient
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 5
+	intrigue = 3
+	learning = 6
+	prowess = 2
+
+	trait = education_learning_4
+
+	6861.10.3 = {
+		birth = yes
+	}
+
+	7166.7.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail145 = {
+	name = Arn_ora
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = calm
+	trait = craven
+	trait = diligent
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 7
+	intrigue = 8
+	learning = 2
+	prowess = 5
+
+	trait = education_intrigue_2
+
+	7000.8.5 = {
+		birth = yes
+	}
+
+	7313.11.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail146 = {
+	name = Iri
+
+	dynasty = dynasty_snail
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail143
+	mother = lineofsnail144
+
+	trait = shy
+	trait = lustful
+	trait = zealous
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 4
+	intrigue = 3
+	learning = 1
+	prowess = 7
+
+	trait = education_diplomacy_4
+
+	7029.3.4 = {
+		birth = yes
+	}
+
+	7152.4.17 = {
+		add_spouse = lineofsnail147
+	}
+
+	7162.8.7 = {
+		death = { death_reason = death_poison }
+	}
+}
+
+lineofsnail147 = {
+	name = Eilin
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = generous
+	trait = arbitrary
+	trait = diligent
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 2
+	intrigue = 6
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_3
+
+	7024.9.23 = {
+		birth = yes
+	}
+
+	7328.10.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail148 = {
+	name = Ulla
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = craven
+	trait = wrathful
+	trait = deceitful
+
+	trait = education_learning_2
+
+	7152.7.21 = {
+		birth = yes
+	}
+
+	7437.2.1 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+lineofsnail149 = {
+	name = A_is
+	female = yes
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	trait = paranoid
+	trait = arrogant
+	trait = callous
+	trait = twin
+
+	trait = education_diplomacy_4
+
+	7152.7.21 = {
+		birth = yes
+	}
+
+	7463.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail150 = {
+	name = R_athswithur
+	dynasty = dynasty_snail
+
+	religion = faith_stiffbeards
+	culture = stiffbeards
+
+	father = lineofsnail132
+	mother = lineofsnail133
+
+	trait = trusting
+	trait = zealous
+	trait = lazy
+	trait = intellect_bad_3
+
+	trait = education_martial_1
+	trait = education_martial_prowess_3
+
+	prowess = 15
+
+	8396.1.1 = {
+		birth = yes
+	}
+
+	8466.1.1 = {
+		trait = cannot_marry
+	}
+
+	8489.1.1 = {
+		set_relation_rival = {
+			target = character:lineofsnail57
+			reason = rival_shifted_blame
+		}
+	}
+
+	8520.8.8 = {
+		employer = lineofuni31
+	}
+
+	8665.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofsnail151 = {
+	name = Bogi
+	dynasty = dynasty_hundu_zir
+
+	religion = faith_khazad
+	culture = iron_hills
+
+	father = lineofhunduzir67
+	mother = lineofsnail134
+
+	8525.3.1 = {
+		birth = yes
+		employer = lineofhunduzir47
+	}
+
+	8765.2.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofsnail152 = {
+	name = Ebbi
+	dynasty = dynasty_hundu_zir
+
+	religion = faith_khazad
+	culture = iron_hills
+
+	father = lineofhunduzir67
+	mother = lineofsnail134
+
+	8527.3.1 = {
+		birth = yes
+		employer = lineofhunduzir47
+	}
+
+	8765.2.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofsnail153 = {
+	name = Gortra
+	dynasty = dynasty_therrel
+	female = yes
+
+	religion = faith_khazad
+	culture = iron_hills
+
+	father = lineoftherrel77
+	mother = lineofsnail135
+
+	8527.3.1 = {
+		birth = yes
+		employer = lineoftherrel71
+	}
+
+	8795.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}

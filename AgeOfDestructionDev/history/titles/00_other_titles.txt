@@ -1,0 +1,1884 @@
+### Titular and other Titles ###
+
+### Wasteland ###
+k_wastelands = {
+	2.1.2 = {
+		change_development_level = -100
+		holder = k_wastelands_holder
+		government = wastelands_government
+	}
+}
+
+c_wastelands = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+	}
+	2.1.2 = {
+		change_development_level = -100
+		holder = k_wastelands_holder
+		government = wastelands_government
+	}
+}
+
+### Titular Titles ###
+d_northern_dunedain = { # Line of the Chieftains of the Dúnedain
+	7508.1.1 = {
+		holder = lineisildur27 # Aranarth
+		de_jure_liege = k_rhudaur
+	}
+	7639.1.1 = {
+		holder = lineisildur28 # Arahael
+	}
+	7710.1.1 = {
+		holder = lineisildur29 # Aranuir
+	}
+	7780.1.1 = {
+		holder = lineisildur30 # Aravir
+	}
+	7852.1.1 = {
+		holder = lineisildur31 # Aragorn
+	}
+	7860.1.1 = {
+		holder = lineisildur32 # Araglas
+	}
+	7988.1.1 = {
+		holder = lineisildur33 # Arahad
+	}
+	8056.1.1 = {
+		holder = lineisildur34 # Aragost
+	}
+	8121.1.1 = {
+		holder = lineisildur35 # Aravorn
+	}
+	8187.1.1 = {
+		holder = lineisildur36 # Arahad
+	}
+	8252.1.1 = {
+		holder = lineisildur37 # Arassuil
+	}
+	8317.1.1 = {
+		holder = lineisildur38 # Arathorn
+	}
+	8381.1.1 = {
+		holder = lineisildur39 # Argonui
+	}
+	8445.1.1 = {
+		holder = lineisildur40 # Arador
+	}
+	8463.1.1 = {
+		holder = lineisildur41 # Arathorn II, Aragorn's father
+	}
+	8466.1.1 = {
+		holder = lineisildur42 # Aragorn II, Eventual King of the Reunited Kingdoms
+	}
+}
+
+d_watch_on_mordor = {
+	5532.4.17 = { #Fall of Sauron, the Watch is created
+		holder = lineisildur0 # Isildur
+		liege = e_gondor
+		de_jure_liege = k_ithilien
+		government = administrative_government
+		succession_laws = {
+			appointment_succession_law
+		}
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 3 } # Frontier
+		}
+	}
+	5535.10.5 = { # Isildur grants the rule of Gondor to Meneldil
+		holder = lineofanarion5 # Meneldil
+		liege = e_gondor
+	}
+	5536.3.7 = { # Meneldil orders his realm and appoints the first Lord Captain of the Watch
+		holder = predolamroth5brother
+		liege = e_gondor
+	}
+	5712.2.12 = {
+		holder = lineostomir811
+	}
+	5928.12.12 = { # Thorondir slain by a troll
+		holder = lineofatanatar771
+	}
+	6099.9.9 = {
+		holder = lineofdrinbar1
+	}
+	6136.3.26 = {
+		holder = lineofmanwedur11brother
+	}
+	6225.5.18 = {
+		holder = lineofbregor17brother
+	}
+	6344.4.1 = {
+		holder = lineofneithan17brother
+	}
+	6503.3.3 = {
+		holder = lineofulmondur21brother
+	}
+	6644.4.4 = {
+		holder = lineofegalmoth27brother
+	}
+	6788.8.18 = { # Angmar start date ruler
+		holder = linepinnathgelin404
+	}
+	6891.1.1 = {
+		holder = lineofsaeros27brother
+	}
+	6999.9.9 = {
+		holder = lineimloth21brother
+	}
+	7177.7.7 = {
+		holder = predolamroth24brother
+	}
+	7269.6.9 = {
+		holder = linelamedon3brother # Elenbor
+	}
+	7388.8.8 = {
+		holder = lineofhardang33brother
+	}
+	7444.4.27 = {
+		holder = dynasty_dor_giril47brother #Hallas
+	}
+	7473.9.5 = {
+		holder = dorhunen15 #Last Commander - Talion from SoW
+		# Alrain Awesome Comment - Talion doesn't actually show up as a commander of the Watch on Mordor - can we make it so he dies right before it is destroyed?
+	}
+	7544.6.2 = { # The Watch on Mordor is abandoned
+	# Trig note, we need to change this so it is abandoned in 1640 after the plague. The later garrison at the Morannon in 1944 is not the main watch.
+		holder = 0
+	}
+}
+
+d_numenorean_fleet_tumag = { # Numenorean remnant in Alyahopa
+	5411.1.1 = { # Small Numenorean holdout gets stranded during the downfall
+		holder = lineezirkhon6
+		de_jure_liege = k_tumag
+	}
+	5417.12.5 = {
+		holder = 0
+	}
+}
+
+e_kinnlai = { # The United Kinn-lai Host
+	1450.6.1 = {
+		holder = lineoftainalann1 # Tainalaann
+	}
+	1759.4.10 = { # Fell apart after the death of Tainalann and his children's squabbles over inheritance
+		holder = 0
+	}
+}
+
+k_doriath = { # Kingdom of Doriath
+	1152.3.2 = {
+		holder = lineofelwe1
+	}
+	2004.5.4 = {
+		holder = lineofelwe3
+	}
+	2008.2.6 = { # Destroyed in the Second Kinslaying
+		holder = 0
+	}
+}
+
+# k_gondolin history supplied by 00_gondolin_titles.txt.
+
+k_nargothrond = {
+	1602.4.7 = {
+		holder = lineoffinarfin1
+	}
+	1967.1.1 = { # death of Finrod
+		holder = lineoforodreth1
+	}
+	1997.1.1 = { # Orodreth is slain in the battle of Tumhalad
+		holder = 0
+	}
+}
+
+k_ossiriand = {
+	1350.8.1 = {
+		holder = lineoflenwe3 # Denethor
+	}
+	1497.1.1 = {
+		holder = 0
+	}
+}
+
+k_nevrast = {
+	1503.3.2 = {
+		holder = lineoffingolfin2
+	}
+	1618.3.20 = { # Noldor begin their trek to Gondolin
+		holder = 0
+	}
+}
+
+k_hithlum = {
+	1505.1.1 = {
+		holder = lineoffinwe5
+	}
+	1958.1.1 = {
+		holder = lineoffingolfin1
+	}
+	1974.1.1 = {
+		holder = 0
+	}
+}
+
+d_feanorians = {
+	1505.2.1 = { # Abdication of Maedhros of the High-Kingship
+		holder = lineoffeanor1
+	}
+	2089.12.31 = { # Suicide of Maedhros, what remains of the Feanorians join Celebrimbor
+		holder = 0
+	}
+}
+
+d_middle_army_mercenaries = { # Historical Variag mercenary band
+	6683.1.1 = {
+		holder = khandwarlord2
+		de_jure_liege = k_upper_khand
+	}
+	6721.5.2 = {
+		holder = 0
+	}
+}
+
+d_vinyamar = {
+	1503.3.2 = {
+		holder = lineoffingolfin2
+	}
+	1618.3.20 = { # Noldor begin their trek to Gondolin
+		holder = 0
+	}
+}
+
+d_menegroth = {
+	1152.3.2 = {
+		holder = lineofelwe1
+	}
+	2004.5.4 = {
+		holder = lineofelwe3
+	}
+	2008.2.6 = { # Destroyed in the Second Kinslaying
+		holder = 0
+	}
+}
+
+d_dor_lomin = {
+	1505.1.1 = {
+		holder = lineoffingolfin1
+	}
+	1918.6.11 = {
+		holder = lineofhador1
+	}
+	1957.5.29 = {
+		holder = lineofhador3
+	}
+	1964.8.18 = {
+		holder = lineofhador5
+	}
+	1972.3.9 = {
+		holder = 0
+	}
+}
+
+d_dorthonion = {
+	1505.1.1 = {
+		holder = lineoffinarfin2
+	}
+	1957.1.1 = {
+		holder = lineoffinarfin4
+	}
+	1957.1.2 = {
+		holder = 0
+	}
+}
+
+d_brethil = {
+	1867.9.12 = {
+		holder = lineofhaleth3
+	}
+	1922.9.21 = {
+		holder = lineofhaleth4
+	}
+	1953.12.2 = {
+		holder = lineofhaleth5
+	}
+	1971.9.12 = {
+		holder = lineofhaleth6
+	}
+	1974.3.3 = {
+		holder = lineofhaleth10
+	}
+	1997.4.24 = {
+		holder = lineofhaleth11
+	}
+	2001.12.21 = {
+		holder = lineofhaleth14
+	}
+	2003.10.2 = {
+		holder = 0
+	}
+}
+
+d_ladros = {
+	1910.5.12 = {
+		holder = lineofbeor4
+	}
+	1934.2.16 = {
+		holder = lineofbeor5
+	}
+	1950.4.5 = {
+		holder = lineofbeor21
+	}
+	1957.1.19 = {
+		holder = 0
+	}
+}
+
+d_dor_cuarthol = {
+	1989.3.26 = {
+		holder = lineofhador7
+	}
+	1991.5.7 = {
+		holder = 0
+	}
+}
+
+k_dragon_knights = {
+	8528.3.21 = {
+		holder = lineofamdur1
+		liege = e_golden_realm_rhun
+		de_jure_liege = e_rhovanion
+	}
+	8552.3.14 = {
+		holder = lineofmashakian21 #Vargaelaz
+	}
+	8552.3.25 = {
+		holder = 0
+	}
+}
+
+d_scarlet_triad = {
+	8528.3.21 = {
+		holder = lineofszoranh1
+		de_jure_liege = k_drel
+	}
+}
+
+d_bukumagen = {
+	8528.3.21 = {
+		holder = lineofbukumagen1
+		de_jure_liege = k_pel
+	}
+}
+
+d_balan_lai_leader = {
+	6207.1.1 = {
+		holder = linealsariastwo1
+		succession_laws = { balan_lai_leader_elective_succession_law }
+	}
+	6209.7.4 = {
+		holder = 0
+	}
+
+	6880.1.1 = {
+		holder = lineazariroth22
+	}
+
+	8118.1.1 = {
+		holder = lineofinzilloni35
+	}
+	8236.1.1 = { # Ziryô is badass!
+		holder = linehammerdelgeneral42
+	}
+
+	8474.1.1 = {
+		holder = lineofgimilthani48
+	}
+}
+
+d_minovuld = {
+	6700.1.1 = {
+		de_jure_liege = k_dorwinion
+	}
+	6722.6.21 = {
+		holder = lineminoreik1 #Sigurd
+	}
+	6756.2.17 = {
+		holder = lineminoreik3 #Thiudakind
+	}
+	6803.2.14 = {
+		holder = lineminoreik5 #Hargast
+	}
+	6847.2.25 = {
+		holder = lineminoreik7 #Godomar
+	}
+	6882.1.25 = { #Angmar Start date ruler
+		holder = lineminoreik9 #Widin
+	}
+	6927.10.16 = {
+		holder = lineminoreik11 #Vogirion
+	}
+	6955.3.6 = {
+		holder = 0
+	}
+	8050.5.2 = {
+		holder = linelogian01 #Erminga
+		liege = k_dorwinion
+	}
+	8124.7.26 = {
+		holder = linelogian03 #Woedwyn
+	}
+	8152.5.5 = {
+		holder = linelogian05 #Adela
+	}
+	8200.6.19 = {
+		holder = linelogian07 #Vidusintha
+	}
+	8238.9.3 = {
+		holder = linelogian09 #Athalsintha
+	}
+	8256.4.18 = {
+		holder = linelogian011 #Thorberta
+	}
+	8275.10.9 = { #Long winter start date ruler
+		holder = linelogian013 #Amalasuintha
+	}
+	8325.11.24 = {
+		holder = linelogian015 #Erminga
+	}
+	8345.9.24 = {
+		holder = 0
+		liege = 0
+	}
+}
+
+### Valinor ###
+
+c_tol_eressea = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+		change_development_level = -100
+	}
+	1140.1.12 = {
+		holder = lineofingwe4
+		change_development_level = 30
+	}
+	1200.1.1 = {
+		holder = lineofingwe4
+		government = elven_government
+		liege = 0
+	}
+}
+
+# Valinor Titular (to be converted to landed at a later date)
+k_alqualonde = {
+	1140.1.12 = {
+		holder = lineofolwe1
+	}
+}
+
+c_valinor_3 = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+		change_development_level = -100
+	}
+	1140.1.12 = {
+		holder = lineofolwe1
+		change_development_level = 30
+	}
+	1162.1.1 = {
+		holder = lineofolwe1
+		government = elven_government
+		liege = 0
+	}
+}
+
+k_valimar = {
+	1140.1.12 = {
+		holder = lineofingwe2
+	}
+}
+
+c_valinor_2 = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+		change_development_level = -100
+	}
+	1140.1.1 = {
+		holder = lineofingwe2
+		government = elven_government
+		liege = 0
+		change_development_level = 3
+	}
+	1140.1.12 = {
+		holder = lineofingwe2
+		change_development_level = 30
+	}
+}
+
+k_tirion = {
+	1105.2.5 = { # -3783.1.1, Noldor take Finwë for their king
+		holder = lineoffinwe1 # Finwë
+	}
+	1495.1.1 = { # -44.1.1, Death of Finwe
+		holder = lineoffinwe3 # Fëanor
+	}
+	1497.1.1 = {
+		holder = lineoffinwe8
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_quenya }
+		}
+	}
+}
+
+c_valinor_1 = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+		change_development_level = -100
+	}
+	1105.2.5 = { # -3783.1.1, Noldor take Finwë for their king
+		holder = lineoffinwe1 # Finwë
+		change_development_level = 30
+	}
+	1140.1.1 = {
+		holder = lineoffinwe1
+		government = elven_government
+		liege = 0
+	}
+	1495.1.1 = { # -44.1.1, Death of Finwe
+		holder = lineoffinwe3 # Fëanor
+		government = elven_government
+		liege = 0
+	}
+	1497.1.1 = {
+		holder = lineoffinwe8
+		government = elven_government
+		liege = 0
+	}
+}
+
+# Faith titles
+d_serpent_temple = {
+	8050.1.1 = { # Became High Priest of Khäz-Gramaze, founded his Great Temple at Khäz-Ilaz
+		holder = lineofafalku60 #Arat
+		liege = k_haruzan
+	}
+	8077.12.7 = {
+		holder = 0
+	}
+
+	8280.7.4 = {
+		holder = lineofyahyaka15a
+		liege = k_haruzan
+	}
+	8313.4.7 = {
+		holder = 0
+	}
+
+	8515.1.1 = {
+		holder = serpentcult1
+		liege = k_haruzan
+	}
+	8562.1.1 = {
+		holder = 0
+	}
+}
+
+d_rasayn_priesthood = { # Cult of Rasayn head of faith
+	6870.3.7 = {
+		holder = rasaynhof1
+	}
+	6907.7.1 = {
+		holder = rasaynhof2
+	}
+	6930.6.15 = {
+		holder = rasaynhof3
+	}
+	6945.7.1 = {
+		holder = rasaynhof4
+	}
+	6969.7.1 = {
+		holder = 0
+	}
+}
+
+d_hidar_chantry = { # Chantry of Hidar, Rasayn theocracy in Âbrakhân
+	# Created somewhere after 5000
+	6818.8.5 = {
+		holder = hidarpriest1
+		government = theocracy_government
+	}
+	6839.3.22 = {
+		holder = hidarpriest2
+	}
+	6865.6.17 = {
+		holder = hidarpriest3
+	}
+	6890.4.4 = { # Conquer oasis of Hidar
+		holder = 0
+	}
+}
+
+d_concordant_circle = { # Pel head of faith
+	6736.5.19 = {
+		liege = k_pel
+	}
+	8524.12.6 = {
+		holder = lineofjinibi31
+	}
+}
+
+d_high_vracarath = { # High Priestess of Khand
+	6821.1.23 = {
+		holder = havrilofkhand
+		government = theocracy_government
+	}
+	6855.8.12 = {
+		holder = usrivenofkhand
+		liege = 0
+	}
+	8271.2.1 = {
+		holder = hargraiofkhand
+	}
+	8528.6.12 = {
+		holder = vronkhaliofkhand
+		liege = k_lower_khand
+	}
+}
+
+d_sanctum_of_the_maimaki = { # First Elder of Majarim
+	6567.7.14 = {
+		holder = lineofmajaraveovim1 #Nakantima
+		government = theocracy_government
+	}
+	6650.10.9 = {
+		holder = lineofmajaraveovim3 #Olyaanam
+	}
+	6674.9.5 = {
+		holder = lineofmajaraveovim5 #Zaandaove
+	}
+	6720.2.17 = {
+		holder = lineofmajaraveovim7 #Muraazand
+	}
+	6757.6.27 = {
+		holder = lineofmajaraveovim9 #Daalahaym
+	}
+	6786.1.1 = {
+		holder = lineofmajaraveovim11 #Lootima
+	}
+	6817.2.26 = {
+		holder = lineofmajaraveovim13 #Eelchini
+	}
+	6871.9.12 = {
+		liege = k_gan
+	}
+	6878.2.10 = {
+		holder = lineofmajaraveovim15 #Loshayd_aar
+	}
+	6884.7.1 = {
+		holder = lineofmajaraveovim17 #Mbuguumar
+	}
+	6893.7.27 = {
+		holder = lineofmajaraveovim19 #Kriima
+	}
+	6948.7.21 = {
+		holder = lineofmajaraveovim21 #Kihaukar
+	}
+	6962.8.20 = { # Kingdom of Gân collapses
+		liege = 0
+	}
+	6994.6.26 = {
+		holder = 0
+	}
+
+	8150.10.18 = {
+		holder = lineofmyroveim1
+	}
+	8214.06.12 = {
+		holder = lineofmyroveim3
+	}
+	8243.04.03 = {
+		holder = lineofmyroveim5
+	}
+	8258.10.21 = {
+		holder = lineofmyroveim12
+	}
+	8276.11.17 = {
+		holder = lineofmyroveim16
+	}
+	8285.01.01 = {
+		tributary_of = {
+			suzerain = e_mumakan
+			contract_group = tributary_subjugated
+		}
+	}
+	8288.03.28 = {
+		holder = lineofmyroveim17
+	}
+	8300.07.26 = {
+		holder = lineofmyroveim19
+	}
+	8300.09.03 = {
+		holder = lineofmyroveim27
+	}
+	8380.10.08 = {
+		holder = lineofndalynim1
+	}
+	8439.02.21 = {
+		holder = lineofndalynim3
+	}
+	8474.07.21 = {
+		holder = lineofndalynim8
+	}
+	8501.01.05 = {
+		holder = lineofndalynim14
+	}
+	8538.08.14 = {
+		holder = lineofndalynim23
+	}
+	8552.07.10 = {
+		holder = lineofndalynim27
+	}
+	8569.06.09 = {
+		holder = lineofndalynim34
+	}
+	8580.08.16 = {
+		holder = lineofndalynim39
+	}
+}
+
+### Dwarven titles to be implemented
+
+k_gamil_nala = { # Main mansion of the Ironfists, PLACEHOLDER FILE LOCATION UNTIL IRONFIST ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	1050.1.15 = { # Sindri I
+		holder = lineofsindriI
+	}
+	1200.4.18 = {
+		holder = lineofsindri0a #The_e_leu_u_s
+	}
+	1300.5.21 = {
+		holder = lineofsindri0c #Threvo_o_r
+	}
+	1450.8.9 = {
+		holder = lineofsindri0csister #Thri_i_s
+	}
+	1460.9.21 = {
+		holder = lineofdhrim1 #Sirhie_e_n
+	}
+	1733.1.8 = {
+		holder = lineofdhrim3 #Kha_a_zath
+	}
+	1831.12.13 = {
+		holder = lineofdhrim5 #Molluk
+	}
+	2078.7.1 = {
+		holder = lineofdhrim7 #Who_o_mara_a_n
+	}
+	2211.2.20 = {
+		holder = lineofdhrim9 #Azev
+	}
+	2212.5.16 = {
+		holder = lineofdhrim11 #Who_o_mara_a_n
+	}
+	2454.12.13 = {
+		holder = lineofdhrim13 #Rhugi_i_
+	}
+	2613.9.23 = {
+		holder = lineofdhrim15 #Lyde_e_kh
+	}
+	2717.12.22 = {
+		holder = lineofdhrim17 #Lu_u_thku
+	}
+	2793.1.25 = {
+		holder = lineofdhrim19 #Takho_o_
+	}
+	2934.1.28 = {
+		holder = lineofdhrim21 #Rhugi_i_
+	}
+	3013.1.27 = {
+		holder = lineofdhrim23
+	}
+	3078.10.7 = {
+		holder = lineofdhrim24
+	}
+	3083.11.24 = {
+		holder = 0
+	}
+}
+
+k_kheled_nala = { # Secondary mansion of the Ironfists, PLACEHOLDER FILE LOCATION UNTIL IRONFIST ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaisms
+	1300.5.21 = {
+		holder = lineofsindri0c #Threvo_o_r
+	}
+	1450.8.9 = {
+		holder = lineofsindri0e #Threvo_o_r
+	}
+	1776.8.12 = {
+		holder = lineofsindri1 #Tarkha_a_n
+	}
+	1845.7.19 = {
+		holder = lineofsindri3 #Takho_o_
+	}
+	2024.7.13 = {
+		holder = lineofsindri5 #Shakhal
+	}
+	2240.4.8 = {
+		holder = lineofsindri7 #Khryakta_a_r
+	}
+	2354.3.13 = {
+		holder = lineofsindri9 #Dhru_u_s
+	}
+	2536.9.9 = {
+		holder = lineofsindri11 #Khurubra
+	}
+	2663.12.11 = { # Sindri II
+		holder = lineofsindriII
+	}
+	2877.1.23 = {
+		holder = lineofsindri15 #Bountig
+	}
+	3029.9.5 = {
+		holder = lineofsindri17 #Gour
+	}
+	3050.12.27 = {
+		holder = lineofsindri19 #Aili_i_kh
+	}
+	3236.3.24 = {
+		holder = lineofsindri21 #Retvir
+	}
+	3377.4.3 = {
+		holder = lineofsindri23 #Azernakh
+	}
+	3602.8.24 = {
+		holder = lineofsindri25 #Turga
+	}
+	3657.8.26 = {
+		holder = lineofsindri27 #Shakal
+	}
+	3819.2.17 = {
+		holder = lineofsindri29 #Rhugi_i_
+	}
+	3998.3.17 = {
+		holder = lineofsindri31 #Throme_e_l
+	}
+	4162.1.10 = { # Sindri III
+		holder = lineofsindriIII
+	}
+	4271.9.26 = {
+		holder = lineofsindri35 #Vhada_a_
+	}
+	4546.9.25 = {
+		holder = lineofsindri37 #Nikath
+	}
+	4703.7.28 = {
+		holder = lineofsindri40 #U_U_rpov
+	}
+	4720.1.8 = {
+		holder = lineofsindri94 #Akhev
+	}
+	4957.7.6 = {
+		holder = lineofsindri96 #U_U_lfakh
+	}
+	5075.11.28 = {
+		holder = lineofsindri98 #Mashak
+	}
+	5273.10.24 = {
+		holder = lineofsindri100 #Vho_o_rn
+	}
+	5445.6.2 = {
+		holder = lineofsindri102 #O_O_rn
+	}
+	5534.5.12 = {
+		holder = 0
+	}
+}
+
+k_namagaluz = { # Tertiary mansion of the Ironfists, PLACEHOLDER FILE LOCATION UNTIL IRONFIST ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	5535.1.1 = {
+		holder = lineofsindri52 #Thre_e_lin
+	}
+	5707.5.28 = {
+		holder = lineofsindri54 #Lhiani_i_s
+	}
+	5805.6.5 = {
+		holder = lineofsindri56 #Balun
+	}
+	5849.3.15 = {
+		holder = lineofsindri58 #Bhari_i_
+	}
+	6133.10.4 = { # Sindri IV the Burned
+		holder = lineofsindriIV
+	}
+	6235.10.13 = {
+		holder = lineofsindri62 #Dhra_a_l
+	}
+	6373.4.2 = {
+		holder = lineofsindri64 #Arkish
+	}
+	6494.12.20 = {
+		holder = lineofsindri66 #O_O_rag
+	}
+	6650.4.14 = {
+		holder = lineofsindri68 #Vra_a_kh
+	}
+	6838.12.18 = {
+		holder = lineofsindri70 #O_O_rig
+	}
+	6853.3.3 = {
+		holder = lineofsindri72 #Anzhar
+	}
+	6948.7.24 = {
+		holder = lineofsindri74 #Akul
+	}
+	7142.5.20 = { # Sindri V the Wanderer
+		holder = lineofsindriV
+	}
+	7365.9.21 = {
+		holder = lineofsindri78 #Strogush
+	}
+	7424.11.13 = {
+		holder = lineofsindri80 #Vharta_a_n
+	}
+	7525.7.8 = {
+		holder = lineofsindri82 #O_O_van
+	}
+	7756.8.4 = {
+		holder = lineofsindri84 #Taro_o_k
+	}
+	7829.10.27 = {
+		holder = lineofsindri86 #Grasku
+	}
+	7984.2.6 = {
+		holder = lineofsindri88 #U_U_vatha
+	}
+	8281.12.19 = { # Sindri VI
+		holder = lineofsindriVI
+	}
+	8285.1.1 = { #While Sindi VI is dying early
+		holder = 0
+	}
+}
+
+k_kibilzahar = { # Main mansion of the Stiffbeards, PLACEHOLDER FILE LOCATION UNTIL STIFFBEARD ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	1050.1.15 = { # Thulin I
+		holder = lineofthulinI
+	}
+	1200.4.18 = {
+		holder = lineofthulin0abrother #Tha_a_maka_a_
+	}
+	1300.5.21 = {
+		holder = lineofthulin0c #Thara_a_n
+	}
+	1450.8.9 = {
+		holder = lineofthulin0e #Throme_e_l
+	}
+	1779.7.4 = {
+		holder = lineofthulin1 #Khodid
+	}
+	1843.10.7 = {
+		holder = lineofthulin3 #Dhru_u_l
+	}
+	2044.1.1 = { #Thulin II
+		holder = lineofthulinII
+	}
+	2266.5.4 = {
+		holder = lineofthulin7 #Mioni_i_d
+	}
+	2307.11.26 = {
+		holder = lineofthulin9 #Kwa_a_n
+	}
+	2396.5.14 = {
+		holder = lineofthulin37 #Oran
+	}
+	2559.3.5 = {
+		holder = lineofthulin39 #Wha_a_n
+	}
+	2680.8.7 = {
+		holder = lineofthulin41 #Ia_a_x
+	}
+	2886.5.24 = {
+		holder = lineofthulin43 #Khorthu_u_l
+	}
+	3083.5.17 = { #Thulin III
+		holder = lineofthulinIII
+	}
+	3174.3.11 = {
+		holder = lineofthulin47 #Ghu_u_r
+	}
+	3321.11.3 = {
+		holder = lineofthulin49 #Azev
+	}
+	3387.1.20 = {
+		holder = lineofthulin51 #Nikath
+	}
+	3686.11.11 = {
+		holder = lineofthulin53 #Bhalri_i_m
+	}
+	3810.2.12 = {
+		holder = lineofthulin56 #Whoma_a_r
+	}
+	3910.6.5 = {
+		holder = lineofthulin59 #O_O_vathar
+	}
+	4062.11.22 = {
+		holder = lineofthulin61 #Nazrog
+	}
+	4166.6.16 = {
+		holder = lineofthulin63 #U_U_sriev
+	}
+	4326.2.20 = {
+		holder = lineofthulin65 #Lu_u_thku
+	}
+	4446.6.27 = {
+		holder = lineofthulin67 #Khurubra
+	}
+	4589.10.15 = {
+		holder = lineofthulin69 #Ste_e_
+	}
+	4674.6.24 = { #Thulin IV
+		holder = lineofthulinIV
+	}
+	4853.5.19 = {
+		holder = lineofthulin73 #Dhi_i_n
+	}
+	5001.7.1 = {
+		holder = lineofthulin75 #O_O_van
+	}
+	5005.10.27 = {
+		holder = lineofthulin77 #Zor
+	}
+	5230.7.14 = {
+		holder = lineofthulin79 #Ya_a_rkh
+	}
+	5351.3.10 = {
+		holder = lineofthulin81 #Alau_u_ph
+	}
+	5378.11.12 = {
+		holder = lineofthulin83 #Balkha_a_
+	}
+	5526.11.7 = {
+		holder = lineofthulin85 #Mhura_a_l
+	}
+	5677.11.9 = {
+		holder = lineofthulin87 #Harva_a_l
+	}
+	5865.8.27 = {
+		holder = lineofthulin89 #Va_a_rlog
+	}
+	6045.4.3 = {
+		holder = lineofthulin91 #Tha_a_maka_a_
+	}
+	6106.1.10 = { #Thulin V
+		holder = lineofthulinV
+	}
+	6396.1.19 = {
+		holder = lineofthulin95 #Vro_o_nkhar
+	}
+	6437.6.19 = {
+		holder = lineofthulin97 #Adhara_a_n
+	}
+	6615.6.4 = {
+		holder = lineofthulin99 #O_O_davith
+	}
+	6623.1.10 = {
+		holder = lineofthulin101 #Varid
+	}
+	6795.10.5 = {
+		holder = lineofthulin103 #Babhu_u_ta
+	}
+	6978.7.11 = {
+		holder = lineofthulin105 #Shirra_a_n
+	}
+	7206.12.27 = {
+		holder = 0
+	}
+}
+
+d_kheled_dum = { # Iron rich holding of the Stiffbeards, fought over during the War of Iron, then returned to the Stiffbeards PLACEHOLDER FILE LOCATION UNTIL STIFFBEARD ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	1320.6.18 = {
+		holder = lineofthulin0cbrother
+	}
+	1340.7.21 = { # Stiffbeard prince dies in events leading up to the War of the Lie
+		holder = lineofsindri0cbrother1
+	}
+	1340.7.24 = {
+		holder = lineofsindri0cbrother2
+	}
+	1350.8.1 = { # After War of Iron concludes, Kheled-dûm is restored to the Stiffbeards
+		holder = lineofthulin0c2
+	}
+	1767.8.13 = {
+		holder = lineofdharam3 #Nazog
+	}
+	1928.2.12 = {
+		holder = lineofdharam5 #Tha_a_nselo_o_
+	}
+	2087.10.28 = {
+		holder = lineofdharam7 #Akul
+	}
+	2196.6.3 = {
+		holder = lineofdharam9 #Arkish
+	}
+	2270.9.12 = {
+		holder = lineofdharam11 #Kwa_a_n
+	}
+	2470.9.3 = {
+		holder = lineofdharam13 #Rhanzi_i_
+	}
+	2648.7.13 = {
+		holder = lineofdharam15 #U_U_vathar
+	}
+	2737.3.12 = {
+		holder = lineofdharam17 #Mhua_a_r
+	}
+	2854.8.26 = {
+		holder = lineofdharam19 #Throme_e_l
+	}
+	3000.6.13 = {
+		holder = lineofdharam21 #Khrae_e_z
+	}
+	3006.12.13 = {
+		holder = 0
+	}
+	#1500.6.13 = { # Blacklocks take over the hold after Stiffbeards abandon it during the Orocarni Wars
+	#	holder =
+	#}
+	#1600.6.13 = { # Blacklocks take over the hold after Stiffbeards abandon it during the Orocarni Wars
+	#	holder =
+	#}
+}
+
+d_murthunin = { # Northern hold of the Stiffbeards PLACEHOLDER FILE LOCATION UNTIL STIFFBEARD ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	2201.7.17 = {
+		holder = secondlineofthulin1 #Thu_u_nin
+	}
+	2398.4.21 = {
+		holder = secondlineofthulin3 #Thu_u_nin
+	}
+	2517.5.18 = {
+		holder = secondlineofthulin6 #Thu_u_nin
+	}
+	2691.11.16 = {
+		holder = secondlineofthulin8 #Thu_u_nin
+	}
+	2938.10.28 = {
+		holder = secondlineofthulin10 #Thu_u_nin
+	}
+	3042.10.25 = {
+		holder = 0
+	}
+}
+
+k_buzan = { # Hold of the exiled Stiffbeards after Kibilzahar falls PLACEHOLDER FILE LOCATION UNTIL STIFFBEARD ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	7209.8.15 = {
+		holder = lineofthulin107 #Verakh
+	}
+	7317.1.15 = {
+		holder = lineofthulin109 #Kho_o_nebra
+	}
+	7567.6.12 = { #Thulin VI
+		holder = lineofthulinVI
+	}
+	7770.4.7 = {
+		holder = lineofthulin113 #Lu_u_thkan
+	}
+	7922.5.3 = {
+		holder = lineofthulin115 #Whoma_a_r
+	}
+	8005.8.13 = {
+		holder = lineofthulin117 #Ste_e_
+	}
+	8208.11.12 = {
+		holder = 0
+	}
+}
+
+k_nargubraz = {
+	1050.1.15 = { # Thrar I the Proud
+		holder = lineofthrarI
+	}
+	1200.4.18 = {
+		holder = lineofthrar0a
+	}
+	1300.5.21 = {
+		holder = lineofthrar0c
+	}
+	1450.8.9 = {
+		holder = lineofthrar0e
+	}
+	1767.9.15 = {
+		holder = lineofthrar3
+	}
+	1908.5.14 = {
+		holder = lineofthrar5
+	}
+	2035.6.23 = {
+		holder = lineofthrar7
+	}
+	2177.4.1 = {
+		holder = lineofthrar9
+	}
+	2282.6.2 = {
+		holder = lineofthrar10b
+	}
+	2388.7.29 = {
+		holder = lineofthrar11
+	}
+	2497.12.9 = {
+		holder = lineofthrar13
+	}
+	2592.11.13 = {
+		holder = lineofthrar15
+	}
+	2682.6.27 = {
+		holder = lineofthrar17
+	}
+	2682.6.27 = {
+		holder = lineofthrar17
+	}
+	2727.11.16 = { # Main line sets up in Bizarûldûm
+		holder = secondlineofthrar1
+	}
+	2869.2.19 = {
+		holder = secondlineofthrar2
+	}
+	3001.10.4 = {
+		holder = secondlineofthrar3
+	}
+	3107.12.12 = {
+		holder = secondlineofthrar5
+	}
+	3212.11.7 = {
+		holder = secondlineofthrar7
+	}
+	3327.11.7 = {
+		holder = secondlineofthrar9
+	}
+	3458.11.20 = {
+		holder = secondlineofthrar11
+	}
+	3593.1.18 = {
+		holder = secondlineofthrar13
+	}
+	3749.1.17 = {
+		holder = secondlineofthrar15
+	}
+	3881.1.25 = {
+		holder = secondlineofthrar17
+	}
+	3894.11.2 = {
+		holder = secondlineofthrar17bro
+	}
+	4011.8.19 = {
+		holder = secondlineofthrar19
+	}
+	4142.7.28 = {
+		holder = secondlineofthrar21
+	}
+	4277.11.8 = {
+		holder = secondlineofthrar23
+	}
+	4411.8.27 = {
+		holder = secondlineofthrar25
+	}
+	4573.12.18 = {
+		holder = secondlineofthrar27
+	}
+	4696.2.24 = {
+		holder = secondlineofthrar29
+	}
+	4848.4.18 = {
+		holder = secondlineofthrar31
+	}
+	4963.12.19 = {
+		holder = secondlineofthrar33
+	}
+	5065.4.25 = {
+		holder = secondlineofthrar35
+	}
+	5176.10.14 = {
+		holder = secondlineofthrar37
+	}
+	5298.12.3 = {
+		holder = secondlineofthrar39
+	}
+	5376.2.2 = {
+		holder = secondlineofthrar41 #O_O_ran
+	}
+	5533.12.1 = {
+		holder = secondlineofthrar43 #Taro_o_k
+	}
+	5709.1.10 = {
+		holder = secondlineofthrar45 #Vha_a_lli
+	}
+	5837.6.20 = {
+		holder = secondlineofthrar47 #Bhra_a_lli
+	}
+	5973.12.19 = {
+		holder = secondlineofthrar48 #Brolla_a_
+	}
+	6089.5.27 = {
+		holder = secondlineofthrar49 #O_O_tor
+	}
+	6235.6.13 = {
+		holder = secondlineofthrar51 #Uza_a_n
+	}
+	6470.9.12 = {
+		holder = secondlineofthrar53 #Izra_a_n
+	}
+	6548.12.10 = {
+		holder = secondlineofthrar55 #Bhra_a_lli
+	}
+	6694.3.12 = {
+		holder = secondlineofthrar57 #Modi_i_
+	}
+	6833.7.11 = {
+		holder = secondlineofthrar59 #Mazra_a_d
+	}
+	6949.7.8 = {
+		holder = secondlineofthrar61 #Mazra_a_l
+	}
+	7035.12.5 = {
+		holder = secondlineofthrar63 #Maza_a_n
+	}
+	7187.8.27 = {
+		holder = secondlineofthrar64 #Ba_a_lan
+	}
+	7281.8.27 = {
+		holder = secondlineofthrar65 #Bhuri_i_
+	}
+	7382.7.9 = {
+		holder = secondlineofthrar67 #Bhormu_u_l
+	}
+	7515.3.13 = {
+		holder = secondlineofthrar68 #Bhalri_i_m
+	}
+	7623.10.10 = {
+		holder = secondlineofthrar69 #Bhele_e_n
+	}
+	7752.1.23 = {
+		holder = secondlineofthrar71 #Bhra_a_lli
+	}
+	7846.4.2 = {
+		holder = secondlineofthrar73 #Bhormu_u_l
+	}
+	7964.5.22 = {
+		holder = secondlineofthrar75 #Bohu_u_r
+	}
+	7973.5.29 = {
+		holder = secondlineofthrar78 #Bhalri_i_m
+	}
+	7987.6.17 = {
+		holder = secondlineofthrar79 #Bhofo_o_r
+	}
+	7992.8.19 = {
+		holder = 0
+	}
+}
+
+k_baraz_lagil = { # Main mansion of the Stonefoots
+	1050.1.15 = { # Bavor I the Cold
+		holder = lineofbavorI #Bavor I
+	}
+	1200.4.18 = {
+		holder = lineofbavor0a #Threvo_o_r
+	}
+	1300.5.21 = {
+		holder = lineofbavor0c #Dauthar
+	}
+	1450.8.9 = {
+		holder = lineofbavor0e #Balun
+	}
+	1731.9.10 = {
+		holder = lineofbavor1 #Bha_a_s
+	}
+	1905.10.16 = {
+		holder = lineofbavor3 #Ma_a_lan
+	}
+	2016.10.8 = {
+		holder = lineofbavor5 #Whoma_a_r
+	}
+	2206.6.6 = {
+		holder = lineofbavor7 #Dhru_u_s
+	}
+	2324.4.14 = {
+		holder = lineofbavor9 #Adhara_a_n
+	}
+	2549.5.16 = { # Bavor II North-King
+		holder = lineofbavorII
+	}
+	2718.7.10 = { # Bavor II North-King sets up in Bizarûldûm
+		holder = 0
+	}
+}
+
+e_bizaruldum = {
+	2717.11.16 = { # Thrar II Main line sets up in Bizarûldûm
+		holder = lineofthrarII
+	}
+	2980.2.13 = {
+		holder = lineofthrar21
+	}
+	3014.3.24 = {
+		holder = lineofthrar23 # Ta_a_uhu_u_m
+	}
+	3089.1.4 = { # Thrar III
+		holder = lineofthrarIII
+	}
+	3216.9.3 = {
+		holder = lineofthrar27b # Vho_o_rn
+	}
+	3235.8.27 = {
+		holder = lineofthrar27c # No_o_rn
+	}
+	3412.1.2 = {
+		holder = lineofthrar29 # Tormu_u_l II
+	}
+	3524.6.19 = {
+		holder = lineofthrar31 # Fulla_a_ IV
+	}
+	3627.6.23 = {
+		holder = lineofthrar33 # Ulla_a_
+	}
+	3749.12.1 = {
+		holder = lineofthrar35 # Vella_a_
+	}
+	3895.3.9 = {
+		holder = lineofthrar37 # Fulla_a_ V
+	}
+	4033.1.26 = {
+		holder = lineofthrar39 # Ta_a_uhu_u_m
+	}
+	4158.11.17 = {
+		holder = lineofthrar41 # Ma_a_hu_u_m
+	}
+	4293.12.18 = {
+		holder = lineofthrar43 # Ghru_u_m
+	}
+	4443.5.17 = {
+		holder = lineofthrar45 # Fulla_a_ VI
+	}
+	4549.1.21 = {
+		holder = lineofthrar47 # Amu_u_l
+	}
+	4680.12.18 = {
+		holder = lineofthrar49 # Tormu_u_l
+	}
+	4794.1.22 = {
+		holder = lineofthrar49son # Farhu_u_m
+	}
+	4860.2.5 = { # Fulla_a_ VII Flamehand
+		holder = lineofthrar51
+	}
+	4979.6.18 = { # Thrar IV
+		holder = lineofthrarIV
+	}
+	4979.6.21 = { # 3 Dragons storm the holds of Thrar IV
+		holder = lineofbavor42 #Ma_a_lan
+	}
+	5080.6.11 = {
+		holder = lineofbavor44 #Takho_o_
+	}
+	5106.4.5 = {
+		holder = lineofbavor46 #Lakhi_i_r
+	}
+	5174.12.13 = {
+		holder = lineofbavorIV #Bavor IV Sole-King
+	}
+	5428.3.6 = {
+		holder = lineofbavor50 #Brodvaga
+	}
+	5444.1.25 = {
+		holder = lineofbavor52 #Demi_i_
+	}
+	5598.7.24 = {
+		holder = lineofbavor54 #Olriag
+	}
+	5782.3.7 = {
+		holder = lineofbavor56 #Nikath
+	}
+	5923.6.23 = {
+		holder = lineofbavor58 #Adhara_a_n
+	}
+	6093.3.23 = {
+		holder = lineofbavor60 #Hurnen
+	}
+	6138.12.27 = {
+		holder = lineofbavor62 #Ka_a_ledor
+	}
+	6339.11.23 = {
+		holder = lineofbavor64 #Varghu_u_s
+	}
+	6498.2.14 = {
+		holder = lineofbavorV #Bavor V
+	}
+	6667.12.19 = {
+		holder = lineofbavor68 #Harvatha
+	}
+	6842.4.22 = {
+		holder = lineofbavor70 #Begu_u_lakariz
+	}
+	6939.2.23 = {
+		holder = lineofbavor72 #O_O_vatha
+	}
+	7061.12.24 = {
+		holder = lineofbavor74 #Dhama_a_
+	}
+	7210.7.6 = {
+		holder = lineofbavor76 #Shakal
+	}
+	7465.3.2 = {
+		holder = lineofbavor78 #Kadon
+	}
+	7605.8.16 = {
+		holder = lineofbavor80 #Karm
+	}
+	7616.7.16 = {
+		holder = lineofbavor82 #Ao_o_n
+	}
+	7822.12.26 = {
+		holder = lineofbavor84 #Ma_a_lan
+	}
+	7998.6.26 = {
+		holder = lineofbavorVI #Bavor VI
+	}
+	8184.12.21 = {
+		holder = lineofbavor88 #O_O_rag
+	}
+	8243.4.10 = {
+		holder = 0
+	}
+}
+
+k_tumunamahal = { # SHOULD NOT BE A KINGDOM TITLE IN FUTURE. Capital of the South-Kingdom of Bizarûldûm, ruled by the Blacklocks, PLACEHOLDER FILE LOCATION UNTIL BLACKLOCK ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	2717.11.16 = { # Thrar II South-Kingdom sets up in Bizarûldûm
+		holder = lineofthrarII
+	}
+	2980.2.13 = {
+		holder = lineofthrar21
+	}
+	3014.3.24 = {
+		holder = lineofthrar23 # Ta_a_uhu_u_m
+	}
+	3089.1.4 = { # Thrar III
+		holder = lineofthrarIII
+	}
+	3216.9.3 = {
+		holder = lineofthrar27b # Vho_o_rn
+	}
+	3235.8.27 = {
+		holder = lineofthrar27c # No_o_rn
+	}
+	3412.1.2 = {
+		holder = lineofthrar29 # Tormu_u_l II
+	}
+	3524.6.19 = {
+		holder = lineofthrar31 # Fulla_a_ IV
+	}
+	3627.6.23 = {
+		holder = lineofthrar33 # Ulla_a_
+	}
+	3749.12.1 = {
+		holder = lineofthrar35 # Vella_a_
+	}
+	3895.3.9 = {
+		holder = lineofthrar37 # Fulla_a_ V
+	}
+	4033.1.26 = {
+		holder = lineofthrar39 # Ta_a_uhu_u_m
+	}
+	4158.11.17 = {
+		holder = lineofthrar41 # Ma_a_hu_u_m
+	}
+	4293.12.18 = {
+		holder = lineofthrar43 # Ghru_u_m
+	}
+	4443.5.17 = {
+		holder = lineofthrar45 # Fulla_a_ VI
+	}
+	4549.1.21 = {
+		holder = lineofthrar47 # Amu_u_l
+	}
+	4680.12.18 = {
+		holder = lineofthrar49 # Tormu_u_l
+	}
+	4794.1.22 = {
+		holder = lineofthrar49son # Farhu_u_m
+	}
+	4860.2.5 = { # Fulla_a_ VII Flamehand
+		holder = lineofthrar51
+	}
+	4979.6.18 = { # Thrar IV
+		holder = lineofthrarIV
+	}
+	4979.6.21 = { # 3 Dragons storm the holds of Thrar IV
+		holder = lineofbavor42 #Ma_a_lan
+	}
+	5080.6.11 = {
+		holder = lineofbavor44 #Takho_o_
+	}
+	5106.4.5 = {
+		holder = lineofbavor46 #Lakhi_i_r
+	}
+	5174.12.13 = {
+		holder = lineofbavorIV #Bavor IV Sole-King
+	}
+	5428.3.6 = {
+		holder = lineofbavor50 #Brodvaga
+	}
+	5444.1.25 = {
+		holder = lineofbavor52 #Demi_i_
+	}
+	5598.7.24 = {
+		holder = lineofbavor54 #Olriag
+	}
+	5782.3.7 = {
+		holder = lineofbavor56 #Nikath
+	}
+	5923.6.23 = {
+		holder = lineofbavor58 #Adhara_a_n
+	}
+	6093.3.23 = {
+		holder = lineofbavor60 #Hurnen
+	}
+	6138.12.27 = {
+		holder = lineofbavor62 #Ka_a_ledor
+	}
+	6339.11.23 = {
+		holder = lineofbavor64 #Varghu_u_s
+	}
+	6498.2.14 = {
+		holder = lineofbavorV #Bavor V
+	}
+	6667.12.19 = {
+		holder = lineofbavor68 #Harvatha
+	}
+	6842.4.22 = {
+		holder = lineofbavor70 #Begu_u_lakariz
+	}
+	6939.2.23 = {
+		holder = lineofbavor72 #O_O_vatha
+	}
+	7061.12.24 = {
+		holder = lineofbavor74 #Dhama_a_
+	}
+	7210.7.6 = {
+		holder = lineofbavor76 #Shakal
+	}
+	7465.3.2 = {
+		holder = lineofbavor78 #Kadon
+	}
+	7605.8.16 = {
+		holder = lineofbavor80 #Karm
+	}
+	7616.7.16 = {
+		holder = lineofbavor82 #Ao_o_n
+	}
+	7822.12.26 = {
+		holder = lineofbavor84 #Ma_a_lan
+	}
+	7998.6.26 = {
+		holder = lineofbavorVI #Bavor VI
+	}
+	8184.12.21 = {
+		holder = lineofbavor88 #O_O_rag
+	}
+	8243.4.10 = {
+		holder = 0
+	}
+}
+
+k_khazad_madur = { # SHOULD NOT BE A KINGDOM TITLE IN FUTURE. Capital of the North-Kingdom of Bizarûldûm, ruled by the Stonefoots, PLACEHOLDER FILE LOCATION UNTIL Stonefoot ROYAL LINE AND KINGDOM REGION ARE PROPERLY INTRODUCED! ~ Added by Jaguaism
+	2718.7.10 = { # Bavor II North-King sets up in Bizarûldûm
+		holder = lineofbavorII #Bavor II North-King
+	}
+	2767.4.20 = {
+		holder = lineofbavor13 #Ma_a_lan
+	}
+	2967.8.12 = {
+		holder = lineofbavor16 #Dru_u_har
+	}
+	3109.7.2 = {
+		holder = lineofbavorIII #Bavor III the Steward
+	}
+	3328.3.21 = {
+		holder = lineofbavor20 #Dru_u_s
+	}
+	3389.1.6 = {
+		holder = lineofbavor22 #Dha_a_rim
+	}
+	3595.10.11 = {
+		holder = lineofbavor24 #Bhu_u_m
+	}
+	3717.4.14 = {
+		holder = lineofbavor26 #Gle_e_m
+	}
+	3857.8.12 = {
+		holder = lineofbavor28 #Dra_a_rn
+	}
+	4008.11.22 = {
+		holder = lineofbavor30 #Ma_a_lan
+	}
+	4249.9.12 = {
+		holder = lineofbavor32 #Gu_u_rn
+	}
+	4432.11.4 = {
+		holder = lineofbavor34 #Tormog
+	}
+	4509.9.6 = {
+		holder = lineofbavor36 #Vargaelaz
+	}
+	4767.1.16 = {
+		holder = lineofbavor38 #O_O_rag
+	}
+	4820.2.27 = {
+		holder = lineofbavor40 #The_e_leu_u_s
+	}
+	4933.2.25 = {
+		holder = lineofbavor42 #Ma_a_lan
+	}
+	5080.6.11 = {
+		holder = lineofbavor44 #Takho_o_
+	}
+	5106.4.5 = {
+		holder = lineofbavor46 #Lakhi_i_r
+	}
+	5174.12.13 = {
+		holder = lineofbavorIV #Bavor IV Sole-King
+	}
+	5428.3.6 = {
+		holder = lineofbavor50 #Brodvaga
+	}
+	5444.1.25 = {
+		holder = lineofbavor52 #Demi_i_
+	}
+	5598.7.24 = {
+		holder = lineofbavor54 #Olriag
+	}
+	5782.3.7 = {
+		holder = lineofbavor56 #Nikath
+	}
+	5923.6.23 = {
+		holder = lineofbavor58 #Adhara_a_n
+	}
+	6093.3.23 = {
+		holder = lineofbavor60 #Hurnen
+	}
+	6138.12.27 = {
+		holder = lineofbavor62 #Ka_a_ledor
+	}
+	6339.11.23 = {
+		holder = lineofbavor64 #Varghu_u_s
+	}
+	6498.2.14 = {
+		holder = lineofbavorV #Bavor V
+	}
+	6667.12.19 = {
+		holder = lineofbavor68 #Harvatha
+	}
+	6842.4.22 = {
+		holder = lineofbavor70 #Begu_u_lakariz
+	}
+	6939.2.23 = {
+		holder = lineofbavor72 #O_O_vatha
+	}
+	7061.12.24 = {
+		holder = lineofbavor74 #Dhama_a_
+	}
+	7210.7.6 = {
+		holder = lineofbavor76 #Shakal
+	}
+	7465.3.2 = {
+		holder = lineofbavor78 #Kadon
+	}
+	7605.8.16 = {
+		holder = lineofbavor80 #Karm
+	}
+	7616.7.16 = {
+		holder = lineofbavor82 #Ao_o_n
+	}
+	7822.12.26 = {
+		holder = lineofbavor84 #Ma_a_lan
+	}
+	7998.6.26 = {
+		holder = lineofbavorVI #Bavor VI
+	}
+	8184.12.21 = {
+		holder = lineofbavor88 #O_O_rag
+	}
+	8243.4.10 = {
+		holder = 0
+	}
+}
+
+d_nhazadh = { #In theory, All Harshandattan(religion) rulers of Harshandatt should hold this title
+	6648.10.6 = { #Dynasty 27
+		holder = lineof27thdynasty1 #Sanakht
+	}
+	6667.11.11 = {
+		holder = lineof27thdynasty3 #Seljhan
+	}
+	6695.6.17 = {
+		holder = lineof27thdynasty5 #Meryre
+	}
+	6721.5.28 = {
+		holder = lineof27thdynasty7 #Answar
+	}
+	6725.9.15 = {
+		holder = lineof27thdynasty7brother #Mendahor
+	}
+	6753.6.24 = {
+		holder = lineof27thdynasty9 #Sanakht II
+	}
+	6791.1.26 = {
+		holder = lineof27thdynasty9brother #Nemer
+	}
+	6800.5.12 = {
+		holder = lineof27thdynasty11 #Answar II
+	}
+	6811.12.25 = {
+		holder = lineof27thdynasty13 #Psounaath
+	}
+	6856.12.1 = {
+		holder = lineof27thdynasty15 #Sanakht III
+	}
+	6884.10.28 = {
+		holder = lineof27thdynasty17 #Teleardhat
+	}
+	6903.11.27 = {
+		holder = lineof27thdynasty26 #Hanhuher
+	}
+	6909.6.6 = { #Dynasty 28 begun
+		holder = lineof28thdynasty9 #Aransiros
+	}
+	6930.3.15 = {
+		holder = lineof28thdynasty11 #Ptoras
+	}
+	6938.8.28 = {
+		holder = lineof28thdynasty13 #Eladhny
+	}
+	7005.6.3 = {
+		holder = lineof28thdynasty23 #Anju_u_n
+	}
+	7009.4.7 = {
+		holder = lineof28thdynasty17 #Emeanoros
+	}
+	7050.3.19 = {
+		holder = lineof28thdynasty19 #Eladhmes
+	}
+	7067.1.1 = { #Dynasty 29
+		holder = 0 #Xshayârshan IV of Khyan, foreign Arienism Emperor
+	}
+}

@@ -1,0 +1,8529 @@
+#### The Dune Sea ####
+
+### Kingdom of the Dune Sea ###
+k_koanoz = {
+	8050.1.11 = { # legendary dune sea king
+		holder = linekoanoz1 #Vese_e_lko
+	}
+	8096.10.24 = {
+		holder = 0
+	}
+}
+
+## Duchy of Koanoz ##
+d_koanoz = {
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6865.1.11 = {
+		holder = 0
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6965.2.10 = {
+		holder = linegholit18
+	}
+	6969.6.12 = {
+		holder = 0
+	}
+
+
+
+	8050.1.11 = { # legendary dune sea king
+		holder = linekoanoz1 #Vese_e_lko
+	}
+	8096.10.24 = { # His brothers rebell
+		holder = 0
+	}
+
+	8220.1.11 = { #founds Ezarkia clan, claims descent from legendary dune sea king
+		holder = lineofezarkia1 #Vese_e_lko
+	}
+	8276.9.11 = { # Long winter start date ruler
+		holder = lineofezarkia3 #Lasim
+	}
+	8324.4.5 = {
+		holder = lineofezarkia4
+	}
+	8325.1.27= {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofezarkia15 #Isa_a_lin
+	}
+	8521.4.5 = {
+		holder = lineofezarkia18 #Ruado_o_mirh
+	}
+	8562.10.8 = {
+		holder = lineofezarkia20 #Qa_a_nafu
+	}
+}
+c_mazharath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2500.1.3 = {
+		change_development_level = 6
+	}
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+		government = tribal_government
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6865.1.11 = {
+		holder = lineofdobarruadish1 #Dobarruadish
+	}
+	6868.1.11 = {
+		holder = lineofqandorro5 #Asumani
+	}
+	6873.1.11 = {
+		holder = lineofqandorro7 #Penharh
+	}
+	6905.1.11 = {
+		holder = lineofqandorro9 #Zal
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6965.2.10 = {
+		holder = linegholit18
+	}
+	6972.5.21 = {
+		holder = linegholit22
+	}
+	6974.5.21 = {
+		holder = linegholit20
+	}
+
+	8050.1.11 = { # legendary dune sea king
+		holder = linekoanoz1 #Vese_e_lko
+	}
+
+	8220.1.11 = { #founds Ezarkia clan, claims descent from legendary dune sea king
+		holder = lineofezarkia1 #Vese_e_lko
+	}
+	8276.9.11 = { # Long winter start date ruler
+		holder = lineofezarkia3 #Lasim
+	}
+	8324.4.5 = {
+		holder = lineofezarkia4
+	}
+	8325.1.27= {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofezarkia15 #Isa_a_lin
+	}
+	8521.4.5 = {
+		holder = lineofezarkia18 #Ruado_o_mirh
+	}
+	8562.10.8 = {
+		holder = lineofezarkia20 #Qa_a_nafu
+	}
+}
+c_khaliri = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+		change_development_level = 5
+		government = tribal_government
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6865.1.11 = {
+		holder = lineofdobarruadish1 #Dobarruadish
+	}
+	6869.1.11 = {
+		holder = lineofuhurra7 #Ambarh
+	}
+	6890.1.11 = {
+		holder = lineofuhurra9 #Pinak
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6965.2.10 = {
+		holder = linegholit18
+	}
+	6972.5.21 = {
+		holder = linegholit22
+	}
+	6974.5.21 = {
+		holder = linegholit20
+	}
+
+	8220.1.11 = { #founds Ezarkia clan, claims descent from legendary dune sea king
+		holder = lineofezarkia1 #Vese_e_lko
+	}
+	8276.9.11 = { # Long winter start date ruler
+		holder = lineofezarkia3 #Lasim
+	}
+	8324.4.5 = {
+		holder = lineofezarkia4
+	}
+	8325.1.27= {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofezarkia15 #Isa_a_lin
+	}
+	8521.4.5 = {
+		holder = lineofezarkia18 #Ruado_o_mirh
+	}
+	8562.10.8 = {
+		holder = lineofezarkia20 #Qa_a_nafu
+	}
+}
+c_khazho = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+		change_development_level = 5
+		government = tribal_government
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6865.1.11 = {
+		holder = lineofdobarruadish1 #Dobarruadish
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6965.2.10 = {
+		holder = linegholit22
+	}
+	6974.5.21 = {
+		holder = linegholit20
+	}
+
+	8170.9.10 = {
+		holder = linesafarhiz1
+	}
+	8235.11.5 = {
+		holder = linesafarhiz3
+	}
+	8248.7.26 = {
+		holder = linesafarhiz5
+	}
+	8259.4.13 = {
+		holder = linesafarhiz6
+	}
+	8286.8.12 = {
+		holder = linesafarhiz8
+	}
+	8329.10.23 = {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofezarkia15 #Isa_a_lin
+	}
+	8521.4.5 = {
+		holder = lineofezarkia18 #Ruado_o_mirh
+	}
+	8562.10.8 = {
+		holder = lineofezarkia20 #Qa_a_nafu
+	}
+}
+c_rakhumar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+		change_development_level = 4
+		government = tribal_government
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6865.1.11 = {
+		holder = lineofdobarruadish1 #Dobarruadish
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6960.6.11 = { #Granted
+		holder = linegholit20
+		liege = d_koanoz
+	}
+	6969.6.12 = {
+		liege = 0
+	}
+
+	8170.9.10 = {
+		holder = linesafarhiz1
+	}
+	8235.11.5 = {
+		holder = linesafarhiz3
+	}
+	8248.7.26 = {
+		holder = linesafarhiz5
+	}
+	8259.4.13 = {
+		holder = linesafarhiz6
+	}
+	8286.8.12 = {
+		holder = linesafarhiz8
+	}
+	8329.10.23 = {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofsintal1 #Mirre_e_no
+		liege = d_koanoz
+	}
+	8493.4.11 = {
+		holder = lineofsintal5 #Bozisharh
+	}
+	8551.7.26 = {
+		holder = lineofsintal7 #Zakarra_a_n
+	}
+}
+c_jargith = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6682.1.11 = {
+		holder = lineofpeduag1 #Peduag
+		change_development_level = 4
+		government = tribal_government
+	}
+	6727.1.11 = {
+		holder = lineofpeduag3 #Ozo
+	}
+	6768.1.11 = {
+		holder = lineofpeduag5 #Vatrak
+	}
+	6772.1.11 = {
+		holder = lineofpeduag7 #Veonomirh
+	}
+	6810.1.11 = {
+		holder = lineofpeduag9 #Liuadikirh
+	}
+	6821.1.11 = {
+		holder = lineofpeduag11 #Gouad
+	}
+	6862.1.11 = {
+		holder = lineofpeduag13 #Berrivoz
+	}
+	6903.1.11 = {
+		holder = lineofpeduag15 #Druagii
+	}
+
+	6910.6.8 = { #Seized by Jelut host
+		holder = linegholit5
+	}
+	6928.1.19 = {
+		holder = linegholit7 # Kuan Salt-Tarb
+	}
+	6953.8.10 = {
+		holder = linegholit15
+	}
+	6960.6.11 = { #Granted
+		holder = linegholit22
+		liege = d_koanoz
+	}
+	6969.6.12 = {
+		liege = 0
+	}
+	6974.5.21 = {
+		holder = linegholit20
+	}
+
+	8220.1.11 = { #founds Ezarkia clan, claims descent from legendary dune sea king
+		holder = lineofezarkia1 #Vese_e_lko
+	}
+	8276.9.11 = { # Long winter start date ruler
+		holder = lineofezarkia3 #Lasim
+	}
+	8324.4.5 = {
+		holder = lineofezarkia4
+	}
+	8325.1.27= {
+		holder = lineofezarkia5 #Tiasimirh
+	}
+	8369.10.27 = {
+		holder = lineofezarkia7 #Zirra_a_na
+	}
+	8389.3.11 = {
+		holder = lineofezarkia9 #Pinak
+	}
+	8457.11.12 = {
+		holder = lineofsintal1 #Mirre_e_no
+		liege = d_koanoz
+	}
+	8493.4.11 = {
+		holder = lineofsintal5 #Bozisharh
+	}
+	8551.7.26 = {
+		holder = lineofsintal7 #Zakarra_a_n
+	}
+}
+
+## Duchy of Jel-Daniz ##
+d_jel_daniz = {
+	6830.1.11 = {#created duchy
+		holder = lineofozrenes1 #Ozre_e_n 1
+	}
+	6838.6.18 = {
+		holder = lineofozrenes3 #Ozre_e_n 2
+	}
+	6877.12.14 = {
+		holder = lineofozrenes10 #Ozre_e_n 3
+	}
+	6921.1.11 = {
+		holder = linejelut1 #Kuan
+		liege = k_narak
+	}
+	6929.6.23 = {
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+		liege = 0
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+	6982.7.15 = {
+		holder = 0
+	}
+
+	8405.1.11 = {#creates duchy
+		holder = linefatrakes7 #Huagos
+	}
+	8423.10.26 = {
+		holder = linefatrakes9 #Qa_a_ngo
+	}
+	8452.9.11 = {
+		holder = 0
+	}
+	8544.6.14 = {
+		holder = linetezara7 #Ma_a_na_a_n
+	}
+	8587.11.9 = {
+		holder = linetezara8 #Qa_a_laterrarh
+	}
+	8615.5.11 = {
+		holder = linetezara10 #Isak
+	}
+	8635.3.28 = {
+		holder = linetezara12 #Nyoka
+	}
+	8659.1.27 = {
+		holder = linetezara15 #Brayko
+	}
+}
+c_jetin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6830.1.11 = {
+		holder = lineofozrenes1 #Ozre_e_n 1
+		change_development_level = 5
+		government = tribal_government
+	}
+	6838.6.18 = {
+		holder = lineofozrenes3 #Ozre_e_n 2
+	}
+	6877.12.14 = {
+		holder = lineofozrenes10 #Ozre_e_n 3
+	}
+	6921.1.11 = {
+		holder = linejelut1 #Kuan
+		liege = k_narak
+	}
+	6929.6.23 = {
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+		liege = 0
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+
+	8258.4.22 = { # Long winter start date ruler
+		holder = linefatrakes1 #Fatrak
+	}
+	8335.10.9 = {
+		holder = linefatrakes3 #O_O_latarh
+	}
+	8377.12.17 = {
+		holder = linefatrakes5 #Qa_a_laterrarh
+	}
+	8391.1.9 = {
+		holder = linefatrakes7 #Huagos
+	}
+	8423.10.26 = {
+		holder = linefatrakes9 #Qa_a_ngo
+	}
+	8452.9.11 = {
+		holder = linefatrakes11 #Qa_a_linarh
+	}
+	8487.1.15 = {
+		holder = linefatrakes13 #Kyatikarh
+	}
+	8521.1.23 = {
+		holder = linefatrakes15 #Mo_o_mirh
+	}
+	8540.6.19 = {
+		holder = linetezara7 #Ma_a_na_a_n
+	}
+	8587.11.9 = {
+		holder = linetezara8 #Qa_a_laterrarh
+	}
+	8615.5.11 = {
+		holder = linetezara10 #Isak
+	}
+	8635.3.28 = {
+		holder = linetezara12 #Nyoka
+	}
+	8659.1.27 = {
+		holder = linetezara15 #Brayko
+	}
+}
+c_berifar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6830.1.11 = {
+		holder = lineofozrenes1 #Ozre_e_n 1
+		government = tribal_government
+	}
+	6838.6.18 = {
+		holder = lineofozrenes3 #Ozre_e_n 2
+	}
+	6877.12.14 = {
+		holder = lineofozrenes11 #Dru_u_lsafruad
+		liege = d_jel_daniz
+	}
+	8000.1.11 = { # Big sandstorm and following drought drives out the local tribes
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8405.1.11 = {#creates duchy
+		holder = linefatrakes7 #Huagos
+		government = tribal_government
+		change_development_level = 2
+		liege = d_jel_daniz
+	}
+	8423.10.26 = {
+		holder = linefatrakes9 #Qa_a_ngo
+	}
+	8452.9.11 = { #sub-tribe splits off
+		holder = linebraykhona1 #Brayko
+	}
+	8489.9.14 = {
+		holder = linebraykhona3 #Zasa_a_n
+	}
+	8518.2.13 = {
+		holder = linebraykhona5 #Sa_a_lave_e_n
+	}
+	8544.6.14 = {
+		holder = linebraykhona7 #Liuadikirh
+		liege = d_jel_daniz
+	}
+	8569.12.17 = {
+		holder = linebraykhona9 #Kyetika_a_nd
+	}
+	8583.6.6 = {
+		holder = linebraykhona11 #Qa_a_ndorro
+	}
+	8628.2.22 = {
+		holder = linebraykhona13 #Kreirh
+	}
+	8664.7.8 = {
+		holder = linebraykhona15 #Ra_a_nko
+	}
+	8667.3.4 = {
+		holder = linebraykhona20 #Lasim
+	}
+}
+c_pidija = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6787.1.11 = {
+		holder = lineofqandorro1 #Qandorro
+		government = tribal_government
+		change_development_level = 3
+	}
+	6821.1.11 = {
+		holder = lineofqandorro3 #Nedelko
+	}
+	6839.1.11 = {
+		holder = lineofqandorro5 #Asumani
+	}
+	6840.4.7 = { # Proto-Jelut tribes migrate northward
+		holder = lineprejelut5 #A_A_lu
+	}
+	6873.8.24 = {
+		holder = lineprejelut7 #Vese_e_lko
+	}
+	6881.9.3 = {
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+
+	7100.1.11 = { # Jelut migrate further north
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	8406.2.22 = {
+		holder = lineacammes1 #A_A_lu
+		government = tribal_government
+		change_development_level = 3
+	}
+	8474.2.9 = {
+		holder = lineacammes3 #Druagii
+	}
+	8517.12.3 = {
+		holder = lineacammes5 #Sa_a_lu
+	}
+	8565.5.20 = {
+		holder = lineacammes8 #Na_a_ma_a_ndia
+	}
+	8574.1.11 = { # Desertification of the Dune Sea drives inhabitants further out in the Fourth Age
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_delala = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6830.1.11 = {
+		holder = lineofozrenes1 #Ozre_e_n 1
+		change_development_level = 3
+		government = tribal_government
+	}
+	6838.6.18 = {
+		holder = lineofozrenes4 #Dye_e_nebahr (faith is equal)
+		liege = d_jel_daniz
+	}
+	6918.1.11 = {
+		holder = lineofozrenes10 #Ozre_e_n 3
+	}
+	8258.4.22 = { # Long winter start date ruler
+		holder = linefatrakes1 #Fatrak
+	}
+	8335.10.9 = {
+		holder = linefatrakes3 #O_O_latarh
+	}
+	8377.12.17 = {
+		holder = linefatrakes5 #Qa_a_laterrarh
+	}
+	8391.1.9 = {
+		holder = linefatrakes7 #Huagos
+	}
+	8423.10.26 = {
+		holder = linefatrakes9 #Qa_a_ngo
+	}
+	8452.9.11 = {
+		holder = linefatrakes11 #Qa_a_linarh
+	}
+	8487.1.15 = {
+		holder = linefatrakes13 #Kyatikarh
+	}
+	8521.1.23 = {
+		holder = linefatrakes15 #Mo_o_mirh
+	}
+	8540.6.19 = {
+		holder = linetezara7 #Ma_a_na_a_n
+	}
+	8574.1.11 = { # Desertification of the Dune Sea drives inhabitants further out in the Fourth Age
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+c_olatin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6830.1.11 = {
+		holder = lineofozrenes1 #Ozre_e_n 1
+		change_development_level = 3
+		government = tribal_government
+	}
+	6838.6.18 = {
+		holder = lineofozrenes6 #Isa_a_lin
+		liege = d_jel_daniz
+	}
+	8258.4.22 = { # Long winter start date ruler
+		holder = linefatrakes1 #Fatrak
+	}
+	8335.10.9 = {
+		holder = linefatrakes3 #O_O_latarh
+	}
+	8340.1.11 = { #Draharh leads a small sub-tribe here
+		holder = linedrahar1 #Draharh
+	}
+	8362.5.8 = {
+		holder = linedrahar3 #Asu_u_ma_a_ni
+	}
+	8383.12.22 = {
+		holder = linedrahar5 #Boa_a_n
+	}
+	8448.9.10 = {
+		holder = linedrahar7 #Berris
+	}
+	8477.10.9 = {
+		holder = linedrahar9 #Darh
+	}
+	8481.6.27 = {
+		holder = linedrahar11 #Ima_a_n
+	}
+	8540.5.22 = {
+		holder = linefatrakes15 #Mo_o_mirh
+	}
+	8552.8.5 = {
+		holder = linefatrakes17 #Terko
+	}
+	8555.12.16 = {
+		liege = d_jel_daniz
+	}
+	8576.1.22 = {
+		holder = lineatrakes19 #Isa_a_lin
+	}
+	8626.8.7 = {
+		holder = lineatrakes21 #Ailuk
+	}
+	8661.11.11 = {
+		holder = lineatrakes23 #Darh
+	}
+}
+c_bilashar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6830.1.11 = {
+		holder = lineofozrenes1 #Ozre_e_n 1
+		government = tribal_government
+	}
+	6838.6.18 = {
+		holder = lineofozrenes5 #Qa_a_ndorro
+		liege = d_jel_daniz
+	}
+	8000.1.11 = { # Big sandstorm and following drought drives out the local tribes
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8460.1.11 = {
+		holder = linetezara3 #Pe_e_nharh
+		government = tribal_government
+		change_development_level = 3
+	}
+	8479.1.5 = {
+		holder = linetezara5 #Qa_a_laterrarh
+	}
+	8537.12.23 = {
+		holder = linetezara7 #Ma_a_na_a_n
+	}
+	8587.11.9 = {
+		holder = linetezara8 #Qa_a_laterrarh
+	}
+	8615.5.11 = {
+		holder = linetezara10 #Isak
+	}
+	8635.3.28 = {
+		holder = linetezara12 #Nyoka
+	}
+	8659.1.27 = {
+		holder = linetezara15 #Brayko
+	}
+}
+
+## Duchy of Sâr-Daniz ##
+d_sar_daniz = {
+	8099.5.19 = {
+		holder = lineanlamani1 #Jasikho
+	}
+	8179.9.12 = {
+		holder = lineanlamani3 #Kha_a_lo_o_nimmir
+	}
+	8214.7.26 = {
+		holder = lineanlamani5 #Kjatikhar
+	}
+	8232.3.9 = {
+		holder = lineanlamani7 #Kha_a_ndoro
+	}
+	8280.3.19 = { # Long winter start date ruler
+		holder = lineanlamani9 #A_A_lu
+	}
+	8311.10.18 = {
+		holder = lineanlamani11 #Zirinkho
+	}
+	8354.9.18 = {
+		holder = lineanlamani13 #Rajlo
+	}
+	8391.3.5 = {
+		holder = lineanlamani15 #Krejir
+	}
+	8420.1.11 = {
+		holder = 0
+	}
+}
+c_khanat = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6773.8.5 = {
+		holder = lineprejelut1 #Boa_a_n
+		government = tribal_government
+	}
+	6815.10.7 = {
+		holder = lineprejelut3 #A_A_mbarh
+	}
+	6836.2.24 = {
+		holder = lineprejelut5 #A_A_lu
+	}
+	6840.4.7 = { # Proto-Jelut tribes migrate northward
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	8099.5.19 = {
+		change_development_level = 3
+		government = tribal_government
+		holder = lineanlamani1 #Jasikho
+	}
+	8179.9.12 = {
+		holder = lineanlamani3 #Kha_a_lo_o_nimmir
+	}
+	8214.7.26 = {
+		holder = lineanlamani5 #Kjatikhar
+	}
+	8232.3.9 = {
+		holder = lineanlamani7 #Kha_a_ndoro
+	}
+	8280.3.19 = { # Long winter start date ruler
+		holder = lineanlamani9 #A_A_lu
+	}
+	8311.10.18 = {
+		holder = lineanlamani11 #Zirinkho
+	}
+	8354.9.18 = {
+		holder = lineanlamani13 #Rajlo
+	}
+	8391.3.5 = {
+		holder = lineanlamani15 #Krejir
+	}
+	8420.1.11 = {
+		holder = lineselarkes1 #Harrarh
+	}
+	8467.12.3 = {
+		holder = lineselarkes3 #Nediyko
+	}
+	8528.10.3 = {
+		holder = lineselarkes5 #Pravak
+	}
+	8567.7.21 = {
+		holder = lineselarkes7 #Da_a_liyaut
+	}
+}
+c_zhorath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6773.8.5 = {
+		holder = lineprejelut1 #Boa_a_n
+		government = tribal_government
+	}
+	6815.10.7 = {
+		holder = lineprejelut3 #A_A_mbarh
+	}
+	6836.2.24 = {
+		holder = lineprejelut5 #A_A_lu
+	}
+	6840.4.7 = { # Proto-Jelut tribes migrate northward
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	8099.5.19 = {
+		holder = lineanlamani1 #Jasikho
+		government = tribal_government
+		change_development_level = 3
+	}
+	8179.9.12 = {
+		holder = lineanlamani3 #Kha_a_lo_o_nimmir
+	}
+	8214.7.26 = {
+		holder = lineanlamani5 #Kjatikhar
+	}
+	8232.3.9 = {
+		holder = lineanlamani7 #Kha_a_ndoro
+	}
+	8280.3.19 = { # Long winter start date ruler
+		holder = lineanlamani9 #A_A_lu
+	}
+	8311.10.18 = {
+		holder = lineanlamani11 #Zirinkho
+	}
+	8354.9.18 = {
+		holder = lineanlamani13 #Rajlo
+	}
+	8391.3.5 = {
+		holder = lineanlamani15 #Krejir
+	}
+	8528.10.3 = {
+		holder = lineselarkes5 #Pravak
+	}
+	8567.7.21 = {
+		holder = lineselarkes7 #Da_a_liyaut
+	}
+}
+c_raton = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6773.8.5 = {
+		holder = lineprejelut1 #Boa_a_n
+		government = tribal_government
+	}
+	6815.10.7 = {
+		holder = lineprejelut3 #A_A_mbarh
+	}
+	6836.2.24 = {
+		holder = lineprejelut5 #A_A_lu
+	}
+	6840.4.7 = { # Proto-Jelut tribes migrate northward
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	8099.5.19 = {
+		holder = lineanlamani1 #Jasikho
+		government = tribal_government
+	}
+	8179.9.12 = {
+		holder = lineanlamani3 #Kha_a_lo_o_nimmir
+	}
+	8214.7.26 = {
+		holder = lineanlamani5 #Kjatikhar
+	}
+	8232.3.9 = {
+		holder = lineanlamani7 #Kha_a_ndoro
+	}
+	8280.3.19 = { # Long winter start date ruler
+		holder = lineanlamani9 #A_A_lu
+	}
+	8311.10.18 = {
+		holder = lineanlamani11 #Zirinkho
+	}
+	8354.9.18 = {
+		holder = lineanlamani13 #Rajlo
+	}
+	8391.3.5 = {
+		holder = lineanlamani15 #Krejir
+	}
+	8425.12.25 = {
+		holder = lineuzhares1 #Rayko
+	}
+	8503.4.22 = {
+		holder = lineuzhares3 #Sha_a_lin
+	}
+	8543.5.18 = {
+		holder = lineuzhares5 #Veas
+	}
+}
+c_isarkha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6773.8.5 = {
+		holder = lineprejelut1 #Boa_a_n
+		government = tribal_government
+	}
+	6815.10.7 = {
+		holder = lineprejelut3 #A_A_mbarh
+	}
+	6836.2.24 = {
+		holder = lineprejelut5 #A_A_lu
+	}
+	6840.4.7 = { # Proto-Jelut tribes migrate northward
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	8166.6.5 = {
+		holder = linemisrakid1
+		change_development_level = 3
+		government = tribal_government
+	}
+	8225.6.16 = {
+		holder = linemisrakid5
+	}
+	8276.5.12 = {
+		holder = linemisrakid7
+	}
+	8321.7.18 = {
+		holder = linemisrakid10
+	}
+	8344.10.26 = {
+		holder = linemisrakid14
+	}
+	8376.8.25 = {
+		holder = linemisrakid16
+	}
+	8392.7.16 = { #Conquered by the Kordaka
+		holder = linekordaka1 #Bozidarh
+	}
+	8464.12.13 = {
+		holder = linekordaka3 #Nyoka
+	}
+	8486.3.8 = {
+		holder = linekordaka5 #Mu_u_la_a_no
+	}
+	8505.3.22 = {
+		holder = linekordaka7 #Zete_e_limirh
+	}
+	8543.10.26 = {
+		holder = linekordaka9 #Dobarruadish
+	}
+	8574.1.11 = { # Desertification of the Dune Sea drives inhabitants further out in the Fourth Age
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+## Duchy of Hari-Daniz ##
+d_hari_daniz = {
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = 0
+	}
+
+	8220.1.11 = {
+		holder = lineadara0
+	}
+	8291.7.25 = {
+		holder = 0
+	}
+}
+c_saluren = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = linediyat4 #Virratay
+	}
+	6998.2.7 = {
+		holder = linediyat7 #O_O_latarh
+	}
+	7016.10.13 = {
+		liege = 0
+	}
+
+	# Once tribe of Adya
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+		government = tribal_government
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	8220.1.11 = {
+		holder = lineadara0
+		succession_laws = { female_only_law }
+		change_development_level = 4
+	}
+	8291.7.25 = {
+		holder = lineshazares1
+	}
+	8293.1.5 = {
+		holder = linedruages1
+	}
+	8296.12.27 = { # the old crone - became 99 years old
+		holder = linedruages3
+	}
+	8357.10.24 = {
+		holder = lineshazares8
+	}
+	8379.2.12 = {
+		holder = lineshazares12
+	}
+	8404.6.11 = { # murders and usurps sister
+		holder = lineshazares16
+	}
+	8412.1.22 = {
+		holder = lineshazares23
+	}
+	8428.3.6 = {
+		holder = lineshazares25
+	}
+	8485.12.14 = {
+		holder = lineshazares27
+	}
+	8509.12.10 = {
+		holder = lineshazares30
+		succession_laws = { female_only_law }
+	}
+	8558.11.22 = {
+		holder = lineshazares32
+	}
+}
+c_jagan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+		government = tribal_government
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = linediyat4 #Virratay
+	}
+	6956.3.7 = { # Conquered
+		holder = linesarezh33
+		liege = d_darsalan
+	}
+	6958.5.16 = {
+		holder = linesarezh70
+	}
+	6960.3.28 = {
+		holder = linesarezh72
+	}
+	7006.11.22 = {
+		liege = 0
+	}
+
+	8231.6.6 = {
+		holder = linedruages1
+		succession_laws = { female_only_law }
+		liege = d_hari_daniz
+		change_development_level = 3
+	}
+	8296.12.27 = {
+		holder = linedruages3 #A_A_minata
+	}
+	8357.10.24 = {
+		holder = linedruages5 #Ava_a_na
+	}
+	8378.9.28 = {
+		holder = linedruages7 #Safia
+	}
+	8390.1.11 = { #conquered
+		holder = lineshazares12
+	}
+	8404.6.11 = { # murders and usurps sister
+		holder = lineshazares16
+	}
+	8412.1.22 = {
+		holder = lineshazares23
+	}
+	8428.3.6 = {
+		holder = lineshazares25
+	}
+	8485.12.14 = {
+		holder = lineshazares27
+	}
+	8509.12.10 = {
+		holder = lineshazares30
+		succession_laws = { female_only_law }
+	}
+	8558.11.22 = {
+		holder = lineshazares32
+	}
+}
+c_rajlima = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+		government = tribal_government
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = linediyat7 #O_O_latarh
+	}
+	7016.10.13 = {
+		liege = 0
+	}
+
+	8248.1.26 = {
+		holder = linezayares1
+		succession_laws = { female_only_law }
+		liege = d_hari_daniz
+		change_development_level = 3
+	}
+	8331.4.11 = {
+		holder = linezayares3 #Harra
+	}
+	8365.7.17 = {
+		holder = linezayares5 #Zudita
+	}
+	8391.6.6 = {
+		holder = linezayares7 #Adina
+	}
+	8422.9.22 = {
+		holder = linezayares9 #Dila
+	}
+	8452.5.16 = {
+		holder = linezayares11 #Sa_a_limata
+	}
+	8478.2.6 = {
+		holder = linezayares16 #Debterra
+	}
+	8506.11.11 = {
+		holder = linezayares18 #Abriet
+		succession_laws = { female_only_law }
+	}
+}
+c_mirakor = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+		government = tribal_government
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = linediyat4 #Virratay
+	}
+	6998.2.7 = {
+		holder = linediyat7 #O_O_latarh
+	}
+
+	8250.1.11 = {
+		holder = linemirakes1
+		succession_laws = { female_only_law }
+		liege = d_hari_daniz
+		change_development_level = 3
+	}
+	8287.5.24 = {
+		holder = linemirakes3
+	}
+	8342.7.26 = {
+		holder = linemirakes5
+	}
+	8343.10.15 = {
+		holder = linemirakes7
+	}
+	8392.2.4 = {
+		holder = linemirakes9
+	}
+	8430.9.22 = {
+		holder = linemirakes11
+	}
+	8459.2.28 = {
+		holder = linemirakes13
+	}
+	8502.2.14 = {
+		holder = linemirakes16
+	}
+	8508.2.12 = { #murders sister and seizes tribe
+		holder = linemirakes46
+		succession_laws = { female_only_law }
+	}
+}
+c_ladija = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6765.3.9 = {
+		holder = linesarezh1 #Akubarh
+		change_development_level = 3
+		government = tribal_government
+	}
+	6833.1.13 = {
+		holder = linesarezh3 #Lasim
+	}
+	6851.11.27 = {
+		holder = linesarezh5 #Maksin
+	}
+	6863.3.4 = {
+		holder = lineofadrais1 # Lavorraz - Dune reference
+		change_development_level = 3
+	}
+	6880.4.6 = {
+		holder = lineofharruaban1 # Vatrad Harruaban conquers Jel Daniz - Dune reference
+	}
+	6935.9.3 = { #Installed by Jelut to control dune sea trade route
+		holder = linediyat1 #Zorra_a_n
+	}
+	6944.4.24 = { # Slain in aftermath of Jelut Empire collapse
+		holder = linediyat4 #Virratay
+	}
+	6956.3.7 = { # Conquered
+		holder = linesarezh33
+		liege = d_darsalan
+	}
+	6958.5.16 = {
+		holder = linesarezh70
+	}
+	6960.3.28 = {
+		holder = linesarezh72
+	}
+	7006.11.22 = {
+		liege = 0
+	}
+
+	8000.1.11 = { # Abandoned as trade into Abrakhan slows and turns southwards.
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8374.3.23 = {
+		holder = lineberika1 #Raydahn
+		government = tribal_government
+		change_development_level = 3
+	}
+	8443.11.26 = {
+		holder = lineberika3 #Sha_a_lirrik
+	}
+	8492.2.5 = {
+		holder = lineberika5 #Darh
+	}
+	8523.12.12 = {
+		holder = lineberika7 #Mo_o_mirh
+		succession_laws = { female_only_law }
+	}
+	8583.3.28 = {
+		holder = lineberika9 #Druagautin
+	}
+}
+
+## Duchy of Zhar-Daniz ##
+d_zhar_daniz = {
+	6926.2.17 = { # Installed by jelut to control trade route
+		holder = linetuabas4 #Raku_u_mirh
+	}
+	6961.3.11 = {
+		holder = linetuabas6 #Pe_e_nharh
+	}
+
+	8058.4.3 = {
+		holder = linebanugand1
+		government = tribal_government
+	}
+	8099.1.4 = {
+		holder = linebanugand3
+	}
+	8151.11.11 = {
+		holder = linebanugand5
+	}
+	8198.12.6 = {
+		holder = linebanugand7
+	}
+	8217.8.14 = {
+		holder = linebanugand9
+	}
+	8249.1.19 = { # Long Winter start date ruler
+		holder = linebanugand11
+	}
+	8300.10.8 = {
+		holder = linebanugand13
+	}
+	8320.4.19 = {
+		holder = linebanugand15
+	}
+	8366.11.26 = {
+		holder = linebanugand17
+	}
+	8382.5.14 = {
+		holder = linebanugand19
+	}
+	8420.1.9 = {
+		holder = linebanugand21
+	}
+	8451.7.6 = {
+		holder = linebanugand23
+	}
+	8454.5.3 = {
+		holder = linebanugand25
+	}
+	8516.9.7 = { # WotR ruler
+		holder = linebanugand27
+	}
+	8549.1.10 = {
+		holder = linebanugand29
+	}
+}
+c_draghusha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2000.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+
+	6800.1.11 = {
+		holder = lineofuhurra3 #Tihomo
+		government = tribal_government
+		change_development_level = 5
+	}
+	6816.1.11 = {
+		holder = lineofuhurra5 #Qolonkan
+	}
+	6852.1.11 = {
+		holder = lineofuhurra11 #Mirraykan
+	}
+	6871.1.11 = {
+		holder = lineofuhurra13 #Bozetye
+	}
+	6876.6.17 = {
+		holder = lineofyozirh1 #Yorizh
+	}
+	6881.1.11 = {
+		holder = lineofyozirh5 #Zerran
+	}
+	6926.2.17 = { # Installed by jelut to control trade route
+		holder = linetuabas4 #Raku_u_mirh
+	}
+	6961.3.11 = {
+		holder = linetuabas6 #Pe_e_nharh
+	}
+
+	7000.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+}
+c_oghakho = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	1600.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	6800.1.11 = {
+		holder = lineofuhurra3 #Tihomo
+		government = tribal_government
+		change_development_level = 5
+	}
+	6816.1.11 = {
+		holder = lineofuhurra5 #Qolonkan
+	}
+	6852.1.11 = {
+		holder = lineofuhurra11 #Mirraykan
+	}
+	6871.1.11 = {
+		holder = lineofuhurra13 #Bozetye
+	}
+	6876.6.17 = {
+		holder = lineofyozirh1 #Yorizh
+	}
+	6881.1.11 = {
+		holder = lineofyozirh5 #Zerran
+	}
+	6926.2.17 = { # Installed by jelut to control trade route
+		holder = linetuabas4 #Raku_u_mirh
+	}
+	6961.3.11 = {
+		holder = linetuabas6 #Pe_e_nharh
+	}
+	7000.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+}
+c_tarukhis = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.1.11 = {
+		holder = lineofuhurra3 #Tihomo
+		government = tribal_government
+		change_development_level = 5
+	}
+	6816.1.11 = {
+		holder = lineofuhurra5 #Qolonkan
+	}
+	6852.1.11 = {
+		holder = lineofuhurra11 #Mirraykan
+	}
+	6871.1.11 = {
+		holder = lineofuhurra13 #Bozetye
+	}
+	6876.6.17 = {
+		holder = lineofyozirh1 #Yorizh
+	}
+	6881.1.11 = {
+		holder = lineofyozirh5 #Zerran
+	}
+	6926.2.17 = { # Installed by jelut to control trade route
+		holder = linetuabas4 #Raku_u_mirh
+	}
+	6961.3.11 = {
+		holder = linetuabas6 #Pe_e_nharh
+	}
+
+	8058.4.3 = {
+		holder = linebanugand1
+		change_development_level = 11
+		government = tribal_government
+	}
+	8099.1.4 = {
+		holder = linebanugand3
+	}
+	8151.11.11 = {
+		holder = linebanugand5
+	}
+	8198.12.6 = {
+		holder = linebanugand7
+	}
+	8217.8.14 = {
+		holder = linebanugand9
+	}
+	8249.1.19 = { # Long Winter start date ruler
+		holder = linebanugand11
+	}
+	8300.10.8 = {
+		holder = linebanugand13
+	}
+	8320.4.19 = {
+		holder = linebanugand15
+	}
+	8366.11.26 = {
+		holder = linebanugand17
+	}
+	8382.5.14 = {
+		holder = linebanugand19
+	}
+	8420.1.9 = {
+		holder = linebanugand21
+	}
+	8451.7.6 = {
+		holder = linebanugand23
+	}
+	8454.5.3 = {
+		holder = linebanugand25
+	}
+	8516.9.7 = { # WotR ruler
+		holder = linebanugand27
+	}
+	8549.1.10 = {
+		holder = linebanugand29
+	}
+}
+c_mulanat = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6812.8.26 = {
+		holder = lineofghalibes1 #Halak
+		change_development_level = 7
+		government = tribal_government
+	}
+	6900.8.9 = {
+		holder = lineofghalibes3 #Ghurin_Halak
+	}
+	6922.8.14 = {
+		holder = lineofghalibes5 #Draharh
+	}
+	6945.11.4 = {
+		holder = lineofghalibes8 #Ostoa
+	}
+	6992.9.22 = {
+		holder = lineofghalibes10 #Bra_a_nko
+	}
+
+	8058.4.3 = {
+		holder = linebanugand1
+		change_development_level = 9
+		government = tribal_government
+	}
+	8099.1.4 = {
+		holder = linebanugand3
+	}
+	8151.11.11 = {
+		holder = linebanugand5
+	}
+	8198.12.6 = {
+		holder = linebanugand7
+	}
+	8210.1.21 = { # Granted
+		holder = linefejarand1
+		liege = d_zhar_daniz
+	}
+	8254.2.10 = {
+		holder = linefejarand3
+	}
+	8286.5.9 = { # Long Winter start date ruler
+		holder = linefejarand5
+	}
+	8314.4.28 = {
+		holder = linefejarand7
+	}
+	8333.2.24 = {
+		holder = linefejarand9
+	}
+	8384.2.21 = {
+		holder = linefejarand11
+	}
+	8418.7.5 = {
+		holder = linefejarand12
+	}
+	8451.5.15 = {
+		holder = linefejarand13
+	}
+	8478.8.17 = {
+		holder = linefejarand14
+	}
+	8507.11.27 = {
+		holder = linefejarand15
+	}
+	8528.2.20 = { # WotR ruler
+		holder = linefejarand16
+	}
+	8589.8.19 = {
+		holder = linefejarand17
+	}
+}
+c_dartofar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6600.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	6926.2.17 = { # Installed by the Jelut to control trade route
+		holder = linetuabas4 #Raku_u_mirh
+		government = tribal_government
+		change_development_level = 5
+	}
+	6961.3.11 = {
+		holder = linetuabas6 #Pe_e_nharh
+	}
+
+	8058.4.3 = {
+		holder = linebanugand1
+		change_development_level = 9
+		government = tribal_government
+	}
+	8099.1.4 = {
+		holder = linebanugand3
+	}
+	8151.11.11 = {
+		holder = linebanugand5
+	}
+	8198.12.6 = {
+		holder = linebanugand7
+	}
+	8217.8.14 = {
+		holder = linebanugand9
+	}
+	8249.1.19 = { # Long Winter start date ruler
+		holder = linebanugand11
+	}
+	8300.10.8 = {
+		holder = linebanugand13
+	}
+	8320.4.19 = {
+		holder = linebanugand15
+	}
+	8366.11.26 = {
+		holder = linebanugand17
+	}
+	8382.5.14 = {
+		holder = linebanugand19
+	}
+	8420.1.9 = {
+		holder = linebanugand21
+	}
+	8451.7.6 = {
+		holder = linebanugand23
+	}
+	8454.5.3 = {
+		holder = linebanugand25
+	}
+	8516.9.7 = { # WotR ruler
+		holder = linebanugand27
+	}
+	8549.1.10 = {
+		holder = linebanugand29
+	}
+	8574.1.11 = { # Desertification of the Dune Sea drives inhabitants further out in the Fourth Age
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+}
+
+##### Empire of Qadjajar ####
+e_tedjin = {
+	6422.1.11 = { # Assault of the Tedjin-Qarsag host - foundation of Qadjajar
+		holder = lineofjoamtuv1
+	}
+	6430.1.12 = {
+		holder = lineofjoamtuv2
+	}
+	6462.11.13 = {
+		holder = lineofjoamtuv3
+	}
+	6474.1.11 = { # Qadjajar destroyed
+		holder = 0
+	}
+}
+
+### Kingdom of Tedja ###
+k_tedja = {
+	2500.1.11 = {
+		de_jure_liege = e_umbar
+	}
+
+	6048.1.11 = {
+		holder = lineofbatoujoche1 #Batou Joche
+	}
+	6073.9.22 = {
+		holder = 0 #Batou Joche dies
+	}
+
+	6466.1.11 = { # Gondorian Conquest of Umbar under King Eärnil I
+		de_jure_liege = e_dune_sea
+	}
+}
+
+## Duchy of Kref Nilja ##
+d_kref_nilja = {
+	2500.1.11 = {
+		de_jure_liege = k_narak
+		NAME = cn_zar_kalan
+	}
+	5800.1.11 = { # First Tedjin Migration
+		de_jure_liege = k_tedja
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_arka }
+		}
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7000.1.11 = { # Old Name becomes increasingly obscure
+		NAME = d_kref_nilja
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65 #Ôldur
+	}
+	8302.5.28 = {
+		holder = lineofazumenakhad67 #Azzad
+	}
+	8321.12.11 = {
+		holder = lineofazumenakhad67 #Azzad
+		liege = k_tedjin
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8394.5.28 = {
+		holder = lineofazumenakhad75 #Vrakya
+	}
+	8435.12.26 = {
+		holder = lineofazumenakhad77 #Itô
+	}
+	8504.4.7 = {
+		holder = lineofazumenakhad79 #Gyürüchill
+	}
+	8537.12.22 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8564.10.11 = {
+		holder = lineofazumenakhad173 #Khûrsh
+	}
+	8591.10.5 = {
+		holder = lineofazumenakhad176 #Vangariz
+	}
+	8642.7.11 = {
+		holder = lineofazumenakhad182 #Hazishtu
+	}
+}
+c_asteruzad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2500.1.11 = {
+		NAME = cn_kala
+		effect = {
+			title_province.barony = { set_title_name = cn_kala }
+		}
+	}
+
+	5800.1.11 = { # First Tedjin Migration
+		NAME = c_asteruzad
+		effect = {
+			title_province.barony = { set_title_name = b_kalonhad }
+		}
+	}
+
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 8
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65 #Ôldur
+	}
+	8302.5.28 = {
+		holder = lineofazumenakhad67 #Azzad
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8394.5.28 = {
+		holder = lineofazumenakhad75 #Vrakya
+	}
+	8435.12.26 = {
+		holder = lineofazumenakhad77 #Itô
+	}
+	8504.4.7 = {
+		holder = lineofazumenakhad79 #Gyürüchill
+	}
+	8537.12.22 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8569.5.25 = {
+		holder = lineofazumenakhad185 #Atej
+	}
+	8636.12.21 = {
+		holder = lineofazumenakhad187 #Gurthilm
+	}
+	8649.10.16 = {
+		holder = lineofazumenakhad189 #Djataï
+	}
+}
+c_arka = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 10
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65 #Ôldur
+	}
+	8302.5.28 = {
+		holder = lineofazumenakhad67 #Azzad
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8394.5.28 = {
+		holder = lineofazumenakhad75 #Vrakya
+	}
+	8435.12.26 = {
+		holder = lineofazumenakhad77 #Itô
+	}
+	8504.4.7 = {
+		holder = lineofazumenakhad79 #Gyürüchill
+	}
+	8537.12.22 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8569.5.25 = {
+		holder = lineofazumenakhad93 #Maladran
+		liege = 0
+	}
+	8569.5.25 = {
+		holder = lineofazumenakhad185 #Atej
+	}
+	8636.12.21 = {
+		holder = lineofazumenakhad187 #Gurthilm
+	}
+	8649.10.16 = {
+		holder = lineofazumenakhad189 #Djataï
+	}
+}
+c_ovonid = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 8
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65 #Ôldur
+	}
+	8302.5.28 = {
+		holder = lineofazumenakhad67 #Azzad
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8394.5.28 = {
+		holder = lineofazumenakhad75 #Vrakya
+	}
+	8435.12.26 = {
+		holder = lineofazumenakhad77 #Itô
+	}
+	8504.4.7 = {
+		holder = lineofazumenakhad79 #Gyürüchill
+	}
+	8537.12.22 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8564.10.11 = {
+		holder = lineofsurakari1 #Surakaris
+		liege = d_kref_nilja
+	}
+	8608.7.9 = {
+		holder = lineofsurakari2 #Vrakya
+	}
+	8648.2.15 = {
+		holder = lineofsurakari3 #Azzad
+	}
+	8667.7.11 = {
+		holder = lineofsurakari4 #Tejhazor
+
+	}
+}
+c_nomuzad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 10
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65b #Ardatha
+		liege = d_kref_nilja
+	}
+	8276.7.27 = {
+		holder = lineofazumenakhad65b1 #Sakali
+	}
+	8289.7.18 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad162 #Bór
+		liege = 0
+		change_development_level = 7
+	}
+	8418.8.12 = {
+		holder = lineofazumenakhad165 #Ôthour
+	}
+	8464.8.21 = {
+		holder = lineofazumenakhad169 #Tûlimizîr
+	}
+	8507.12.18 = {
+		holder = lineofazumenakhad171 #Khôdid
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8564.10.11 = {
+		holder = lineofazumenakhad173 #Khûrsh
+	}
+	8591.10.5 = {
+		holder = lineofazumenakhad176 #Vangariz
+	}
+	8642.7.11 = {
+		holder = lineofazumenakhad182 #Hazishtu
+	}
+}
+c_qajazan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 8
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+	7113.11.4 = {
+		holder = lineofazumenakhad17 #Ôvatha
+	}
+	7160.12.9 = {
+		holder = lineofazumenakhad19 #Tarôk
+	}
+	7214.9.17 = {
+		holder = lineofazumenakhad21 #Lûthku
+	}
+	7249.1.21 = {
+		holder = lineofazumenakhad23 #Jotaeseimu
+	}
+	7312.1.22 = {
+		holder = lineofazumenakhad25 #Irbô
+	}
+	7329.11.8 = {
+		holder = lineofazumenakhad27 #Akhiz
+	}
+	7382.1.7 = {
+		holder = lineofazumenakhad29 #Joam-tuv
+	}
+	7429.8.26 = {
+		holder = lineofazumenakhad31 #Borlach
+	}
+	7443.12.13 = {
+		holder = lineofazumenakhad33 #Lûthku
+	}
+	7500.6.16 = {
+		holder = lineofazumenakhad35 #Gyürüchill
+	}
+	7566.8.17 = {
+		holder = lineofazumenakhad37 #Ban
+	}
+	7624.8.11 = {
+		holder = lineofazumenakhad39 #Ûrpof
+	}
+	7659.1.11 = {
+		holder = lineofazumenakhad41 #Sacal
+	}
+	7723.12.9 = {
+		holder = lineofazumenakhad43 #Ûvatha
+	}
+	7744.10.12 = {
+		holder = lineofazumenakhad45 #Ulfast
+	}
+	7829.8.25 = {
+		holder = lineofazumenakhad47 #Tarôk
+	}
+	7877.4.27 = {
+		holder = lineofazumenakhad49 #Markova
+	}
+	7930.9.24 = {
+		holder = lineofazumenakhad51 #Itô
+	}
+	7988.1.15 = {
+		holder = lineofazumenakhad53 #Lûthkan
+	}
+	8021.4.28 = {
+		holder = lineofazumenakhad55 #Akhiz
+	}
+	8073.3.23 = {
+		holder = lineofazumenakhad57 #Vangariz
+	}
+	8158.10.27 = {
+		holder = lineofazumenakhad59 #Ishtiran
+	}
+	8165.6.11 = {
+		holder = lineofazumenakhad61 #Hargrog
+	}
+	8210.12.22 = {
+		holder = lineofazumenakhad63 #Uldor
+	}
+	8262.10.28 = {
+		holder = lineofazumenakhad65b #Ardatha
+		liege = d_kref_nilja
+	}
+	8276.7.27 = {
+		holder = lineofazumenakhad65b1 #Sakali
+	}
+	8289.7.18 = {
+		holder = lineofazumenakhad69 #Ûrig
+	}
+	8394.5.28 = {
+		holder = lineofazumenakhad75 #Vrakya
+	}
+	8435.12.26 = {
+		holder = lineofazumenakhad77 #Itô
+	}
+	8504.4.7 = {
+		holder = lineofazumenakhad79 #Gyürüchill
+	}
+	8537.12.22 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8541.8.24 = {
+		holder = lineofazumenakhad91 #Ôthour
+	}
+	8564.10.11 = {
+		holder = lineofjotaenukhad1 #Jotaen
+	}
+	8594.7.9 = {
+		holder = lineofjotaenukhad2 #Ishtiran
+	}
+	8638.6.3 = {
+		holder = lineofjotaenukhad3 #Hazishtu
+	}
+}
+
+# Titular Duchy of Kes Javvad
+d_kes_yavvad = { #Titular Tribe for newly established Jelut clan of northern Tedja
+	8476.6.9 = { # Founded by Jelut
+		holder = lineofketomin3 #Akhubar
+		de_jure_liege = k_narak
+	}
+	8524.9.28 = {
+		holder = lineofketomin5 #Mitar
+	}
+	8572.1.22 = {
+		holder = lineofketomin7 #Bozetjeg
+	}
+}
+
+# Duchy of Kref Urt
+d_kref_urt = {
+	2500.1.11 = {
+		de_jure_liege = k_narak
+		NAME = cn_zar_karan
+	}
+
+	5800.1.11 = { # First Tedjin Migration
+		de_jure_liege = k_tedja
+		effect = { # The City of Kârna falls to the Tedjin
+			lotr_move_dejure_capital_effect = { COUNTY = c_ayalid }
+		}
+	}
+
+	6702.9.15 = {
+		holder = linekhureshid1 #Asternakh
+	}
+	6779.2.16 = {
+		holder = linekhureshid3 #Yuktir
+	}
+	6830.6.6 = {
+		holder = linekhureshid5 #Tukhik
+	}
+	6854.8.16 = { # RoA ruler
+		holder = linekhureshid7 #Harva_a_l
+	}
+	6891.2.18 = {
+		holder = linekhureshid9 #Azdrioni_i_d
+	}
+
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+		NAME = d_kref_urt
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = 0
+		liege = 0
+	}
+
+	7880.10.11 = {
+		holder = lineofseramij1 #Borlad
+	}
+	7949.9.28 = {
+		holder = lineofseramij3 #Lojnar
+	}
+	7972.8.6 = {
+		holder = lineofseramij5 #Akhev
+	}
+	8026.6.11 = {
+		holder = lineofseramij7 #Akhev
+	}
+	8029.3.27 = {
+		holder = lineofseramij9 #Djata_i_i
+	}
+	8054.4.21 = {
+		holder = lineofseramij11 #O_O_lriag
+	}
+	8091.11.20 = {
+		holder = lineofseramij13 #Lorgan
+	}
+	8147.4.7 = {
+		holder = lineofseramij15 #Asternak
+	}
+	8180.3.19 = {
+		holder = lineofseramij19 #U_U_rdrath
+	}
+	8233.4.11 = {
+		holder = lineofseramij21 #Djata_i_i
+	}
+	8268.4.11 = {
+		holder = lineofseramij23 #Blodren
+	}
+	8309.10.16 = {
+		holder = 0
+	}
+
+	8312.3.16 = {
+		holder = lineofdriond1 #Ûrdrath
+		liege = k_tedjin
+	}
+	8391.7.22 = {
+		holder = lineofdriond3 #Warlôg
+	}
+	8439.4.13 = {
+		holder = lineofdriond5 #Vrônkhar
+	}
+	8474.3.21 = { #Defeated by Jelut in single combat
+		holder = 0
+		liege = 0
+	}
+	8543.9.30 = {
+		holder = lineofdriond20 #Ûrdrath
+	}
+	8561.9.20 = {
+		holder = 0
+	}
+}
+c_ayalid = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.9.15 = {
+		holder = linekhureshid1 #Asternakh
+		government = feudal_government
+	}
+	6779.2.16 = {
+		holder = linekhureshid3 #Yuktir
+	}
+	6830.6.6 = {
+		holder = linekhureshid5 #Tukhik
+	}
+	6854.8.16 = { # RoA ruler
+		holder = linekhureshid7 #Harva_a_l
+	}
+	6891.2.18 = {
+		holder = linekhureshid9 #Azdrioni_i_d
+	}
+	7880.10.11 = {
+		holder = lineofseramij1 #Borlad
+		change_development_level = 6
+	}
+	7949.9.28 = {
+		holder = lineofseramij3 #Lojnar
+	}
+	7972.8.6 = {
+		holder = lineofseramij5 #Akhev
+	}
+	8026.6.11 = {
+		holder = lineofseramij7 #Akhev
+	}
+	8029.3.27 = {
+		holder = lineofseramij9 #Djata_i_i
+	}
+	8054.4.21 = {
+		holder = lineofseramij11 #O_O_lriag
+	}
+	8091.11.20 = {
+		holder = lineofseramij13 #Lorgan
+	}
+	8147.4.7 = {
+		holder = lineofseramij15 #Asternak
+	}
+	8180.3.19 = {
+		holder = lineofseramij19 #U_U_rdrath
+	}
+	8233.4.11 = {
+		holder = lineofseramij21 #Djata_i_i
+	}
+	8268.4.11 = {
+		holder = lineofseramij23 #Blodren
+	}
+
+	8312.3.16 = {
+		holder = lineofdriond1 #Ûrdrath
+		liege = k_tedjin
+		change_development_level = 6
+	}
+	8391.7.22 = {
+		holder = lineofdriond3 #Warlôg
+	}
+	8439.4.13 = {
+		holder = lineofdriond5 #Vrônkhar
+	}
+	8496.5.13 = {
+		holder = lineofdriond7 #Curuband
+	}
+	8541.8.24 = {
+		holder = lineofdriond20 #Ûrdrath
+	}
+	8561.9.20 = {
+		holder = lineofazumenakhad81 #Azumen
+	}
+	8592.1.15 = {
+		holder = lineofazumenakhad85 #Brôdvaga
+	}
+	8628.9.23 = {
+		holder = lineofazumenakhad193 #Azumen
+	}
+	8644.3.22 = {
+		holder = lineofazumenakhad195 #Jotaeseimu
+	}
+}
+c_tarokad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2500.1.11 = { # Earlier known as Kârna
+		NAME = cn_karna
+		effect = {
+			title_province.barony = { set_title_name = cn_karna }
+		}
+		change_development_level = 18 # Important center of Karrani civilization in SA
+	}
+
+	5800.1.11 = { # First Tedjin Migration
+		change_development_level = 3 # Falls into decline and looses relevance after Tedjin migration
+	}
+
+
+	6100.1.11 = { #City of Kârna falls into ruin entirely, rumored to be haunted
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+
+	7000.1.11 = { # Old Name becomes increasingly obscure
+		NAME = c_tarokad
+		effect = {
+			title_province.barony = { set_title_name = b_jotaethar }
+		}
+	}
+
+	7880.10.11 = { #Tedjin settle sparsely
+		holder = lineofseramij1 #Borlad
+		change_development_level = 5
+		government = tribal_government
+	}
+	7949.9.28 = {
+		holder = lineofseramij3 #Lojnar
+	}
+	7972.8.6 = {
+		holder = lineofseramij5 #Akhev
+	}
+	8026.6.11 = {
+		holder = lineofseramij7 #Akhev
+	}
+	8029.3.27 = {
+		holder = lineofseramij9 #Djata_i_i
+	}
+	8054.4.21 = {
+		holder = lineofseramij11 #O_O_lriag
+	}
+	8091.11.20 = {
+		holder = lineofseramij13 #Lorgan
+	}
+	8147.4.7 = {
+		holder = lineofseramij15 #Asternak
+	}
+	8180.3.19 = {
+		holder = lineofseramij19 #U_U_rdrath
+	}
+	8233.4.11 = {
+		holder = lineofseramij21 #Djata_i_i
+	}
+	8268.4.11 = {
+		holder = lineofseramij33 #Ban
+		liege = d_kref_urt
+	}
+	8281.11.27 = {
+		holder = lineofseramij35 #Dashanjal
+	}
+
+	8399.2.18 = {
+		holder = lineofdriond3 #Warlôg
+		change_development_level = 5
+		liege = k_tedjin
+	}
+	8439.4.13 = {
+		holder = lineofdriond48 #Ulfang
+		liege = 0
+	}
+	8495.10.11 = {
+		holder = lineofdriond51 #Ôvan
+	}
+	8540.12.6 = {
+		holder = lineofdriond53 #Olirag
+	}
+	8545.7.4 = {
+		holder = lineofdriond20 #Ûrdrath
+	}
+	8561.9.20 = {
+		holder = lineofdriond53 #Olirag
+	}
+	8565.7.25 = {
+		holder = lineofdriond88 #Brodda
+	}
+	8609.1.4 = {
+		holder = lineofdriond90 #Gormok
+	}
+	8650.12.5 = {
+		holder = lineofdriond92 #Baltab
+	}
+	8668.6.11 = {
+		holder = lineofdriond96 #Dashanjal
+	}
+}
+c_shaval = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.7.15 = {
+		holder = lineyavvadid1 #Retvir
+		government = feudal_government
+	}
+	6776.9.11 = {
+		holder = lineyavvadid3 #Kadon
+	}
+	6813.2.25 = {
+		holder = lineyavvadid5 #Sakun
+	}
+	6831.4.11 = {
+		holder = lineyavvadid7 #Mioni_i_d
+	}
+	6853.1.13 = { # RoA ruler
+		holder = lineyavvadid9 #Nikath
+	}
+
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut6 #Ozre_e_n
+	}
+	6973.1.25 = {
+		holder = linejelut8 #Za_a_l
+	}
+
+	7350.1.11 = {
+		holder = linezhajomin1 #Da_a_mir
+		change_development_level = 4
+	}
+	7381.7.22 = {
+		holder = linezhajomin3 #Sha_a_lirik
+	}
+	7428.3.22 = {
+		holder = linezhajomin5 #Zirinkho
+	}
+	7457.3.12 = {
+		holder = linezhajomin7 #Tiho_o_mmo
+	}
+	7502.6.5 = {
+		holder = linezhajomin9 #Kha_a_linar
+	}
+	7534.5.27 = {
+		holder = linezhajomin11 #Khaba_a_li
+	}
+	7553.12.15 = {
+		holder = linezhajomin13 #Fejas
+	}
+	7605.7.20 = {
+		holder = linezhajomin15 #Tabu
+	}
+	7636.3.20 = {
+		holder = linezhajomin17 #Radofa_a_n
+	}
+	8132.2.21 = {
+		holder = lineofsuabel1 #Suabe_e_l
+	}
+	8207.4.6 = {
+		holder = lineofsuabel3 #Isa_a_lin
+	}
+	8228.5.14 = { # Long winter start date ruler
+		holder = lineofsuabel5 #Vese_e_lko
+	}
+	8291.2.14 = {
+		holder = lineofsuabel7 #Zae
+	}
+	8305.5.22 = {
+		holder = lineofsuabel9 #Qa_a_lfa_a_n
+	}
+	8419.5.17 = {
+		holder = lineofketomin1 #Keto
+	}
+	8469.12.17 = {
+		holder = lineofketomin3 #Akhubar
+	}
+	8524.9.28 = {
+		holder = lineofketomin5 #Mitar
+	}
+	8526.3.7 = { # Conquered
+		holder = linemelenkoud3 # Kenan
+	}
+	8529.1.11 = {
+		holder = linemelenkoud4 # Mezwar
+	}
+	8549.1.11 = {
+		holder = linemelenkoud5 # Gildun
+	}
+	8580.1.11 = {
+		holder = linemelenkoud12 # Lasim
+	}
+	8602.1.11 = {
+		holder = linemelenkoud14 # Ruadova_a_n
+	}
+	8659.12.19 = {
+		holder = linemelenkoud16 # Boa_a_n
+	}
+}
+c_gyurothar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.9.15 = {
+		holder = linekhureshid1 #Asternakh
+		government = tribal_government
+	}
+	6779.2.16 = {
+		holder = linekhureshid3 #Yuktir
+	}
+	6830.6.6 = {
+		holder = linekhureshid5 #Tukhik
+	}
+	6854.8.16 = { # RoA ruler
+		holder = linekhureshid7 #Harva_a_l
+	}
+	6891.2.18 = {
+		holder = linekhureshid9 #Azdrioni_i_d
+	}
+
+	8103.10.24 = {
+		holder = lineofkrauka1 #Sa_a_mirh
+		change_development_level = 4
+	}
+	8168.9.27 = {
+		holder = lineofkrauka3 #Terko
+	}
+	8232.11.22 = {
+		holder = lineofkrauka5 #Harsa_a_l
+	}
+	8256.2.4 = {
+		holder = lineofkrauka7 #Lavorraz
+		}
+	8279.8.7 = { # Long winter start date ruler
+		holder = lineofkrauka22 #Torna
+		liege = d_kref_tuvvaj
+	}
+	8323.4.19 = {
+		holder = lineofkrauka24 #Krauko
+	}
+	8312.3.16 = {
+		holder = lineofdriond1 #Ûrdrath
+		liege = k_tedjin
+	}
+	8391.7.22 = {
+		holder = lineofdriond3 #Warlôg
+	}
+	8439.4.13 = {
+		holder = lineofdriond29 #Goûr
+	}
+	8476.6.9 = { #Defeated by Jelut in single combat
+		holder = lineofketomin3 #Akhubar
+		liege = 0
+	}
+	8524.9.28 = {
+		holder = lineofketomin5 #Mitar
+	}
+	8572.1.22 = {
+		holder = lineofketomin7 #Bozetjeg
+	}
+	8543.9.30 = {
+		holder = lineofdriond20 #Ûrdrath
+	}
+	8587.4.17 = {
+		holder = lineofdriond69 #Curuband
+	}
+	8620.12.3 = {
+		holder = lineofdriond72 #Dauthar
+	}
+	8663.1.9 = {
+		holder = lineofdriond75 #Crazkham
+	}
+}
+c_yavvad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.9.15 = {
+		holder = linekhureshid1 #Asternakh
+		government = feudal_government
+	}
+	6779.2.16 = {
+		holder = linekhureshid3 #Yuktir
+	}
+	6830.6.6 = {
+		holder = linekhureshid5 #Tukhik
+	}
+	6854.8.16 = { # RoA ruler
+		holder = linekhureshid7 #Harva_a_l
+	}
+	6891.2.18 = {
+		holder = linekhureshid9 #Azdrioni_i_d
+	}
+
+	7880.10.11 = {
+		holder = lineofseramij1 #Borlad
+		change_development_level = 5
+	}
+	7949.9.28 = {
+		holder = lineofseramij3 #Lojnar
+	}
+	7972.8.6 = {
+		holder = lineofseramij5 #Akhev
+	}
+	8026.6.11 = {
+		holder = lineofseramij7 #Akhev
+	}
+	8029.3.27 = {
+		holder = lineofseramij9 #Djata_i_i
+	}
+	8054.4.21 = {
+		holder = lineofseramij11 #O_O_lriag
+	}
+	8091.11.20 = {
+		holder = lineofseramij13 #Lorgan
+	}
+	8147.4.7 = {
+		holder = lineofseramij15 #Asternak
+	}
+	8180.3.19 = {
+		holder = lineofseramij19 #U_U_rdrath
+	}
+	8233.4.11 = {
+		holder = lineofseramij21 #Djata_i_i
+	}
+	8268.4.11 = {
+		holder = lineofseramij33 #Ban
+		liege = d_kref_urt
+	}
+	8281.11.27 = { # Long winter start date ruler
+		holder = lineofseramij35 #Dashanjal
+	}
+	8312.3.16 = {
+		holder = lineofdriond1 #Ûrdrath
+		liege = k_tedjin
+	}
+	8391.7.22 = {
+		holder = lineofdriond3 #Warlôg
+	}
+	8439.4.13 = {
+		holder = lineofdriond13 #Ômad
+	}
+	8474.3.21 = { #Defeated by Jelut
+		holder = lineofketomin3 #Akhubar
+		liege = 0
+	}
+	8524.9.28 = {
+		holder = lineofketomin5 #Mitar
+	}
+	8572.1.22 = {
+		holder = lineofketomin7 #Bozetjeg
+	}
+	8543.9.30 = {
+		holder = lineofdriond20 #Ûrdrath
+	}
+	8587.4.17 = {
+		holder = lineofdriond69 #Curuband
+	}
+	8620.12.3 = {
+		holder = lineofdriond72 #Dauthar
+	}
+	8663.1.9 = {
+		holder = lineofdriond75 #Crazkham
+	}
+}
+c_harizad = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.7.15 = {
+		holder = lineyavvadid1 #Retvir
+		government = tribal_government
+	}
+	6776.9.11 = {
+		holder = lineyavvadid3 #Kadon
+	}
+	6813.2.25 = {
+		holder = lineyavvadid5 #Sakun
+	}
+	6831.4.11 = {
+		holder = lineyavvadid7 #Mioni_i_d
+	}
+	6853.1.13 = { # RoA ruler
+		holder = lineyavvadid9 #Nikath
+	}
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+
+	8000.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8478.3.7 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+		change_development_level = 3
+		government = tribal_government
+		liege = 0
+	}
+	8509.3.26 = {
+		holder = lineofmisrakim10 #Da_a_mirh
+	}
+	8510.4.17 = {
+		holder = lineofmisrakim24 #Zakarran
+		liege = d_kref_tuvvaj
+	}
+	8542.4.18 = {
+		holder = lineofmisrakim27 #Liuadikirh
+	}
+	8569.1.22 = {
+		holder = lineofmisrakim39 #Tiho_o_mi
+	}
+	8602.9.19 = {
+		holder = lineofmisrakim41 #Pe_e_nharh
+	}
+	8665.11.19 = {
+		holder = lineofmisrakim43 #Saut
+	}
+}
+
+## Duchy of Kref Tuvvaj ##
+d_kref_tuvvaj = {
+	2500.1.11 = {
+		de_jure_liege = k_narak
+		NAME = cn_zar_tarran
+	}
+
+	5800.1.11 = { # First Tedjin Migration
+		de_jure_liege = k_tedja
+	}
+
+	7000.1.11 = { # Old Name becomes increasingly obscure
+		NAME = d_kref_tuvvaj
+	}
+
+	8103.10.24 = {
+		holder = lineofkrauka1 #Sa_a_mirh
+	}
+	8168.9.27 = {
+		holder = lineofkrauka3 #Terko
+	}
+	8232.11.22 = {
+		holder = lineofkrauka5 #Harsa_a_l
+	}
+	8256.2.4 = {
+		holder = lineofkrauka7 #Lavorraz
+	}
+	8279.8.7 = { # Long winter start date ruler
+		holder = lineofkrauka9 #Mo_o_mirh
+	}
+	8307.3.3 = {
+		holder = lineofkrauka11 #Ruado_o_mirh
+	}
+	8478.3.7 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+	}
+	8509.3.26 = {
+		holder = lineofmisrakim10 #Da_a_mirh
+	}
+	8510.4.17 = {
+		holder = lineofmisrakim12 #Qa_a_lfa_a_n
+	}
+	8550.11.14 = {
+		holder = lineofmisrakim14 #Lasim
+	}
+	8567.10.4 = {
+		holder = lineofmisrakim29 #A_A_ndrimirh
+	}
+	8587.2.17 = {
+		holder = lineofmisrakim31 #Ima_a_n
+	}
+	8634.2.27 = {
+		holder = lineofmisrakim33 #Drayze_e_n
+	}
+	8653.2.28 = {
+		holder = lineofmisrakim35 #Ruado_o_mirh
+	}
+}
+c_itashtun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2500.1.11 = {
+		NAME = cn_tarn
+		effect = {
+			title_province.barony = { set_title_name = cn_tarn }
+		}
+	}
+	6702.5.10 = {
+		holder = linetarkhad1 #Ari_i_g
+		change_development_level = 6
+		government = tribal_government
+	}
+	6774.6.16 = {
+		holder = linetarkhad3 #Kadon
+	}
+	6842.10.6 = {
+		holder = linetarkhad5 #Vaugan
+	}
+	6859.3.23 = {
+		holder = linetarkhad7 #Vaugan
+	}
+	6880.12.19 = { # RoA ruler
+		holder = linetarkhad9 #Azdrioni_i_d
+	}
+	6932.1.11 = { # Negotiations with Kuesh
+		holder = lineofazumenakhad7 #Ôvag
+		change_development_level = 7
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7000.1.11 = { # Old Name becomes increasingly obscure
+		NAME = c_itashtun
+		effect = {
+			title_province.barony = { set_title_name = b_qalram }
+		}
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+
+	8026.8.12 = {
+		holder = lineofcrazkhad1 #Le_idan
+		change_development_level = 8
+	}
+	8086.1.5 = {
+		holder = lineofcrazkhad3 #Mi_i_onid
+	}
+	8125.7.22 = {
+		holder = lineofcrazkhad5 #Yukti_i_r
+	}
+	8164.5.15 = {
+		holder = lineofcrazkhad7 #Jotaen
+	}
+	8188.7.19 = {
+		holder = lineofcrazkhad9 #Mardrash
+	}
+	8219.8.17 = {
+		holder = lineofcrazkhad11 #Tejhazor
+	}
+	8246.2.16 = {
+		holder = lineofcrazkhad13 #Wastaph
+	}
+	8280.3.3 = { # Long winter start date ruler
+		holder = lineofcrazkhad15 #Surakaris
+	}
+	8304.9.11 = {
+		holder = lineofcrazkhad17 #Joam
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad162 #Bór
+		change_development_level = 7
+	}
+	8418.8.12 = {
+		holder = lineofazumenakhad165 #Ôthour
+	}
+	8464.8.21 = {
+		holder = lineofazumenakhad169 #Tûlimizîr
+	}
+	8507.12.18 = {
+		holder = lineofazumenakhad171 #Khôdid
+	}
+	8541.8.24 = {
+		holder = lineofdriond7 #Curuband
+	}
+	8545.10.14 = {
+		holder = lineofdriond10 #Ûlruth
+	}
+	8564.10.11 = {
+		holder = lineofazumenakhad173 #Khûrsh
+	}
+	8591.10.5 = {
+		holder = lineofazumenakhad176 #Vangariz
+	}
+	8642.7.11 = {
+		holder = lineofazumenakhad182 #Hazishtu
+	}
+}
+c_vragun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.5.10 = {
+		holder = linetarkhad1 #Ari_i_g
+		change_development_level = 6
+		government = tribal_government
+	}
+	6774.6.16 = {
+		holder = linetarkhad3 #Kadon
+	}
+	6842.10.6 = {
+		holder = linetarkhad5 #Vaugan
+	}
+	6859.3.23 = {
+		holder = linetarkhad7 #Vaugan
+	}
+	6880.12.19 = { # RoA ruler
+		holder = linetarkhad9 #Azdrioni_i_d
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+
+	8026.8.12 = {
+		holder = lineofcrazkhad1 #Le_idan
+		change_development_level = 7
+	}
+	8086.1.5 = {
+		holder = lineofcrazkhad3 #Mi_i_onid
+	}
+	8125.7.22 = {
+		holder = lineofcrazkhad5 #Yukti_i_r
+	}
+	8164.5.15 = {
+		holder = lineofcrazkhad7 #Jotaen
+	}
+	8188.7.19 = {
+		holder = lineofcrazkhad9 #Mardrash
+	}
+	8219.8.17 = {
+		holder = lineofcrazkhad11 #Tejhazor
+	}
+	8246.2.16 = {
+		holder = lineofcrazkhad13 #Wastaph
+	}
+	8280.3.3 = { # Long winter start date ruler
+		holder = lineofcrazkhad15 #Surakaris
+	}
+	8304.9.11 = {
+		holder = lineofcrazkhad17 #Joam
+	}
+	8356.12.13 = {
+		holder = lineofazumenakhad162 #Bór
+		change_development_level = 6
+	}
+	8418.8.12 = {
+		holder = lineofazumenakhad165 #Ôthour
+	}
+	8464.8.21 = {
+		holder = lineofazumenakhad169 #Tûlimizîr
+	}
+	8507.12.18 = {
+		holder = lineofazumenakhad171 #Khôdid
+	}
+	8541.8.24 = {
+		holder = lineofdriond7 #Curuband
+	}
+	8545.10.14 = {
+		holder = lineofdriond10 #Ûlruth
+	}
+	8564.10.11 = {
+		holder = lineofazumenakhad173 #Khûrsh
+	}
+	8591.10.5 = {
+		holder = lineofazumenakhad176 #Vangariz
+	}
+	8642.7.11 = {
+		holder = lineofazumenakhad182 #Hazishtu
+	}
+}
+c_raisodun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6712.8.10 = {
+		holder = lineofazumenakhad1 #Azumen
+		change_development_level = 8
+		government = tribal_government
+	}
+	6802.6.16 = {
+		holder = lineofazumenakhad3 #Itâna
+	}
+	6836.12.16 = {
+		holder = lineofazumenakhad5 #Ûvatha
+	}
+	6912.7.10 = {
+		holder = lineofazumenakhad7 #Ôvag
+	}
+	6957.1.17 = {
+		holder = lineofazumenakhad9 #Joam-tuv
+	}
+	6972.2.10 = {
+		holder = lineofazumenakhad11 #Eneköl
+	}
+	6994.8.4 = {
+		holder = lineofazumenakhad13 #Ardatha
+	}
+	7027.10.18 = {
+		holder = lineofazumenakhad15 #Dauthar
+	}
+
+	8026.8.12 = {
+		holder = lineofcrazkhad1 #Le_idan
+		change_development_level = 5
+	}
+	8086.1.5 = {
+		holder = lineofcrazkhad3 #Mi_i_onid
+	}
+	8125.7.22 = {
+		holder = lineofcrazkhad5 #Yukti_i_r
+	}
+	8164.5.15 = {
+		holder = lineofcrazkhad7 #Jotaen
+	}
+	8188.7.19 = {
+		holder = lineofcrazkhad9 #Mardrash
+	}
+	8219.8.17 = {
+		holder = lineofcrazkhad11 #Tejhazor
+	}
+	8246.2.16 = {
+		holder = lineofcrazkhad13 #Wastaph
+	}
+	8280.3.3 = { # Long winter start date ruler
+		holder = lineofcrazkhad15 #Surakaris
+	}
+	8304.9.11 = {
+		holder = lineofcrazkhad17 #Joam
+	}
+	8399.2.18 = {
+		holder = lineofdriond3 #Warlôg
+		liege = k_tedjin
+	}
+	8439.4.13 = {
+		holder = lineofdriond5 #Vrônkhar
+	}
+	8496.5.13 = {
+		holder = lineofdriond7 #Curuband
+	}
+	8545.10.14 = {
+		holder = lineofdriond10 #Ûlruth
+	}
+	8573.11.26 = {
+		holder = lineofdriond58 #Dashanjal
+	}
+	8611.8.11 = {
+		holder = lineofdriond60 #Keiseimu
+	}
+	8633.10.27 = {
+		holder = lineofdriond62 #Arjagar
+	}
+	8658.6.4 = {
+		holder = lineofdriond64 #Akhiz
+	}
+}
+c_uonia = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.4.4 = {
+		holder = linevrazalid1 #Daio
+		government = tribal_government
+	}
+	6763.12.22 = {
+		holder = linevrazalid3 #Khongiu
+	}
+	6829.1.11 = {
+		holder = linevrazalid5 #Gu_u_rtilm
+	}
+	6838.2.15 = { # RoA ruler
+		holder = linevrazalid7 #Daio
+	}
+	6889.6.27 = {
+		holder = linevrazalid9 #Irbo
+	}
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+
+	8103.10.24 = {
+		change_development_level = 4
+		holder = lineofkrauka1 #Sa_a_mirh
+	}
+	8168.9.27 = {
+		holder = lineofkrauka3 #Terko
+	}
+	8232.11.22 = {
+		holder = lineofkrauka5 #Harsa_a_l
+	}
+	8256.2.4 = {
+		holder = lineofkrauka7 #Lavorraz
+	}
+	8279.8.7 = { # Long winter start date ruler
+		holder = lineofkrauka9 #Mo_o_mirh
+	}
+	8307.3.3 = {
+		holder = lineofkrauka11 #Ruado_o_mirh
+	}
+	8478.3.7 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+	}
+	8509.3.26 = {
+		holder = lineofmisrakim10 #Da_a_mirh
+	}
+	8510.4.17 = {
+		holder = lineofmisrakim12 #Qa_a_lfa_a_n
+	}
+	8550.11.14 = {
+		holder = lineofmisrakim14 #Lasim
+	}
+	8567.10.4 = {
+		holder = lineofmisrakim29 #A_A_ndrimirh
+	}
+	8587.2.17 = {
+		holder = lineofmisrakim31 #Ima_a_n
+	}
+	8634.2.27 = {
+		holder = lineofmisrakim33 #Drayze_e_n
+	}
+	8653.2.28 = {
+		holder = lineofmisrakim35 #Ruado_o_mirh
+	}
+}
+c_usried = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.4.4 = {
+		holder = linevrazalid1 #Daio
+		government = tribal_government
+	}
+	6763.12.22 = {
+		holder = linevrazalid3 #Khongiu
+	}
+	6829.1.11 = {
+		holder = linevrazalid5 #Gu_u_rtilm
+	}
+	6838.2.15 = { # RoA ruler
+		holder = linevrazalid7 #Daio
+	}
+	6889.6.27 = {
+		holder = linevrazalid9 #Irbo
+	}
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+
+	8103.10.24 = {
+		holder = lineofkrauka1 #Sa_a_mirh
+		change_development_level = 4
+	}
+	8168.9.27 = {
+		holder = lineofkrauka3 #Terko
+	}
+	8232.11.22 = {
+		holder = lineofkrauka5 #Harsa_a_l
+	}
+	8256.2.4 = {
+		holder = lineofkrauka7 #Lavorraz
+	}
+	8279.8.7 = { # Long winter start date ruler
+		holder = lineofkrauka14 #Vise_e_lak
+		liege = d_kref_tuvvaj
+	}
+	8478.3.7 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+		liege = 0
+	}
+	8509.3.26 = {
+		holder = lineofmisrakim10 #Da_a_mirh
+	}
+	8510.4.17 = {
+		holder = lineofmisrakim12 #Qa_a_lfa_a_n
+	}
+	8550.11.14 = {
+		holder = lineofmisrakim14 #Lasim
+	}
+	8567.10.4 = {
+		holder = lineofmisrakim29 #A_A_ndrimirh
+	}
+	8587.2.17 = {
+		holder = lineofmisrakim31 #Ima_a_n
+	}
+	8634.2.27 = {
+		holder = lineofmisrakim33 #Drayze_e_n
+	}
+	8653.2.28 = {
+		holder = lineofmisrakim35 #Ruado_o_mirh
+	}
+}
+c_tain = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6702.4.4 = {
+		holder = linevrazalid1 #Daio
+		government = tribal_government
+	}
+	6763.12.22 = {
+		holder = linevrazalid3 #Khongiu
+	}
+	6829.1.11 = {
+		holder = linevrazalid5 #Gu_u_rtilm
+	}
+	6838.2.15 = { # RoA ruler
+		holder = linevrazalid7 #Daio
+	}
+	6889.6.27 = {
+		holder = linevrazalid9 #Irbo
+	}
+	6910.5.7 = { # Jelut Conquer part of Tedja
+		holder = linejelut1 #Kuan
+	}
+	6929.6.23 = {
+		holder = linejelut3 #Kuesh
+	}
+	6943.7.21 = { # Kuesh slain in Siege of Umbar
+		holder = linejelut10 #Sa_a_lave_e_n
+	}
+	6945.5.3 = { # Sâlavên's death in the deserts of Amrûn marks the end of the Jelut-Gondor war
+		holder = linejelut12 #Borga_a_l
+	}
+	6968.6.19 = {
+		holder = linejelut14 #Biorna
+	}
+
+	8103.9.26 = {
+		holder = lineofkrauka1 #Brayko
+		change_development_level = 3
+	}
+	8164.4.26 = {
+		holder = lineofkrauka3 #Quado_o_mearh
+	}
+	8212.7.7 = {
+		holder = lineofkrauka5 #Pinak
+	}
+	8242.1.26 = {
+		holder = lineofkrauka7 #Rayo
+	}
+	8263.7.11 = { # Long winter start date ruler
+		holder = lineofkrauka9 #Timirh
+	}
+	8293.9.18 = {
+		holder = lineofkrauka11 #Yasiko
+	}
+	8313.3.4 = {
+		holder = lineofkrauka13 #Nafasirh
+	}
+	8478.3.7 = {
+		holder = lineofmisrakim6 #Ozre_e_n
+		liege = 0
+	}
+	8509.3.26 = {
+		holder = lineofmisrakim10 #Da_a_mirh
+	}
+	8510.4.17 = {
+		holder = lineofmisrakim12 #Qa_a_lfa_a_n
+	}
+	8550.11.14 = {
+		holder = lineofmisrakim14 #Lasim
+	}
+	8567.10.4 = {
+		holder = lineofmisrakim29 #A_A_ndrimirh
+	}
+	8587.2.17 = {
+		holder = lineofmisrakim31 #Ima_a_n
+	}
+	8634.2.27 = {
+		holder = lineofmisrakim33 #Drayze_e_n
+	}
+	8653.2.28 = {
+		holder = lineofmisrakim35 #Ruado_o_mirh
+	}
+}
+
+### Kingdom of Quarsa ###
+k_qarsa = {
+	6372.11.23 = {
+		holder = lineofkhuarsed1
+	}
+	6410.8.12 = {
+		holder = lineofkhuarsed2
+		liege = e_tedjin
+	}
+	6435.8.12 = {
+		holder = lineofkhuarsed4
+		liege = e_tedjin
+	}
+	6470.8.12 = {
+		holder = lineofkhuarsed5
+	}
+	6484.8.11 = {
+		holder = 0
+	}
+	6868.6.10 = { # RoA ruler
+		holder = lineyanales9 #Milhe_e_nkho
+	}
+	6886.8.28 = {
+		holder = lineyanales11 #Pakir
+	}
+	6945.4.15 = {
+		holder = 0
+	}
+}
+
+## Duchy of Kes Weza ##
+d_kes_weza = {
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim10 #Quaba_a_li
+	}
+	8515.6.8 = {
+		holder = lineofzakirhim12 #Rayo
+	}
+	8547.1.21 = {
+		holder = lineofzakirhim14 #Nurru
+	}
+	8574.3.11 = {
+		holder = lineofzakirhim82 #Yargize_e_n
+	}
+	8588.6.6 = {
+		holder = lineofzakirhim84 #A_A_ndria
+	}
+	8647.8.25 = {
+		holder = lineofzakirhim86 #Da_a_liyaumirh
+	}
+	8648.5.27 = {
+		holder = lineofzakirhim88 #Zirra_a_na
+	}
+}
+c_weza = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6706.12.14 = {
+		holder = linecassida1 #Je_e_ngho
+		change_development_level = 5
+		government = tribal_government
+	}
+	6772.3.22 = {
+		holder = linecassida3 #Nede_e_lkho
+	}
+	6812.10.9 = {
+		holder = linecassida5 #Boja_a_n
+	}
+	6837.9.3 = { # RoA ruler
+		holder = linecassida9 #Jerek
+	}
+	6893.5.10 = {
+		holder = linecassida11 #Jerek
+	}
+
+	8194.10.8 = {
+		holder = lineofzalatkes1 #Berrivoz
+		change_development_level = 6
+	}
+	8270.6.14 = { # Long winter start date ruler
+		holder = lineofzalatkes3 #Sa_a_milya_a_n
+	}
+	8300.9.7 = {
+		holder = lineofzalatkes5 #Ima_a_n
+	}
+	8325.9.11 = {
+		holder = lineofzalatkes7 #Nediyko
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+		change_development_level = 7
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim45 #Bogo
+		liege = d_auz_bekar
+	}
+	8486.1.8 = {
+		holder = lineofzakirhim54 #Harrarh
+	}
+	8534.1.19 = {
+		holder = lineofzakirhim60 #De_e_lasimirh
+	}
+	8559.4.28 = {
+		holder = lineofzakirhim63 #Tuabu
+	}
+	8585.6.9 = {
+		holder = lineofzakirhim107 #Bozetye
+	}
+	8611.11.24 = {
+		holder = lineofzakirhim109 #Kyatikarh
+	}
+	8652.1.26 = {
+		holder = lineofzakirhim111 #Lavorraz
+	}
+	8671.9.3 = {
+		holder = lineofzakirhim113 #Virratay
+	}
+}
+c_zunzun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6706.12.14 = {
+		holder = linecassida1 #Je_e_ngho
+		change_development_level = 5
+		government = tribal_government
+	}
+	6772.3.22 = {
+		holder = linecassida3 #Nede_e_lkho
+	}
+	6812.10.9 = {
+		holder = linecassida5 #Boja_a_n
+	}
+	6837.9.3 = { # RoA ruler
+		holder = linecassida9 #Jerek
+	}
+	6893.5.10 = {
+		holder = linecassida11 #Jerek
+	}
+
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+		change_development_level = 5
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = { # Long winter start date ruler
+		holder = lineoftarraukin5 #Yasiko
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+		change_development_level = 6
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim52 #Kreirh
+		liege = d_auz_bekar
+	}
+	8476.6.21 = {
+		holder = lineofzakirhim54 #Harrarh
+	}
+	8534.1.19 = {
+		holder = lineofzakirhim60 #De_e_lasimirh
+	}
+	8559.4.28 = {
+		holder = lineofzakirhim63 #Tuabu
+	}
+	8585.6.9 = {
+		holder = lineofzakirhim107 #Bozetye
+	}
+	8611.11.24 = {
+		holder = lineofzakirhim109 #Kyatikarh
+	}
+	8652.1.26 = {
+		holder = lineofzakirhim111 #Lavorraz
+	}
+	8671.9.3 = {
+		holder = lineofzakirhim113 #Virratay
+	}
+}
+c_tarmur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6710.1.18 = {
+		holder = linesatyani1 #Pe_e_nhar
+		change_development_level = 7
+		government = tribal_government
+	}
+	6786.12.22 = {
+		holder = linesatyani3 #Boja_a_n
+	}
+	6822.2.22 = {
+		holder = linesatyani5 #Ne_e_nad
+	}
+	6846.4.14 = {
+		holder = linesatyani7 #Jozir
+	}
+	6873.1.25 = { # RoA Ruler
+		holder = linesatyani9 #Fareeha
+	}
+	6916.2.15 = {
+		holder = linesatyani11 #Sa_alya
+	}
+
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+		change_development_level = 8
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = { # Long winter start date ruler
+		holder = lineofratka7 #Pakirh
+	}
+	8296.11.12 = {
+		holder = lineofratka9 #Bogo
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim18 #Nyoka
+		liege = d_auz_bekar
+	}
+	8490.5.6 = {
+		holder = lineofzakirhim20 #Saut
+	}
+	8547.7.22 = {
+		holder = lineofzakirhim22 #Bozat
+	}
+	8566.7.25 = {
+		holder = lineofzakirhim95 #Asu_u_ma_a_ni
+	}
+	8595.6.16 = {
+		holder = lineofzakirhim97 #Nurru
+	}
+	8643.1.7 = {
+		holder = lineofzakirhim99 #Zimbo
+	}
+}
+c_kalijoa = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6710.1.18 = {
+		holder = linesatyani1 #Pe_e_nhar
+		change_development_level = 7
+		government = tribal_government
+	}
+	6786.12.22 = {
+		holder = linesatyani3 #Boja_a_n
+	}
+	6822.2.22 = {
+		holder = linesatyani5 #Ne_e_nad
+	}
+	6846.4.14 = {
+		holder = linesatyani7 #Jozir
+	}
+	6873.1.25 = { # RoA Ruler
+		holder = linesatyani9 #Fareeha
+	}
+	6916.2.15 = {
+		holder = linesatyani11 #Sa_alya
+	}
+
+	8194.10.8 = {
+		holder = lineofzalatkes1 #Berrivoz
+		change_development_level = 8
+	}
+	8270.6.14 = { # Long Winter start date ruler
+		holder = lineofzalatkes3 #Sa_a_milya_a_n
+	}
+	8300.9.7 = {
+		holder = lineofzalatkes5 #Ima_a_n
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim18 #Nyoka
+		liege = d_auz_bekar
+	}
+	8490.5.6 = {
+		holder = lineofzakirhim31 #Huagos
+	}
+	8532.12.17 = {
+		holder = lineofzakirhim33 #Uhurro
+	}
+	8573.6.16 = {
+		holder = lineofzakirhim37 #Mautimirh
+	}
+	8593.11.20 = {
+		holder = lineofzakirhim95 #Asu_u_ma_a_ni
+	}
+	8595.6.16 = {
+		holder = lineofzakirhim97 #Nurru
+	}
+	8643.1.7 = {
+		holder = lineofzakirhim99 #Zimbo
+	}
+}
+
+## Duchy of Auz Bekar ##
+d_auz_bekar = {
+	6800.3.5 = {
+		holder = linemarzani1 #Da_a_nikha
+	}
+	6882.2.11 = { # RoA ruler
+		holder = linemarzani3 #Marzani
+	}
+	6933.5.11 = {
+		holder = linemarzani5 # Nedelkha
+	}
+	6955.2.15 = {
+		holder = 0
+	}
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = { # Long winter start date ruler
+		holder = lineofratka7 #Pakirh
+	}
+	8296.11.12 = {
+		holder = lineofratka9 #Bogo
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim10 #Quaba_a_li
+	}
+	8515.6.8 = {
+		holder = lineofzakirhim12 #Rayo
+	}
+	8547.1.21 = {
+		holder = lineofzakirhim14 #Nurru
+	}
+	8574.3.11 = {
+		holder = lineofzakirhim82 #Yargize_e_n
+	}
+	8588.6.6 = {
+		holder = lineofzakirhim84 #A_A_ndria
+	}
+	8647.8.25 = {
+		holder = lineofzakirhim86 #Da_a_liyaumirh
+	}
+	8648.5.27 = {
+		holder = lineofzakirhim88 #Zirra_a_na
+	}
+}
+c_temelahi = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.3.5 = {
+		holder = linemarzani1 #Da_a_nikha
+		change_development_level = 8
+		government = tribal_government
+	}
+	6882.2.11 = { # RoA ruler
+		holder = linemarzani3 #Marzani
+	}
+	6933.5.11 = {
+		holder = linemarzani5 # Nedelkha
+	}
+
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+		change_development_level = 9
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = { # Long winter start date ruler
+		holder = lineofratka7 #Pakirh
+	}
+	8296.11.12 = {
+		holder = lineofratka9 #Bogo
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+		change_development_level = 10
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim10 #Quaba_a_li
+	}
+	8515.6.8 = {
+		holder = lineofzakirhim12 #Rayo
+	}
+	8547.1.21 = {
+		holder = lineofzakirhim14 #Nurru
+	}
+	8574.3.11 = {
+		holder = lineofzakirhim82 #Yargize_e_n
+	}
+	8588.6.6 = {
+		holder = lineofzakirhim84 #A_A_ndria
+	}
+	8647.8.25 = {
+		holder = lineofzakirhim86 #Da_a_liyaumirh
+	}
+	8648.5.27 = {
+		holder = lineofzakirhim88 #Zirra_a_na
+	}
+}
+c_ephalak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6800.3.5 = {
+		holder = linemarzani1 #Da_a_nikha
+		change_development_level = 8
+		government = tribal_government
+	}
+	6882.2.11 = { # RoA ruler
+		holder = linemarzani3 #Marzani
+	}
+	6933.5.11 = {
+		holder = linemarzani5 # Nedelkha
+	}
+
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+		change_development_level = 10
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = { # Long winter start date ruler
+		holder = lineofratka7 #Pakirh
+	}
+	8296.11.12 = {
+		holder = lineofratka9 #Bogo
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+		change_development_level = 12
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim10 #Quaba_a_li
+	}
+	8515.6.8 = {
+		holder = lineofzakirhim12 #Rayo
+	}
+	8547.1.21 = {
+		holder = lineofzakirhim14 #Nurru
+	}
+	8574.3.11 = {
+		holder = lineofzakirhim82 #Yargize_e_n
+	}
+	8588.6.6 = {
+		holder = lineofzakirhim84 #A_A_ndria
+	}
+	8647.8.25 = {
+		holder = lineofzakirhim86 #Da_a_liyaumirh
+	}
+	8648.5.27 = {
+		holder = lineofzakirhim88 #Zirra_a_na
+	}
+}
+c_menaja = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6710.5.18 = {
+		holder = linetrakheri1 #Ne_e_nad
+		change_development_level = 6
+		government = tribal_government
+	}
+	6775.5.21 = {
+		holder = linetrakheri3 #Brajkho
+	}
+	6811.6.9 = {
+		holder = linetrakheri5 #Pe_e_nhar
+	}
+	6880.11.13 = { # RoA ruler
+		holder = linetrakheri7 #De_e_lasimmir
+	}
+	6914.2.11 = {
+		holder = linetrakheri9 #Radofa_a_n
+	}
+	6958.2.18 = {
+		holder = linetrakheri11 #Asu_u_ma_a_ni
+	}
+
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+		change_development_level = 5
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = { # Long winter start date ruler
+		holder = lineoftarraukin10 #Veas
+		liege = d_kes_kriz
+	}
+	8307.10.6 = {
+		holder = lineofzakirhim1 #Zakirh
+		liege = 0
+		change_development_level = 9
+	}
+	8392.4.3 = {
+		holder = lineofzakirhim3 #Bozat
+	}
+	8422.2.11 = {
+		holder = lineofzakirhim5 #Zakirh
+	}
+	8449.5.14 = {
+		holder = lineofzakirhim10 #Quaba_a_li
+	}
+	8515.6.8 = {
+		holder = lineofzakirhim12 #Rayo
+	}
+	8547.1.21 = {
+		holder = lineofzakirhim14 #Nurru
+	}
+	8574.3.11 = {
+		holder = lineofzakirhim82 #Yargize_e_n
+	}
+	8588.6.6 = {
+		holder = lineofzakirhim84 #A_A_ndria
+	}
+	8647.8.25 = {
+		holder = lineofzakirhim86 #Da_a_liyaumirh
+	}
+	8648.5.27 = {
+		holder = lineofzakirhim88 #Zirra_a_na
+	}
+}
+
+## Duchy of Kes Susad ##
+d_kes_susad = {
+	8382.10.26 = {
+		holder = lineofqarsatim1 #Qarsat
+	}
+	8452.8.12 = {
+		holder = lineofqarsatim3 #Krauko
+	}
+	8488.6.20 = {
+		holder = lineofqarsatim5 #Da_a_liyaut
+	}
+	8522.12.22 = {
+		holder = lineofqarsatim7 #Zaik
+	}
+	8557.3.6 = {
+		holder = lineofqarsatim9 #Zevo_o_n
+	}
+	8579.7.27 = {
+		holder = lineofqarsatim41 #Zete_e_limirh
+	}
+	8605.10.12 = {
+		holder = lineofqarsatim43 #Nafasirh
+	}
+	8654.11.27 = {
+		holder = lineofqarsatim45 #Rato
+	}
+}
+c_sazat = { # Sazat
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.2.7 = {
+		holder = linorisa1 #Je_e_ngho
+		change_development_level = 7
+		government = tribal_government
+	}
+	6761.11.11 = {
+		holder = linorisa3 #Borgha_a_l
+	}
+	6804.1.26 = {
+		holder = linorisa5 #Malt_o_e_k
+	}
+	6830.5.6 = {
+		holder = linorisa7 #Zirinkho
+	}
+	6877.8.19 = { # RoA ruler
+		holder = linorisa9 #Bra_a_nkho
+	}
+
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+		change_development_level = 6
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = {
+		holder = lineofratka11 #Ozo
+		liege = d_auz_bekar
+	}
+	8286.11.7 = { # Long winter start date ruler
+		holder = lineofratka13 #Dobarruadish
+	}
+	8382.10.26 = {
+		holder = lineofqarsatim1 #Qarsat
+		liege = 0
+		change_development_level = 7
+	}
+	8452.8.12 = {
+		holder = lineofqarsatim3 #Krauko
+	}
+	8488.6.20 = {
+		holder = lineofqarsatim5 #Da_a_liyaut
+	}
+	8522.12.22 = {
+		holder = lineofqarsatim7 #Zaik
+	}
+	8557.3.6 = {
+		holder = lineofqarsatim9 #Zevo_o_n
+	}
+	8579.7.27 = {
+		holder = lineofqarsatim41 #Zete_e_limirh
+	}
+	8605.10.12 = {
+		holder = lineofqarsatim43 #Nafasirh
+	}
+	8654.11.27 = {
+		holder = lineofqarsatim45 #Rato
+	}
+}
+c_zatay = { # Zatay
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.3.16 = {
+		holder = lineakandig1 #Boja_a_n
+		change_development_level = 4
+		government = tribal_government
+	}
+	6762.9.14 = {
+		holder = lineakandig3 #Je_e_ngho
+	}
+	6812.4.12 = {
+		holder = lineakandig5 #Darijkho
+	}
+	6833.11.10 = {
+		holder = lineakandig7 #Jasikho
+	}
+	6874.12.17 = { # RoA ruler
+		holder = lineakandig9 #Brajkho
+	}
+	6893.5.12 = {
+		holder = lineakandig11 #Farisi
+	}
+
+	8183.11.20 = {
+		holder = lineoflavorres1 #Mek
+		change_development_level = 5
+	}
+	8264.3.27 = { # Long winter start date ruler
+		holder = lineoflavorres3 #Bogo
+	}
+	8306.7.27 = {
+		holder = lineoflavorres5 #Qa_a_lfa_a_n
+	}
+	8382.10.26 = {
+		holder = lineofqarsatim1 #Qarsat
+		change_development_level = 7
+	}
+	8452.8.12 = {
+		holder = lineofqarsatim3 #Krauko
+	}
+	8488.6.20 = {
+		holder = lineofqarsatim5 #Da_a_liyaut
+	}
+	8522.12.22 = {
+		holder = lineofqarsatim7 #Zaik
+	}
+	8557.3.6 = {
+		holder = lineofqarsatim9 #Zevo_o_n
+	}
+	8579.7.27 = {
+		holder = lineofqarsatim41 #Zete_e_limirh
+	}
+	8605.10.12 = {
+		holder = lineofqarsatim43 #Nafasirh
+	}
+	8654.11.27 = {
+		holder = lineofqarsatim45 #Rato
+	}
+}
+c_tofarh = { # Tofarh
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.3.16 = {
+		holder = lineakandig1 #Boja_a_n
+		change_development_level = 5
+		government = tribal_government
+	}
+	6762.9.14 = {
+		holder = lineakandig3 #Je_e_ngho
+	}
+	6812.4.12 = {
+		holder = lineakandig5 #Darijkho
+	}
+	6833.11.10 = {
+		holder = lineakandig7 #Jasikho
+	}
+	6874.12.17 = { # RoA ruler
+		holder = lineakandig9 #Brajkho
+	}
+	6893.5.12 = {
+		holder = lineakandig11 #Farisi
+	}
+
+	8117.1.3 = {
+		holder = lineofratka1 #Nurru
+		change_development_level = 5
+	}
+	8190.2.22 = {
+		holder = lineofratka3 #Timbahr
+	}
+	8224.9.8 = {
+		holder = lineofratka5 #Torna
+	}
+	8271.4.12 = { # Long winter start date ruler
+		holder = lineofratka11 #Ozo
+		liege = d_auz_bekar
+	}
+	8286.11.7 = {
+		holder = lineofratka13 #Dobarruadish
+	}
+	8382.10.26 = {
+		holder = lineofqarsatim1 #Qarsat
+		liege = 0
+		change_development_level = 8
+	}
+	8452.8.12 = {
+		holder = lineofqarsatim3 #Krauko
+	}
+	8488.6.20 = {
+		holder = lineofqarsatim5 #Da_a_liyaut
+	}
+	8522.12.22 = {
+		holder = lineofqarsatim7 #Zaik
+	}
+	8557.3.6 = {
+		holder = lineofqarsatim9 #Zevo_o_n
+	}
+	8579.7.27 = {
+		holder = lineofqarsatim41 #Zete_e_limirh
+	}
+	8605.10.12 = {
+		holder = lineofqarsatim43 #Nafasirh
+	}
+	8654.11.27 = {
+		holder = lineofqarsatim45 #Rato
+	}
+}
+
+## Duchy of Kes Arik ##
+d_kes_arik = {
+	8502.10.26 = {
+		holder = lineofqarsatim24 #Isalan
+	}
+	8567.7.8 = {
+		holder = lineofqarsatim53 #Aniri_i_k
+	}
+	8601.9.9 = {
+		holder = lineofqarsatim55 #Asu_u_ma_a_ni
+	}
+	8639.4.24 = {
+		holder = lineofqarsatim57 #Zirrinko
+	}
+	8656.7.16 = {
+		holder = lineofqarsatim61 #Qa_a_lo_o_nimirh
+	}
+}
+c_tiazen = { # Tiazen
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.5.5 = {
+		holder = linfreyanid1 #De_e_lasimmir
+		change_development_level = 2
+		government = tribal_government
+	}
+	6772.6.11 = {
+		holder = linfreyanid3 #A_A_mbar
+	}
+	6828.2.3 = {
+		holder = linfreyanid5 #Jerek
+	}
+	6833.9.11 = {
+		holder = linfreyanid7 #Bra_a_limar
+	}
+	6846.1.24 = { # RoA ruler
+		holder = linfreyanid9 #Krukho
+	}
+	6906.7.6 = {
+		holder = linfreyanid11 #Kha_a_lo_o_nimmir
+	}
+
+	8183.11.20 = {
+		holder = lineoflavorres1 #Mek
+		change_development_level = 3
+	}
+	8264.3.27 = { # Long winter start date ruler
+		holder = lineoflavorres3 #Bogo
+	}
+	8306.7.27 = {
+		holder = lineoflavorres5 #Qa_a_lfa_a_n
+	}
+	8382.10.26 = {
+		holder = lineofqarsatim1 #Qarsat
+		change_development_level = 5
+	}
+	8452.8.12 = {
+		holder = lineofqarsatim3 #Krauko
+	}
+	8488.6.20 = {
+		holder = lineofqarsatim5 #Da_a_liyaut
+	}
+	8522.12.22 = {
+		holder = lineofqarsatim7 #Zaik
+	}
+	8557.3.6 = {
+		holder = lineofqarsatim9 #Zevo_o_n
+	}
+	8574.3.19 = {
+		holder = lineofqarsatim53 #Aniri_i_k
+	}
+	8601.9.9 = {
+		holder = lineofqarsatim55 #Asu_u_ma_a_ni
+	}
+	8639.4.24 = {
+		holder = lineofqarsatim57 #Zirrinko
+	}
+	8656.7.16 = {
+		holder = lineofqarsatim61 #Qa_a_lo_o_nimirh
+	}
+}
+c_sarri = { # Sarri
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8502.10.26 = {
+		holder = lineofqarsatim24 #Isalan
+		change_development_level = 4
+		government = tribal_government
+	}
+	8567.7.8 = {
+		holder = lineofqarsatim53 #Aniri_i_k
+	}
+	8601.9.9 = {
+		holder = lineofqarsatim55 #Asu_u_ma_a_ni
+	}
+	8639.4.24 = {
+		holder = lineofqarsatim57 #Zirrinko
+	}
+	8656.7.16 = {
+		holder = lineofqarsatim61 #Qa_a_lo_o_nimirh
+	}
+}
+c_ramirh = { # Ramirh
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6700.5.5 = {
+		holder = linfreyanid1 #De_e_lasimmir
+		change_development_level = 2
+		government = tribal_government
+	}
+	6772.6.11 = {
+		holder = linfreyanid3 #A_A_mbar
+	}
+	6828.2.3 = {
+		holder = linfreyanid5 #Jerek
+	}
+	6833.9.11 = {
+		holder = linfreyanid7 #Bra_a_limar
+	}
+	6846.1.24 = { # RoA ruler
+		holder = linfreyanid9 #Krukho
+	}
+	6906.7.6 = {
+		holder = linfreyanid11 #Kha_a_lo_o_nimmir
+	}
+
+	7000.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8502.10.26 = {
+		holder = lineofqarsatim24 #Isalan
+		change_development_level = 3
+		government = tribal_government
+	}
+	8567.7.8 = {
+		holder = lineofqarsatim53 #Aniri_i_k
+	}
+	8601.9.9 = {
+		holder = lineofqarsatim55 #Asu_u_ma_a_ni
+	}
+	8639.4.24 = {
+		holder = lineofqarsatim57 #Zirrinko
+	}
+	8656.7.16 = {
+		holder = lineofqarsatim61 #Qa_a_lo_o_nimirh
+	}
+}
+c_tuazat = { # Tuazat
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6710.5.18 = {
+		holder = linetrakheri1 #Ne_e_nad
+		change_development_level = 5
+		government = tribal_government
+	}
+	6775.5.21 = {
+		holder = linetrakheri3 #Brajkho
+	}
+	6811.6.9 = {
+		holder = linetrakheri5 #Pe_e_nhar
+	}
+	6880.11.13 = { # RoA ruler
+		holder = linetrakheri7 #De_e_lasimmir
+	}
+	6914.2.11 = {
+		holder = linetrakheri9 #Radofa_a_n
+	}
+	6958.2.18 = {
+		holder = linetrakheri11 #Asu_u_ma_a_ni
+	}
+
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+		change_development_level = 4
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = { # Long winter start date ruler
+		holder = lineoftarraukin10 #Veas
+		liege = d_kes_kriz
+	}
+	8502.10.26 = {
+		holder = lineofqarsatim24 #Isalan
+		liege = 0
+		change_development_level = 7
+	}
+	8567.7.8 = {
+		holder = lineofqarsatim53 #Aniri_i_k
+	}
+	8601.9.9 = {
+		holder = lineofqarsatim55 #Asu_u_ma_a_ni
+	}
+	8639.4.24 = {
+		holder = lineofqarsatim57 #Zirrinko
+	}
+	8656.7.16 = {
+		holder = lineofqarsatim61 #Qa_a_lo_o_nimirh
+	}
+}
+
+## Duchy of Kes Kriz ##
+d_kes_kriz = {
+	6701.1.8 = {
+		holder = lineyanales1 #Ne_e_nad
+	}
+	6764.4.10 = {
+		holder = lineyanales3 #Krejir
+	}
+	6804.6.23 = {
+		holder = lineyanales5 #Arajar
+	}
+	6850.2.11 = {
+		holder = lineyanales7 #Arajar
+	}
+	6868.6.10 = { # RoA ruler
+		holder = lineyanales9 #Milhe_e_nkho
+	}
+	6886.8.28 = {
+		holder = lineyanales11 #Pakir
+	}
+	6945.4.15 = {
+		holder = 0
+	}
+
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = {
+		holder = lineoftarraukin5 #Yasiko
+	}
+	8321.7.18 = {
+		holder = 0
+	}
+
+	8371.7.16 = {
+		holder = lineoffirhunes1 #Sa_a_milya_a_n
+	}
+	8448.2.21 = {
+		holder = lineoffirhunes3 #Bra_a_nko
+	}
+	8482.9.24 = {
+		holder = lineoffirhunes5 #Gyorruad
+	}
+	8523.9.6 = {
+		holder = lineoffirhunes7 #Qo_o_lo_o_nka_a_n
+	}
+	8534.11.13 = {
+		holder = lineoffirhunes9 #Zaik
+	}
+	8582.9.16 = {
+		holder = lineoffirhunes33 #Pravak
+	}
+	8603.2.28 = {
+		holder = lineoffirhunes35 #Qo_o_lo_o_nka_a_n
+	}
+	8634.10.15 = {
+		holder = lineoffirhunes37 #Akubarh
+		liege = k_aukar
+	}
+}
+c_asud = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6701.1.8 = {
+		holder = lineyanales1 #Ne_e_nad
+		change_development_level = 12
+		government = tribal_government
+	}
+	6764.4.10 = {
+		holder = lineyanales3 #Krejir
+	}
+	6804.6.23 = {
+		holder = lineyanales5 #Arajar
+	}
+	6850.2.11 = {
+		holder = lineyanales7 #Arajar
+	}
+	6868.6.10 = { # RoA ruler
+		holder = lineyanales9 #Milhe_e_nkho
+	}
+	6886.8.28 = {
+		holder = lineyanales11 #Pakir
+	}
+
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+		change_development_level = 6
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = {
+		holder = lineoftarraukin5 #Yasiko
+	}
+
+	8371.7.16 = {
+		holder = lineoffirhunes1 #Sa_a_milya_a_n
+	}
+	8448.2.21 = {
+		holder = lineoffirhunes3 #Bra_a_nko
+	}
+	8482.9.24 = {
+		holder = lineoffirhunes5 #Gyorruad
+	}
+	8523.9.6 = {
+		holder = lineoffirhunes7 #Qo_o_lo_o_nka_a_n
+	}
+	8534.11.13 = {
+		holder = lineoffirhunes9 #Zaik
+	}
+	8582.9.16 = {
+		holder = lineoffirhunes33 #Pravak
+	}
+	8603.2.28 = {
+		holder = lineoffirhunes35 #Qo_o_lo_o_nka_a_n
+	}
+	8634.10.15 = {
+		holder = lineoffirhunes37 #Akubarh
+	}
+}
+c_akuman = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6600.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8166.6.5 = {
+		holder = linemisrakid1
+		change_development_level = 5
+		government = tribal_government
+	}
+	8225.6.16 = {
+		holder = linemisrakid5
+	}
+	8276.5.12 = {
+		holder = linemisrakid7
+	}
+	8321.7.18 = {
+		holder = linemisrakid10
+	}
+	8344.10.26 = {
+		holder = linemisrakid14
+	}
+	8376.8.25 = {
+		holder = linemisrakid16
+	}
+	8392.7.16 = { #Conquered by the Aukari
+		holder = lineoffirhunes1 #Sa_a_milya_a_n
+	}
+	8448.2.21 = {
+		holder = lineoffirhunes3 #Bra_a_nko
+	}
+	8482.9.24 = {
+		holder = lineoffirhunes5 #Gyorruad
+	}
+	8523.9.6 = {
+		holder = lineoffirhunes7 #Qo_o_lo_o_nka_a_n
+	}
+	8534.11.13 = {
+		holder = lineoffirhunes9 #Zaik
+	}
+	8582.9.16 = {
+		holder = lineoffirhunes33 #Pravak
+	}
+	8603.2.28 = {
+		holder = lineoffirhunes35 #Qo_o_lo_o_nka_a_n
+	}
+	8634.10.15 = {
+		holder = lineoffirhunes37 #Akubarh
+	}
+}
+c_haman = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6600.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	7000.1.11 = {
+		government = tribal_government
+		change_development_level = 2
+	}
+	8174.9.3 = {
+		holder = lineoftarraukin1 #Zete_e_limirh
+		change_development_level = 4
+		government = tribal_government
+	}
+	8214.5.20 = {
+		holder = lineoftarraukin3 #Zevo_o_nko
+	}
+	8284.2.26 = {
+		holder = lineoftarraukin5 #Yasiko
+	}
+
+	8371.7.16 = {
+		holder = lineoffirhunes1 #Sa_a_milya_a_n
+	}
+	8448.2.21 = {
+		holder = lineoffirhunes3 #Bra_a_nko
+	}
+	8482.9.24 = {
+		holder = lineoffirhunes5 #Gyorruad
+	}
+	8523.9.6 = {
+		holder = lineoffirhunes7 #Qo_o_lo_o_nka_a_n
+	}
+	8534.11.13 = {
+		holder = lineoffirhunes9 #Zaik
+	}
+	8582.9.16 = {
+		holder = lineoffirhunes33 #Pravak
+	}
+	8603.2.28 = {
+		holder = lineoffirhunes35 #Qo_o_lo_o_nka_a_n
+	}
+	8634.10.15 = {
+		holder = lineoffirhunes37 #Akubarh
+	}
+}
+
+### Kingdom of Aukar ###
+k_aukar = {
+	2500.1.11 = {
+		change_development_level = 6
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = {
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+
+## Duchy of Kes Zum ##
+d_kes_zum = {
+	# Aukarmenes Tribe
+	7729.6.5 = {
+		holder = lineofaukarmenes11 #Boa_a_n
+	}
+	7757.1.20 = {
+		holder = lineofaukarmenes13 #Veo_o_no_o_mirh
+	}
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = {
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+c_hafarh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6715.8.21 = {
+		holder = linewinasto1 #Arsa_a_l
+		change_development_level = 4
+		government = tribal_government
+	}
+	6795.9.13 = {
+		holder = linewinasto3 #Kha_a_ndoro
+	}
+	6822.2.16 = {
+		holder = linewinasto5 #Terkho
+	}
+	6874.2.19 = { # RoA ruler
+		holder = linewinasto7 #Terkho
+	}
+	6894.11.28 = {
+		holder = linewinasto9 #A_A_lu
+	}
+	6925.3.25 = {
+		holder = linewinasto11
+	}
+	6994.6.11 = { # Sarbil Tribe
+		holder = linesarbil1
+	}
+	7076.5.28 = {
+		holder = linesarbil3
+	}
+	7098.3.3 = {
+		holder = linesarbil5
+	}
+	7139.4.23 = {
+		holder = linesarbil7
+	}
+	7164.12.20 = {
+		holder = linesarbil9
+	}
+	7492.2.23 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes1 #Aukarmenes
+		change_development_level = 8
+	}
+	7552.6.13 = {
+		holder = lineofaukarmenes3 #Sa_a_mirh
+	}
+	7620.8.18 = {
+		holder = lineofaukarmenes5 #Kra_a_mo
+	}
+	7660.12.4 = {
+		holder = lineofaukarmenes7 #Kyetika_a_nd
+	}
+	7666.3.8 = {
+		holder = lineofaukarmenes9 #Bozisharh
+	}
+	7729.6.5 = {
+		holder = lineofaukarmenes11 #Boa_a_n
+	}
+	7757.1.20 = {
+		holder = lineofaukarmenes13 #Veo_o_no_o_mirh
+	}
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = { # Long winter start date ruler
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+c_tan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6707.3.16 = {
+		holder = lineamella1 #Zhasa_a_n
+		change_development_level = 6
+		government = tribal_government
+	}
+	6771.9.13 = {
+		holder = lineamella3 #Nede_e_lkho
+	}
+	6818.5.12 = {
+		holder = lineamella5 #Malt_o_e_k
+	}
+	6822.3.14 = {
+		holder = lineamella7 #Je_e_ngho
+	}
+	6881.5.16 = {
+		holder = lineamella9 #Krejir
+	}
+	6893.2.6 = {
+		holder = lineamella13
+	}
+
+	7620.8.18 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes5 #Kra_a_mo
+	}
+	7660.12.4 = {
+		holder = lineofaukarmenes7 #Kyetika_a_nd
+	}
+	7666.3.8 = {
+		holder = lineofaukarmenes9 #Bozisharh
+	}
+	7729.6.5 = {
+		holder = lineofaukarmenes11 #Boa_a_n
+	}
+	7757.1.20 = {
+		holder = lineofaukarmenes13 #Veo_o_no_o_mirh
+	}
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = { # Long winter start date ruler
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+c_tasak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6707.3.16 = {
+		holder = lineamella1 #Zhasa_a_n
+		change_development_level = 5
+		government = tribal_government
+	}
+	6771.9.13 = {
+		holder = lineamella3 #Nede_e_lkho
+	}
+	6818.5.12 = {
+		holder = lineamella5 #Malt_o_e_k
+	}
+	6822.3.14 = {
+		holder = lineamella7 #Je_e_ngho
+	}
+	6881.5.16 = {
+		holder = lineamella9 #Krejir
+	}
+	6893.2.6 = {
+		holder = lineamella13
+	}
+
+	7660.12.4 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes7 #Kyetika_a_nd
+	}
+	7666.3.8 = {
+		holder = lineofaukarmenes9 #Bozisharh
+	}
+	7729.6.5 = {
+		holder = lineofaukarmenes11 #Boa_a_n
+	}
+	7757.1.20 = {
+		holder = lineofaukarmenes13 #Veo_o_no_o_mirh
+	}
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = { # Long winter start date ruler
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+c_ostozo = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6715.8.21 = {
+		holder = linewinasto1 #Arsa_a_l
+		change_development_level = 4
+		government = tribal_government
+	}
+	6795.9.13 = {
+		holder = linewinasto3 #Kha_a_ndoro
+	}
+	6822.2.16 = {
+		holder = linewinasto5 #Terkho
+	}
+	6874.2.19 = { # RoA ruler
+		holder = linewinasto7 #Terkho
+	}
+	6894.11.28 = {
+		holder = linewinasto9 #A_A_lu
+	}
+	6925.3.25 = {
+		holder = linewinasto11
+	}
+	6994.6.11 = { # Sarbil Tribe
+		holder = linesarbil1
+	}
+	7076.5.28 = {
+		holder = linesarbil3
+	}
+	7098.3.3 = {
+		holder = linesarbil5
+	}
+	7139.4.23 = {
+		holder = linesarbil7
+	}
+	7164.12.20 = {
+		holder = linesarbil9
+	}
+	7757.1.20 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes13 #Veo_o_no_o_mirh
+	}
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofaukarmenes25 #Ruado_o_mirh
+	}
+	8004.7.11 = {
+		holder = lineofaukarmenes27 #Qia_a_no
+	}
+	8025.2.27 = {
+		holder = lineofaukarmenes29 #Timirh
+	}
+	8079.4.11 = {
+		holder = lineofaukarmenes31 #Safarh
+	}
+	8110.4.3 = {
+		holder = lineofaukarmenes33 #Sa_a_lu
+	}
+	8139.2.15 = {
+		holder = lineofaukarmenes35 #Vatrak
+	}
+	8185.8.13 = {
+		holder = lineofaukarmenes37 #Kyetika_a_nd
+	}
+	8201.11.17 = {
+		holder = lineofaukarmenes39 #Pe_e_nharh
+	}
+	8250.2.14 = {
+		holder = lineofaukarmenes41 #Drayze_e_n
+	}
+	8280.2.22 = { # Long winter start date ruler
+		holder = lineofaukarmenes43 #Ozo
+	}
+	8309.7.12 = {
+		holder = lineofaukarmenes45 #Mirre_e_no
+	}
+	8322.12.20 = {
+		holder = lineofaukarmenes47 #O_O_latarh
+	}
+	8375.4.23 = {
+		holder = lineofaukarmenes49 #Rato
+	}
+	8411.3.7 = {
+		holder = lineofaukarmenes51 #Milye_e_nko
+	}
+	8443.12.10 = {
+		holder = lineofaukarmenes53 #Vatrak
+	}
+	8487.1.7 = {
+		holder = lineofaukarmenes55 #Gouad
+	}
+	8513.7.11 = {
+		holder = lineofaukarmenes59 #Misrak
+	}
+	8518.1.16 = {
+		holder = lineofaukarmenes62 #Qa_a_laterrarh
+	}
+	8525.10.4 = {
+		holder = lineofaukarmenes64 #Sa_a_mirh
+	}
+	8554.3.28 = {
+		holder = lineofaukarmenes77 #Terko
+	}
+	8611.11.15 = {
+		holder = lineofaukarmenes79 #Bozat
+	}
+	8633.7.6 = {
+		holder = lineofaukarmenes81 #Mirre_e_no
+	}
+	8653.9.17 = {
+		holder = lineofaukarmenes83 #Brayko
+	}
+	8673.4.20 = {
+		holder = lineofaukarmenes86 #A_A_lu
+	}
+}
+
+## Duchy of Auz Triha ##
+d_auz_triha = {
+	7805.6.8 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofalumenes1 #Kyatikarh
+		liege = k_aukar
+	}
+	8002.6.11 = {
+		holder = lineofalumenes3 #Qo_o_ndo
+	}
+	8050.6.14 = {
+		holder = lineofalumenes5 #Sha_a_lin
+	}
+	8068.8.9 = {
+		holder = lineofalumenes7 #Drayze_e_n
+	}
+	8117.5.10 = {
+		holder = lineofalumenes9 #Ye_e_ngo
+	}
+	8141.10.9 = {
+		holder = lineofalumenes11 #Zerra_a_n
+	}
+	8187.10.15 = {
+		holder = lineofalumenes13 #Torna
+	}
+	8220.7.28 = {
+		holder = lineofalumenes15 #Yakubu
+	}
+	8273.1.21 = { # Long winter start date ruler
+		holder = lineofalumenes17 #Dru_u_lsafruad
+	}
+	8319.12.22 = {
+		holder = lineofalumenes19 #Misrak
+	}
+	8390.3.17 = {
+		holder = lineofalumenes21 #Yozirh
+	}
+	8403.12.23 = {
+		holder = lineofalumenes23 #Tarrauk
+	}
+	8473.6.11 = {
+		holder = lineofalumenes25 #Su_u_luadahn
+	}
+	8518.9.16 = {
+		holder = lineofalumenes27 #Dobarruadish
+	}
+	8540.6.5 = {
+		holder = lineofalumenes29 #Ra_a_nko
+	}
+	8597.12.21 = {
+		holder = lineofalumenes31 #Harsa_a_l
+	}
+	8600.2.11 = {
+		holder = lineofalumenes33 #Vatrak
+	}
+	8644.11.14 = {
+		holder = lineofalumenes37 #Zakirh
+	}
+}
+c_durwal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6717.10.6 = {
+		holder = linereinardin1 #Pe_e_nhar
+		change_development_level = 8
+		government = tribal_government
+	}
+	6748.10.11 = {
+		holder = linereinardin3 #Nede_e_lkho
+	}
+	6813.6.14 = {
+		holder = linereinardin5 #Zirinkho
+	}
+	6838.3.7 = {
+		holder = linereinardin7 #Drajze_e_n
+	}
+	6876.5.17 = { #Roa Ruler
+		holder = linereinardin9 #De_e_lasimmir
+	}
+	6915.7.18 = {
+		holder = linereinardin11
+	}
+
+	7805.6.8 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofalumenes1 #Kyatikarh
+		liege = k_aukar
+	}
+	8002.6.11 = {
+		holder = lineofalumenes3 #Qo_o_ndo
+	}
+	8050.6.14 = {
+		holder = lineofalumenes5 #Sha_a_lin
+	}
+	8068.8.9 = {
+		holder = lineofalumenes7 #Drayze_e_n
+	}
+	8117.5.10 = {
+		holder = lineofalumenes9 #Ye_e_ngo
+	}
+	8141.10.9 = {
+		holder = lineofalumenes11 #Zerra_a_n
+	}
+	8187.10.15 = {
+		holder = lineofalumenes13 #Torna
+	}
+	8220.7.28 = {
+		holder = lineofalumenes15 #Yakubu
+	}
+	8273.1.21 = { # Long winter start date ruler
+		holder = lineofalumenes17 #Dru_u_lsafruad
+	}
+	8319.12.22 = {
+		holder = lineofalumenes19 #Misrak
+	}
+	8390.3.17 = {
+		holder = lineofalumenes21 #Yozirh
+	}
+	8403.12.23 = {
+		holder = lineofalumenes23 #Tarrauk
+	}
+	8473.6.11 = {
+		holder = lineofalumenes25 #Su_u_luadahn
+	}
+	8518.9.16 = {
+		holder = lineofalumenes27 #Dobarruadish
+	}
+	8540.6.5 = {
+		holder = lineofalumenes29 #Ra_a_nko
+	}
+	8597.12.21 = {
+		holder = lineofalumenes31 #Harsa_a_l
+	}
+	8600.2.11 = {
+		holder = lineofalumenes33 #Vatrak
+	}
+	8644.11.14 = {
+		holder = lineofalumenes37 #Zakirh
+	}
+}
+c_sarmur = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6709.9.15 = {
+		holder = linepharanid1 #Zirinkho
+		change_development_level = 8
+		government = tribal_government
+	}
+	6794.6.23 = {
+		holder = linepharanid3 #Bozidar
+	}
+	6807.4.14 = {
+		holder = linepharanid5 #Krukho
+	}
+	6828.2.11 = {
+		holder = linepharanid7 #Je_e_ngho
+	}
+	6870.12.15 = { # RoA ruler
+		holder = linepharanid9 #Kjatikhar
+	}
+	6908.4.28 = {
+		holder = linepharanid11
+	}
+
+	7023.11.27 = { # Yerrag Tribe
+		holder = lineyerrag1
+	}
+	7098.11.22 = {
+		holder = lineyerrag3
+	}
+	7140.7.4 = {
+		holder = lineyerrag5
+	}
+	7144.10.22 = {
+		holder = lineyerrag7
+	}
+	7177.3.25 = {
+		holder = lineyerrag9
+	}
+	7805.6.8 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofalumenes1 #Kyatikarh
+		liege = k_aukar
+	}
+	8002.6.11 = {
+		holder = lineofalumenes3 #Qo_o_ndo
+	}
+	8050.6.14 = {
+		holder = lineofalumenes5 #Sha_a_lin
+	}
+	8068.8.9 = {
+		holder = lineofalumenes7 #Drayze_e_n
+	}
+	8117.5.10 = {
+		holder = lineofalumenes9 #Ye_e_ngo
+	}
+	8141.10.9 = {
+		holder = lineofalumenes11 #Zerra_a_n
+	}
+	8187.10.15 = {
+		holder = lineofalumenes13 #Torna
+	}
+	8220.7.28 = {
+		holder = lineofalumenes15 #Yakubu
+	}
+	8273.1.21 = { # Long winter start date ruler
+		holder = lineofalumenes17 #Dru_u_lsafruad
+	}
+	8319.12.22 = {
+		holder = lineofalumenes19 #Misrak
+	}
+	8390.3.17 = {
+		holder = lineofalumenes21 #Yozirh
+	}
+	8403.12.23 = {
+		holder = lineofalumenes23 #Tarrauk
+	}
+	8473.6.11 = {
+		holder = lineofalumenes25 #Su_u_luadahn
+	}
+	8518.9.16 = {
+		holder = lineofalumenes27 #Dobarruadish
+	}
+	8540.6.5 = {
+		holder = lineofalumenes29 #Ra_a_nko
+	}
+	8597.12.21 = {
+		holder = lineofalumenes31 #Harsa_a_l
+	}
+	8600.2.11 = {
+		holder = lineofalumenes33 #Vatrak
+	}
+	8644.11.14 = {
+		holder = lineofalumenes37 #Zakirh
+	}
+}
+c_agawar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6709.9.15 = {
+		holder = linepharanid1 #Zirinkho
+		change_development_level = 7
+		government = tribal_government
+	}
+	6794.6.23 = {
+		holder = linepharanid3 #Bozidar
+	}
+	6807.4.14 = {
+		holder = linepharanid5 #Krukho
+	}
+	6828.2.11 = {
+		holder = linepharanid7 #Je_e_ngho
+	}
+	6870.12.15 = { # RoA ruler
+		holder = linepharanid9 #Kjatikhar
+	}
+	6908.4.28 = {
+		holder = linepharanid11
+	}
+
+	7805.6.8 = { # Aukarmenes Tribe
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofalumenes1 #Kyatikarh
+		liege = k_aukar
+	}
+	8002.6.11 = {
+		holder = lineofalumenes3 #Qo_o_ndo
+	}
+	8050.6.14 = {
+		holder = lineofalumenes5 #Sha_a_lin
+	}
+	8068.8.9 = {
+		holder = lineofalumenes7 #Drayze_e_n
+	}
+	8117.5.10 = {
+		holder = lineofalumenes9 #Ye_e_ngo
+	}
+	8141.10.9 = {
+		holder = lineofalumenes11 #Zerra_a_n
+	}
+	8187.10.15 = {
+		holder = lineofalumenes13 #Torna
+	}
+	8220.7.28 = {
+		holder = lineofalumenes15 #Yakubu
+	}
+	8273.1.21 = {
+		holder = lineofalumenes17 #Dru_u_lsafruad
+	}
+	8319.12.22 = {
+		holder = lineofalumenes19 #Misrak
+	}
+	8390.3.17 = {
+		holder = lineofalumenes21 #Yozirh
+	}
+	8403.12.23 = {
+		holder = lineofalumenes23 #Tarrauk
+	}
+	8473.6.11 = {
+		holder = lineofalumenes25 #Su_u_luadahn
+	}
+	8518.9.16 = {
+		holder = lineofalumenes27 #Dobarruadish
+	}
+	8540.6.5 = {
+		holder = lineofalumenes29 #Ra_a_nko
+	}
+	8597.12.21 = {
+		holder = lineofalumenes31 #Harsa_a_l
+	}
+	8600.2.11 = {
+		holder = lineofalumenes33 #Vatrak
+	}
+	8644.11.14 = {
+		holder = lineofalumenes37 #Zakirh
+	}
+}
+c_tedjizan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6717.10.6 = {
+		holder = linereinardin1 #Pe_e_nhar
+		change_development_level = 7
+		government = tribal_government
+	}
+	6748.10.11 = {
+		holder = linereinardin3 #Nede_e_lkho
+	}
+	6813.6.14 = {
+		holder = linereinardin5 #Zirinkho
+	}
+	6838.3.7 = {
+		holder = linereinardin7 #Drajze_e_n
+	}
+	6876.5.17 = { #Roa Ruler
+		holder = linereinardin9 #De_e_lasimmir
+	}
+	6915.7.18 = {
+		holder = linereinardin11
+	}
+
+	# Aukarmenes Tribe
+	7805.6.8 = {
+		holder = lineofaukarmenes15 #Zakarra_a_n
+	}
+	7859.1.20 = {
+		holder = lineofaukarmenes17 #Ratko
+	}
+	7863.3.27 = {
+		holder = lineofaukarmenes19 #Mautimirh
+	}
+	7905.1.9 = {
+		holder = lineofaukarmenes21 #Draharh
+	}
+	7933.12.6 = {
+		holder = lineofaukarmenes23 #Zete_e_limirh
+	}
+	7972.4.24 = {
+		holder = lineofalumenes1 #Kyatikarh
+		liege = k_aukar
+	}
+	8002.6.11 = {
+		holder = lineofalumenes3 #Qo_o_ndo
+	}
+	8050.6.14 = {
+		holder = lineofalumenes5 #Sha_a_lin
+	}
+	8068.8.9 = {
+		holder = lineofalumenes7 #Drayze_e_n
+	}
+	8117.5.10 = {
+		holder = lineofalumenes9 #Ye_e_ngo
+	}
+	8141.10.9 = {
+		holder = lineofalumenes11 #Zerra_a_n
+	}
+	8187.10.15 = {
+		holder = lineofalumenes13 #Torna
+	}
+	8220.7.28 = {
+		holder = lineofalumenes15 #Yakubu
+	}
+	8273.1.21 = {
+		holder = lineofalumenes17 #Dru_u_lsafruad
+	}
+	8319.12.22 = {
+		holder = lineofalumenes19 #Misrak
+	}
+	8390.3.17 = {
+		holder = lineofalumenes21 #Yozirh
+	}
+	8403.12.23 = {
+		holder = lineofalumenes23 #Tarrauk
+	}
+	8473.6.11 = {
+		holder = lineofalumenes25 #Su_u_luadahn
+	}
+	8518.9.16 = {
+		holder = lineofalumenes27 #Dobarruadish
+	}
+	8540.6.5 = {
+		holder = lineofalumenes29 #Ra_a_nko
+	}
+	8597.12.21 = {
+		holder = lineofalumenes31 #Harsa_a_l
+	}
+	8600.2.11 = {
+		holder = lineofalumenes33 #Vatrak
+	}
+	8644.11.14 = {
+		holder = lineofalumenes37 #Zakirh
+	}
+}
+
+## Duchy of Kes Triha ##
+d_kes_triha = {
+	# Kindilár Tribe
+	7157.4.28 = {
+		holder = linekindilar9
+	}
+	7171.10.23 = {
+		holder = linekindilar11
+	}
+	7178.7.13 = {
+		holder = linekindilar13
+	}
+	7182.6.23 = { # Mass Migration into the Rây
+		holder = 0
+	}
+
+	# Yugertenes Tribe
+	8122.4.22 = {
+		holder = lineofyugertenes1 #Ye_e_la
+	}
+	8196.12.5 = {
+		holder = lineofyugertenes3 #Zakirh
+	}
+	8241.4.17 = {
+		holder = lineofyugertenes5 #Torna
+	}
+	8257.11.25 = { # Long winter start date ruler
+		holder = lineofyugertenes7 #Bra_a_limarh
+	}
+	8331.6.22 = {
+		holder = lineofyugertenes9 #Kyetika_a_nd
+	}
+	8348.2.22 = {
+		holder = lineofyugertenes11 #Veo_o_no_o_mirh
+	}
+	8392.8.12 = {
+		holder = lineofyugertenes13 #Quado_o_mearh
+	}
+	8445.6.20 = {
+		holder = lineofyugertenes15 #Kyatikarh
+	}
+	8464.4.19 = {
+		holder = lineofyugertenes18 #Yozirh
+	}
+	8501.3.7 = {
+		holder = lineofyugertenes20 #Virratay
+	}
+	8540.10.15 = {
+		holder = lineofyugertenes23 #Qa_a_ngo
+		liege = k_aukar
+	}
+	8574.9.3 = {
+		holder = lineofyugertenes47 #Su_u_luadahn
+	}
+	8598.12.5 = {
+		holder = lineofyugertenes49 #Da_a_liyaumirh
+	}
+	8643.5.15 = {
+		holder = lineofyugertenes51 #Yozirh
+	}
+	8671.5.10 = {
+		holder = lineofyugertenes56 #Tiho_o_mo
+	}
+}
+c_draman = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6707.7.27 = {
+		holder = linedivanid1 #Rajlo
+		change_development_level = 6
+		government = tribal_government
+	}
+	6790.3.13 = {
+		holder = linedivanid3 #Gjorad
+	}
+	6801.3.23 = {
+		holder = linedivanid5 #Jozir
+	}
+	6839.12.8 = {
+		holder = linedivanid7 #Krejir
+		liege = d_sarwa
+	}
+	6882.1.21 = { # RoA ruler
+		holder = linedivanid9 #Milhe_e_nkho
+	}
+	6908.6.14 = {
+		holder = linedivanid12
+	}
+
+	# Kindilár Tribe
+	7015.2.7 = {
+		holder = linekindilar1
+		liege = 0
+	}
+	7067.7.14 = {
+		holder = linekindilar3
+	}
+	7079.12.25 = {
+		holder = linekindilar5
+	}
+	7112.12.3 = {
+		holder = linekindilar7
+	}
+	7157.4.28 = {
+		holder = linekindilar9
+	}
+	7171.10.23 = {
+		holder = linekindilar11
+	}
+	7178.7.13 = {
+		holder = linekindilar13
+	}
+
+	# Yugertenes Tribe
+	8122.4.22 = {
+		holder = lineofyugertenes1 #Ye_e_la
+	}
+	8196.12.5 = {
+		holder = lineofyugertenes3 #Zakirh
+	}
+	8241.4.17 = {
+		holder = lineofyugertenes5 #Torna
+	}
+	8257.11.25 = { # Long winter start date ruler
+		holder = lineofyugertenes7 #Bra_a_limarh
+	}
+	8331.6.22 = {
+		holder = lineofyugertenes9 #Kyetika_a_nd
+	}
+	8348.2.22 = {
+		holder = lineofyugertenes11 #Veo_o_no_o_mirh
+	}
+	8392.8.12 = {
+		holder = lineofyugertenes13 #Quado_o_mearh
+	}
+	8445.6.20 = {
+		holder = lineofyugertenes15 #Kyatikarh
+	}
+	8464.4.19 = {
+		holder = lineofyugertenes18 #Yozirh
+	}
+	8501.3.7 = {
+		holder = lineofyugertenes20 #Virratay
+	}
+	8540.10.15 = {
+		holder = lineofyugertenes23 #Qa_a_ngo
+	}
+	8574.9.3 = {
+		holder = lineofyugertenes47 #Su_u_luadahn
+	}
+	8598.12.5 = {
+		holder = lineofyugertenes49 #Da_a_liyaumirh
+	}
+	8643.5.15 = {
+		holder = lineofyugertenes51 #Yozirh
+	}
+	8671.5.10 = {
+		holder = lineofyugertenes56 #Tiho_o_mo
+	}
+}
+c_marh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6696.3.17 = {
+		holder = lineofrado1 # Rado_o_ I
+		liege = d_sarwa
+		government = tribal_government
+	}
+	6749.8.29 = {
+		holder = lineofrado2 # Raku_u_mor
+	}
+	6762.3.4 = {
+		holder = lineofrado2a1 # Ozre_e_n
+	}
+	6802.8.20 = {
+		holder = lineofrado2a2 # Ozo
+	}
+	6826.9.15 = {
+		holder = lineofrado2a3 # A_A_lu
+	}
+	6856.1.20 = {
+		holder = lineofrado2a4 # Asu_u_ma_a_ni
+	}
+	6880.9.11 = {
+		holder = lineofrado2a5 # A_A_mbarh
+	}
+	6901.1.18 = {
+		holder = lineofrado2a5a1 # Ozo
+	}
+
+	# Kindilár Tribe
+	7157.4.28 = {
+		holder = linekindilar9
+	}
+	7171.10.23 = {
+		holder = linekindilar11
+	}
+	7178.7.13 = {
+		holder = linekindilar13
+	}
+	# Yugertenes Tribe
+	8122.4.22 = {
+		holder = lineofyugertenes1 #Ye_e_la
+	}
+	8196.12.5 = {
+		holder = lineofyugertenes3 #Zakirh
+	}
+	8241.4.17 = {
+		holder = lineofyugertenes5 #Torna
+	}
+	8257.11.25 = { # Long winter start date ruler
+		holder = lineofyugertenes7 #Bra_a_limarh
+	}
+	8331.6.22 = {
+		holder = lineofyugertenes9 #Kyetika_a_nd
+	}
+	8348.2.22 = {
+		holder = lineofyugertenes11 #Veo_o_no_o_mirh
+	}
+	8392.8.12 = {
+		holder = lineofyugertenes13 #Quado_o_mearh
+	}
+	8445.6.20 = {
+		holder = lineofyugertenes15 #Kyatikarh
+	}
+	8464.4.19 = {
+		holder = lineofyugertenes18 #Yozirh
+	}
+	8501.3.7 = {
+		holder = lineofyugertenes20 #Virratay
+	}
+	8540.10.15 = {
+		holder = lineofyugertenes23 #Qa_a_ngo
+	}
+	8574.9.3 = {
+		holder = lineofyugertenes47 #Su_u_luadahn
+	}
+	8598.12.5 = {
+		holder = lineofyugertenes49 #Da_a_liyaumirh
+	}
+	8643.5.15 = {
+		holder = lineofyugertenes51 #Yozirh
+	}
+	8671.5.10 = {
+		holder = lineofyugertenes56 #Tiho_o_mo
+	}
+}
+c_rakutin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6696.3.17 = {
+		holder = lineofrado1 # Rado_o_ I
+		liege = d_sarwa
+		government = tribal_government
+	}
+	6749.8.29 = {
+		holder = lineofrado2 # Raku_u_mor
+	}
+	6762.3.4 = {
+		holder = lineofrado3 # Re_e_lko
+	}
+	6801.1.16 = {
+		holder = lineofrado4 # Yerrek
+	}
+	6810.9.18 = {
+		holder = lineofrado5 # Berris
+	}
+	6821.1.23 = {
+		holder = lineofrado6 # Bozidarh
+	}
+	6869.3.14 = {
+		holder = lineofrado7 # Raydahn
+	}
+	6880.9.20 = {
+		holder = lineofrado8 # Rado_o_ II
+	}
+
+	# Ûbruag Tribe
+	7101.12.15 = {
+		holder = llineubruag1
+	}
+	7164.11.22 = {
+		holder = llineubruag3
+	}
+	# Yugertenes Tribe
+	8122.4.22 = {
+		holder = lineofyugertenes1 #Ye_e_la
+	}
+	8196.12.5 = {
+		holder = lineofyugertenes3 #Zakirh
+	}
+	8241.4.17 = {
+		holder = lineofyugertenes5 #Torna
+	}
+	8257.11.25 = { # Long winter start date ruler
+		holder = lineofyugertenes7 #Bra_a_limarh
+	}
+	8331.6.22 = {
+		holder = lineofyugertenes9 #Kyetika_a_nd
+	}
+	8348.2.22 = {
+		holder = lineofyugertenes11 #Veo_o_no_o_mirh
+	}
+	8392.8.12 = {
+		holder = lineofyugertenes13 #Quado_o_mearh
+	}
+	8445.6.20 = {
+		holder = lineofyugertenes15 #Kyatikarh
+	}
+	8464.4.19 = {
+		holder = lineofyugertenes18 #Yozirh
+	}
+	8501.3.7 = {
+		holder = lineofyugertenes20 #Virratay
+	}
+	8540.10.15 = {
+		holder = lineofyugertenes23 #Qa_a_ngo
+	}
+	8574.9.3 = {
+		holder = lineofyugertenes47 #Su_u_luadahn
+	}
+	8598.12.5 = {
+		holder = lineofyugertenes49 #Da_a_liyaumirh
+	}
+	8643.5.15 = {
+		holder = lineofyugertenes51 #Yozirh
+	}
+	8671.5.10 = {
+		holder = lineofyugertenes56 #Tiho_o_mo
+	}
+}
+
+### Kingdom of Abrakhân ###
+# Uhtyārâ lakemen and Kanrâ mountainmen.
+#k_abrakhan = {
+#}
+
+k_darsalan = { # Titular Kingdom-Level Darsalan
+	8087.9.4 = { # the Kingdom of Darsalan is formed
+		holder = linenardegan1 #Kha_a_lo_o_nimmir
+		de_jure_liege = e_dune_sea
+	}
+	8162.1.21 = {
+		holder = linenardegan3 #Borgha_a_l
+	}
+	8200.1.13 = {
+		holder = linenardegan5 #Ozho
+	}
+	8230.12.25 = {
+		holder = linenardegan7 #Zhasa_a_n
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8348.7.6 = {
+		holder = linenardegan13 #Nede_e_lkho
+	}
+	8370.11.19 = {
+		holder = linenardegan15 #Borgha_a_l
+	}
+	8407.6.3 = { # Fractures
+		holder = 0
+	}
+}
+
+## Duchy of Abrakhân ##
+#d_abrakhan = {
+#}
+c_abrashadorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 20
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_tahni = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 16
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_uhtyara = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 14
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_scheatorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 15
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8237.4.21 = { # Darsalani Resettle
+		holder = linenardegan7 #Zhasa_a_n
+		change_development_level = 4
+		government = clan_government
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8348.7.6 = {
+		holder = linenardegan13 #Nede_e_lkho
+	}
+	8370.11.19 = {
+		holder = linenardegan15 #Borgha_a_l
+	}
+	8407.6.3 = {
+		holder = linenardegan19 #Rajkho
+	}
+	8437.4.25 = {
+		holder = linenardegan21 #Jerek
+	}
+	8502.2.22 = { # The Last Scion of Nardegand
+		holder = linenardegan25 #Shahrn
+	}
+}
+c_irhishadorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8201.12.5 = {
+		holder = linetaresi1 #Brajkho
+		liege = d_darsalan
+		change_development_level = 5
+		government = clan_government
+	}
+	8253.12.15 = { # Long Winter start date ruler
+		holder = linetaresi3 #Ne_e_nad
+	}
+	8307.9.26 = {
+		holder = linetaresi5 #Mire_e_no
+	}
+	8345.6.11 = {
+		holder = linetaresi7 #Zhasa_a_n
+	}
+	8378.1.26 = {
+		holder = linetaresi9 #Malt_o_e_k
+	}
+	8419.1.28 = {
+		holder = linetaresi11 #Darijkho
+	}
+	8433.8.22 = {
+		holder = linetaresi13 #Ne_e_nad
+	}
+	8466.8.14 = {
+		holder = azgarabanvanda1
+	}
+}
+c_zaikhandorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8155.8.11 = {
+		holder = linezaikhandri1 #Arsa_a_l
+		liege = d_darsalan
+		change_development_level = 6
+		government = clan_government
+	}
+	8233.11.5 = {
+		holder = linezaikhandri3 #Je_e_ngho
+	}
+	8271.7.4 = { # Long Winter start date ruler
+		holder = linezaikhandri5 #Bra_a_limar
+	}
+	8304.7.21 = {
+		holder = linezaikhandri7 #Kha_a_lo_o_nimmir
+	}
+	8340.4.7 = {
+		holder = linezaikhandri9 #Malt_o_e_k
+	}
+	8369.12.12 = {
+		holder = linezaikhandri11 #Drajze_e_n
+	}
+	8400.4.26 = {
+		holder = linezaikhandri13 #Brajkho
+	}
+	8443.3.26 = {
+		holder = linezaikhandri15 #Mire_e_no
+	}
+	8448.5.19 = {
+		holder = linezaikhandri17 #Jerek
+	}
+	8500.1.11 = {
+		holder = azgarabanvanda1
+	}
+}
+
+## Duchy of Darsalan ##
+d_darsalan = {
+	4500.1.11 = { # Zehr Abrakhân, older name for the region
+		NAME = cn_zehr_abrakhan
+	}
+
+	5900.1.11 = { # Becomes known as Darsalan
+		NAME = d_darsalan
+	}
+
+	6890.4.4 = { # Conquer oasis of Hidar
+		holder = linesarezh5 #Maksin
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh9 #Qiyu
+	}
+	6947.10.16 = { # Dies as Jelut trade network collapses
+		holder = linesarezh20 #Zimbo
+	}
+	6952.3.16 = {
+		holder = linesarezh33
+	}
+	6977.2.9 = {
+		holder = linesarezh36
+	}
+	7027.12.11 = {
+		holder = linesarezh42
+	}
+	7031.12.16 = {
+		holder = 0
+		liege = 0
+	}
+
+	8087.9.4 = { # the Kingdom of Darsalan is formed
+		holder = linenardegan1 #Kha_a_lo_o_nimmir
+	}
+	8162.1.21 = {
+		holder = linenardegan3 #Borgha_a_l
+	}
+	8200.1.13 = {
+		holder = linenardegan5 #Ozho
+	}
+	8230.12.25 = {
+		holder = linenardegan7 #Zhasa_a_n
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8348.7.6 = {
+		holder = linenardegan13 #Nede_e_lkho
+	}
+	8370.11.19 = {
+		holder = linenardegan15 #Borgha_a_l
+	}
+	8396.10.11 = {
+		holder = lineofhidar3
+	}
+	8413.5.17 = {
+		holder = lineofhidar5
+	}
+	8466.8.14 = {
+		holder = lineofhidar7
+	}
+	8522.1.11 = {
+		holder = lineofhidar11
+	}
+}
+c_hidar = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	# Rasayni Priesthood of Lijazat
+	6818.8.5 = {
+		holder = hidarpriest1
+		change_development_level = 5
+		government = theocracy_government
+	}
+	6839.3.22 = {
+		holder = hidarpriest2
+	}
+	6865.6.17 = {
+		holder = hidarpriest3
+	}
+
+	6890.4.4 = { # Conquer oasis of Hidar
+		holder = linesarezh5 #Maksin
+		government = tribal_government
+		liege = d_darsalan
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh9 #Qiyu
+	}
+	6947.10.16 = { # Dies as Jelut trade network collapses
+		holder = linesarezh20 #Zimbo
+	}
+	6952.3.16 = {
+		holder = linesarezh22 #Nediyko
+	}
+	7006.12.26 = {
+		liege = 0
+	}
+
+	8087.9.4 = { # the Kingdom of Darsalan is formed
+		holder = linenardegan1 #Kha_a_lo_o_nimmir
+		change_development_level = 10
+	}
+	8162.1.21 = {
+		holder = linenardegan3 #Borgha_a_l
+	}
+	8200.1.13 = {
+		holder = linenardegan5 #Ozho
+	}
+	8230.12.25 = {
+		holder = linenardegan7 #Zhasa_a_n
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8345.11.4 = {
+		holder = lineofhidar1
+		change_development_level = 14
+	}
+	8396.10.11 = {
+		holder = lineofhidar3
+	}
+	8413.5.17 = {
+		holder = lineofhidar5
+	}
+	8466.8.14 = {
+		holder = lineofhidar7
+	}
+	8522.1.11 = {
+		holder = lineofhidar11
+	}
+}
+c_azkahar_abrakhan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6842.8.28 = {
+		holder = lineofgharmut1 #Ruadova_a_n
+		government = tribal_government
+	}
+	6888.12.6 = { # Conquered
+		holder = linesarezh5 #Maksin
+		change_development_level = 2
+		liege = d_darsalan
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh9 #Qiyu
+	}
+	6940.4.16 = {
+		holder = linesarezh53
+	}
+	6984.7.7 = {
+		holder = linesarezh57
+	}
+	7019.7.9 = {
+		holder = linesarezh59
+	}
+	7023.1.9 = {
+		holder = linesarezh61
+	}
+
+	8087.9.4 = { # the Kingdom of Darsalan is formed
+		holder = linenardegan1 #Kha_a_lo_o_nimmir
+		change_development_level = 9
+	}
+	8162.1.21 = {
+		holder = linenardegan3 #Borgha_a_l
+	}
+	8200.1.13 = {
+		holder = linenardegan5 #Ozho
+	}
+	8230.12.25 = {
+		holder = linenardegan7 #Zhasa_a_n
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8348.7.6 = {
+		holder = linenardegan13 #Nede_e_lkho
+	}
+	8370.11.19 = {
+		holder = linenardegan15 #Borgha_a_l
+	}
+	8407.6.3 = {
+		holder = linenardegan17
+	}
+	8522.1.11 = {
+		holder = lineofhidar11
+		change_development_level = 9
+	}
+}
+c_avarhna = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6854.7.15 = { # Leads a wave of Arani migration into Darsalan
+		holder = linesarezh5 #Maksin
+		change_development_level = 3
+		government = tribal_government
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+		liege = d_darsalan
+	}
+	6928.7.24 = {
+		holder = linesarezh31
+	}
+	6939.5.3 = {
+		holder = linesarezh33
+	}
+	6977.2.9 = {
+		holder = linesarezh36
+	}
+	7027.12.11 = {
+		holder = linesarezh42
+	}
+	7031.12.16 = {
+		liege = 0
+	}
+
+	8087.9.4 = { # the Kingdom of Darsalan is formed
+		holder = linenardegan1 #Kha_a_lo_o_nimmir
+		change_development_level = 7
+	}
+	8162.1.21 = {
+		holder = linenardegan3 #Borgha_a_l
+	}
+	8200.1.13 = {
+		holder = linenardegan5 #Ozho
+	}
+	8230.12.25 = {
+		holder = linenardegan7 #Zhasa_a_n
+	}
+	8257.2.15 = { # Long Winter start date ruler - the Tempest of Darsalan
+		holder = linenardegan9 #Bogho
+	}
+	8302.4.11 = {
+		holder = linenardegan11 #Kha_a_lo_o_nimmir
+	}
+	8345.11.4 = {
+		holder = lineofhidar1
+	}
+	8396.10.11 = {
+		holder = lineofhidar3
+	}
+	8413.5.17 = {
+		holder = lineofhidar5
+	}
+	8466.8.14 = {
+		holder = lineofhidar7
+	}
+	8522.1.11 = {
+		holder = lineofhidar11
+		change_development_level = 8
+	}
+}
+c_larna = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6854.7.15 = { # Leads a wave of Arani migration into Darsalan
+		holder = linesarezh5 #Maksin
+		change_development_level = 3
+		liege = d_darsalan
+		government = tribal_government
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh31
+	}
+	6939.5.3 = {
+		holder = linesarezh33
+	}
+	6977.2.9 = {
+		holder = linesarezh36
+	}
+	7027.12.11 = {
+		holder = linesarezh42
+	}
+	7031.12.16 = {
+		liege = 0
+	}
+
+	8188.9.7 = {
+		holder = lineasuriand1 #Kha_a_ndoro
+		change_development_level = 5
+		liege = d_darsalan
+	}
+	8268.9.25 = {
+		holder = lineasuriand3 #Borgha_a_l
+	}
+	8312.11.22 = {
+		holder = lineasuriand5 #Jozir
+	}
+	8338.11.14 = {
+		holder = lineasuriand7 #Jerek
+	}
+	8381.8.11 = {
+		holder = lineasuriand9 #Da_a_mir
+	}
+	8402.6.19 = {
+		holder = lineasuriand11 #Jozir
+	}
+	8444.8.17 = {
+		holder = lineasuriand13 #Gjorad
+	}
+	8466.8.14 = {
+		holder = lineofhidar12
+	}
+	8534.5.25 = {
+		holder = lineofhidar15
+	}
+}
+c_sazata = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6854.7.15 = { # Leads a wave of Arani migration into Darsalan
+		holder = linesarezh5 #Maksin
+		change_development_level = 4
+		liege = d_darsalan
+		government = tribal_government
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh11
+	}
+	6943.9.6 = {
+		holder = linesarezh27
+	}
+	6994.6.11 = {
+		holder = linesarezh29
+	}
+	7004.7.10 = {
+		liege = 0
+	}
+
+	8188.9.7 = {
+		holder = lineasuriand1 #Kha_a_ndoro
+		change_development_level = 8
+		liege = d_darsalan
+	}
+	8268.9.25 = {
+		holder = lineasuriand3 #Borgha_a_l
+	}
+	8312.11.22 = {
+		holder = lineasuriand5 #Jozir
+	}
+	8338.11.14 = {
+		holder = lineasuriand7 #Jerek
+	}
+	8381.8.11 = {
+		holder = lineasuriand9 #Da_a_mir
+	}
+	8402.6.19 = {
+		holder = lineasuriand11 #Jozir
+	}
+	8444.8.17 = {
+		holder = lineasuriand13 #Gjorad
+	}
+	8524.1.11 = {
+		holder = hidarlord3
+		change_development_level = 9
+	}
+}
+c_dtatradorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6773.1.3 = {
+		holder = lineofyulbaras1 #Tuala_a_d
+		change_development_level = 7
+		government = tribal_government
+	}
+	6861.4.14 = {
+		holder = lineofyulbaras3 #Mek
+	}
+	6890.4.4 = { # Conquer oasis of Hidar
+		holder = linesarezh5 #Maksin
+		government = tribal_government
+		liege = d_darsalan
+	}
+	6895.11.4 = {
+		holder = linesarezh7 #Kreirh
+	}
+	6928.7.24 = {
+		holder = linesarezh9 #Qiyu
+	}
+	6947.10.16 = { # Dies as Jelut trade network collapses
+		holder = linesarezh20 #Zimbo
+	}
+	6952.3.16 = {
+		holder = linesarezh22 #Nediyko
+	}
+	7006.12.26 = {
+		liege = 0
+	}
+
+	8155.8.11 = {
+		holder = linezaikhandri1 #Arsa_a_l
+		liege = d_darsalan
+		change_development_level = 7
+	}
+	8233.11.5 = {
+		holder = linezaikhandri3 #Je_e_ngho
+	}
+	8271.7.4 = { # Long Winter start date ruler
+		holder = linezaikhandri5 #Bra_a_limar
+	}
+	8304.7.21 = {
+		holder = linezaikhandri7 #Kha_a_lo_o_nimmir
+	}
+	8340.4.7 = {
+		holder = linezaikhandri9 #Malt_o_e_k
+	}
+	8369.12.12 = {
+		holder = linezaikhandri11 #Drajze_e_n
+	}
+	8400.4.26 = {
+		holder = linezaikhandri13 #Brajkho
+	}
+	8443.3.26 = {
+		holder = linezaikhandri15 #Mire_e_no
+	}
+	8448.5.19 = {
+		holder = linezaikhandri17 #Jerek
+	}
+	8500.1.11 = {
+		holder = azgarabanvanda1
+	}
+}
+
+## Duchy of Tarsesh Raahr ##
+d_tarsesh_abrakhan = {
+	5500.1.11 = {
+		change_development_level = 10
+	}
+	8100.6.18 = {
+		holder = linerenegand1 #Zhasa_a_n
+	}
+	8172.3.22 = {
+		holder = linerenegand3 #Kha_a_lo_o_nimmir
+	}
+	8189.5.11 = {
+		holder = linerenegand5 #Milhe_e_nkho
+	}
+	8240.4.26 = {
+		holder = linerenegand7 #Drajze_e_n
+	}
+	8267.9.6 = {
+		holder = linerenegand9 #Asu_u_ma_a_ni
+	}
+	8276.6.11 = { # Long Winter start date ruler
+		holder = linerenegand11 #Pe_e_nhar
+	}
+	8320.3.9 = {
+		holder = linerenegand13 #Jozir
+	}
+	8357.4.24 = {
+		holder = linerenegand15 #Kha_a_lo_o_nimmir
+	}
+	8406.9.13 = {
+		holder = linerenegand17 #Drajze_e_n
+	}
+	8500.1.11 = {
+		holder = southkanalord2
+	}
+}
+c_raahr = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	2.1.1 = {
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		change_development_level = 4
+		government = tribal_government
+	}
+
+	6776.9.20 = {
+		holder = lineofhuzhares1 #Usl
+		government = tribal_government
+	}
+	6855.11.13 = {
+		holder = lineofhuzhares3 #Druagautin
+	}
+	6882.7.10 = {
+		holder = lineofhuzhares5 #Tulakar
+	}
+	6926.2.27 = {
+		holder = lineofhuzhares8 #Zasa_a_n
+	}
+	6971.3.11 = {
+		holder = lineofhuzhares10 #Huad
+	}
+
+	8100.6.18 = {
+		holder = linerenegand1 #Zhasa_a_n
+		government = tribal_government
+	}
+	8172.3.22 = {
+		holder = linerenegand3 #Kha_a_lo_o_nimmir
+	}
+	8189.5.11 = {
+		holder = linerenegand5 #Milhe_e_nkho
+	}
+	8240.4.26 = {
+		holder = linerenegand7 #Drajze_e_n
+	}
+	8267.9.6 = {
+		holder = linerenegand9 #Asu_u_ma_a_ni
+	}
+	8276.6.11 = { # Long Winter start date ruler
+		holder = linerenegand11 #Pe_e_nhar
+	}
+	8320.3.9 = {
+		holder = linerenegand13 #Jozir
+	}
+	8357.4.24 = {
+		holder = linerenegand15 #Kha_a_lo_o_nimmir
+	}
+	8406.9.13 = {
+		holder = linerenegand17 #Drajze_e_n
+	}
+	8500.1.11 = {
+		holder = southkanalord2
+		liege = d_tarsesh_abrakhan
+	}
+}
+c_ghaesch_shadorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	7100.1.11 = { # Pust resettle Tarseh Abrakhan
+		change_development_level = 5
+		government = tribal_government
+	}
+
+	8100.6.18 = {
+		holder = linerenegand1 #Zhasa_a_n
+		government = tribal_government
+	}
+	8172.3.22 = {
+		holder = linerenegand3 #Kha_a_lo_o_nimmir
+	}
+	8175.5.11 = {
+		holder = lineiztachin1 #Krejir
+		liege = d_tarsesh_abrakhan
+	}
+	8260.4.17 = {
+		holder = lineiztachin3 #De_e_lasimmir
+	}
+	8268.6.11 = {
+		holder = lineiztachin5 #Pakir
+	}
+	8282.2.3 = { # Long Winter start date ruler
+		holder = lineiztachin7 #Arsa_a_l
+	}
+	8348.8.27 = {
+		holder = lineiztachin9 #Mire_e_no
+	}
+	8380.9.15 = {
+		holder = lineiztachin11 #Krukho
+	}
+	8357.4.24 = {
+		holder = linerenegand15 #Kha_a_lo_o_nimmir
+	}
+	8406.9.13 = {
+		holder = linerenegand17 #Drajze_e_n
+	}
+	8500.1.11 = {
+		holder = southkanalord2
+	}
+}
+c_ahrayhiradorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8300.1.11 = { # Pust resettle Tarseh Abrakhan
+		holder = lineiztachin7 #Arsa_a_l
+		liege = d_tarsesh_abrakhan
+		change_development_level = 6
+		government = tribal_government
+	}
+	8348.8.27 = {
+		holder = lineiztachin9 #Mire_e_no
+	}
+	8380.9.15 = {
+		holder = lineiztachin11 #Krukho
+	}
+	8500.1.11 = {
+		holder = southkanalord2
+	}
+}
+c_karhrykh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8406.9.13 = { # Pust resettle Tarseh Abrakhan
+		holder = linerenegand17 #Drajze_e_n
+		liege = d_tarsesh_abrakhan
+		change_development_level = 4
+		government = tribal_government
+	}
+	8500.1.11 = {
+		holder = southkanalord1
+		liege = d_zhar_daniz
+	}
+}
+
+## Duchy of Tahbr ##
+d_tahbr_abrakhan = {
+	6776.9.20 = {
+		holder = lineofhuzhares1 #Usl
+	}
+	6855.11.13 = {
+		holder = lineofhuzhares3 #Druagautin
+	}
+	6882.7.10 = {
+		holder = lineofhuzhares5 #Tulakar
+	}
+	6926.2.27 = {
+		holder = lineofhuzhares8 #Zasa_a_n
+	}
+	6971.3.11 = {
+		holder = lineofhuzhares10 #Huad
+	}
+	6987.10.27 = {
+		holder = 0
+	}
+
+	8187.1.5 = {
+		holder = linetahbrani1 #Borgha_a_l
+		liege = k_abrakhan
+	}
+	8256.10.3 = { # Long Winter start date ruler
+		holder = linetahbrani3 #Bogho
+	}
+	8301.10.17 = {
+		holder = linetahbrani5 #Terkho
+	}
+	8329.11.6 = {
+		holder = linetahbrani7 #A_A_mbar
+	}
+	8377.11.6 = {
+		holder = linetahbrani9 #Borgha_a_l
+	}
+	8404.5.7 = {
+		holder = linetahbrani11 #Ozho
+	}
+	8407.10.17 = {
+		holder = linetahbrani13 #De_e_lasimmir
+	}
+	8473.10.12 = {
+		holder = linetahbrani15 #Ne_e_nad
+	}
+	8500.1.11 = {
+		holder = eastkanalord1
+		liege = 0
+	}
+}
+c_kanra = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = {
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		change_development_level = 7
+		government = tribal_government
+	}
+
+	6776.9.20 = {
+		holder = lineofhuzhares1 #Usl
+		government = tribal_government
+	}
+	6855.11.13 = {
+		holder = lineofhuzhares3 #Druagautin
+	}
+	6882.7.10 = {
+		holder = lineofhuzhares5 #Tulakar
+	}
+	6926.2.27 = {
+		holder = lineofhuzhares8 #Zasa_a_n
+	}
+	6971.3.11 = {
+		holder = lineofhuzhares10 #Huad
+	}
+
+	8187.1.5 = {
+		holder = linetahbrani1 #Borgha_a_l
+	}
+	8256.10.3 = { # Long Winter start date ruler
+		holder = linetahbrani3 #Bogho
+	}
+	8301.10.17 = {
+		holder = linetahbrani5 #Terkho
+	}
+	8329.11.6 = {
+		holder = linetahbrani7 #A_A_mbar
+	}
+	8377.11.6 = {
+		holder = linetahbrani9 #Borgha_a_l
+	}
+	8404.5.7 = {
+		holder = linetahbrani11 #Ozho
+	}
+	8407.10.17 = {
+		holder = linetahbrani13 #De_e_lasimmir
+	}
+	8473.10.12 = {
+		holder = linetahbrani15 #Ne_e_nad
+	}
+	8500.1.11 = {
+		holder = eastkanalord1
+	}
+}
+c_palahkaydorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 14
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_saikhan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 14
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_zadefarr = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = {
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		change_development_level = 5
+		government = tribal_government
+	}
+
+	6776.9.20 = {
+		holder = lineofhuzhares1 #Usl
+		government = tribal_government
+	}
+	6855.11.13 = {
+		holder = lineofhuzhares3 #Druagautin
+	}
+	6882.7.10 = {
+		holder = lineofhuzhares5 #Tulakar
+	}
+	6926.2.27 = {
+		holder = lineofhuzhares8 #Zasa_a_n
+	}
+	6971.3.11 = {
+		holder = lineofhuzhares10 #Huad
+	}
+
+	8100.6.18 = {
+		holder = linerenegand1 #Zhasa_a_n
+	}
+	8172.3.22 = {
+		holder = linerenegand3 #Kha_a_lo_o_nimmir
+	}
+	8189.5.11 = {
+		holder = linerenegand5 #Milhe_e_nkho
+	}
+	8240.4.26 = {
+		holder = linerenegand7 #Drajze_e_n
+	}
+	8267.9.6 = {
+		holder = linerenegand9 #Asu_u_ma_a_ni
+	}
+	8276.6.11 = { # Long Winter start date ruler
+		holder = linerenegand11 #Pe_e_nhar
+	}
+	8320.3.9 = {
+		holder = linerenegand13 #Jozir
+	}
+	8357.4.24 = {
+		holder = linerenegand15 #Kha_a_lo_o_nimmir
+	}
+	8359.12.20 = { # Granted
+		holder = lineizrissin1
+		liege = d_tarsesh_abrakhan
+	}
+	8403.9.10 = {
+		holder = lineizrissin3
+	}
+	8415.4.22 = { # successful rebellion
+		liege = 0
+	}
+	8448.1.24 = {
+		holder = lineizrissin5
+	}
+	8464.12.6 = {
+		holder = lineizrissin7
+	}
+	8504.1.22 = { # WotR ruler
+		holder = lineizrissin9
+	}
+	8547.3.16 = {
+		holder = lineizrissin11
+	}
+}
+c_zeratayadorh = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5000.1.11 = { # Abrakhân Civilization around the Salt Lake
+		change_development_level = 13
+	}
+
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		change_development_level = 4
+		government = tribal_government
+	}
+
+	6776.9.20 = {
+		holder = lineofhuzhares1 #Usl
+		government = tribal_government
+	}
+	6855.11.13 = {
+		holder = lineofhuzhares3 #Druagautin
+	}
+	6882.7.10 = {
+		holder = lineofhuzhares5 #Tulakar
+	}
+	6926.2.27 = {
+		holder = lineofhuzhares8 #Zasa_a_n
+	}
+	6971.3.11 = {
+		holder = lineofhuzhares10 #Huad
+	}
+
+	8100.6.18 = {
+		holder = linerenegand1 #Zhasa_a_n
+		change_development_level = 6
+	}
+	8172.3.22 = {
+		holder = linerenegand3 #Kha_a_lo_o_nimmir
+	}
+	8189.5.11 = {
+		holder = linerenegand5 #Milhe_e_nkho
+	}
+	8240.4.26 = {
+		holder = linerenegand7 #Drajze_e_n
+	}
+	8267.9.6 = {
+		holder = linerenegand9 #Asu_u_ma_a_ni
+	}
+	8276.6.11 = { # Long Winter start date ruler
+		holder = linerenegand11 #Pe_e_nhar
+	}
+	8320.3.9 = {
+		holder = linerenegand13 #Jozir
+	}
+	8357.4.24 = {
+		holder = linerenegand15 #Kha_a_lo_o_nimmir
+	}
+	8359.12.20 = { # Granted
+		holder = lineizrissin1
+		liege = d_tarsesh_abrakhan
+	}
+	8403.9.10 = {
+		holder = lineizrissin3
+	}
+	8415.4.22 = { # successful rebellion
+		liege = 0
+	}
+	8448.1.24 = {
+		holder = lineizrissin5
+	}
+	8464.12.6 = {
+		holder = lineizrissin7
+	}
+	8504.1.22 = { # WotR ruler
+		holder = lineizrissin9
+	}
+	8547.3.16 = {
+		holder = lineizrissin11
+	}
+}
+
+## Duchy of Sarysis ##
+d_sarysis = {
+	4500.1.11 = { # Nêrasan, older name as Sarysis doesnt make sense this early
+		NAME = cn_nerasan
+	}
+
+	7100.1.11 = { # Becomes known as Sarysis as Arysori move in
+		NAME = d_sarysis
+	}
+
+	8179.5.25 = {
+		holder = linesarisand1 #Ne_e_nad
+	}
+	8246.9.22 = {
+		holder = linesarisand3 #Ozho
+	}
+	8297.1.3 = {
+		holder = linesarisand5 #Brajkho
+	}
+	8325.1.22 = {
+		holder = linesarisand7 #Rajlo
+	}
+	8357.8.16 = {
+		holder = linesarisand9 #Bra_a_nkho
+	}
+	8400.7.9 = {
+		holder = linesarisand11 #Terkho
+	}
+	8402.11.3 = {
+		holder = linesarisand13 #A_A_lu
+	}
+	8443.9.16 = {
+		holder = linesarisand15 #Shina
+	}
+	8456.7.21 = {
+		holder = lineofharratesh39 #Qasila_a_n
+	}
+	8510.11.11 = {
+		holder = lineofharratesh41 #O_O_latarh
+	}
+	8540.9.17 = {
+		holder = lineofharratesh44 #Krauko
+	}
+	8563.2.9 = {
+		holder = lineofharratesh47 #Beke_e_le
+	}
+	8567.5.15 = { # Accords of Ankruz
+		government = administrative_government
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = clan_government }
+			set_administrative_themes_type = { LEVEL = 3 } # Frontier
+		}
+	}
+	8580.12.4 = {
+		holder = lineoftarrahan1 #Tarra
+	}
+	8602.6.23 = {
+		holder = lineoftarrahan3 #Hoshedar
+	}
+	8625.5.15 = {
+		holder = lineoftarrahan6 #Dastan
+	}
+	8649.12.4 = {
+		holder = lineoftarrahan9 #Dastan
+	}
+	8704.11.26 = {
+		holder = lineoftarrahan12 #Harrat
+	}
+	8745.3.16 = {
+		holder = lineoftarrahan15 #Krauko
+	}
+	8674.3.22 = { # As agreed in the Accords of Ankruz
+		effect = {
+			set_variable = {
+				name = petition_house_rights
+				value = house:house_tarrahan
+				years = 100 #Note: Counts 100 years from gamestart
+			}
+		}
+	}
+	8678.9.9 = {
+		holder = lineoftarrahan17 #Bennar
+	}
+	8693.12.12 = {
+		holder = lineoftarrahan19 #Isak
+	}
+	8706.6.14 = {
+		holder = lineoftarrahan21 #Druagii
+	}
+}
+c_jasifan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6798.4.23 = {
+		holder = lineofqaswaras1 #Sha_a_lirrik
+		change_development_level = 8
+		government = tribal_government
+	}
+	6872.7.11 = {
+		holder = lineofqaswaras3 #Pastaz
+	}
+	6932.10.24 = {
+		holder = lineofqaswaras5 #Berris
+	}
+	6956.7.18 = {
+		holder = lineofqaswaras9 #Dru_u_lsafruad
+	}
+	7004.2.15 = {
+		holder = lineofqaswaras11 #Zimbo
+	}
+
+	8178.9.3 = {
+		holder = lineofyerrekesh1 #Yerrek
+		change_development_level = 14
+	}
+	8251.9.7 = {
+		holder = lineofyerrekesh3 #Ratko
+	}
+	8272.1.23 = {
+		holder = lineofyerrekesh5 #Darh
+	}
+	8276.6.16 = { #Couped
+		holder = lineofyerrekesh5brother # Fese_e_lkho
+	}
+	8323.6.22 = {
+		holder = lineofyerrekesh7 #Harrat
+	}
+	8344.1.13 = {
+		holder = lineofyerrekesh9 #Zorra_a_n
+	}
+	8365.2.22 = {
+		holder = lineofharratesh1 #Harrat
+	}
+	8424.10.7 = {
+		holder = lineofharratesh3 #Zakarra_a_n
+	}
+	8465.7.3 = {
+		holder = lineofharratesh6 #Sa_a_milya_a_n
+	}
+	8475.7.4 = {
+		holder = lineofharratesh8 #Bra_a_nko
+	}
+	8489.3.22 = {
+		holder = lineofharratesh41 #Olatarh
+	}
+	8540.9.17 = {
+		holder = lineofharratesh44 #Krauko
+	}
+	8563.2.9 = {
+		holder = lineofharratesh47 #Beke_e_le
+	}
+	8580.12.4 = {
+		holder = lineoftarrahan1 #Tarra
+	}
+	8602.6.23 = {
+		holder = lineoftarrahan3 #Hoshedar
+	}
+	8625.5.15 = {
+		holder = lineoftarrahan6 #Dastan
+	}
+	8649.12.4 = {
+		holder = lineoftarrahan9 #Dastan
+	}
+	8704.11.26 = {
+		holder = lineoftarrahan12 #Harrat
+	}
+	8745.3.16 = {
+		holder = lineoftarrahan15 #Krauko
+	}
+	8678.9.9 = {
+		holder = lineoftarrahan17 #Bennar
+	}
+	8693.12.12 = {
+		holder = lineoftarrahan19 #Isak
+	}
+	8706.6.14 = {
+		holder = lineoftarrahan21 #Druagii
+	}
+}
+c_nenaghos = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8000.1.11 = { # Arysori settle Sarysis
+		change_development_level = 7
+		government = clan_government
+	}
+	8179.5.25 = {
+		holder = linesarisand1 #Ne_e_nad
+		government = tribal_government
+	}
+	8246.9.22 = {
+		holder = linesarisand3 #Ozho
+	}
+	8297.1.3 = {
+		holder = linesarisand5 #Brajkho
+	}
+	8325.1.22 = {
+		holder = linesarisand7 #Rajlo
+	}
+	8357.8.16 = {
+		holder = linesarisand9 #Bra_a_nkho
+	}
+	8400.7.9 = {
+		holder = linesarisand11 #Terkho
+	}
+	8402.11.3 = {
+		holder = linesarisand13 #A_A_lu
+	}
+	8443.9.16 = {
+		holder = linesarisand15 #Shina
+		change_development_level = 7
+	}
+	8456.7.21 = {
+		holder = lineofharratesh39 #Qasila_a_n
+	}
+	8510.11.11 = {
+		holder = lineofharratesh41 #O_O_latarh
+	}
+	8540.9.17 = {
+		holder = lineofharratesh44 #Krauko
+	}
+	8563.2.9 = {
+		holder = lineofharratesh47 #Beke_e_le
+	}
+
+	8625.12.11 = {
+		holder = lineofharratesh92 #Ye_e_ngo
+		liege = d_sarysis
+		government = administrative_government
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = clan_government }
+		}
+	}
+}
+c_khadorkha = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8000.1.11 = { # Darsalan resettle western Sarysis
+		change_development_level = 5
+		liege = d_darsalan
+		government = tribal_government
+	}
+
+	8000.1.11 = { # Arysori settle Sarysis
+		change_development_level = 9
+		government = clan_government
+	}
+	8179.5.25 = {
+		holder = linesarisand1 #Ne_e_nad
+		government = tribal_government
+	}
+	8246.9.22 = {
+		holder = linesarisand3 #Ozho
+	}
+	8297.1.3 = {
+		holder = linesarisand5 #Brajkho
+	}
+	8325.1.22 = {
+		holder = linesarisand7 #Rajlo
+		change_development_level = 7
+	}
+	8357.8.16 = {
+		holder = linesarisand9 #Bra_a_nkho
+	}
+	8400.7.9 = {
+		holder = linesarisand11 #Terkho
+	}
+	8402.11.3 = {
+		holder = linesarisand13 #A_A_lu
+	}
+	8443.9.16 = {
+		holder = linesarisand15 #Shina
+	}
+	8456.7.21 = {
+		holder = lineofharratesh39 #Qasila_a_n
+	}
+	8510.11.11 = {
+		holder = lineofharratesh41 #O_O_latarh
+	}
+	8540.9.17 = {
+		holder = lineofharratesh44 #Krauko
+	}
+	8563.2.9 = {
+		holder = lineofharratesh47 #Beke_e_le
+	}
+}
+c_petera = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8000.1.11 = { # Arysori settle Sarysis
+		change_development_level = 4
+		government = clan_government
+	}
+	8179.5.25 = {
+		holder = linesarisand1 #Ne_e_nad
+		government = tribal_government
+	}
+	8246.9.22 = {
+		holder = linesarisand3 #Ozho
+	}
+	8297.1.3 = {
+		holder = linesarisand5 #Brajkho
+	}
+	8325.1.22 = {
+		holder = linesarisand7 #Rajlo
+		change_development_level = 7
+	}
+	8357.8.16 = {
+		holder = linesarisand9 #Bra_a_nkho
+	}
+	8400.7.9 = {
+		holder = linesarisand11 #Terkho
+	}
+	8402.11.3 = {
+		holder = linesarisand13 #A_A_lu
+	}
+	8443.9.16 = {
+		holder = linesarisand15 #Shina
+	}
+	8456.7.21 = {
+		holder = lineofharratesh39 #Qasila_a_n
+	}
+	8510.11.11 = {
+		holder = lineofharratesh41 #O_O_latarh
+	}
+	8540.9.17 = {
+		holder = lineofharratesh44 #Krauko
+	}
+	8563.2.9 = {
+		holder = lineofharratesh47 #Beke_e_le
+	}
+}
+c_chikara = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5700.1.11 = { # Central Abrakhan is abandoned as Salt Lake dries up
+		holder = k_wastelands_holder
+		liege = 0
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8634.3.12 = { # Resettled
+		holder = lineofharratesh92 #Ye_e_ngo
+		liege = d_sarysis
+		change_development_level = 4
+		government = administrative_government
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = clan_government }
+		}
+	}
+}

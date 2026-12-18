@@ -1,0 +1,2102 @@
+﻿#####	Greenwood (e_greenwood)
+####	Anduin Vale (k_anduin_vale)
+###		Carrock Vale (d_carrock_vale)
+##		Beornsele (c_beornsele)
+
+3158 = {	#Beornsele (b_beornsele)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6300.1.1 = {
+		culture = gargath
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_yavanna
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	8450.1.1 = {
+		culture = valemen
+		special_building_slot = wonder_beorns_hall
+		special_building = wonder_beorns_hall
+	}
+	8500.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				longhouses_02
+				#war_camps_02
+			}
+	}
+}
+4102 = {	#The Carrock (b_carrock)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_carrock
+	special_building = wonder_carrock
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_yavanna
+		holding = church_holding
+		buildings = { temple_01 }
+		special_building_slot = wonder_carrock
+		special_building = wonder_carrock
+	}
+	8043.7.15 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		holding = tribal_holding
+	}
+}
+3164 = {	#Raldoreik (b_raldoreik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_yavanna
+		holding = city_holding
+	}
+	8043.7.15 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+	}
+}
+3159 = {	#Bradceastar (b_bradceastar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_yavanna
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+	}
+}
+3167 = {	#Cotlif (b_cotlif)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Aldford (c_aldford)
+
+3154 = {	#Old Ford (b_old_ford)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	7513.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8500.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				longhouses_01
+				#market_villages_02
+			}
+	}
+}
+3155 = {	#Folorenham (b_folorenham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3151 = {	#Denbeorg (b_denbeorg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = city_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+
+##	Cirneford (c_cirneford)
+
+3156 = {	#Gaerstow (b_gaerstow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	7513.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bear_den
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3152 = {	#Denstow (b_denstow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = church_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+3157 = {	#Ascireik (b_ascireik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Melburg (c_melburg)
+
+3162 = {	#Melburg (b_melburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6553.1.1 = {
+		special_building_slot = wonder_melburg_walls_original
+		special_building = wonder_melburg_walls_original
+	}
+	7513.1.1 = {
+		holding = castle_holding
+		religion = faith_rohirric
+	}
+	8043.7.15 = {
+		holding = tribal_holding
+		culture = leofring
+		religion = faith_fey_court
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wolf_den
+				wild_orcs
+			}
+		special_building_slot = wonder_melburg_walls_01
+		special_building = wonder_melburg_walls_01
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+		special_building = wonder_melburg_walls_02
+	}
+	8500.1.1 = {
+		buildings = {
+				market_villages_02
+				longhouses_02
+			}
+	}
+}
+3165 = {	#Mernureik (b_mernureik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = flodufulka
+		holding = church_holding
+		religion = faith_rohirric
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = church_holding
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = church_holding
+	}
+}
+3191 = {	#Burnbaug (b_burnbaug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = flodufulka
+		holding = city_holding
+		religion = faith_rohirric
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = none
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+3166 = {	#Werbaer (b_werbaer)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Holtwic (c_holtwic)
+
+3160 = {	#Holtwic (b_holtwic)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7513.1.1 = {
+		holding = castle_holding
+		religion = faith_rohirric
+	}
+	8043.7.15 = {
+		holding = tribal_holding
+		culture = leofring
+		religion = faith_fey_court
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				flooded_lands
+				wild_orcs
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3163 = {	#Wilpinireik (b_wilpinireik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3161 = {	#Ediscad (b_ediscad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = flodufulka
+		holding = city_holding
+		religion = faith_rohirric
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+
+##	Astberg (c_astberg)
+
+4513 = {	#Astberg (b_astberg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	8244.4.4 = {
+		culture = towndweller_goblin
+		religion = way_of_strength
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8332.12.11 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+			}
+	}
+	8640.9.18 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+4514 = {	#Lipburn (b_lipburn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Warnelath (d_warnelath)
+
+##	Ramban (c_ramban)
+
+775 = {	#Ramban (b_ramban)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8302.3.5 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8440.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8500.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_01
+				market_villages_01
+			}
+	}
+}
+776 = {	#Stillwalk Smial (b_stillwalk_smial)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = none
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = none
+	}
+	8302.3.5 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8450.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+779 = {	#Mantarbran (b_mantarban)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+781 = {	#Zanas (b_zanas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+780 = {	#Tûnamin (b_tunamin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Eorcan (c_eorcan)
+
+769 = {	#Eorcan (b_eorcan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	6250.4.4 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+			}
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+			}
+	}
+	8045.1.1 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8080.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+768 = {	#Echad Mothelen (b_echad_mothelen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+777 = {	#Gorotham (b_gorotham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+778 = {	#Burh Tregarth (b_burh_tregarth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Odarthalla (c_odarthalla)
+
+3141 = {	#Arimalant (b_arimalant)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+}
+3147 = {	#Baranagrad (b_baranagrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = church_holding
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8043.7.15 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = church_holding
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = church_holding
+	}
+}
+3143 = {	#Maridene (b_maridene)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Gladden Fields (c_gladden_fields)
+
+3149 = {	#Gladden Fields (b_gladden_fields)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		flooded_lands
+	}
+	6889.1.1 = {
+		religion = faith_wastelands_pagan
+		culture = stoors
+		faith = faith_hobbit_wandering
+		holding = city_holding
+		buildings = { city_01 }
+	}
+	8202.7.2 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+				flooded_lands
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3146 = {	#Giudmareiki (b_giudmareiki)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7751.4.7 = {
+		culture = stoors
+		religion = faith_hobbit_wandering
+		holding = city_holding
+	}
+	8202.7.2 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+3140 = {	#Marighyll (b_marighyll)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Vinweald (c_vinweald)
+
+4515 = {	#Vinweald (b_vinweald)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		wolf_den
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+4516 = {	#Stantun (b_stantun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3153 = {	#Theutkereik (b_theutkereik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	West Bight (d_west_bight)
+##	Rhosgobel (c_rhosghobel)
+
+3189 = {	#Rhosgobel (b_rhosghobel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		spider_nest
+	}
+	3043.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5533.1.1 = {
+		culture = woodmen
+		religion = faith_woodmen
+	}
+	6933.1.1 = {
+		holding = church_holding
+		special_building_slot = wonder_rhosgobel
+		special_building = wonder_rhosgobel
+	}
+}
+
+##	Wenoburga (c_wenoburga)
+
+3142 = {	#Wenoburga (b_wenoburga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	6300.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8150.3.15 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3145 = {	#Sunnagadal (b_sunnagadal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3148 = {	#Sairtheod (b_sairtheod)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3138 = {	#Radagrad (b_radagrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sarn Lothduin (c_sarn_lothduin)
+
+3135 = {	#Lomorad (b_lomorad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	6250.7.5 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+				spider_nest
+			}
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+				spider_nest
+			}
+	}
+	8400.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8433.1.1 = {
+		religion = faith_withered_court
+	}
+	8582.4.12 = {
+		religion = faith_woodmen
+	}
+}
+772 = {	#Menharden (b_menharden)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Audaghaim (c_audaghaim)
+
+773 = {	#Audaghaim (b_audaghaim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	6250.7.5 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+			}
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8045.1.1 = {
+		culture = leofring
+		religion = faith_midde_court
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8180.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				spider_nest
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+774 = {	#Vidus (b_vidus)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+770 = {	#Burgul Vidus (b_burgul_vidus)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Feldlaes (c_feldlaes)
+
+3190 = {	#Feldlaes (b_feldlaes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				market_villages_01
+			}
+	}
+	7050.7.5 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	7390.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				spider_nest
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3136 = {	#Menamere (b_menamere)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3139 = {	#Vidusa (b_vidusa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Hudesfell (c_hudesfell)
+
+3144 = {	#Stoorharbor (b_stoorharbor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	6889.1.1 = {
+		culture = stoors
+		faith = faith_hobbit_wandering
+		holding = city_holding
+	}
+	6900.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+			wolf_den
+		}
+	}
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wolf_den
+				wild_orcs
+			}
+	}
+	8045.1.1 = {
+		culture = leofring
+		religion = faith_midde_court
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8150.12.24 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+}
+3150 = {	#Dundok (b_dundok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = church_holding
+	}
+}
+3137 = {	#Dûkandal (b_dukandal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6300.1.1 = {
+		religion = faith_woodmen
+		culture = stoors
+		faith = faith_hobbit_wandering
+		holding = city_holding
+	}
+	6900.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = none
+	}
+	7513.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8045.1.1 = {
+		culture = leofring
+		religion = faith_midde_court
+		holding = none
+	}
+	8150.12.24 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = none
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+
+###		   Drownholt (d_drownholt)
+##			Thorlorien (c_thorlorien)
+
+760 = {	   #Tirnhirion (b_tirnhirion)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	6533.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				flooded_lands
+			}
+	}
+	8100.1.1 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+761 = {	   #Thorlorien (b_thorlorien)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+758 = {	   #Amon Anghened (b_amon_anghened)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+759 = {	   #Burgul Anghened (b_burgul_anghened)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Mernael (c_mernael)
+
+771 = {	   #Estolad Mernael (b_estolad_mernael)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	2100.1.1 = {
+		culture = dwergwine
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	3792.1.1 = {
+		culture = flodufulka
+		religion = faith_rohan_yavanna
+		holding = tribal_holding
+	}
+	6533.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+			}
+	}
+	8335.1.1 = {
+		culture = leofring
+		religion = faith_withered_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8582.4.12 = {
+		religion = faith_woodmen
+	}
+}
+755 = {	   #Parth Duwath (b_parth_duwath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Rochir (c_rochir)
+
+756 = {	   #Parth Rochir (b_parth_rochir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	8254.11.14 = {
+		culture = leofring
+		religion = faith_fey_court
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8400.1.1 = {
+		culture = leofring
+		religion = faith_withered_court
+		holding = tribal_holding
+	}
+	8582.4.12 = {
+		religion = faith_woodmen
+	}
+}
+757 = {	   #Ashurz Maufurug (b_ashurz_maufurug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Langwell (k_langwell)
+###	Rónen-in-Anduin (d_ronen_in_anduin)
+##	Framsburg (c_framsburg)
+
+3171 = {	#Framsburg (b_framsburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				longhouses_02
+			}
+	}
+	6905.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_azira
+		holding = castle_holding
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+		special_building_slot = wonder_framsburg_01
+		special_building = wonder_framsburg_01
+	}
+	8043.7.15 = {
+		special_building_slot = wonder_framsburg_02
+		special_building = wonder_framsburg_02
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+	}
+}
+3169 = {	#Vrakiaburg (b_vrakiaburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		religion = faith_angmar_azira
+		culture = eotheod
+		faith = faith_rohirric
+		holding = city_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+3168 = {	#Thistledow (b_thistledow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3170 = {	#Audipar (b_audipar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3179 = {	#Adastar (b_adastar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		religion = faith_angmar_azira
+		culture = eotheod
+		faith = faith_rohirric
+		holding = church_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+
+##	Mithlin Vale (c_mithlin_vale)
+
+3178 = {	#Frumgarsburg (b_frumgarsburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_01
+				market_villages_02
+			}
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+	}
+}
+3209 = {	#Grensdene (b_grensdene)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3208 = {	#Marnham (b_marnham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		religion = faith_nefrea
+		culture = eotheod
+		faith = faith_rohirric
+		holding = city_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+3207 = {	#Lumrog (b_lumrog)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Feorlond (c_feorlond)
+
+3202 = {	#Nordenburg (b_nordenburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_01
+			}
+	}
+	6905.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_azira
+		holding = castle_holding
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+	}
+}
+3201 = {	#Framsmott (b_framsmott)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3172 = {	#Feorham (b_feorham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		religion = faith_angmar_azira
+		culture = eotheod
+		faith = faith_rohirric
+		holding = city_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+
+###	Suflond (d_suflond)
+##	Marsham (c_marsham)
+
+3174 = {	#Marsham (b_marsham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_01
+			}
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3176 = {	#Horslond (b_horslond)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = church_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8433.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = none
+	}
+}
+3187 = {	#Bloncadene (b_bloncadene)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3186 = {	#Blaetham (b_blaetham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Hengibryg (c_hengibryg)
+
+3173 = {	#Hengibryg (b_hengibryg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_01
+				palisades_01
+				market_villages_02
+			}
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bear_den
+				wild_orcs
+			}
+	}
+	8433.1.1 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8560.1.1 = {
+		culture = valemen
+	}
+}
+3175 = {	#Wrangburg (b_wrangburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_northmen
+		holding = city_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8433.1.1 = {
+		culture = woodmen
+		religion = faith_woodmen
+		holding = none
+	}
+	8560.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+	}
+}
+3177 = {	#Ceapsburg (b_ceapsburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dunafell (c_dunafell)
+
+3180 = {	#Dunafell (b_dunafell)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_orome
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+				dense_growth
+			}
+	}
+	8510.1.1 = {
+		culture = valemen
+		religion = faith_woodmen
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3183 = {	#Dun Carsorg (b_dun carsorg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3182 = {	#Wrangfast (b_wrangfast)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_orome
+		holding = city_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+
+##	Sceadholt (c_sceadholt)
+
+3181 = {	#Borgsteall (b_borgsteall)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_orome
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+				troll_cave
+			}
+	}
+	8570.2.18 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3185 = {	#Brysham (b_brysham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohan_orome
+		holding = church_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = none
+	}
+	8570.2.18 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+
+###	Dweorad (d_dweorad)
+##	Langburg (c_langburg)
+
+3197 = {	#Langburg (b_langburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	3792.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_01
+				palisades_01
+				market_villages_01
+			}
+	}
+	6896.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_azira
+		holding = castle_holding
+	}
+	6950.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_evil
+		holding = castle_holding
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8043.7.15 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8250.2.18 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3198 = {	#Ortruwung (b_ortruwung)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3199 = {	#Bleofast (b_bleofast)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = city_holding
+	}
+	8250.2.18 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+
+##	Dweorgang (c_dweorgang)
+
+3196 = {	#Landset (b_landset)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	6000.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				hill_forts_04
+				barracks_03
+			}
+	}
+	6886.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+	}
+	6950.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_evil
+		holding = castle_holding
+	}
+	7382.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+				wolf_den
+			}
+	}
+	8205.5.5 = {
+		culture = ghrazim
+		religion = cult_of_the_ulukai
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8474.11.30 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+				wolf_den
+			}
+	}
+}
+3192 = {	#Ashkandur (b_ashkandur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3194 = {	#Woumis (b_woumis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+3195 = {	#Ugulan (b_ugulan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Taurau (c_taurau)
+
+3204 = {	#Edelseld (b_edelseld)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	6000.1.1 = {
+		culture = estarewas
+		religion = faith_nefrea
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_01
+				war_camps_02
+			}
+	}
+	6950.1.1 = {
+		culture = estarewas
+		religion = faith_angmar_evil
+		holding = castle_holding
+	}
+	7513.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8050.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+				bandits
+			}
+	}
+	8480.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+3205 = {	#Langdene (b_langdene)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7382.1.1 = {
+		culture = eotheod
+		religion = faith_rohirric
+		holding = church_holding
+	}
+	8053.1.1 = {
+		culture = framling
+		religion = faith_framling
+		holding = none
+	}
+}
+3206 = {	#Sasinas (b_sasinas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}

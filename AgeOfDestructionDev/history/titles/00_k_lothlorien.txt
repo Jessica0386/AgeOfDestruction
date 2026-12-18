@@ -1,0 +1,487 @@
+﻿e_laurelindorenan = {
+	2642.1.1 = { # Lorien is founded
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_cerin_amroth }
+		}
+	}
+	7514.7.9 = {
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_caras_galadhon }
+		}
+	}
+}
+
+k_lothlorien = {
+	2642.1.1 = { # Lorien is founded
+		holder = lineofamdir1 # Amdir
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_cerin_amroth }
+		}
+	}
+	5526.1.1 = {
+		holder = lineofamdir3 # Amroth
+	}
+	7514.7.9 = {
+		holder = lineoffinarfin5 # Galadriel
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_caras_galadhon }
+		}
+	}
+	8554.9.29 = { # Galadriel passes into the West
+		holder = lineofelmo5 # Celeborn
+	}
+	8636.9.3 = {
+		holder = 0
+		de_jure_liege = e_anduin_vale
+	}
+}
+
+d_lorien = {
+	2642.1.1 = { # Lorien is founded
+		holder = lineofamdir1 # Amdir
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_cerin_amroth }
+		}
+	}
+	5526.1.1 = {
+		holder = lineofamdir3 # Amroth
+	}
+	7514.7.9 = {
+		holder = lineoffinarfin5 # Galadriel
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_caras_galadhon }
+		}
+	}
+	8554.9.29 = { # Galadriel passes into the West
+		holder = lineofelmo5 # Celeborn
+	}
+	8636.9.3 = {
+		holder = 0
+	}
+}
+
+c_caras_galadhon = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	3467.7.9 = { # Galadriel leaves Eregion
+		holder = lineoffinarfin5 #Galadriel
+		liege = k_lothlorien
+		change_development_level = 22
+	}
+	5526.1.1 = {
+		change_development_level = 18
+	}
+	7514.7.9 = {
+		change_development_level = 20
+	}
+	8554.9.29 = { # Galadriel passes into the West
+		holder = lineofelmo5 #Celeborn
+	}
+	8636.9.3 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_melbrethil = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2642.1.1 = { # Lorien is founded
+		holder = lineofamdir1 # Amdir
+		change_development_level = 20
+	}
+	5526.1.1 = {
+		holder = lineofamdir3 # Amroth
+		change_development_level = 17
+	}
+	7514.7.9 = {
+		holder = lineoffinarfin5 # Galadriel
+		change_development_level = 14
+	}
+	8554.9.29 = { # Galadriel passes into the West
+		holder = lineofelmo5 #Celeborn
+	}
+	8636.9.3 = { # Celeborn sails west with the Sons of Elrond
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_egladil = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5642.1.1 = { # Celeborn and Galadriel permanently settle in Lorien
+		holder = lineofelmo5 #Celeborn
+		liege = k_lothlorien
+		change_development_level = 25
+	}
+	5526.1.1 = {
+		change_development_level = 20
+	}
+	7514.7.9 = {
+		change_development_level = 16
+	}
+	8623.8.22 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_cerin_amroth = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2642.1.1 = { # Lorien is founded
+		holder = lineofamdir1 # Amdir
+		change_development_level = 30
+	}
+	5526.1.1 = {
+		holder = lineofamdir3 # Amroth
+		change_development_level = 25
+	}
+	7514.7.9 = {
+		holder = lineofelmo5 #Celeborn
+		liege = k_lothlorien
+		change_development_level = 15
+	}
+	8600.2.5 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_amdirion = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5972.12.8 = { # Gifted as a wedding present
+		holder = lineofmeldir1 #Meldir
+		liege = k_lothlorien
+		change_development_level = 16
+	}
+	5526.1.1 = {
+		change_development_level = 13
+	}
+	8284.6.19 = {
+		holder = lineofmeldir2 #Melosse
+		change_development_level = 10
+	}
+	8636.9.3 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+d_iathglan = {
+	2642.1.1 = {
+		holder = lineoftirneldor1 #Tirneldor
+		liege = k_lothlorien
+	}
+	5526.4.12 = {
+		holder = lineoftirneldor3 #Haldir
+	}
+	8594.10.30 = {
+		holder = 0
+	}
+}
+
+c_nimrodel = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5331.1.1 = {
+		holder = lineoftirneldor1 #Tirneldor
+		liege = d_iathglan
+		change_development_level = 20
+	}
+	5526.1.1 = {
+		holder = lineoftirneldor3 #Haldir
+		change_development_level = 16
+	}
+	7514.7.9 = {
+		change_development_level = 12
+	}
+	8594.10.30 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_harglan_nimrodel = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2642.1.1 = {
+		holder = lineoftirneldor1 #Tirneldor
+		liege = d_iathglan
+		change_development_level = 16
+	}
+	5526.4.12 = {
+		holder = lineoftirneldor3 #Haldir
+		change_development_level = 14
+	}
+	7514.7.9 = {
+		change_development_level = 10
+	}
+	8581.2.14 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_thinglad = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2642.1.1 = {
+		holder = lineoftirneldor1 #Tirneldor
+		liege = d_iathglan
+		change_development_level = 18
+	}
+	5526.4.12 = {
+		holder = lineoftirneldor5 #Orophin
+		change_development_level = 15
+	}
+	7514.7.9 = {
+		change_development_level = 12
+	}
+	8587.8.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+d_parth_celebrant = {
+	8419.4.28 = {
+		holder = lineofguthmunding1 #Wiglaf
+		government = tribal_government
+	}
+	8458.4.28 = {
+		holder = lineofguthmunding3 #SE_xbald
+	}
+	8511.7.1 = {
+		holder = lineofguthmunding5 #SE_lrE_d
+	}
+	8541.8.26 = {
+		holder = lineofguthmunding7 #Cerdic
+	}
+	8566.10.3 = {
+		holder = lineofguthmunding9 #Osulf
+	}
+	8581.11.25 = {
+		holder = lineofguthmunding38 #Cenfus
+	}
+	8582.4.12 = {
+		liege = k_rohan
+		de_jure_liege = k_rohan
+		government = feudal_government
+	}
+	8602.4.9 = {
+		holder = lineofcenfusas1 #Heahberht
+	}
+	8634.7.24 = {
+		holder = lineofcenfusas3 #Leofwine
+	}
+	8649.10.18 = {
+		holder = lineofcenfusas7 #Ealdwine
+	}
+}
+
+c_byre_tor = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8376.8.28 = {
+		change_development_level = 3
+	}
+	8419.4.28 = {
+		holder = lineofguthmunding1 #Wiglaf
+		government = tribal_government
+	}
+	8458.4.28 = {
+		holder = lineofguthmunding3 #SE_xbald
+	}
+	8511.7.1 = {
+		holder = lineofguthmunding5 #SE_lrE_d
+	}
+	8541.8.26 = {
+		holder = lineofguthmunding7 #Cerdic
+	}
+	8552.4.6 = {
+		holder = lineofguthmunding9 #Osulf
+	}
+	8581.11.25 = {
+		holder = lineofguthmunding38 #Cenfus
+	}
+	8582.4.12 = {
+		government = feudal_government
+		change_development_level = 5
+	}
+	8602.4.9 = {
+		holder = lineofcenfusas1 #Heahberht
+	}
+	8634.7.24 = {
+		holder = lineofcenfusas3 #Leofwine
+	}
+	8649.10.18 = {
+		holder = lineofcenfusas7 #Ealdwine
+	}
+}
+
+c_aduialand = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8376.8.28 = {
+		holder = lineofguthmunding0	#Guthmund
+		government = tribal_government
+		change_development_level = 4
+	}
+	8419.4.28 = {
+		holder = lineofguthmunding1 #Wiglaf
+		government = tribal_government
+	}
+	8458.4.28 = {
+		holder = lineofguthmunding3 #SE_xbald
+	}
+	8511.7.1 = {
+		holder = lineofguthmunding5 #SE_lrE_d
+	}
+	8541.8.26 = {
+		holder = lineofguthmunding7 #Cerdic
+	}
+	8552.4.6 = {
+		holder = lineofguthmunding9 #Osulf
+	}
+	8581.11.25 = {
+		holder = lineofguthmunding38 #Cenfus
+	}
+	8582.4.12 = {
+		government = feudal_government
+		change_development_level = 6
+	}
+	8602.4.9 = {
+		holder = lineofcenfusas1 #Heahberht
+	}
+	8634.7.24 = {
+		holder = lineofcenfusas3 #Leofwine
+	}
+	8649.10.18 = {
+		holder = lineofcenfusas7 #Ealdwine
+	}
+}
+
+c_athraduin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8250.2.19 = {
+		holder = linewistaning4
+		change_development_level = 5
+	}
+	8254.11.14 = {
+		holder = linewistaning5
+	}
+	8283.11.26 = {
+		holder = linewistaning6
+	}
+	8321.3.10 = {
+		holder = linewistaning7
+	}
+	8341.12.2 = {
+		holder = linewistaning8
+	}
+	8376.8.28 = {
+		holder = lineofguthmunding0	#Guthmund
+		government = tribal_government
+	}
+	8419.4.28 = {
+		holder = lineofguthmunding1 #Wiglaf
+	}
+	8420.1.1 = { # Wiglaf retreats from the River
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8557.5.29 = { # Resettled in a large push by Rohan to take back their lost lands
+		holder = lineofguthmunding9 #Osulf
+		change_development_level = 5
+		government = feudal_government
+	}
+	8581.11.25 = {
+		holder = lineofguthmunding38 #Cenfus
+	}
+	8582.4.12 = {
+		government = feudal_government
+		change_development_level = 6
+	}
+	8602.4.9 = {
+		holder = lineofcenfusas1 #Heahberht
+	}
+	8634.7.24 = {
+		holder = lineofcenfusas3 #Leofwine
+	}
+	8649.10.18 = {
+		holder = lineofcenfusas7 #Ealdwine
+	}
+}

@@ -1,0 +1,90 @@
+﻿3900 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	1140.1.1 = {
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		special_building_slot = wonder_fa_mindon
+		special_building = wonder_fa_mindon
+		buildings = {
+				elven_settlement_07
+				elven_guild_05
+				elven_mine_07
+			}
+	}
+}
+
+3901 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	1140.1.1 = {
+		culture = vanyar
+		religion = faith_eldar
+		holding = elven_holding
+		special_building_slot = wonder_fa_valimar
+		special_building = wonder_fa_valimar
+		buildings = {
+				elven_settlement_07
+				elven_library_05
+				elven_agriculture_07
+			}
+	}
+}
+
+3902 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	1162.1.1 = {
+		culture = teleri
+		religion = faith_eldar
+		holding = elven_holding
+		special_building_slot = wonder_fa_alqualonde
+		special_building = wonder_fa_alqualonde
+		buildings = {
+				elven_settlement_07
+				elven_port_07
+				elven_agriculture_07
+			}
+	}
+}
+
+4115 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	1200.1.1 = {
+		culture = noldor
+		religion = faith_eldar
+		holding = elven_holding
+		special_building_slot = wonder_fa_quays
+		special_building = wonder_fa_quays
+		buildings = {
+				elven_settlement_07
+				elven_port_07
+				elven_library_05
+				# elven_agriculture_07 #TODONEWCAPS
+			}
+	}
+}

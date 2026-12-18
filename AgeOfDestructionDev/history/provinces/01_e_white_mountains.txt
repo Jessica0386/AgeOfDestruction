@@ -1,0 +1,243 @@
+﻿#####	White Mountains (e_white_mountains)
+####	White Mountains (k_eastern_white_mountains)
+###		Paths of the Dead (d_paths_of_the_dead)
+##		Paths of the Dead (c_paths_of_the_dead)
+
+19 = { # Paths of the Dead (b_pathsofthedead)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+		stale_air
+	}
+}
+
+# Dwimorberg
+6243 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		stale_air
+		flooded_tunnels
+	}
+}
+
+# Starkhorn
+6244 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		stale_air
+	}
+}
+
+# Irensaga
+6242 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		stale_air
+	}
+}
+
+
+### Glittering Caves ### d_glitering_caves
+
+# Glittering Caves
+47 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_glittering_caves
+	special_building = wonder_glittering_caves
+	buildings = {
+		wilderness_01
+		stale_air
+	}
+	8554.5.2 = {
+		culture = longbeards
+		religion = faith_khazad
+		holding = dwarven_holding
+		buildings = { dwarven_depths_01 }
+	}
+}
+
+# Shimmering Falls
+5247 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+	}
+	8556.7.12 = {
+		culture = longbeards
+		religion = faith_khazad
+		holding = dwarven_holding
+		buildings = { dwarven_depths_01 }
+	}
+}
+
+# Crystal Depths
+5248 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+		strange_creatures
+	}
+	8559.4.8 = {
+		culture = longbeards
+		religion = faith_khazad
+		holding = dwarven_holding
+		buildings = { dwarven_depths_01 }
+	}
+}
+
+### Calonmynydd (d_central_white_mountains)
+
+# Calonmynydd
+6245 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+	}
+}
+
+# Dyfnderwyn
+6246 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+	}
+}
+
+# Cloddfadlws
+6247 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+	}
+}
+
+# Arlaisdwfn
+6248 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+		stale_air
+	}
+}
+
+##### Ered Nimrais #### k_western_white_mountains
+### Mynyddeod ### d_southern_white_mountains
+
+# Neuaddcarreg
+6250 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		stale_air
+	}
+}
+
+# Tanddaearol
+6251 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		stale_air
+	}
+}
+# Anneddraig
+6252 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+	}
+}
+# Llewbr Gorllewin
+6253 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+		stale_air
+	}
+}
+
+### Gorllewinol ### d_western_white_mountains
+
+# Cartref Gorllewin
+6255 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+	}
+}
+# Dwrtywyll
+6256 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+	}
+}
+# Drwsboddi
+6257 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		strange_creatures
+		flooded_tunnels
+	}
+}
+# Pellaf
+6254 = {
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_tunnels
+	}
+}

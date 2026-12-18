@@ -1,0 +1,3685 @@
+﻿#####		 Dune Sea (e_dune_sea)
+####		  Kôanoz (k_koanoz)
+###		   Kôanoz (d_koanoz)
+##			Mazharath (c_mazharath)
+
+2881 = {	  #Mazharath (b_mazharath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		dense_growth
+	}
+	2500.1.3 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5490.1.1 = {
+		special_building_slot = wonder_souk_mazharath
+		special_building = wonder_souk_mazharath
+	}
+}
+
+2884 = {	  #Bojâghal (b_bojaghal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2885 = {	  #Kefa (b_kefa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Khâliri (c_khaliri)
+
+2886 = {	  #Mamani (b_mamani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6682.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2887 = {	  #Zhabar (b_zhabar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2888 = {	  #Akhusaja (b_akhusaja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Khâzho (c_khazho)
+
+2891 = {	  #Mûshâr (b_mushar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6682.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2892 = {	  #Jargirna (b_jargirna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2893 = {	  #Tamani (b_tamani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Rakhumar (c_rakhumar)
+
+2894 = {	  #Radorena (b_radorena)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6682.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2896 = {	  #Drûrek (b_drurek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Jargith (c_jargith)
+
+2897 = {	  #Drûzâl (b_druzal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6682.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8500.1.1 = {
+		religion = faith_haruze
+	}
+}
+
+2898 = {	  #Zefojta (b_zefojta)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Jel-Daniz (d_jel_daniz)
+##			Jêtin (c_jetin)
+
+2899 = {	  #Rakhudish (b_rakhudish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6830.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6900.1.1 = {
+		religion = faith_jelut
+	}
+	7200.1.1 = {
+		culture = arani
+		religion = faith_arani
+	}
+	8400.1.1 = {
+		religion = faith_jelut
+	}
+	8562.10.24 = {
+		religion = faith_jelut
+	}
+}
+
+2901 = {	  #Lafodija (b_lafodija)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2903 = {	  #Pedak (b_pedak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Berifar (c_berifar)
+
+2905 = {	  #Zirija (b_zirija)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6830.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	8405.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8562.10.24 = {
+		religion = faith_jelut
+	}
+}
+
+2907 = {	  #Tijen (b_tijen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ôlatin (c_olatin)
+
+2912 = {	  #Ouhunna (b_ouhunna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6830.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6900.1.1 = {
+		culture = jelut
+		religion = faith_jelut
+	}
+	7200.1.1 = {
+		culture = arani
+	}
+	8000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	8240.1.1 = {
+		culture = arani
+		religion = faith_jelut
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2914 = {	  #Mirasaja (b_mirasaja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Bilashâr (c_bilashar)
+
+2916 = {	  #Pakinna (b_pakinna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6830.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6900.1.1 = {
+		culture = jelut
+		religion = faith_jelut
+	}
+	7200.1.1 = {
+		culture = arani
+	}
+	8000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+	8460.1.1 = {
+		culture = arani
+		religion = faith_jelut
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2910 = {	  #Âluzena (b_aluzena)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Dêlala (c_delala)
+
+2917 = {	  #Zhakizin (b_zhakizin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6830.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8574.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+}
+
+2919 = {	  #Dartorakha (b_dartorakha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Pidija (c_pidija)
+
+2920 = {	  #Kherifa (b_kherifa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6787.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6840.4.7 = {
+		religion = faith_jelut
+	}
+	7100.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+			}
+	}
+	8400.1.1 = {
+		culture = arani
+		religion = faith_haruze
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				market_villages_01
+			}
+	}
+	8574.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+			}
+	}
+}
+
+2922 = {	  #Khazena (b_khazena)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Sâr-Daniz (d_sar_daniz)
+##			Khanat (c_khanat)
+
+2923 = {	  #Jêmita (b_jemita)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6773.8.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6840.4.7 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	7400.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+##			Raton (c_raton)
+
+2927 = {	  #Rajnna (b_rajnna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6773.8.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6840.4.7 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				scorpion_bed
+				ghosts
+			}
+	}
+	7400.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2929 = {	  #Ôlashâr (b_olashar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Zhorath (c_zhorath)
+
+2930 = {	  #Khâlimor (b_khalimor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6773.8.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6840.4.7 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				scorpion_bed
+			}
+	}
+	7400.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2931 = {	  #Ôlafen (b_olafen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2932 = {	  #Fejanna (b_fejanna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Isarkha (c_isarkha)
+
+2933 = {	  #Daridija (b_daridija)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6773.8.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6840.4.7 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				scorpion_bed
+				strange_creatures
+			}
+	}
+	7400.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8574.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+}
+
+2934 = {	  #Rajjen (b_rajjen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Hari-Daniz (d_hari_daniz)
+##			Saluren (c_saluren)
+
+2945 = {	  #Bozhab (b_bozhab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6863.3.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8220.1.1 = {
+		religion = faith_sanbaiz
+	}
+}
+
+2955 = {	  #Drajân (b_drajan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2948 = {	  #Safakho (b_safakho)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Mirakor (c_mirakor)
+
+2953 = {	  #Frukhir (b_frukhir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6863.3.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8220.1.1 = {
+		religion = faith_sanbaiz
+	}
+}
+
+2951 = {	  #Darizhat (b_darizhat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Rajlîma (c_rajlima)
+
+2957 = {	  #Darid (b_darid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6863.3.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8220.1.1 = {
+		religion = faith_sanbaiz
+	}
+}
+
+2956 = {	  #Harif (b_harif)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ladija (c_ladija)
+
+2938 = {	  #Brâghal (b_braghal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6765.3.9 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+	8406.2.2 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2940 = {	  #Khâlanna (b_khalanna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2936 = {	  #Prajona (b_prajona)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Jagan (c_jagan)
+
+2943 = {	  #Dari (b_dari)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6863.3.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2941 = {	  #Fel (b_fel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		Zhar-Daniz (d_zhar_daniz)
+##		Oghakho (c_oghako)
+
+2962 = { #Oghakho (b_oghakho)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+}
+
+2963 = { #Asûrakha (b_asurakha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Draghusha (c_draghusha)
+
+2960 = { #Akhukhi (b_akhukhi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6800.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+}
+
+2970 = { #Khatera (b_khatera)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2961 = { #Tihôrak (b_tihorak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Tarukhis (c_tarukhis)
+
+2964 = { #Îmâtash (b_imatash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6800.1.1 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2966 = { #Bojâtera (b_bojatera)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2965 = { #Fatratikh (b_fatratikh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Dartofar (c_dartofar)
+
+2971 = { #Akhulaja (b_akhulaja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6926.2.17 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8574.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+			}
+	}
+}
+
+2972 = { #Tajabara (b_tajabara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2973 = { #Drûmani (b_drumani)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Mûlânat (c_mulanat)
+
+2967 = { #Radosaja (b_radosaja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6812.8.26 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8100.1.1 = {
+		culture = poan
+	}
+}
+
+2968 = { #Bijotash (b_bijotash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2969 = { #Firafisa (b_firafisa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####		  Tedja (k_tedja)
+###		   Kref Nilja (d_kref_nilja)
+##			Arka (c_arka)
+
+2314 = {	  #Shom-taï (b_shom_tai)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6712.8.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				watchtowers_04
+				plantations_03
+			}
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2315 = {	  #Masukya (b_masukya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2316 = {	  #Wastrad (b_wastrad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2317 = {	  #Enokid (b_enokid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Asterüzad (c_asteruzad)
+
+2422= {	  #Kalonhad (b_kalonhad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6712.8.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				horse_pastures_02
+			}
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2318 = {	  #Rôdazar (b_rodazar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2319 = {	  #Vangarad (b_vangarad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ôvonid (c_ovonid)
+
+2320 = {	  #Bor Lamekad (b_bor_lamekad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6712.8.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				horse_pastures_02
+			}
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2321 = {	  #Arkid (b_arkid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2322 = {	  #Goûr-anid (b_gour_anid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2323 = {	  #Harvâshtûn (b_harvashtun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Nomüzad (c_nomuzad)
+
+2324 = {	  #Idezh (b_idezh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6712.8.10 = {
+		culture = bellanarud
+		religion = faith_iunast
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				horse_pastures_02
+			}
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2325 = {	  #Skarizad (b_skarizad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8674.1.1 = {
+		culture = soriyan
+		religion = faith_easterling_war
+		holding = church_holding
+	}
+}
+
+2326 = {	  #Ûvamad (b_uvamad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Qajazan (c_qajazan)
+
+2423 = {	  #Wanokh (b_wanokh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6712.8.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				camel_farms_02
+			}
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2424 = {	  #Vangariazid (b_vangariazid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2425 = {	  #Dashanadun (b_dashanadun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Kref Urt (d_kref_urt)
+##			Tarôkad (c_tarokad)
+
+2327 = {	  #Jotaethar (b_jotaethar) (Earlier Kârna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	2500.1.1 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	4500.1.1 = {
+		buildings = {
+				castle_02
+				camel_farms_02
+			}
+	}
+	6100.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+				troll_cave
+			}
+	}
+	7880.10.11 = {
+		culture = tedjin
+		religion = faith_easterling_war
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2328 = {	  #Gyürüchalid (b_gyuruchalid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2329 = {	  #Lûtkad (b_lutkad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2330 = {	  #Seramid (b_seramid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ayalid (c_ayalid)
+
+2331 = {	  #Khureshtûn (b_khureshtun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.9.15 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				camel_farms_02
+			}
+	}
+}
+
+2332 = {	  #Ôrund (b_orund)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2333 = {	  #Surakid (b_surakid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2334 = {	  #Djanidun (b_djanidun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Yavvad (c_yavvad)
+
+2335 = {	  #Ômazishtûn (b_omazishtun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.9.15 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8300.1.1 = {
+		religion = faith_haruze
+	}
+	8674.1.1 = {
+		religion = faith_easterling_war
+	}
+}
+
+2336 = {	  #Itôvad (b_itovad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2337 = {	  #Arasaliad (b_arasaliad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2338 = {	  #Qajazan (b_qajazan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Gyürothar (c_gyurothar)
+
+2339 = {	  #Sacidun (b_sacidun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.9.15 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2340 = {	  #Ogtinad (b_ogtinad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2341 = {	  #Irbôkad (b_irbokad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Shavâl (c_shaval)
+
+2342 = {	  #Vakhazad (b_vakhazad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.7.15 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	7100.1.1 = {
+		culture = jelut
+		religion = faith_jelut
+	}
+	8430.1.1 = {
+		religion = faith_haruze
+	}
+	8562.10.24 = {
+		religion = faith_jelut
+	}
+}
+
+2343 = {	  #Akiseriad (b_akiseriad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2344 = {	  #Qaravad (b_qaravad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Harizad (c_harizad)
+
+2345 = {	  #Djasreköl (b_djasrekol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.7.15 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = arani
+		religion = faith_arani
+	}
+	8000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			scorpion_bed
+		}
+	}
+	8320.2.2 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8670.1.1 = {
+		religion = faith_jelut
+	}
+}
+
+2346 = {	  #Itasalid (b_itasalid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2347 = {	  #Serad (b_serad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Kref Tuvvaj (d_kref_tuvvaj)
+##			Itashtûn (c_itashtun)
+
+2348 = {	  #Qalram (b_qalram)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.5.10 = {
+		culture = bellanarud
+		religion = faith_iunast
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_path_of_wisdom
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				horse_pastures_02
+			}
+	}
+}
+
+2349 = {	  #Istirad (b_istirad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2350 = {	  #Uoyalid (b_uoyalid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2351 = {	  #Ravvad (b_ravvad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Vragûn (c_vragun)
+
+2352 = {	  #Gurtha (b_gurtha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.5.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = tedjin
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				horse_pastures_02
+			}
+	}
+	8500.1.1 = {
+		culture = soriyan
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2353 = {	  #Azinarun (b_azinarun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Râisodun (c_raisodun)
+
+2354 = {	  #Tarikan (b_tarikan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6712.8.10 = {
+		culture = karrani
+		religion = faith_legends_of_harwan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				horse_pastures_02
+			}
+	}
+}
+
+2355 = {	  #Akodun (b_akodun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2356 = {	  #Ogajeriad (b_ogajeriad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ûsried (c_usried)
+
+2357 = {	  #Akizan (b_akizan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.4.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = arani
+		religion = faith_arani
+	}
+	8300.1.1 = {
+		culture = jelut
+		religion = faith_jelut
+	}
+}
+
+2358 = {	  #Sheva (b_sheva)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2359 = {	  #Tukan (b_tukan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ûonia (c_uonia)
+
+2360 = {	  #Joan-taï (b_joan_tai)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.4.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = arani
+		religion = faith_arani
+	}
+	8460.1.1 = {
+		culture = jelut
+		religion = faith_jelut
+	}
+}
+
+2361 = {	  #Qastad (b_qastad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2362 = {	  #Qajaraman (b_qajaraman)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Taïn (c_tain)
+
+2363 = {	  #Bozatha (b_bozatha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6702.4.4 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = arani
+		religion = faith_arani
+	}
+	8670.1.1 = {
+		religion = faith_jelut
+	}
+}
+
+2364 = {	  #Kanharod (b_kanharod)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2365 = {	  #Vrazalad (b_vrazalad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####		  Qarsa (k_qarsa)
+###		   Kes Susad (d_kes_susad)
+##			Sâzat (c_sazat)
+
+2366 = {	  #Dârrat (b_darrat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.2.7 = {
+		culture = arani
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		religion = faith_easterling_war
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+	8674.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2367 = {	  #Dâlân (b_dalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2368 = {	  #Nurrurrân (b_nurrurran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2369 = {	  #Bozarrat (b_bozarrat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tôfarh (c_tofarh)
+
+2370 = {	  #Qasikând (b_qasikand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.3.16 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+2371 = {	  #Pakifarh (b_pakifarh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2372 = {	  #Mânâvak (b_manavak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Zâtay (c_zatay)
+
+2373 = {	  #Tihôrri (b_tihorri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.3.16 = {
+		culture = arani
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_path_of_wisdom
+	}
+}
+
+2374 = {	  #Brayman (b_brayman)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2375 = {	  #Yalân (b_yalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2376 = {	  #Ândrirn (b_andrirn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2377 = {	  #Tihôrh (b_tihorh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Kes Arik (d_kes_arik)
+##			Tiazên (c_tiazen)
+
+2378 = {	  #Yêladahn (b_yeladahn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.5.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_garauda
+	}
+}
+
+2379 = {	  #Uhunkorh (b_uhunkorh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2380 = {	  #Pigos (b_pigos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2381 = {	  #Rakûgâl (b_rakugal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Râmirh (c_ramirh)
+
+2382 = {	  #Brayk (b_brayk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6700.5.5 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+			}
+	}
+	8320.2.2 = {
+		culture = qarsag
+		religion = faith_garauda
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2383 = {	  #Darrikorh (b_darrikorh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2384 = {	  #Bilusak (b_bilusak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Sârri (c_sarri)
+
+2385 = {	  #Shâg (b_shag)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				scorpion_bed
+			}
+	}
+	8320.2.2 = {
+		culture = qarsag
+		religion = faith_garauda
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2386 = {	  #Yêkorh (b_yekorh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2387 = {	  #Vako (b_vako)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2388 = {	  #Hak (b_hak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tuazat (c_tuazat)
+
+2389 = {	  #Âlunên (b_alunen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6710.5.18 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2390 = {	  #Qâvak (b_qavak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2391 = {	  #Pivên (b_piven)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+
+###		   Kes Weza (d_kes_weza)
+##			Weza (c_weza)
+
+1890 = {	  #Weza (b_weza)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6706.12.14 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1891 = {	  #Dunzan (b_dunzan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1892 = {	  #Batadama (b_batadama)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1893 = {	  #Muradaz (b_muradaz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Kaljoa (c_kalijoa)
+
+1894 = {	  #Kaljoa (b_kaljoa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6710.1.18 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		culture = aukuag
+		religion = faith_infinite_wisdom
+	}
+	8500.1.1 = {
+		culture = qarsag
+		religion = faith_infinite_wisdom
+	}
+}
+
+1895 = {	  #Temeketh (b_temeketh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1896 = {	  #Dhakahasa (b_dhakahasa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tarmur (c_tarmur)
+
+1897 = {	  #Tarmur (b_tarmur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6710.1.18 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1898 = {	  #Kethulli (b_kethulli)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Zunzun (c_zunzun)
+
+1899 = {	  #Zunzun (b_zunzun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6706.12.14 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1900 = {	  #Hasaza (b_hasaza)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1901 = {	  #Arajaraj (b_arajaraj)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Kes Kriz (d_kes_kriz)
+##			Asûd (c_asud)
+
+2392 = {	  #Yargisin (b_yargisin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6300.1.1 = {
+		holding = tribal_holding
+		buildings = { tribe_01 }
+		culture = qarsag
+		religion = faith_garauda
+		special_building_slot = wonder_qarsa_palace_01
+		special_building = wonder_qarsa_palace_01
+	}
+}
+
+2393 = {	  #Brâlisâl (b_bralisal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2394 = {	  #Rârri (b_rarri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Akuman (c_akuman)
+
+2395 = {	  #Tarraz (b_tarraz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6600.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+				strange_creatures
+			}
+	}
+	8166.6.5 = {
+		culture = qarsag
+		religion = faith_garauda
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2396 = {	  #Zetêman (b_zeteman)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2397 = {	  #Zetêdish (b_zetedish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Haman (c_haman)
+
+2398 = {	  #Mirrên (b_mirren)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	7000.1.1 = {
+		culture = qarsag
+		religion = faith_garauda
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2399 = {	  #Mafarh (b_mafarh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Auz Bekar (d_auz_bekar)
+##			Êphalak (c_ephalak)
+
+1902 = {	  #Khibil Êphalak (b_khibil_ephalak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	4941.1.1 = {
+		culture = bellakaze
+		religion = faith_old_bellakarean
+		holding = castle_holding
+		buildings = {
+	    	    copper_mines_04
+	    	}
+	}
+	5800.1.1 = {
+		culture = tedjin
+		religion = faith_easterling_war
+		holding = tribal_holding
+		buildings = {
+	            copper_mines_01
+	        }
+	}
+	6300.1.1 = {
+		culture = qarsag
+		religion = faith_garauda
+		buildings = { }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1903 = {	  #Kalâri (b_kalari)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1904 = {	  #Samanir (b_samanir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Menaja (c_menaja)
+
+1905 = {	  #Badrazâin (b_badrazain)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6710.5.18 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8674.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1906 = {	  #Azida (b_azida)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1907 = {	  #Mogudha (b_mogudha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Temelahi (c_temelahi)
+
+1908 = {	  #An-Temelahi (b_an_temelahi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6800.3.5 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1909 = {	  #Marzen (b_marzen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1910 = {	  #Bajdas (b_bajdas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1911 = {	  #Sûaja (b_suaja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####		  Aukar (k_aukar)
+###		   Kes Zum (d_kes_zum)
+##			Hafarh (c_hafarh)
+
+2400 = {	  #Marraz (b_marraz)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6715.8.21 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2401 = {	  #Shânân (b_shanan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2402 = {	  #Ôlanên (b_olanen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2403 = {	  #Braykând (b_braykand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tan (c_tan)
+
+2404 = {	  #Yerren (b_yerren)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6707.3.16 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		religion = faith_garauda
+	}
+}
+
+2405 = {	  #Qâlalân (b_qalalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2406 = {	  #Kyevak (b_kyevak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tasak (c_tasak)
+
+2407 = {	  #Zerrâfarh (b_zerrafarh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6707.3.16 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		religion = faith_garauda
+	}
+}
+
+2408 = {	  #Visêmirh (b_visemirh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2409 = {	  #Maurrat (b_maurrat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Ostozo (c_ostozo)
+
+2410 = {	  #Isasak (b_isasak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6715.8.21 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2411 = {	  #Tuarak (b_tuarak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2412 = {	  #Ândrik (b_andrik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Kes Triha (d_kes_triha)
+##			Draman (c_draman)
+
+2413 = {	  #Safazo (b_safazo)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6707.7.27 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7015.2.7 = {
+		culture = kindilar
+		religion = faith_ray
+	}
+	7400.1.1 = {
+		culture = aukuag
+		religion = faith_garauda
+	}
+}
+
+2414 = {	  #Pêkirh (b_pekirh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2415 = {	  #Ruadômirh (b_ruadomirh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Marh (c_marh)
+
+2416 = {	  #Mûri (b_muri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6696.3.17 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2417 = {	  #Dran (b_dran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2418 = {	  #Ozrêd (b_ozred)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Rakûtin (c_rakutin)
+
+2419 = {	  #Drûdish (b_drudish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6696.3.17 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2420 = {	  #Sâladahn (b_saladahn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2421 = {	  #Dâligos (b_daligos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Auz Triha (d_auz_triha)
+##			Durwal (c_durwal)
+
+1880 = {	  #Arajmes (b_arajmes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6717.10.6 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1881 = {	  #Torkal (b_torkal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1882 = {	  #Abbakal (b_abbakal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Sarmur (c_sarmur)
+
+1883 = {	  #Sarmur (b_sarmur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6709.9.15 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_infinite_wisdom
+	}
+}
+
+1884 = {	  #Joekul (b_joekul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Agawar (c_agawar)
+
+1885 = {	  #Agawar (b_agawar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6709.9.15 = {
+		culture = bellanarud
+		religion = faith_ray
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		religion = faith_garauda
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1886 = {	  #Feldha (b_feldha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tedjizan (c_tedjizan)
+
+1887 = {	  #Tedjizan (b_tedjizan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6717.10.6 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		religion = faith_iunast
+	}
+}
+
+1888 = {	  #Narabata (b_narabata)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+1889 = {	  #Sarbasa (b_sarbasa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####		Abrakhân (k_abrakhan)
+###			Abrakhân (d_abrakhan)
+##			Abrashâdorh (c_abrashadorh)
+
+2250 = { #Abrakhân (b_abrakhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_03
+			curtain_walls_02
+			barracks_05
+			# noria_02 #TODONEWCAPS
+			# orchards_01 #TODONEWCAPS
+		}
+		special_building_slot = wonder_zekhetz_abrakhan_original
+	}
+	5470.1.1 = {
+		special_building = wonder_zekhetz_abrakhan_original
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		special_building_slot = wonder_zekhetz_abrakhan_01
+		special_building = wonder_zekhetz_abrakhan_01
+		buildings = {
+			wilderness_01
+				bandits
+				ghosts
+			}
+	}
+}
+
+2251 = { 	#Zahsaid (b_zahsaid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2252 = { 	#Ahzer (b_ahzehr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2253 = { 	#Tahrzadsh (b_tahrzadsh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Tahni (c_tahni)
+
+2254 = { 	#Irhi Uhtyara (b_irhi_uhtyara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			waterfront_plaza_03
+		}
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+				bandits
+			}
+	}
+}
+2257 = { 	#Zaja Sahr (b_zaja_sahr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+2258 = { #Ra-i-Abrakhân (b_ra_i_abrakhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Uhtyara (c_uhtyara)
+
+2256 = { 	#Ahrkand (b_ahrkand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+}
+
+2255 = { 	#Tahrza (b_tahrza)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2249 = { 	#Czehrya (b_czehrya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = city_holding
+		buildings = { city_01 }
+	}
+}
+
+##			Scheatorh (c_scheatorh)
+
+2261 = { 	#Yratay (b_yratay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_02
+		}
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+	8237.4.21 = {
+		culture = darsalai
+		religion = faith_arani
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+
+2262 = { 	#Zehr Raquay (b_zehr_raquay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2259 = { #Zrahalk (b_zrahalk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Irrishadorh (c_irhishadorh)
+
+2263 = { 	#Farirhi (b_farirhi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8201.12.5 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+
+2264 = { 	#Arzahr (b_arzahr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2266 = { 	#Dorn (b_dorn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Zaikandorh (c_zaikhandorh)
+
+2267 = { 	#Zaikhan (b_zaikhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8155.8.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2268 = { 	#Scharokh (b_scharokh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2269 = { 	#Khrarcor (b_khrarcor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###			Darsalan (d_darsalan)
+##			Hidar (c_hidar)
+
+2306 = { 	#Hidar (b_hidar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_hidar
+	special_building = wonder_fa_hidar
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	5700.1.1 = {
+		buildings = {
+			castle_02
+			watchtowers_01
+			camel_farms_03
+			# orchards_03 #TODONEWCAPS
+		}
+		special_building_slot = wonder_hidar_oasis_01
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		special_building = wonder_hidar_oasis_01
+	}
+	5900.1.1 = {
+		culture = darsalai
+		religion = faith_arani
+		holding = tribal_holding
+	}
+	6500.1.1 = {
+		religion = faith_arysis
+	}
+	7000.1.1 = {
+		religion = faith_arani
+	}
+	7500.1.1 = {
+		holding = castle_holding
+		special_building = wonder_hidar_oasis_02
+	}
+}
+
+2307 = {	 #Taraer (b_taraer)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7500.1.1 = {
+		culture = old_pust
+		religion = faith_arani
+		holding = castle_holding
+	}
+}
+
+2858 = { 	#Lijazat (b_lijazat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2309 = { 	#Zath (b_zath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7500.1.1 = {
+		culture = old_pust
+		religion = faith_arani
+		holding = city_holding
+	}
+}
+
+##			Azkahar (c_azkahar_abrakhan)
+
+2312 = { 	#Avarhna (b_avarhna)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6842.8.28 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6920.1.1 = {
+		religion = faith_arani
+	}
+	7500.1.1 = {
+		holding = castle_holding
+	}
+}
+
+2310 = { 	#Azkahar (b_azkahar_abrakhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3104 = { 	#Azkahar Physus (b_azkahar_physus)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Avarhna (c_avarhna)
+
+2850 = { 	#Zetekhis (b_zetekhis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6854.7.15 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+	}
+}
+
+3107 = { 	#Zetekhis-Boras (b_zetekhis_boras)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2859 = { 	#Khâlalân (b_khalalan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8000.1.1 = {
+		culture = old_pust
+		religion = faith_arani
+		holding = city_holding
+	}
+}
+
+##			Larna (c_larna)
+
+2311 = { 	#Ekpanand (b_ekpanand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6854.7.15 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+	}
+}
+
+2848 = { 	#Momikhor (b_momikhor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3106 = { 	#Momikhor-Ticus (b_momikhor_ticus)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Sâzata (c_sazata)
+
+2860 = { 	#Kjaghos (b_kjaghos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6854.7.15 = {
+		culture = arani
+		religion = faith_arani
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7500.1.1 = {
+		holding = castle_holding
+	}
+}
+
+2851 = { 	#Darizho (b_darizho)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2273 = { 	#Marra (b_marra_abrakhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Dtatradorh (c_dtatradorh)
+
+2270 = { 	#Dtatr (b_dtatr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6773.1.3 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7000.1.1 = {
+		religion = faith_arani
+	}
+	7500.1.1 = {
+		holding = castle_holding
+	}
+}
+
+2271 = { 	#Herarh (b_herarh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2272 = { 	#Tarsesh-Dtatr (b_tarsesh_dtatr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###			Tarsesh Raahr (d_tarsesh_abrakhan)
+##			Raahr (c_raahr)
+
+2280 = { 	#Lux-Zinaya (b_lux_zinaya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5700.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5900.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+	}
+}
+
+2281 = { 	#Scatarh (b_scatarh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2282 = { 	#Hoarakhan (b_hoarakhan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	7500.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = church_holding
+	}
+}
+
+##			Gaesch-Shadorh (c_ghaesch_shadorh)
+
+2277 = { 	#Razehrizt (b_razehrizt)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	7100.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_02
+			waterfront_plaza_01
+		}
+	}
+	7500.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+	}
+}
+
+2278 = { 	#Rar-Zehrand (b_rar_zehrand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2279 = { 	#Rahrlal (b_rahrlal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2294 = { 	#Zandquay (b_zandquay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Ahrayhiradorh (c_ahrayhiradorh)
+
+2274 = { 	#Iztach (b_iztachi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8300.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2298 = { 	#Ahrayhir (b_ahrayhir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2299 = { 	#Kanazt-Yehr (b_kanazt_yehr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			#Karhrykh (c_karhrykh)
+
+2308 = { 	#Karhrykh (b_karhrykh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8406.9.13 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	8450.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+	}
+}
+
+2313 = { 	#Azkahar-Boros (b_azkahar_boros)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+3105 = { 	#Avarhna-Tritras (b_avarhna_tritras)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###			Tahbr (d_tahbr_abrakhan)
+##			Kanra (c_kanra)
+
+2290 = { 	#Kandayotahrra (b_kandayotahrra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5700.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5900.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+	}
+}
+
+2291 = { 	#Schaizad (b_schaizad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+2300 = { 	#Ghaesh-Kanra (b_ghaesch_kanra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Palakhyadorh (c_palahkaydorh)
+
+2288 = { 	#Palahya (b_palahya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_02
+			waterfront_plaza_01
+		}
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+			}
+	}
+}
+
+2289 = { 	#Yaizekey (b_yaizekey)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+2275 = { 	#Zehr-Rahkaad (b_zehr_rahkaad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Saikhan (c_saikhan)
+
+2292 = { 	#Kanay (b_kanay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_02
+			waterfront_plaza_02
+		}
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				troll_cave
+				ghosts
+			}
+	}
+}
+
+2293 = { 	#Yasand (b_yasand)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2276 = { 	#Zokandra (b_zokandra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		 Zadefarr (c_zadefarr)
+
+2283 = { 	#Zendrya (b_zehndrya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5700.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5900.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+	}
+}
+
+2284 = { 	#Chahleehr (b_chahleehr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2285 = { 	#Chilanquay (b_chilanquay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Zeratayadorh (c_zeratayadorh)
+
+2286 = { 	#Zeratay (b_zeratay)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = castle_holding
+		buildings = {
+			castle_01
+		}
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				scorpion_bed
+			}
+	}
+	5900.1.1 = {
+		culture = lushek_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2287 = { 	#Yehrayot (b_yehrayot)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###		   Sarysis (d_sarysis)
+##			Jasifân (c_jasifan)
+
+2833 = {	  #Jelamita (b_jelamita)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6798.4.23 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	7100.1.1 = {
+		culture = arysisani
+		religion = faith_arysis
+		holding = castle_holding
+	}
+}
+
+2834 = {	  #Visêl (b_visel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6900.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = city_holding
+	}
+}
+
+2836 = {	  #Boghotaj (b_boghotaj)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8600.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = church_holding
+	}
+}
+
+##			Khadôrkha (c_khadorkha)
+
+2260 = { 	  #Chikehr (b_chikehr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2837 = {	  #Zhorar (b_zhorar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2838 = {	  #Latash (b_latash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = city_holding
+	}
+}
+
+##			Pêtera (c_petera)
+
+2841 = {	  #Drûl (b_drul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2842 = {	  #Takja (b_takja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8600.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = city_holding
+	}
+}
+
+2843 = {	  #Mûlâjân (b_mulajan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Nênaghos (c_nenaghos)
+
+2846 = {	  #Sâlid (b_salid)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8000.1.1 = {
+		culture = old_pust
+		religion = faith_kanra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+2847 = {	  #Râkhir (b_rakhir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2844 = {	  #Makja (b_makja)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##			Chikara (c_chikara)
+
+2295 = { 	#Zehr-Yarnd (b_zehr_yarnd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	5700.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				ghosts
+			}
+	}
+	8634.3.12 = {
+		culture = arysisani
+		religion = faith_arysis
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+
+2296 = { 	#Cozehahr (b_cozehahr)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2297 = { 	#Ahrayzin (b_ahrayzin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}

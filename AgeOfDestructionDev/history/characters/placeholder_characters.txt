@@ -1,0 +1,86 @@
+###########################
+###########################
+###### ILLUVATAR ##########
+###########################
+###########################
+
+lineoferu1 = { # Placeholder for Manwe and Morgoth for them to be siblings
+    name = "Eru"
+    dna = the_one_dna
+
+    religion = faith_ainur
+    culture = eru
+
+    sexuality = asexual
+
+    disallow_random_traits = yes
+
+    1.1.1 = {
+        birth = yes
+        
+        give_nickname = nick_iluvatar
+    }
+    1000.1.1 = {
+        death = { death_reason = death_mysterious }
+    }
+}
+
+lineoferu2 = { # Placeholder for the Feanturi for them to be siblings
+    name = "Eru"
+    dna = the_one_dna
+
+    religion = faith_ainur
+    culture = eru
+
+    sexuality = asexual
+
+    disallow_random_traits = yes
+
+    1.1.1 = {
+        birth = yes
+        give_nickname = nick_iluvatar
+    }
+    1000.1.1 = {
+        death = { death_reason = death_mysterious }
+    }
+}
+
+lineoferu3 = { # Placeholder for Yavanna and Vana for them to be siblings
+    name = "Eru"
+    dna = the_one_dna
+
+    religion = faith_ainur
+    culture = eru
+
+    sexuality = asexual
+
+    disallow_random_traits = yes
+
+    1.1.1 = {
+        birth = yes
+        give_nickname = nick_iluvatar
+    }
+    1000.1.1 = {
+        death = { death_reason = death_mysterious }
+    }
+}
+
+lineoferu4 = { # Placeholder for Orome and Nessa for them to be siblings
+    name = "Eru"
+    dna = the_one_dna
+
+    religion = faith_ainur
+    culture = eru
+
+    sexuality = asexual
+
+    disallow_random_traits = yes
+
+    1.1.1 = {
+        birth = yes
+        give_nickname = nick_iluvatar
+    }
+    1000.1.1 = {
+        death = { death_reason = death_mysterious }
+    }
+}

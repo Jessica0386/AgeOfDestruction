@@ -1,0 +1,2117 @@
+﻿####	THE KINGDOM OF ROHAN (k_rohan) ####
+###		Duchy of the Folde (d_thefolde) ###
+##		Dunharrow (c_dunharrow)
+
+18 = {		# Dunharrow (b_dunharrow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5521.6.20 = {
+		culture = coenmor
+		religion = faith_daen_sauron
+		holding = tribal_holding
+		buildings = { tribe_01 }
+		special_building_slot = wonder_dunharrow_01
+		special_building = wonder_dunharrow_01
+	}
+	5692.1.1 = {
+		culture = caledhrim
+		religion = faith_edain
+		holding = castle_holding
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_01
+				quarries_02
+			}
+	}
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+			}
+		special_building = wonder_dunharrow_02
+	}
+}
+2 = {		# Upbourn (b_upbourn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+			}
+	}
+}
+
+## Kingstead (c_kingstead) ##
+
+1 = {	# Edoras (b_edoras)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				farm_estates_04
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		special_building_slot = wonder_edoras_01
+		special_building = wonder_edoras_01
+		buildings = {
+				castle_03
+				mead_hall_04
+				stables_05
+				# hill_farms_06
+				# burial_site_01
+			}
+	}
+}
+3089 = {	# Middlemead (b_middlemead)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+}
+12 = {		# Simbelmyne	(b_simbelmyne)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	5692.1.1 = {
+		culture = caledhrim
+		religion = faith_edain
+		holding = city_holding
+	}
+	6800.1.1 = {
+		buildings = {
+				city_01
+				guild_halls_02
+			}
+	}
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = church_holding
+		buildings = {
+				temple_02
+				farm_estates_04
+				# pastures_02
+			}
+	}
+}
+15 = {		# Frithwich	(c_frithwich)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_02
+				farm_estates_04
+			}
+	}
+}
+
+## Westweald (c_westweald)
+
+16 = {		# Westweald	(b_westweald)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	6320.1.6 = {
+		culture = danaine
+		religion = faith_donan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				farm_estates_03
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				mead_hall_01
+				stables_02
+				# pastures_04
+				# hill_farms_03
+			}
+	}
+}
+
+17 = {		# Kingeholt	(b_kingeholt)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = church_holding
+		buildings = {
+				temple_01
+				scriptorium_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_02
+				logging_camps_04
+			}
+	}
+}
+
+### Duchy of the Westfold (d_westfold) ###
+## Helm's Deep (c_helmsdeep)
+
+46 = {		# Helm's Deep (b_helmsdeep)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		special_building_slot = wonder_aglarond_01
+		special_building = wonder_aglarond_01
+		buildings = {
+				castle_04
+				stables_04
+				hill_forts_06
+			}
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8259.2.15 = {
+		special_building = wonder_aglarond_02_helm
+	}
+}
+
+45 = {		# Deeping Combe (b_deepingcoomb)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				farm_estates_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_02
+				farm_estates_04
+			}
+	}
+}
+
+## Gap of Rohan	(c_gapofrohan)
+
+26 = {		# Fords of Isen (b_fordsofisen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.7.15 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				cereal_fields_03
+			}
+	}
+	7752.1.1 = {
+		religion = faith_dunlending_turthalis
+		culture = dunlending
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_02
+				stables_02
+				# mead_hall_01
+				# pastures_02
+			}
+	}
+}
+25 = {		# Athdar (b_athdar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+28 = {		# Fowlmere (b_fowlmere)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				guild_halls_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_01
+			}
+	}
+}
+14 = {		# Bergendung (b_bergendung)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Westfold	Vale (c_westfold_vale)
+
+31 = {		# Stanbrycg (b_stanbrycg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				cereal_fields_03
+			}
+	}
+	7952.1.1 = {
+		religion = faith_dunlending_turthalis
+		culture = dunlending
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				stables_03
+				cereal_fields_04
+			}
+	}
+}
+32 = {		# Fugolden (b_fugolden)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				guild_halls_02
+			}
+	}
+	8090.3.22 = {
+		holding = church_holding
+		buildings = {
+				temple_01
+				pastures_02
+			}
+	}
+}
+
+34 = {		# Stipel (b_stipel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_02
+				farm_estates_04
+			}
+	}
+}
+
+## Upfolde (c_upfolde)
+
+29 = {		# Folcmund (c_folcmund)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		bear_den
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_04
+				pastures_03
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_01
+				hill_farms_03
+			}
+	}
+}
+13 = {		# Gwithburg	(b_gwithburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				quarries_02
+			}
+	}
+}
+30 = {		# Yppeton (b_yppeton)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+## Grimslade (c_grimslade)
+
+43 = {		# Grimslade (b_grimslade)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				garrison_tower_02
+			}
+	}
+	7823.5.1 = {
+		religion = faith_dunlending_turthalis
+		culture = dunlending
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				stables_02
+			}
+	}
+}
+41 = {		# Isenwacce	(b_isenwacce)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+42 = {		# Aldorstowe (b_aldorstowe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				farm_estates_01
+			}
+	}
+	8090.3.22 = {
+		holding = none
+	}
+}
+
+### Duchy of the Westemnet (d_westemnet) ###
+## Ealdsele (c_eadsele)
+
+6 = {		# Ealdsele (c_ealdsele)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+		religion = faith_edain
+		holding = castle_holding
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				barracks_04
+			}
+	}
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_03
+				peat_quarries_04
+			}
+	}
+}
+4 = {		# Oferdun (c_oferdun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+5 = {		# Deowold (c_deowold)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Westemnet (c_westemnet)
+
+33 = {		# Mearhdenu (c_mearhdenu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5534.1.1 = {
+		culture = danaine
+		religion = faith_donan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				military_camps_03
+			}
+	}
+	7923.5.1 = {
+		religion = faith_dunlending_turthalis
+		culture = dunlending
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_01
+				mead_hall_01
+				stables_02
+				# cereal_fields_01
+			}
+	}
+}
+37 = {		# Ealdeorl (c_ealdeorl)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+}
+35 = {		# Turfaham (c_turfaham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				peat_quarries_02
+			}
+	}
+}
+36 = {		# Eaves of Fangorn	(b_eavesoffangorn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				farm_estates_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+
+## Snowbourn (c_snowbourn)
+
+8 = {		# Eamund (c_eamund)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+	}
+	5534.1.1 = {
+		culture = danaine
+		religion = faith_donan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				smiths_03
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				mead_hall_01
+				stables_02
+				# cereal_fields_02
+			}
+	}
+}
+9 = {		# Greneweat	(b_greneweat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = caledhrim
+		religion = faith_edain
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+}
+11 = {		# Athelburg	(b_athelburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+}
+
+## Entwash Vale	(c_entwash_vale)
+
+39 = {		# Faraholt (c_faraholt)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		flooded_lands
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.7.15 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_03
+				peat_quarries_03
+			}
+	}
+	7491.4.20 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+			flooded_lands
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				mead_hall_01
+				cereal_fields_01
+			}
+	}
+}
+38 = {		# Laddun (c_laddun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+40 = {		# Broadacres (c_broadacres)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = church_holding
+		buildings = {
+				temple_01
+				hospices_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+
+### Duchy of the Eastfold (d_eastfold) ###
+## Aldburg (c_aldburg) ##
+
+7 = {		# Aldburg (b_aldburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	5534.1.1 = {
+		culture = dunedain
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_calemmanc_01
+		special_building = wonder_calemmanc_01
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_04
+				hill_farms_04
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8045.3.11 = {
+		special_building_slot = wonder_aldburg_01
+		special_building = wonder_aldburg_02
+		buildings = {
+				castle_02
+				stables_02
+				hill_forts_04
+				# cereal_fields_02
+				# pastures_02
+			}
+	}
+}
+10 = {		# Stingstead (b_stingstead)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_02
+				guild_halls_04
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_02
+				farm_estates_04
+			}
+	}
+}
+3 = {		# Weligweald (b_weligweald)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = church_holding
+		buildings = {
+				temple_02
+				logging_camps_03
+			}
+	}
+	8090.3.22 = {
+		holding = church_holding
+		buildings = {
+				temple_02
+				logging_camps_03
+			}
+	}
+}
+
+## Fenmark (c_fenmark)
+
+68 = {		# Merinburg (b_merinburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	5534.1.1 = {
+		culture = danaine
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5535.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_03
+				courier_stables_02
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				mead_hall_01
+				stables_04
+				# cereal_fields_02
+			}
+	}
+}
+67 = {		# Fengelad (b_fengelad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+49 = {		# Schephurst (b_schephurst)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = city_holding
+		buildings = {
+				city_01
+				farm_estates_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_02
+				farm_estates_04
+			}
+	}
+}
+
+## Wisce (c_wisce)
+
+48 = {		# Wisce	(b_wisce)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5534.1.1 = {
+		culture = coenmor
+		religion = faith_daen_sauron
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5535.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				cereal_fields_04
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				horse_pastures_04
+			}
+	}
+}
+52 = {		# Walding (b_walding)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+	8090.3.22 = {
+		holding = city_holding
+		buildings = {
+				city_01
+				hill_farms_02
+			}
+	}
+}
+53 = {		# Steinburg (b_steinburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Everholt (c_everholt)
+
+51 = {		# Walrun (b_walrun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	5534.1.1 = {
+		culture = coenmor
+		religion = faith_daen_sauron
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5535.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+	}
+	6800.3.22 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				hunting_grounds_04
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				stables_02
+			}
+	}
+}
+64 = {		# Firienholt (b_firienholt)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.3.22 = {
+		culture = rohirrim
+		holding = church_holding
+		buildings = {
+				temple_01
+				hospices_02
+			}
+	}
+	8090.3.22 = {
+		holding = none
+	}
+}
+50 = {		# Everholt (b_everholt)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8090.3.22 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				logging_camps_02
+			}
+	}
+}
+
+
+### Duchy of the Eastemnet (d_eastemnet) ###
+## Steornemark (c_steornemark)
+
+58 = {		# Steornemark (b_steornemark)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5534.1.1 = {
+		culture = danaine
+		religion = faith_donan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.3.22 = {
+		duchy_capital_building = jousting_lists_01
+		buildings = {
+				castle_02
+				curtain_walls_03
+				stables_04
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_02
+				curtain_walls_02
+				horse_pastures_03
+			}
+	}
+}
+59 = {		# Stotfold (b_stotfold)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+54 = {		# Entwade (b_entwade)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Eormengrund	(c_eormengrund)
+
+60 = {		# Eaworth (b_eaworth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				smiths_03
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_01
+				mead_hall_02
+				stables_01
+			}
+	}
+}
+63 = {		# Byrgenstow (b_byrgenstow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+57 = {		# Fyrfultum (b_fyrfultum)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+
+## Croft (c_croft)
+
+62 = {		# Norcrofts	(b_norcrofts)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				hillside_grazing_03
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_02
+				cereal_fields_02
+			}
+	}
+}
+61 = {		# Sutcrofts (c_sutcrofts)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				guild_halls_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+110 = {		# Rantburg (c_rantburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Hartalf (c_hartalf)
+
+111 = {		# Gwanlend (b_gwanlend)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5400.1.1 = {
+		culture = dunedain
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5535.1.1 = {
+		culture = gondorian
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				stables_02
+			}
+	}
+	7859.7.26 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_02
+				cereal_fields_02
+			}
+	}
+}
+112 = {		# Mouths of the Entwash	(b_mouthsoftheentwash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+113 = {		# Mistham (b_mistham)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+# Fortalf (c_fortalf)
+
+105 = {		# Clivin (b_clivin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5535.1.1 = {
+		culture = danaine
+		religion = faith_donan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				smiths_02
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+			}
+	}
+	8582.4.12 = {
+		holding = castle_holding
+	}
+}
+107 = {		# Talfburg (b_talfburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+108 = {		# Lenarad (b_lenarad)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Tirith Anduin (c_tirith_anduin)
+
+101 = {		#Floodwend (b_floodwend)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				common_tradeport_04
+			}
+	}
+	6832.5.1 = {
+		special_building_slot = wonder_south_undeep_00_original
+		special_building = wonder_south_undeep_00_original
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohan_orome
+		holding = castle_holding
+		buildings = {
+				castle_01
+				mead_hall_01
+				stables_02
+			}
+		special_building_slot = wonder_south_undeep_01
+		special_building = wonder_south_undeep_01
+	}
+	8321.6.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				bandits
+				wolf_den
+			}
+	}
+	8500.8.14 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				horse_pastures_02
+			}
+	}
+	8544.6.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8557.5.29 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+103 = {		# Elthengels (b_elthengels)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+104 = {		# Ninstazg (b_ninstazg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Eastweall (c_theeasternwall) ##
+
+102 = {		# Eastwall (b_eastwall)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				farm_estates_02
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8544.6.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8557.5.29 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+109 = {		# Ambal (b_ambal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+106 = {		# Randgar (b_randgar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+### Duchy of the Wold (d_thewold) ###
+## Neahwold (c_neahwold) ##
+
+96 = {		# Garsfeld (b_garsfeld)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				pastures_03
+			}
+	}
+	7330.9.4 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8090.3.22 = {
+		buildings = {
+				castle_01
+				mead_hall_01
+				stables_02
+				# pastures_02
+			}
+	}
+}
+55 = {		# Entwash Vale (b_entwashvale)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = rohirrim
+		holding = city_holding
+		buildings = {
+				city_01
+				guild_halls_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+56 = {		# Eafierd (b_eafierd)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Sutwold (c_sutwold) ##
+
+88 = {		# Wyrmdelf (b_wyrmdelf)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				hill_farms_02
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+	}
+	8322.12.4 = {
+		buildings = {
+				castle_01
+				horse_pastures_02
+				pastures_01
+			}
+	}
+}
+89 = {		# Eastemnet Downs (b_eastemnentdowns)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = church_holding
+	}
+	8322.12.4 = {
+		holding = church_holding
+	}
+}
+92 = {		# Sarngol (b_sarngol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## Estwold (c_estwold) ##
+
+90 = {		# Burhethe (b_burhethe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+	}
+	8322.12.4 = {
+		buildings = {
+				castle_01
+				horse_pastures_01
+				pastures_02
+			}
+	}
+}
+91 = {		# Joahkin (b_joahkin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+100 = {	# Eorl's Hallow	(b_eorlshallow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+4344 = {	#Ecgwold (b_ecgwold)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+
+## Norwold (c_norwold) ##
+
+93 = {		# Limbar (b_limbar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				cereal_fields_02
+			}
+	}
+	7169.8.7 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+			dense_growth
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = {
+				castle_01
+				curtain_walls_01
+				horse_pastures_02
+			}
+	}
+}
+94 = {		# Limlaith (b_limlaith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+95 = {		# Ongushar (b_ongushar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+## North Undeep	(c_northundeep)
+
+97 = {		#Etheburg (b_etheburg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_04
+				garrison_tower_02
+			}
+	}
+	6832.5.1 = {
+		special_building_slot = wonder_north_undeep_00_original
+		special_building = wonder_north_undeep_00_original
+	}
+	7477.1.1 = {
+		special_building_slot = wonder_north_undeep_01
+		special_building = wonder_north_undeep_01
+	}
+	7691.5.14 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8322.12.4 = {
+		culture = leofring
+		religion = faith_midde_court
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				horse_pastures_02
+			}
+	}
+	8544.6.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			wolf_den
+		}
+	}
+	8557.5.29 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+
+98 = {		# Stangard (b_stangard)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6800.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = city_holding
+		buildings = {
+				city_01
+				common_tradeport_02
+			}
+	}
+	8090.1.1 = {
+		holding = none
+	}
+}
+
+## South Undeep (c_southundeep)
+
+4338 = {		#South Undeep (b_southundeep)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	5500.1.1 = {
+		culture = gondorian
+		religion = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	5692.1.1 = {
+		culture = caledhrim
+	}
+	6800.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				common_tradeport_03
+			}
+	}
+	7691.5.14 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8043.7.15 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	8322.12.4 = {
+		culture = leofring
+		religion = faith_midde_court
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				horse_pastures_02
+			}
+	}
+	8544.6.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+		}
+	}
+	8557.5.29 = {
+		culture = rohirrim
+		religion = faith_rohirric
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+}
+
+99 = {		#North Undeep (b_northundeep)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+### Duchy of Emyn Muil (d_emyn_muil) ###
+## Amon Hen (c_amon_hen) ##
+
+4348 = {	# Amon Hen (b_amon_hen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_hen
+	special_building = wonder_fa_hen
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	6832.1.1 = {
+		religion = faith_wastelands_pagan
+		culture = gondorian
+		faith = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_amon_hen
+		special_building = wonder_amon_hen
+	}
+	7691.5.14 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wolf_den
+			}
+		effect = {
+				remove_building = wonder_amon_hen
+			}
+	}
+}
+
+## Argonath (c_argonath) ##
+
+4342 = {	# Argonath (b_argonath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6832.1.1 = {
+		religion = faith_wastelands_pagan
+		culture = gondorian
+		faith = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_argonath
+		special_building = wonder_argonath
+	}
+	7691.5.14 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+			}
+	}
+}
+
+## Amon Lhaw (c_amon_lhaw) ##
+
+4299 = {	# Amon Lhaw (b_amon_lhaw)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_fa_lhaw
+	special_building = wonder_fa_lhaw
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	6832.1.1 = {
+		religion = faith_wastelands_pagan
+		culture = gondorian
+		faith = faith_edain
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_amon_lhaw
+		special_building = wonder_amon_lhaw
+	}
+	7691.5.14 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				wild_orcs
+			}
+		effect = {
+				remove_building = wonder_amon_lhaw
+			}
+	}
+}

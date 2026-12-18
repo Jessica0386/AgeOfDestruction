@@ -1,0 +1,4060 @@
+﻿#####	Sirayn (e_sirayn)
+####	Îsra (k_isra)
+###		Maudara (d_maudara)
+##		Tûl Îsra (c_tul_isra)
+
+6897 = {	#Tûl Îsra (b_tul_isra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	2500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_tul_isra_original
+		special_building = wonder_tul_isra_original
+	}
+	6583.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_02
+				farm_estates_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_taimaraud
+	}
+	7243.1.1 = {
+		special_building_slot = wonder_tul_isra_01
+		special_building = wonder_tul_isra_01
+	}
+	7500.1.1 = {
+		religion = faith_mirsaya
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_03
+				curtain_walls_06
+				farm_estates_06
+			}
+	}
+}
+
+6898 = {	#Mêndros (b_mendros)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+6899 = {	#Fâriss (b_fariss)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_02
+				scriptorium_04
+			}
+	}
+}
+
+6900 = {	#Karnesh (b_karnesh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_02
+				hill_forts_04
+			}
+	}
+}
+
+6901 = {	#Tyalkar (b_tyalkar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+##	Anîra (c_anira)
+
+6902 = {	#Anîra (b_anira)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_taimaraud
+	}
+}
+
+6903 = {	#Dûlnash (b_dulnash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+}
+
+6904 = {	#Tûrneth (b_turneth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Khaûl (c_khaul)
+
+6905 = {	#Khaûl (b_khaul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				quarries_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+	}
+	8500.1.1 = {
+		religion = faith_taimaraud
+	}
+}
+
+6906 = {	#Marrek (b_marrek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6907 = {	#Arnîs (b_arnis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ildara (c_ildara)
+
+6908 = {	#Ildara (b_ildara)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				cereal_fields_02
+			}
+	}
+	6800.1.1 = {
+		culture = tyari
+	}
+	7500.1.1 = {
+		religion = faith_taimaraud
+	}
+}
+
+6909 = {	#Karnel (b_karnel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+}
+
+6910 = {	#Evosar (b_evosar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+6911 = {	#Tôrvel (b_torvel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+			}
+	}
+}
+
+##	Ayim (c_ayim)
+
+6912 = {	#Kun Ayim (b_kun_ayim)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_04
+				military_camps_04
+			}
+	}
+	6800.1.1 = {
+		culture = tyari
+		religion = faith_taimaraud
+	}
+}
+
+6913 = {	#Krythan (b_krythan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_02
+				monastic_schools_04
+			}
+	}
+	6600.1.1 = {
+		special_building_slot = wonder_krythan
+		special_building = wonder_krythan
+	}
+}
+
+6914 = {	#Delnash (b_delnash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rîntark (c_rintark)
+
+6915 = {	#Rîntark (b_rintark)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				barracks_04
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+}
+
+6916 = {	#Sîvar (b_sivar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+6917 = {	#Orûmar (b_orumar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_02
+				scriptorium_03
+			}
+	}
+}
+
+6918 = {	#Farvash (b_farvash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Sîrsisa (d_sirsisa)
+##	Carnesra (c_carnesra)
+
+6919 = {	#Carnesra (b_carnesra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5300.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_carnesra_original_01
+	}
+	5626.1.1 = {
+		special_building = wonder_carnesra_original_01
+	}
+	6583.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_02
+				farm_estates_04
+			}
+	}
+	6800.1.1 = {
+		culture = tyari
+		religion = faith_taimaraud
+	}
+	7243.1.1 = {
+		special_building_slot = wonder_carnesra_02
+		special_building = wonder_carnesra_02
+	}
+	7500.1.1 = {
+		religion = faith_yom
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_03
+				curtain_walls_06
+				farm_estates_04
+			}
+	}
+}
+
+6920 = {	#Aldvek (b_aldvek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6921 = {	#Syrûl (b_syrul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6922 = {	#Bashrek (b_bashrek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Isresk (c_isresk)
+
+6923 = {	#Isresk (b_isresk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				outposts_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	7500.1.1 = {
+		religion = faith_yom
+	}
+	8500.1.1 = {
+		religion = faith_mirsaya
+	}
+}
+
+6924 = {	#Beldros (b_beldros)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+6925 = {	#Karnith (b_karnith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rask (c_rask)
+
+6926 = {	#Rask (b_rask)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				farm_estates_04
+			}
+	}
+	7500.1.1 = {
+		religion = faith_mirsaya
+	}
+	8500.1.1 = {
+		religion = faith_yom
+	}
+}
+
+6927 = {	#Venkar (b_venkar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+6928 = {	#Tylvos (b_tylvos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_02
+				monastic_schools_04
+			}
+	}
+}
+
+6929 = {	#Yármin (b_yarmin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_02
+				watchtowers_04
+			}
+	}
+}
+
+##	Tûrak (c_turak)
+
+6930 = {	#Tûrak (b_turak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				ramparts_04
+				military_camps_03
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+6931 = {	#Orûld (b_oruld)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				logging_camps_04
+			}
+	}
+}
+
+6932 = {	#Bîrnos (b_birnos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ayseran (c_ayseran)
+
+6933 = {	#Ayseran (b_ayseran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				hill_forts_03
+				barracks_04
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+	}
+}
+
+6934 = {	#Marath (b_marath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+6935 = {	#Kênvas (b_kenvas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Drédara (d_dredara)
+##	Tyarrett (c_tyarrett)
+
+6936 = {	#Tyarrett (b_tyarrett)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	2500.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_tyarrett
+		special_building = wonder_tyarrett
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				orchards_04
+				farm_estates_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	8500.1.1 = {
+		religion = faith_mirsaya
+	}
+}
+
+6937 = {	#Althes (b_althes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+6938 = {	#Evran (b_evran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+6939 = {	#Tûl Jarnak (b_tul_jarnak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+			}
+	}
+}
+
+##	Akhûl (c_akhul)
+
+6940 = {	#Akhûl (b_akhul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		spider_nest
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				ramparts_02
+				logging_camps_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	7500.1.1 = {
+		culture = danak
+		religion = faith_markur
+	}
+}
+
+6941 = {	#Tûran (b_turan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				cereal_fields_02
+			}
+	}
+}
+
+6942 = {	#Vildrak (b_vildrak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6949 = {	#Jormar (b_jormar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Yenndrêd (c_yenndred)
+
+6943 = {	#Yenndrêd (b_yenndred)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_01
+				pastures_01
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+}
+
+6944 = {	#Arnthar (b_arnthar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6945 = {	#Kûlves (b_kulves)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Jârmin (c_jarmin)
+
+6946 = {	#Jârmin (b_jarmin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_markur
+	}
+	7500.1.1 = {
+		culture = danak
+		religion = faith_markur
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_markur
+	}
+}
+
+6947 = {	#Tôrnal (b_tornal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = danak
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+}
+
+6948 = {	#Syrnos (b_syrnos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Sára Bask (d_sara_bask)
+##	Orûn (c_orun)
+
+6950 = {	#Orûn (b_orun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6512.11.8 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				curtain_walls_02
+				common_tradeport_02
+			}
+	}
+	6800.1.1 = {
+		culture = tyari
+	}
+	6900.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+			dense_growth
+			wolf_den
+		}
+	}
+	8336.1.2 = {
+		culture = tyari
+		religion = faith_yom
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_04
+			}
+	}
+}
+
+6951 = {	#Krythar (b_krythar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8336.1.2 = {
+		culture = tyari
+		religion = faith_yom
+		holding = city_holding
+		buildings = {
+				city_01
+				peat_quarries_02
+			}
+	}
+}
+
+6952 = {	#Selven (b_selven)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8336.1.2 = {
+		culture = tyari
+		religion = faith_yom
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+##	Dnêd (c_dned)
+
+6953 = {	#Dnêd (b_dned)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+	8525.1.1 = {
+		culture = yatali_gan
+		religion = faith_yataligan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+6954 = {	#Delvos (b_delvos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6955 = {	#Yelsar (b_yelsar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6956 = {	#Farvak (b_farvak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rók (c_rok)
+
+6957 = {	#Rók (b_rok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6033.10.10 = {
+		culture = yatali_gan
+		religion = faith_yataligan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6745.6.19 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+				ghosts
+			}
+	}
+}
+
+6958 = {	#Bashris (b_bashris)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6959 = {	#Sîdrak (b_sidrak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ynôr (c_ynor)
+
+6960 = {	#Ynôr (b_ynor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+		scorpion_bed
+	}
+	6033.10.10 = {
+		culture = yatali_gan
+		religion = faith_yataligan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+			}
+	}
+	7200.1.1 = {
+		culture = wastelands
+		religion = faith_wastelands_pagan
+		holding = wastelands_holding
+		buildings = {
+			wilderness_01
+				dense_growth
+				troll_cave
+			}
+	}
+}
+
+6961 = {	#Karnev (b_karnev)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tîran (c_tiran)
+
+6962 = {	#Tîran (b_tiran)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	8525.1.1 = {
+		culture = yatali_gan
+		religion = faith_yataligan
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+}
+
+6963 = {	#Beldrak (b_beldrak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Bahresk (d_bahresk)
+##	Kîlmar (c_kilmar)
+
+6964 = {	#Kîlmar (b_kilmar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	8050.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6965 = {	#Venrath (b_venrath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	8050.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6966 = {	#Tylkar (b_tylkar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6967 = {	#Yôrnes (b_yornes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Belenar (c_belenar)
+
+6968 = {	#Belenar (b_belenar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = lynerian
+		religion = faith_shyra
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				common_tradeport_02
+			}
+	}
+	8000.1.1 = {
+		religion = faith_ormal_pirate
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				barracks_03
+				curtain_walls_04
+			}
+	}
+	8300.1.1 = {
+		religion = faith_ulokan
+	}
+}
+
+6969 = {	#Nîse (b_nise)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = lynerian
+		religion = faith_ulokan
+		holding = city_holding
+		buildings = {
+				city_01
+				common_tradeport_02
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				city_02
+				common_tradeport_04
+			}
+	}
+}
+
+6970 = {	#Mûnvas (b_munvas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Lîrath (c_lirath)
+
+6971 = {	#Lîrath (b_lirath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		flooded_lands
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				orchards_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	7900.1.1 = {
+		religion = faith_ulokan
+	}
+	8350.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6972 = {	#Sarvan (b_sarvan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				common_tradeport_04
+			}
+	}
+}
+
+6973 = {	#Kharis (b_kharis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kenk (c_kenk)
+
+6974 = {	#Kenk (b_kenk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				common_tradeport_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	7900.1.1 = {
+		religion = faith_ormal_pirate
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_03
+			}
+	}
+	8350.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6975 = {	#Kelnar (b_kelnar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				common_tradeport_02
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+6976 = {	#Orûrak (b_orurak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Kirmlesra (k_kirmlesra)
+###	Harina (d_harina)
+##	Tûl Harar (c_tul_harar)
+
+6977 = {	#Tûl Harar (b_tul_harar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	5500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_tul_harar_01
+		special_building = wonder_tul_harar_01
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_03
+				curtain_walls_06
+				common_tradeport_06
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	7900.1.1 = {
+		religion = faith_ulokan
+	}
+	8350.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6978 = {	#Tûrnash (b_turnash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_03
+				orchards_06
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				city_02
+				orchards_04
+			}
+	}
+}
+
+6979 = {	#Marnis (b_marnis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_03
+				cereal_fields_06
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+6980 = {	#Kharakth (b_kharakth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_03
+				monastic_schools_06
+			}
+	}
+	8178.1.1 = {
+		holding = none
+	}
+}
+
+6981 = {	#Dîrkav (b_dirkav)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_03
+				ramparts_06
+			}
+	}
+	8178.1.1 = {
+		holding = none
+	}
+}
+
+##	Kuyu Mavi (c_kuyu_mavi)
+
+6982 = {	#Kuyu Mavi (b_kuyu_mavi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				ramparts_02
+				logging_camps_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				ramparts_04
+				logging_camps_04
+			}
+	}
+	8350.1.1 = {
+		religion = faith_yom
+	}
+}
+
+6983 = {	#Ânvis (b_anvis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				temple_02
+				monastic_schools_04
+			}
+	}
+}
+
+6984 = {	#Joldan (b_joldan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ornak (c_ornak)
+
+6985 = {	#Ornak (b_ornak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	7900.1.1 = {
+		religion = faith_ulokan
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_03
+				curtain_walls_05
+				common_tradeport_06
+			}
+	}
+	8350.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+6986 = {	#Delmar (b_delmar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+6987 = {	#Serynth (b_serynth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Âyn (c_ayn)
+
+6988 = {	#Âyn (b_ayn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				cereal_fields_04
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+6989 = {	#Bashral (b_bashral)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+6990 = {	#Evîr (b_evir)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				logging_camps_04
+			}
+	}
+}
+
+6991 = {	#Sîltar (b_siltar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kunark (c_kunark)
+
+6992 = {	#Kunark (b_kunark)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				ramparts_02
+				logging_camps_02
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				ramparts_03
+				logging_camps_04
+			}
+	}
+}
+
+6993 = {	#Karnesk (b_karnesk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+6994 = {	#Arnos (b_arnos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sîrnak (c_sirnak)
+
+7006 = {	#Sîrnak (b_sirnak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_01
+			}
+	}
+	6900.1.1 = {
+		culture = ayten
+		religion = faith_num
+	}
+	8492.12.1 = {
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				military_camps_02
+			}
+	}
+}
+
+7007 = {	#Yelrith (b_yelrith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7008 = {	#Arnvos (b_arnvos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7009 = {	#Lîdsar (b_lidsar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Ornad (d_ornad)
+##	Jodia (c_jodia)
+
+6995 = {	#Tul Jodia (b_tul_jodia)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	6500.1.1 = {
+		culture = muranian
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+		religion = faith_ulokan
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_03
+				curtain_walls_04
+				common_tradeport_05
+			}
+	}
+}
+
+6996 = {	#Kal Bahkra (b_kal_bahkra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = muranian
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_02
+				scriptorium_04
+			}
+	}
+}
+
+6997 = {	#Marghul (b_marghul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+6998 = {	#Kheshti (b_kheshti)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Mondalkâr (c_mondalkar)
+
+6999 = {	#Mondalkâr (b_mondalkar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				ramparts_02
+				logging_camps_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				ramparts_04
+				logging_camps_04
+			}
+	}
+	8350.1.1 = {
+		religion = faith_yom
+	}
+}
+
+7000 = {	#Dûlnar (b_dulnar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7001 = {	#Fámar (b_famar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Targrish (c_targrish)
+
+7002 = {	#Targrish (b_targrish)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6500.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				ramparts_04
+				elephant_pens_04
+			}
+	}
+	6800.1.1 = {
+		religion = faith_num
+	}
+	7500.1.1 = {
+		culture = harani
+	}
+	7900.1.1 = {
+		religion = faith_ormal_pirate
+	}
+	8350.1.1 = {
+		religion = faith_arienism
+	}
+}
+
+7003 = {	#Kal Margrar (b_kal_margrar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				common_tradeport_04
+			}
+	}
+}
+
+7004 = {	#Kal Inglôk (b_kal_inglok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7005 = {	#Drâkhul (b_drakhul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Kirma (d_kirma)
+##	Kirm (c_kirm)
+
+7013 = {	#Kirm (b_kirm)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6512.11.8 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_04
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7014 = {	#Krythul (b_krythul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+7015 = {	#Selvos (b_selvos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7019 = {	#Maûlnar (b_maulnar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7016 = {	#Kharnes (b_kharnes)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kirmar (c_kirmar)
+
+7017 = {	#Tûr Kirmar (b_tur_kirmar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_04
+				common_tradeport_03
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7018 = {	#Yelvas (b_yelvas)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				cereal_fields_04
+			}
+	}
+}
+
+7021 = {	#Aldarn (b_aldarn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7020 = {	#Droskar (b_droskar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tôrvan (c_torvan)
+
+7010 = {	#Tôrvan (b_torvan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6583.1.1 = {
+		culture = isauban
+		religion = faith_mirsaya
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				war_camps_01
+				palisades_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_sened
+	}
+	6900.1.1 = {
+		culture = ayten
+		religion = faith_num
+	}
+	8492.12.1 = {
+		holding = castle_holding
+	}
+}
+
+7011 = {	#Marlyn (b_marlyn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7012 = {	#Kelesra (b_kelesra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Devesa (d_devesa)
+##	Aysha (c_aysha)
+
+7024 = {	#Aysha (b_aysha)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				outposts_02
+			}
+	}
+	6900.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				watchtowers_04
+				outposts_04
+			}
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7022 = {	#Jorath (b_jorath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	8178.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_01
+				peat_quarries_02
+			}
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+7023 = {	#Nalvesk (b_nalvesk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7025 = {	#Dûnthar (b_dunthar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bál (c_bal)
+
+7026 = {	#Bála (b_bala)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_02
+				curtain_walls_03
+				cereal_fields_04
+			}
+	}
+	6900.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7027 = {	#Kûvar (b_kuvar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+7028 = {	#Delnos (b_delnos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Farûn (c_farun)
+
+7029 = {	#Farûn (b_farun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		bear_den
+	}
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_02
+				hill_forts_03
+				military_camps_04
+			}
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+}
+
+7030 = {	#Tûr Belar (b_tur_belar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = tyari
+		religion = faith_mirsaya
+		holding = city_holding
+		buildings = {
+				city_02
+				peat_quarries_04
+			}
+	}
+}
+
+7031 = {	#Tyarnak (b_tyarnak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7032 = {	#Bashrak (b_bashrak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Marnesk (c_marnesk)
+
+7033 = {	#Marnesk (b_marnesk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_vinaleem
+	}
+	6900.1.1 = {
+		culture = tyari
+	}
+	7232.1.1 = {
+		holding = tribal_holding
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7034 = {	#Akhesra (b_akhesra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7035 = {	#Rynvos (b_rynvos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dûnris (c_dunris)
+
+7036 = {	#Dûnris (b_dunris)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				hill_forts_02
+				pastures_02
+			}
+	}
+	6800.1.1 = {
+		religion = faith_vinaleem
+	}
+	6900.1.1 = {
+		culture = tyari
+	}
+	7232.1.1 = {
+		holding = tribal_holding
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_vinaleem
+	}
+	8500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+}
+
+7037 = {	#Syrmor (b_syrmor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7038 = {	#Kîlrash (b_kilrash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Morûn (c_morun)
+
+7039 = {	#Morûn (b_morun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				outposts_02
+			}
+	}
+	6900.1.1 = {
+		culture = ayten
+	}
+	7500.1.1 = {
+		culture = tyari
+		religion = faith_yom
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				watchtowers_03
+				outposts_04
+			}
+	}
+}
+
+7040 = {	#Jalthar (b_jalthar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = masra
+		religion = faith_mirsaya
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				temple_02
+				monastic_schools_04
+			}
+	}
+}
+
+7041 = {	#Karnys (b_karnys)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7042 = {	#Aldrath (b_aldrath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Chennacatt (k_chennacatt)
+###	Sîlvesa (d_silvesa)
+##	Tartaust (c_tartaust)
+
+7043 = {	#Tartaust (b_tartaust)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	2500.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = wonder_tartaust
+		special_building = wonder_tartaust
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_04
+				farm_estates_04
+			}
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+}
+
+7044 = {	#Morkal (b_morkal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+}
+
+7045 = {	#Vêndrak (b_vendrak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7046 = {	#Zeldra (b_zeldra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Fhûl (c_fhul)
+
+7047 = {	#Fhûl (b_fhul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_02
+				hill_forts_04
+				slave_mines_04
+			}
+	}
+	7243.1.1 = {
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				slave_mines_02
+			}
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+	8214.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+	}
+}
+
+7048 = {	#Rynark (b_rynark)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+	7243.1.1 = {
+		holding = none
+	}
+}
+
+7049 = {	#Chêsmar (b_chesmar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+	7243.1.1 = {
+		holding = none
+	}
+}
+
+
+##	Kelen (c_kelen)
+
+7051 = {	#Kelen (b_kelen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_02
+				watchtowers_04
+				pastures_04
+			}
+	}
+	7232.1.1 = {
+		holding = tribal_holding
+	}
+	7483.1.1 = {
+		culture = chennacatti
+		holding = castle_holding
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_01
+				watchtowers_02
+				outposts_02
+			}
+	}
+	8450.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7052 = {	#Yûlmar (b_yulmar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = city_holding
+		buildings = {
+				city_01
+				peat_quarries_02
+			}
+	}
+}
+
+7053 = {	#Kêntros (b_kentros)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Arnkest (c_arnkest)
+
+7054 = {	#Arnkest (b_arnkest)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = castle_holding
+		buildings = {
+				castle_02
+				watchtowers_04
+				pastures_04
+			}
+	}
+	7243.1.1 = {
+		holding = tribal_holding
+	}
+	8435.1.1 = {
+		culture = nafarati
+		religion = faith_indur
+	}
+	8515.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+	}
+}
+
+7055 = {	#Syûm (b_syum)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+		holding = city_holding
+		buildings = {
+				city_01
+				pastures_02
+			}
+	}
+	7243.1.1 = {
+		holding = none
+	}
+}
+
+7056 = {	#Gralvash (b_gralvash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7057 = {	#Dalasrî (b_dalasri)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = rukhashai
+		religion = volcano_cult
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+	7243.1.1 = {
+		holding = none
+	}
+}
+
+##	Delkar (c_delkar)
+
+7058 = {	#Delkar (b_delkar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_02
+				watchtowers_04
+				pastures_04
+			}
+	}
+	6600.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+	}
+	7232.1.1 = {
+		holding = tribal_holding
+	}
+	7483.1.1 = {
+		culture = chennacatti
+		holding = castle_holding
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_01
+				watchtowers_02
+				outposts_02
+			}
+	}
+	8214.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+	}
+	8450.1.1 = {
+		culture = chennacatti
+		religion = faith_lalit
+	}
+}
+
+7059 = {	#Kharak (b_kharak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = city_holding
+		buildings = {
+				city_01
+				peat_quarries_02
+			}
+	}
+}
+
+7060 = {	#Tilarn (b_tilarn)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7061 = {	#Evynra (b_evynra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Delritha (d_delritha)
+##	Jûnrik (c_junrik)
+
+7062 = {	#Jûnrik (b_junrik)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				market_villages_02
+			}
+	}
+	8450.1.1 = {
+		culture = nafarati
+		religion = faith_indur
+	}
+}
+
+7063 = {	#Karnoth (b_karnoth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7064 = {	#Rûldan (b_ruldan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bashriska (c_bashriska)
+
+7065 = {	#Bashriska (b_bashriska)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+	6582.12.12 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				tribe_01
+				longhouses_02
+				war_camps_01
+			}
+	}
+	8450.1.1 = {
+		culture = nafarati
+		religion = faith_indur
+	}
+}
+
+7066 = {	#Sarnîth (b_sarnith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7067 = {	#Mandros (b_mandros)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Morûneth (c_moruneth)
+
+7070 = {	#Morûneth (b_moruneth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+	6582.12.12 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = { tribe_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				tribe_01
+				market_villages_01
+				war_camps_01
+			}
+	}
+	8450.1.1 = {
+		culture = nafarati
+		religion = faith_indur
+	}
+}
+
+7068 = {	#Selrith (b_selrith)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7069 = {	#Tartaul (b_tartaul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7071 = {	#Kryvan (b_kryvan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Jûnvar (c_junvar)
+
+7072 = {	#Jûnvar (b_junvar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				market_villages_02
+			}
+	}
+	8450.1.1 = {
+		culture = nafarati
+		religion = faith_indur
+	}
+}
+
+7073 = {	#Dûnask (b_dunask)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Arnel (c_arnel)
+
+7074 = {	#Arnel (b_arnel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bulgan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_02
+				war_camps_01
+			}
+	}
+}
+
+7075 = {	#Rhávak (b_rhavak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Sola (d_sola)
+##	Selena (c_selena)
+
+7076 = {	#Baud Selen (b_baud_selen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+	}
+	4500.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = { castle_01 }
+		special_building_slot = selena_mud_masons_01
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				peat_quarries_02
+			}
+	}
+	6683.1.1 = {
+		religion = faith_shyra
+	}
+	7000.1.1 = {
+		religion = faith_lalit
+	}
+	7483.1.1 = {
+		culture = chennacatti
+		special_building = selena_mud_masons_01
+	}
+	8178.1.1 = {
+		buildings = {
+				castle_02
+				curtain_walls_03
+				peat_quarries_04
+			}
+	}
+	8450.1.1 = {
+		religion = faith_vinaleem
+	}
+}
+
+7077 = {	#Karnûl (b_karnul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = city_holding
+		buildings = {
+				city_01
+				outposts_02
+			}
+	}
+	8178.1.1 = {
+		buildings = {
+				city_02
+				outposts_04
+			}
+	}
+}
+
+7078 = {	#Eveselen (b_eveselen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7079 = {	#Marîs (b_maris)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Aylra (c_aylra)
+
+7080 = {	#Tûr Aylra (b_tur_aylra)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		flooded_lands
+		dense_growth
+	}
+	6533.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = { castle_01 }
+	}
+	6583.1.1 = {
+		buildings = {
+				castle_01
+				curtain_walls_02
+				peat_quarries_02
+			}
+	}
+	7000.1.1 = {
+		religion = faith_lalit
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+	8450.1.1 = {
+		religion = faith_vinaleem
+	}
+}
+
+7081 = {	#Bîlsa (b_bilsa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7082 = {	#Aldûn (b_aldun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kharvan (c_kharvan)
+
+7083 = {	#Kharvan (b_kharvan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_01
+				curtain_walls_01
+				military_camps_02
+			}
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+	8450.1.1 = {
+		religion = faith_vinaleem
+	}
+}
+
+7084 = {	#Maldesk (b_maldesk)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7085 = {	#Sarûld (b_saruld)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7086 = {	#Ivrash (b_ivrash)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kînthar (c_kinthar)
+
+7087 = {	#Kînthar (b_kinthar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				pastures_02
+			}
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+	8450.1.1 = {
+		religion = faith_vinaleem
+	}
+}
+
+7088 = {	#Arnmavi (b_arnmavi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7089 = {	#Drôsar (b_drosar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sîvren (c_sivren)
+
+7090 = {	#Sîvren (b_sivren)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = castle_holding
+		buildings = {
+				castle_01
+				watchtowers_02
+				pastures_02
+			}
+	}
+	7483.1.1 = {
+		culture = chennacatti
+	}
+	8500.1.1 = {
+		religion = faith_vinaleem
+	}
+	8530.1.20 = {
+		holding = tribal_holding
+	}
+}
+
+7091 = {	#Sirenth (b_sirenth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+	6583.1.1 = {
+		culture = chennacatti
+		religion = faith_sirayn_garauda
+		holding = church_holding
+		buildings = {
+				temple_01
+				monastic_schools_02
+			}
+	}
+}
+
+7092 = {	#Tûl Akhar (b_tul_akhar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Pôwa (k_poa)
+###	Ne Tava (d_ne_tava)
+##	Tûl Pôwac (c_tul_poac)
+
+7093 = {	#Tûl Pôwac (b_tul_poac)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				market_villages_02
+			}
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7094 = {	#Dhrûm (b_dhrum)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7095 = {	#Évar (b_evar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7096 = {	#Tóris (b_toris)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Solîn (c_solin)
+
+7097 = {	#Solîn (b_solin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				war_camps_02
+			}
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7098 = {	#Zarôn (b_zaron)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7099 = {	#Kúbal (b_kubal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Amóth (c_amoth)
+
+7100 = {	#Amóth (b_amoth)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_01
+				longhouses_02
+			}
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7101 = {	#Rénis (b_renis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Vélen (c_velen)
+
+7102 = {	#Vélen (b_velen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_02
+				war_camps_01
+			}
+	}
+	6800.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7103 = {	#Barzatholen (b_barzatholen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Evepóa (c_evepoa)
+
+7104 = {	#Evepóa (b_evepoa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				market_villages_02
+			}
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7105 = {	#Thêlin Dhramór (b_thelin_dhramor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7106 = {	#Bánel (b_banel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Erim Pôwa (d_erim_poa)
+##	Barzain (c_barzain)
+
+7107 = {	#Tarnet Barzain (b_tarnet_barzain)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	2500.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = { tribe_01 }
+		special_building_slot = wonder_tarnet_barzain
+		special_building = wonder_tarnet_barzain
+	}
+	6583.1.1 = {
+		buildings = {
+				tribe_02
+				palisades_02
+				market_villages_02
+			}
+	}
+	6683.1.1 = {
+		religion = faith_shyra
+	}
+	7000.1.1 = {
+		religion = faith_lalit
+		culture = poan
+	}
+}
+
+7108 = {	#Mérel (b_merel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7109 = {	#Thelôr (b_thelor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7110 = {	#Úmen (b_umen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Bampoá (c_bampoa)
+
+7111 = {	#Bampoá (b_bampoa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				market_villages_02
+			}
+	}
+	7000.1.1 = {
+		religion = faith_lalit
+		culture = poan
+	}
+}
+
+7112 = {	#Nétenvelis (b_netenvelis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+7113 = {	#Nêrelain (b_nerelain)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Pélis (c_pelis)
+
+7114 = {	#Pélis (b_pelis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				market_villages_01
+				war_camps_02
+			}
+	}
+	7000.1.1 = {
+		culture = poan
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7115 = {	#Bámur (b_bamur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dhálen (c_dhalen)
+
+7116 = {	#Dhálen (b_dhalen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = bausairin
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_02
+				war_camps_01
+			}
+	}
+	7000.1.1 = {
+		culture = poan
+	}
+	8200.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+7117 = {	#Tolûr (b_tolur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Ne Sargoá (d_ne_sargoa)
+##	Sargóa (c_sargoa)
+
+2992 = {	#Sargóa (b_sargoa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_01
+			}
+	}
+	6683.1.1 = {
+		religion = faith_shyra
+	}
+}
+
+2993 = {	#Pósen (b_posen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2994 = {	#Solamur (b_solamur)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2995 = {	#Gholemis (b_gholemis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nólis (c_nolis)
+
+2974 = {	#Nólis (b_nolis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_shyra
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				longhouses_02
+			}
+	}
+}
+
+2976 = {	#Amôr (b_amor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Várin (c_varin)
+
+2980 = {	#Várin (b_varin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				longhouses_01
+			}
+	}
+	6683.1.1 = {
+		religion = faith_shyra
+	}
+}
+
+2981 = {	#Tánel (b_tanel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Órath (c_orath)
+
+2977 = {	#Órath (b_orath)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_01
+			}
+	}
+}
+
+2982 = {	#Vémen (b_vemen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2983 = {	#Télan (b_telan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##		Fejaraz (c_fejaraz)
+
+2996 = { #Beghom (b_beghom)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				longhouses_02
+			}
+	}
+	8450.1.1 = {
+		religion = faith_shyra
+	}
+}
+
+2997 = { #Bozhataj (b_bozhataj)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Nafar Pôwan (d_nafar_poan)
+##	Jhalûn (c_jhalun)
+
+2949 = {	#Jhalûn (b_jhalun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_02
+				palisades_02
+				war_camps_02
+			}
+	}
+	8450.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+2950 = {	#Pólaris (b_polaris)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+2952 = {	#Dhrális (b_dhralis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Póthar (c_pothar)
+
+3006 = {	#Póthar (b_pothar)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_02
+				longhouses_01
+			}
+	}
+}
+
+3007 = {	#Ghólen (b_gholen)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tarpóa (c_tarpoa)
+
+2818 = {	#Tarpóa (b_tarpoa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				war_camps_01
+				longhouses_01
+			}
+	}
+	8450.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+3005 = {	#Élun (b_elun)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Póvan (c_povan)
+
+1244 = {	#Póvan (b_povan)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+	6583.1.1 = {
+		culture = poan
+		religion = faith_sirayn_garauda
+		holding = tribal_holding
+		buildings = {
+				tribe_01
+				palisades_01
+				war_camps_02
+			}
+	}
+	8450.1.1 = {
+		religion = faith_lalit
+	}
+}
+
+2954 = {	#Nêrel (b_nerel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+

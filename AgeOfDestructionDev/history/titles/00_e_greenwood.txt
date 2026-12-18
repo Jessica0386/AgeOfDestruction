@@ -1,0 +1,2848 @@
+﻿#### The Empire of the Greenwood
+#### e_greenwood
+
+e_greenwood = {
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+	}
+	5526.1.11 = { # Oropher is slain at the Last Alliance, the Elves of Greenwood fully retreat north. Any authority south of the Mountains of Mirkwood is lost
+		holder = 0
+	}
+}
+
+### Kingdom of Lasgalen
+### k_lasgalen
+k_lasgalen = {
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+	}
+	5526.1.11 = { # Oropher is slain at the Last Alliance
+		holder = lineoforopher3 # Thranduil
+	}
+}
+
+## Duchy of Aradhrynd
+## d_aradhrynd
+d_aradhrynd = {
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher3 # Thranduil
+	}
+}
+
+c_aradhrynd = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher3 # Thranduil
+		change_development_level = 20
+	}
+}
+
+c_cerin_arhendhiril = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher3 # Thranduil
+		change_development_level = 7
+	}
+}
+
+c_celon_glossgond = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = {
+		holder = lineofgalmir
+		liege = k_lasgalen
+		change_development_level = 5
+	}
+}
+
+c_car_rusc = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher5 # Ilmarien
+		liege = k_lasgalen
+		change_development_level = 5
+	}
+}
+
+c_tirduin = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher5 # Ilmarien
+		change_development_level = 4
+	}
+}
+
+c_neldoreth = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher3 # Thranduil
+		change_development_level = 6
+	}
+
+	8200.1.11 = {
+		holder = lineofnoriel
+		liege = k_lasgalen
+	}
+}
+
+c_arodsenn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6583.1.11 = { # Thranduil erects his halls in Northeast Greenwood
+		holder = lineoforopher3 # Thranduil
+		change_development_level = 7
+	}
+}
+
+## Duchy of Taurduin
+d_taurduin = {
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+	}
+	5526.1.11 = { # Oropher is slain at the Last Alliance
+		holder = lineoforopher3 # Thranduil
+	}
+}
+
+c_haudh_en_aiganaur = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2225.1.11 = { # Taurion ascends to prominence among the North-Eastern Silvan of the Great Wood
+		holder = lineoftaurion1 # Taurion
+		change_development_level = 8
+	}
+	2779.1.11 = { # Taurion is one of the strongest voices for accepting Oropher's kingship. Rises to become one of Oropher's key councilors
+		liege = k_lasgalen
+	}
+	5528.1.11 = { # In the wake of the loss of Oropher, Indossa decides to cease his nomadic lifestyle throughout Greenwood to aid the bereaved Thranduil — Taurion gives up this county so he can be close to Thranduil
+		holder = lineofindossa1 # Indossa
+	}
+}
+
+c_tham_aeldir = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	4547.12.33 = { # Migration into the North-west expands, and the Elves answering to Taurion expand across the enchanted river
+		holder = lineoftaurion1 # Taurion
+		liege = k_lasgalen
+		change_development_level = 5
+	}
+}
+
+c_tham_taerdol = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5528.1.11 = { # In the wake of the loss of Oropher, Indossa decides to cease his nomadic lifestyle throughout Greenwood to aid the bereaved Thranduil — Taurion gives up this county so he can be close to Thranduil
+		holder = lineofindossa1 # Indossa
+		liege = k_lasgalen
+		change_development_level = 3
+	}
+	8222.1.11 = { # Lethuin takes up command of the eastern borders
+		holder = lineofferen3 # Lethuin
+		liege = d_taur_nu_fuin # Intentionally Legolas' vassal
+	}
+	8552.4.66 = { # Dol Guldur falls, Tauriel takes up permanant command of the southern border, western border-guard made independent
+		liege = k_lasgalen
+	}
+}
+
+c_torech_emel = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5528.1.11 = { # In the wake of the loss of Oropher, Indossa decides to cease his nomadic lifestyle throughout Greenwood to aid the bereaved Thranduil
+		holder = lineofindossa1 # Indossa
+		change_development_level = 4
+	}
+}
+
+## Duchy of Taur-nu-fuin
+d_taur_nu_fuin = {
+	8222.1.11 = { # Legolas takes up command of the southern border
+		holder = lineoforopher6 # Legolas
+		liege = k_lasgalen
+	}
+	8551.10.11 = { # Legolas sets off to Rivendell, leaving Tauriel in charge of the southern border
+		holder = lineoftaurion5 # Tauriel
+	}
+	8552.4.66 = { # Dol Guldur falls, Tauriel takes up permanant command of the southern border, united border command dissolved
+		holder = 0
+	}
+}
+
+c_caras_tilion = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	4547.12.33 = {
+		change_development_level = 6
+	}
+	5526.1.11 = { # Oropher is slain at the Last Alliance
+		holder = lineoforopher3 # Thranduil
+	}
+	6583.1.11 = { # Thranduil relocates the capital Northeast, leaving Taurion in control
+		holder = lineoftaurion1 # Taurion
+		change_development_level = 4
+	}
+	8222.1.11 = { # Tauriel takes up command of the eastern border under Legolas
+		holder = lineoftaurion5 # Tauriel
+		liege = d_taur_nu_fuin
+	}
+	8552.4.66 = { # Dol Guldur falls, eastern border militarization lowers
+		holder = lineoftaurion1 # Taurion
+		liege = k_lasgalen
+	}
+}
+
+c_esglador = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	4547.12.33 = {
+		change_development_level = 6
+	}
+	5526.1.11 = { # Oropher is slain at the Last Alliance
+		holder = lineoforopher3 # Thranduil
+		liege = k_lasgalen
+	}
+	5535.1.11 = { # Granted for saving Thranduil's life in the battle of Morannon
+		holder = lineofcamrandir # Camrandir
+	}
+	6583.1.11 = { # Thranduil relocates the capital Northeast, leading to people leaving this area
+		change_development_level = 4
+	}
+}
+
+c_orod_men = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # Belechir supported *a* Kingship, but not specifically Orophers. Nonetheless, Oropher took him into good council on military matters
+		holder = lineofbelechir1 # Belechir
+		liege = k_lasgalen
+		change_development_level = 3
+	}
+	5526.1.11 = { # Inherited after the death of her father in the Battle of Dagorlad
+		holder = lineofbelechir3 # Celebel
+	}
+	8222.1.11 = { # Legolas takes up command of the southern border (Celebel intentionally not his vassal)
+		holder = lineoforopher6 #Legolas
+	}
+	8551.10.11 = { # Legolas sets off to Rivendell, leaving Tauriel in charge of the southern border
+		holder = lineoftaurion5 # Tauriel
+	}
+	8552.4.66 = { # Dol Guldur falls, southern border post is shifted south
+		holder = lineofbelechir3 # Celebel
+	}
+}
+
+c_orod_annon = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6800.3.2424 = {
+		holder = linebalgrukh1
+		change_development_level = 5
+		government = orcish_government
+	}
+	6843.5.1515 = { # Angmar Start Date Ruler
+		holder = linebalgrukh3
+	}
+	6896.5.1515 = {
+		holder = linebalgrukh5
+	}
+	8229.5.22 = { #The elves under Legolas push back the Orcs for a time
+		holder = lineoforopher6 #Legolas
+		government = elven_government
+		change_development_level = 3
+	}
+	8322.4.11 = { #Satisfied with their success, the elves retreat to their outposts up north
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8475.4.1616 = { # Mirkwood Mountain orcs slowly creep back in, Shebrog, Bodyguard of Bolg, flees Battle of the Five Armies to Mirkwood and subdues local orcs
+		holder = lineukorg3
+		government = orcish_government
+		change_development_level = 4
+	}
+	8519.11.1212 = {
+		holder = lineukorg5
+	}
+	8552.4.66 = { # Dol Guldur falls, Tauriel takes up permanant command of the southern border, southern border post is shifted south
+		holder = lineoftaurion5 # Tauriel
+		government = elven_government
+		liege = k_lasgalen
+		change_development_level = 3
+	}
+}
+
+c_nan_gulduin = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # Belechir supported *a* Kingship, but not specifically Orophers. Nonetheless, Oropher took him into good council on military matters
+		holder = lineofbelechir1 # Belechir
+		liege = k_lasgalen
+		change_development_level = 3
+	}
+	5526.1.11 = { # Inherited after the death of her father in the Battle of Dagorlad
+		holder = lineofbelechir3 # Celebel
+	}
+}
+
+## Duchy of Emyn-i-Firith
+#d_emyn_i_firith = { } # While incorporated to Oropher's kingdom, is not granted to anyone. The north is only lightly settled in the early Second Age.
+
+c_amarthrynd = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2500.1.11 = {
+		holder = lineoforopher1 # Oropher
+		change_development_level = 12
+		government = elven_government
+	}
+	6422.1.11 = { #Abandoned due to the darkening of Mirkwood
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8000.1.11 = { #Orcs spread during the Rise of Dol Guldur
+		change_development_level = 5
+		government = orcish_government
+	}
+	8150.4.1111 = {
+		holder = lineshirfik1 #Gorduf
+	}
+	8193.5.88 = {
+		holder = lineshirfik3 #Gazdush
+	}
+	8250.10.22 = {
+		holder = lineshirfik8 #Gorlu_u_n
+	}
+	8251.4.1818 = { #Long winter start date ruler
+		holder = lineshirfik10 #Mauduf
+	}
+	8400.1.11 = { #Ruins are reclaimed by the forest
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_edhelmen = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_eryn_ivann = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_linnathon = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_forbardh = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_elenfen = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+c_mornrad = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6422.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8000.1.11 = { #Orcs spread during the Rise of Dol Guldur
+		change_development_level = 5
+		government = orcish_government
+	}
+	8150.4.1111 = {
+		holder = lineshirfik1 #Gorduf
+	}
+	8193.5.88 = {
+		holder = lineshirfik3 #Gazdush
+	}
+	8250.10.22 = {
+		holder = lineshirfik8 #Gorlu_u_n
+	}
+	8251.4.1818 = { #Long winter start date ruler
+		holder = lineshirfik10 #Mauduf
+	}
+	8400.1.11 = { #Ruins are reclaimed by the forest
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+## Duchy of Nivrim
+## d_nivrim
+
+d_nivrim = {
+	6865.2.1717 = { # Gargath rulers rise to modest prominence
+		holder = lineiltish7
+	}
+	6881.3.1919 = { # Angmar Start date ruler
+		holder = lineiltish9
+	}
+	6921.11.1616 = {
+		holder = lineiltish12
+	}
+	7244.2.22 = {
+		holder = 0
+	}
+	8450.1.11 = {
+		holder = lineofgudamar1 #Thalton
+	}
+	8490.5.2424 = {# Independent Woodmen of the Gudamari tribe
+		holder = lineofgudamar3 #Gatano
+	}
+	8550.2.1111 = {
+		holder = lineofgudamar5 #Gaton
+	}
+	8552.4.66 = {
+		liege = k_anduin_vale
+	}
+	8586.1.1919 = {
+		holder = lineofgudamar8 #Guttier
+	}
+	8610.2.2222 = {
+		holder = lineofgudamar11 #Frideger
+	}
+	8643.12.1818 = {
+		holder = lineofgudamar13 #Matheo
+	}
+	8670.12.1313 = {
+		holder = lineofgudamar15 #Arias
+	}
+}
+
+c_girchirion = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6719.4.88 = { # Gargath tribes migrate to the western eaves of the Greenwood
+		holder = lineiltish1
+		government = tribal_government
+		change_development_level = 5
+	}
+	6788.9.2424 = {
+		holder = lineiltish3
+	}
+	6824.3.11 = {
+		holder = lineiltish5
+	}
+	6865.2.1717 = {
+		holder = lineiltish7
+	}
+	6881.3.1919 = { # Angmar Start date ruler
+		holder = lineiltish9
+	}
+	6921.11.1616 = {
+		holder = lineiltish12
+	}
+	7400.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8450.1.11 = {
+		holder = lineofgudamar1 #Thalton
+	}
+	8490.5.2424 = {# Independent Woodmen of the Gudamari tribe
+		holder = lineofgudamar3 #Gatano
+		change_development_level = 3
+	}
+	8550.2.1111 = {
+		holder = lineofgudamar5 #Gaton
+	}
+	8586.1.1919 = {
+		holder = lineofgudamar8 #Guttier
+	}
+	8610.2.2222 = {
+		holder = lineofgudamar11 #Frideger
+	}
+	8643.12.1818 = {
+		holder = lineofgudamar13 #Matheo
+	}
+	8670.12.1313 = {
+		holder = lineofgudamar15 #Arias
+	}
+}
+
+c_beraland = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6788.9.2424 = {
+		holder = lineiltish3
+		government = tribal_government
+		change_development_level = 4
+	}
+	6824.3.11 = {
+		holder = lineiltish5
+	}
+	6865.2.1717 = {
+		holder = lineiltish7
+	}
+	6881.3.1919 = { # Angmar Start date ruler
+		holder = lineiltish9
+	}
+	6921.11.1616 = {
+		holder = lineiltish12
+	}
+	8150.12.1313 = {
+		holder = lineherning1 #Dieraglir
+	}
+	8233.6.2323 = {
+		holder = lineherning3 #Sigiswulf
+	}
+	8243.8.2222 = {
+		holder = lineherning5 #Sigiswulf
+	}
+	8248.6.2121 = { #Long Winter start date ruler
+		holder = lineherning7 #Dudannis
+	}
+	8321.12.2727 = {
+		holder = lineherning9 #Gunderic
+	}
+	8450.1.11 = {
+		holder = lineofgudamar1 #Thalton
+	}
+	8490.5.2424 = {# Independent Woodmen of the Gudamari tribe
+		holder = lineofgudamar3 #Gatano
+		change_development_level = 4
+	}
+	8550.2.1111 = {
+		holder = lineofgudamar5 #Gaton
+	}
+	8586.1.1919 = {
+		holder = lineofgudamar8 #Guttier
+	}
+	8610.2.2222 = {
+		holder = lineofgudamar11 #Frideger
+	}
+	8643.12.1818 = {
+		holder = lineofgudamar13 #Matheo
+	}
+	8670.12.1313 = {
+		holder = lineofgudamar15 #Arias
+	}
+}
+
+c_gudmarhalle = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6756.7.44 = {
+		holder = lineakshir1
+	}
+	6820.10.55 = {
+		holder = lineakshir3
+	}
+	6849.9.11 = {
+		holder = lineakshir5
+	}
+	6880.8.99 = { # Angmar Start Date ruler
+		holder = lineakshir7
+		change_development_level = 4
+	}
+	6915.5.2828 = {
+		holder = lineakshir9
+	}
+	6949.8.2121 = {
+		holder = lineakshir11
+	}
+	8150.12.1313 = {
+		holder = lineherning1 #Dieraglir
+		change_development_level = 3
+	}
+	8233.6.2323 = {
+		holder = lineherning3 #Sigiswulf
+	}
+	8243.8.2222 = {
+		holder = lineherning5 #Sigiswulf
+	}
+	8248.6.2121 = { #Long Winter start date ruler
+		holder = lineherning7 #Dudannis
+	}
+	8321.12.2727 = {
+		holder = lineherning9 #Gunderic
+	}
+	8480.1.11 = {
+		holder = lineofbeorn1 # Beorn
+		change_development_level = 5
+	}
+	8525.3.1515 = {
+		holder = lineofbeorn2 # Grimbeorn
+	}
+	8552.4.66 = {
+		holder = lineofgudamar5 #Gaton
+	}
+	8586.1.1919 = {
+		holder = lineofgudamar8 #Guttier
+	}
+	8610.2.2222 = {
+		holder = lineofgudamar11 #Frideger
+	}
+	8643.12.1818 = {
+		holder = lineofgudamar13 #Matheo
+	}
+	8670.12.1313 = {
+		holder = lineofgudamar15 #Arias
+	}
+}
+
+
+### Angáladh
+### k_angaladh
+
+k_angaladh = {
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	5591.1.11 = {
+		holder = 0
+	}
+}
+
+## Duchy of Dundaedelu
+## d_dundaedelu
+
+d_dundaedelu = {
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	5591.1.11 = {
+		holder = 0
+	}
+
+	8150.4.1616 = {
+		holder = linefroderik1 #Bain
+	}
+	8231.10.2424 = {
+		holder = linefroderik3 #Gustadolph
+	}
+	8258.11.2323 = { #Long Winter Start Date Ruler
+		holder = linefroderik5 #Delling
+	}
+	8300.12.44 = {
+		holder = linefroderik7 #Wuilaric
+	}
+	8321.4.1515 = {
+		holder = linefroderik9 #Marhold
+	}
+	8355.6.2626 = {
+		holder = 0
+	}
+	8552.4.66 = {
+		holder = lineofolphang14 #Gesalecho
+		liege = k_anduin_vale
+	}
+	8573.11.1515 = {
+		holder = lineofolphang15 #Olphabeorn
+	}
+	8607.12.1313 = {
+		holder = lineofolphang22 #Beorhtnoth
+	}
+	8633.1.2626 = {
+		holder = lineofolphang24 #Erwigio
+	}
+	8635.3.2020 = {
+		holder = lineofolphang26 #Alaric
+	}
+	8661.6.66 = {
+		holder = lineofolphang28 #Nunno
+	}
+}
+
+c_taurongobel = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6688.3.2525 = {
+		holder = lineevorik1 #Gangleren
+	}
+	6765.8.2727 = {
+		holder = lineevorik3 #Breor
+	}
+	6793.7.77 = {
+		holder = lineevorik5 #Thiudakind
+	}
+	6835.3.1515 = {
+		holder = lineevorik7 #Freagar
+	}
+	6860.12.1313 = { # Angmar Start Date Ruler
+		holder = lineevorik9 #Irkenwin
+		change_development_level = 5
+	}
+	6899.6.33 = {
+		holder = lineevorik13 #Swain
+	}
+	8150.4.1616 = {
+		holder = linefroderik1 #Bain
+		change_development_level = 5
+	}
+	8231.10.2424 = {
+		holder = linefroderik3 #Gustadolph
+	}
+	8258.11.2323 = { #Long Winter Start Date Ruler
+		holder = linefroderik5 #Delling
+	}
+	8300.12.44 = {
+		holder = linefroderik7 #Wuilaric
+	}
+	8321.4.1515 = {
+		holder = linefroderik9 #Marhold
+	}
+	8530.3.1414 = {
+		holder = lineofolphang14 #Gesalecho
+		liege = d_carrock_vale
+		change_development_level = 8
+	}
+	8573.11.1515 = {
+		holder = lineofolphang15 #Olphabeorn
+	}
+	8607.12.1313 = {
+		holder = lineofolphang22 #Beorhtnoth
+	}
+	8633.1.2626 = {
+		holder = lineofolphang24 #Erwigio
+	}
+	8635.3.2020 = {
+		holder = lineofolphang26 #Alaric
+	}
+	8661.6.66 = {
+		holder = lineofolphang28 #Nunno
+	}
+}
+
+c_dunmen_i_naugrim = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6765.8.2727 = {
+		holder = lineevorik3 #Breor
+	}
+	6793.7.77 = {
+		holder = lineevorik5 #Thiudakind
+	}
+	6835.3.1515 = {
+		holder = lineevorik7 #Freagar
+	}
+	6860.12.1313 = { # Angmar Start Date Ruler
+		holder = lineevorik9 #Irkenwin
+		change_development_level = 5
+	}
+	6899.6.33 = {
+		holder = lineevorik13 #Swain
+	}
+	8000.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8530.3.1515 = {
+		holder = lineofolphang14 #Gesalecho
+		government = tribal_government
+		liege = d_carrock_vale
+		change_development_level = 6
+	}
+	8573.11.1515 = {
+		holder = lineofolphang15 #Olphabeorn
+	}
+	8607.12.1313 = {
+		holder = lineofolphang22 #Beorhtnoth
+	}
+	8633.1.2626 = {
+		holder = lineofolphang24 #Erwigio
+	}
+	8635.3.2020 = {
+		holder = lineofolphang26 #Alaric
+	}
+	8661.6.66 = {
+		holder = lineofolphang28 #Nunno
+	}
+}
+
+c_tauronrad = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6741.8.1010 = {# Some of the Gargath passing through the greenwood settle along its western eaves
+		holder = linemaroz1
+		government = tribal_government
+		change_development_level = 5
+	}
+	6812.1.2626 = {
+		holder = linemaroz3
+	}
+	6862.9.2525 = {
+		holder = linemaroz5
+	}
+	6864.1.1616 = { # Angmar Start Date Ruler
+		holder = linemaroz7
+	}
+	6932.8.2020 = {
+		holder = linemaroz10
+	}
+	6962.2.1010 = {
+		holder = linemaroz13
+	}
+	7500.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8530.3.1515 = {
+		holder = lineofolphang14 #Gesalecho
+		government = tribal_government
+		liege = d_carrock_vale
+		change_development_level = 4
+	}
+	8573.11.1515 = {
+		holder = lineofolphang15 #Olphabeorn
+	}
+	8607.12.1313 = {
+		holder = lineofolphang22 #Beorhtnoth
+	}
+	8633.1.2626 = {
+		holder = lineofolphang24 #Erwigio
+	}
+	8635.3.2020 = {
+		holder = lineofolphang26 #Alaric
+	}
+	8661.6.66 = {
+		holder = lineofolphang28 #Nunno
+	}
+}
+
+c_talan_pengron = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6862.9.2525 = { # Some of the Gargath passing through the greenwood settle along its western eaves
+		holder = linemaroz5
+		government = tribal_government
+		change_development_level = 4
+	}
+	6864.1.1616 = { # Angmar Start Date Ruler
+		holder = linemaroz7
+	}
+	6932.8.2020 = {
+		holder = linemaroz10
+	}
+	6962.2.1010 = {
+		holder = linemaroz13
+	}
+	8150.12.11 = {
+		holder = linegerwig1 #Theoren
+	}
+	8229.12.2020 = {
+		holder = linegerwig3 #Hengon
+	}
+	8275.6.44 = {
+		holder = linegerwig5 #Brathalwin
+	}
+	8285.3.1919 = { #Long Winter Start Date ruler
+		holder = linegerwig7 #Athalhere
+	}
+	8314.1.11 = {
+		holder = linegerwig9 #Brander
+	}
+	8351.8.1919 = {
+		holder = linegerwig11 #Euric
+	}
+	8530.3.1515 = {
+		holder = lineofolphang14 #Gesalecho
+		liege = d_carrock_vale
+		change_development_level = 4
+	}
+	8573.11.1515 = {
+		holder = lineofolphang15 #Olphabeorn
+	}
+	8607.12.1313 = {
+		holder = lineofolphang22 #Beorhtnoth
+	}
+	8633.1.2626 = {
+		holder = lineofolphang24 #Erwigio
+	}
+	8635.3.2020 = {
+		holder = lineofolphang26 #Alaric
+	}
+	8661.6.66 = {
+		holder = lineofolphang28 #Nunno
+	}
+}
+
+c_cor_tauraglor = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6695.5.1010 = {
+		holder = lineerivald1
+		government = tribal_government
+		change_development_level = 4
+	}
+	6765.10.2121 = {
+		holder = lineerivald3 #Delling
+	}
+	6810.5.1212 = {
+		holder = lineerivald5 #Thiudakind
+	}
+	6835.12.1010 = { # Angmar Start Date Ruler
+		holder = lineerivald9 #Chararic
+	}
+	6905.6.99 = {
+		holder = lineerivald13 #Sigismund
+	}
+	8150.4.1616 = {
+		holder = linefroderik1 #Bain
+		change_development_level = 4
+	}
+	8231.10.2424 = {
+		holder = linefroderik3 #Gustadolph
+	}
+	8258.11.2323 = { #Long Winter Start Date Ruler
+		holder = linefroderik5 #Delling
+	}
+	8300.12.44 = {
+		holder = linefroderik7 #Wuilaric
+	}
+	8321.4.1515 = {
+		holder = linefroderik9 #Marhold
+	}
+
+	8435.6.22 = {
+		holder = lineofsairthiuda1 #Diagero
+		government = tribal_government
+	}
+	8486.2.2525 = {
+		holder = lineofsairthiuda4 #Diasto
+	}
+	8505.11.1313 = {
+		holder = lineofsairthiuda6 #Diagero
+	}
+	8530.3.1515 = {
+		holder = lineofsairthiuda8 #Dalecho
+		liege = d_gwath_anglennol
+		change_development_level = 6
+	}
+	8537.4.1919 = {
+		holder = lineofsairthiuda17 #Euricho
+		liege = d_carrock_vale
+	}
+	8559.8.2626 = {
+		holder = lineofsairthiuda19 #Theodemiro
+	}
+	8607.3.1919 = {
+		holder = lineofsairthiuda46 #Ambroz
+	}
+	8609.3.2828 = {
+		holder = lineofsairthiuda48 #Witiza
+	}
+	8648.1.1818 = {
+		holder = lineofsairthiuda51 #Geila
+	}
+}
+
+## Duchy of Angaladh Rhunen
+## d_angaladh_rhunen
+
+d_angaladh_rhunen = { # Waldandings
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	5591.1.11 = {
+		holder = 0
+	}
+	8388.10.1212 = {
+		holder = lineofwaldan1 #Waldan
+		government = tribal_government
+	}
+	8422.12.2626 = {
+		holder = lineofwaldan2 #Wimarano
+	}
+	8464.6.2828 = {
+		holder = lineofwaldan3 #Witiza
+	}
+	8485.7.1111 = {
+		holder = lineofwaldan7 #Theudis
+	}
+	8499.4.1212 = {
+		holder = lineofwaldan8 #Theudigislo
+	}
+	8543.7.11 = {
+		holder = lineofwaldan9 #Theodemiro
+	}
+	8578.7.66 = {
+		holder = lineofwaldan10 #Theodefredo
+	}
+	8586.2.22 = {
+		holder = lineofwaldan15 #Theudis
+	}
+	8593.3.1313 = {
+		holder = lineofwaldan17 #Savarico
+	}
+	8641.2.1313 = {
+		holder = lineofwaldan19 #Ermengar
+	}
+}
+
+c_eryn_aelin = { # Waldandings
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6711.2.77 = {
+		holder = linebaldrik1 #Viloric
+		government = tribal_government
+		change_development_level = 7
+	}
+	6792.9.55 = {
+		holder = linebaldrik3 #Vidusith
+	}
+	6810.4.1616 = {
+		holder = linebaldrik5 #Waldamiro
+	}
+	6847.4.1313 = {
+		holder = linebaldrik7 #Vandreren
+	}
+	6878.7.2020 = { # Angmar Start date ruler
+		holder = linebaldrik9 #Sigrid
+	}
+	7500.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8510.1.11 = {
+		holder = lineofwaldan8 #Theudigislo
+	}
+	8388.10.1212 = {
+		holder = lineofwaldan1 #Waldan
+		change_development_level = 6
+		government = tribal_government
+	}
+	8422.12.2626 = {
+		holder = lineofwaldan2 #Wimarano
+	}
+	8464.6.2828 = {
+		holder = lineofwaldan3 #Witiza
+	}
+	8485.7.1111 = {
+		holder = lineofwaldan7 #Theudis
+	}
+	8499.4.1212 = {
+		holder = lineofwaldan8 #Theudigislo
+	}
+	8543.7.11 = {
+		holder = lineofwaldan9 #Theodemiro
+	}
+	8578.7.66 = {
+		holder = lineofwaldan10 #Theodefredo
+	}
+	8586.2.22 = {
+		holder = lineofwaldan15 #Theudis
+	}
+	8593.3.1313 = {
+		holder = lineofwaldan17 #Savarico
+	}
+	8641.2.1313 = {
+		holder = lineofwaldan19 #Ermengar
+	}
+}
+
+c_minas_thoron = { # Waldandings
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6725.1.2424 = {
+		holder = linewaldreg1 #Widin
+		government = tribal_government
+		change_development_level = 5
+	}
+	6797.3.2727 = {
+		holder = linewaldreg3 #Gustadolph
+	}
+	6832.7.2525 = {
+		holder = linewaldreg5 #Athalhere
+	}
+	6872.2.11 = {
+		holder = linewaldreg7 #Dudannis
+	}
+	6881.10.2121 = { # Angmar Start Date ruler
+		holder = linewaldreg10 #Belgo
+	}
+	6953.11.1414 = {
+		holder = linewaldreg12 #Herion
+	}
+	7500.1.11 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8388.10.1212 = {
+		holder = lineofwaldan1 #Waldan
+		change_development_level = 4
+		government = tribal_government
+	}
+	8422.12.2626 = {
+		holder = lineofwaldan2 #Wimarano
+	}
+	8464.6.2828 = {
+		holder = lineofwaldan3 #Witiza
+	}
+	8485.7.1111 = {
+		holder = lineofwaldan7 #Theudis
+	}
+	8499.4.1212 = {
+		holder = lineofwaldan11 #Waldan
+	}
+	8557.3.1717 = {
+		holder = lineofwaldan12 #Waldano
+		liege = d_angaladh_rhunen
+	}
+	8571.2.2424 = {
+		holder = lineofwaldan22 #Wifredo
+	}
+	8591.9.2121 = {
+		holder = lineofwaldan24 #Veremondo
+	}
+	8659.9.88 = {
+		holder = lineofwaldan26 #Wulferd
+	}
+}
+
+c_rad_angaladh = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5700.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8200.9.33 = { #Orcs expand in the darkening of Mirkwood
+		holder = linegrohak1 #Greb
+		change_development_level = 7
+		government = orcish_government
+	}
+	8233.1.1515 = { #Long winter start date ruler
+		holder = linegrohak3 #Gorduf
+	}
+	8400.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8560.5.2222 = {
+		holder = lineofsairthiuda19 #Theodemiro
+		change_development_level = 5
+		government = tribal_government
+	}
+	8607.3.1919 = {
+		holder = lineofsairthiuda46 #Ambroz
+	}
+	8609.3.2828 = {
+		holder = lineofsairthiuda48 #Witiza
+	}
+	8648.1.1818 = {
+		holder = lineofsairthiuda51 #Geila
+	}
+}
+
+c_gond_bangath = { # Waldandings
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6720.7.1313 = {
+		holder = lineathalmar1 #Wuilaric
+		government = tribal_government
+		change_development_level = 6
+	}
+	6809.10.2222 = {
+		holder = lineathalmar3 #Kylroi
+	}
+	6832.8.2727 = {
+		holder = lineathalmar5 #Arving
+	}
+	6869.6.99 = { # Angmar Start Date Ruler
+		holder = lineathalmar7 #Herion
+	}
+	6892.4.1111 = {
+		holder = lineathalmar9 #Frani
+	}
+	6930.6.77 = {
+		holder = lineathalmar11 #Vidugild
+	}
+	8150.6.2626 = {
+		holder = linewilrik1 #Gustaw
+	}
+	8234.8.1313 = {
+		holder = linewilrik3 #Lindor
+	}
+	8262.8.1010 = {
+		holder = linewilrik5 #Theoren
+	}
+	8284.8.1111 = { #Long Winter Start Date
+		holder = linewilrik7 #Eodoric
+	}
+	8320.3.1616 = {
+		holder = linewilrik9 #Stormeriv
+	}
+	8350.7.77 = {
+		holder = linewilrik11 #Hawin
+	}
+	8521.1.1111 = {
+		holder = lineofwaldan9 #Theodemiro
+		liege = d_angaladh_rhunen
+		change_development_level = 4
+	}
+	8578.7.66 = {
+		holder = lineofwaldan10 #Theodefredo
+	}
+	8586.2.22 = {
+		holder = lineofwaldan15 #Theudis
+	}
+	8593.3.1313 = {
+		holder = lineofwaldan17 #Savarico
+	}
+	8641.2.1313 = {
+		holder = lineofwaldan19 #Ermengar
+	}
+}
+
+## Duchy of Men-i-Naugrim
+## d_men_i_naugrim
+
+d_men_i_naugrim = {# Meroagings
+	2500.1.11 = {
+		holder = 0
+	}
+	6847.5.1515 = { # Orcs trickle in from the Mts. of Mirkwood
+		holder = linegrozablokh3
+		government = orcish_government
+	}
+	6981.4.2424 = { # Angmar Start Date Ruler
+		holder = linegrozablokh6
+	}
+	7200.1.11 = {
+		holder = 0
+	}
+	8200.8.2828 = {
+		holder = linehornakh1 #Gazdush
+	}
+	8278.2.1111 = { #Long Winter Start Date Ruler
+		holder = linehornakh3 #Gudul
+	}
+	8320.4.1313 = {
+		holder = linehornakh5 #Gazlag
+	}
+	8344.2.66 = {
+		holder = linehornakh7 #Gazdush
+	}
+	8378.7.88 = {
+		holder = 0
+	}
+	8455.6.1212 = {
+		holder = lineofmeroaging1 #Adelgaster
+		government = tribal_government
+	}
+	8480.10.1515 = {
+		holder = lineofmeroaging3 #Ambrozano
+	}
+	8530.8.2323 = {
+		holder = lineofmeroaging5 #Ambroz
+	}
+	8559.10.2323 = {
+		holder = lineofmeroaging7 #Aoricho
+	}
+	8578.3.2727 = {
+		holder = lineofmeroaging10 #Diaco
+	}
+	8598.11.1010 = {
+		holder = lineofmeroaging12 #Bera
+	}
+	8634.1.1313 = {
+		holder = lineofmeroaging14 #Theodoricho
+	}
+	8673.9.44 = {
+		holder = lineofmeroaging16#Olmondo
+	}
+}
+
+d_fangs_of_the_forest = {
+	8475.4.1616 = { # Shebrog, Bodyguard of Bolg, flees Battle of the Five Armies to Mirkwood and subdues local orcs
+		holder = lineukorg3
+		government = orcish_government
+	}
+	8519.11.1212 = {
+		holder = lineukorg5
+	}
+	8552.3.1515 = { # Battle Under the Trees, the orcs are scattered
+		holder = 0
+	}
+}
+
+c_senn_i_naugrim = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6702.2.2626 = {
+		holder = lineorbar1 #Hargast
+		government = tribal_government
+		change_development_level = 7
+	}
+	6788.8.1515 = {
+		holder = lineorbar3 #Ansovald
+	}
+	6827.6.1919 = {
+		holder = lineorbar5 #Viduhar
+	}
+	6867.12.11 = {
+		holder = lineorbar7 #Theudebal
+	}
+	6880.1.2020 = { # Angmar Start Date Ruler
+		holder = lineorbar9
+	}
+	6918.4.88 = {
+		holder = lineorbar11 #Hengon
+	}
+	8150.10.1919 = {
+		holder = linegerold1 #Cormac
+	}
+	8225.11.1515 = {
+		holder = linegerold3 #Godomar
+	}
+	8249.3.2121 = {
+		holder = linegerold7 #Gartila
+	}
+	8284.9.1111 = { #Long Winter Start Date Ruler
+		holder = linegerold9 #Lunt
+	}
+	8322.2.11 = {
+		holder = linegerold11 #Thiudakind
+	}
+	8455.6.1212 = {
+		holder = lineofmeroaging1 #Adelgaster
+		government = tribal_government
+		change_development_level = 6
+	}
+	8480.10.1515 = {
+		holder = lineofmeroaging3 #Ambrozano
+	}
+	8530.8.2323 = {
+		holder = lineofmeroaging5 #Ambroz
+	}
+	8559.10.2323 = {
+		holder = lineofmeroaging7 #Aoricho
+	}
+	8578.3.2727 = {
+		holder = lineofmeroaging10 #Diaco
+	}
+	8598.11.1010 = {
+		holder = lineofmeroaging12 #Bera
+	}
+	8634.1.1313 = {
+		holder = lineofmeroaging14 #Theodoricho
+	}
+	8673.9.44 = {
+		holder = lineofmeroaging16#Olmondo
+	}
+}
+
+c_medelarnis = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6711.12.2020 = {
+		holder = linereigar1 #Harken
+		government = tribal_government
+		change_development_level = 6
+	}
+	6784.11.55 = {
+		holder = linereigar5 #Swain
+	}
+	6837.3.22 = {
+		holder = linereigar7 #Brander
+	}
+	6867.8.1212 = { # Angmar Start Date Ruler
+		holder = linereigar9 #Erland
+	}
+	6890.2.1111 = {
+		holder = linereigar11 #Vidukind
+	}
+	8150.6.2626 = {
+		holder = linewilrik1 #Gustaw
+	}
+	8234.8.1313 = {
+		holder = linewilrik3 #Lindor
+	}
+	8262.8.1010 = {
+		holder = linewilrik5 #Theoren
+	}
+	8284.8.1111 = { #Long Winter Start Date
+		holder = linewilrik7 #Eodoric
+	}
+	8320.3.1616 = {
+		holder = linewilrik9 #Stormeriv
+	}
+	8350.7.77 = {
+		holder = linewilrik11 #Hawin
+	}
+	8521.1.11 = {
+		change_development_level = 4
+		holder = lineofmeroaging7 #Aoricho
+		liege = d_men_i_naugrim
+	}
+	8578.3.2727 = {
+		holder = lineofmeroaging10 #Diaco
+	}
+	8598.11.1010 = {
+		holder = lineofmeroaging12 #Bera
+	}
+	8634.1.1313 = {
+		holder = lineofmeroaging14 #Theodoricho
+	}
+	8673.9.44 = {
+		holder = lineofmeroaging16#Olmondo
+	}
+}
+
+c_rhumen_i_naugrim = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6731.8.55 = {
+		holder = linefreor1 #Arving
+		government = tribal_government
+		change_development_level = 6
+	}
+	6821.11.2020 = {
+		holder = linefreor3 #Stormeriv
+	}
+	6841.7.1010 = {
+		holder = linefreor5 #Vogirion
+	}
+	6881.12.2424 = { # Angmar Start Date Ruler
+		holder = linefreor7 #Asabian
+	}
+	6938.8.55 = {
+		holder = linefreor9 #Halstein
+	}
+	6961.3.33 = {
+		holder = linefreor11 #Gustaw
+	}
+	8150.10.1919 = {
+		holder = linegerold1 #Cormac
+	}
+	8225.11.1515 = {
+		holder = linegerold3 #Godomar
+	}
+	8249.3.2121 = {
+		holder = linegerold7 #Gartila
+	}
+	8284.9.1111 = { #Long Winter Start Date Ruler
+		holder = linegerold9 #Lunt
+	}
+	8322.2.11 = {
+		holder = linegerold11 #Thiudakind
+	}
+	8521.1.11 = {
+		holder = lineofmeroaging9 #Arias
+		change_development_level = 3
+	}
+	8565.4.1313 = { #Won in Civil War
+		holder = lineofmeroaging7 #Aoricho
+	}
+	8578.3.2727 = {
+		holder = lineofmeroaging10 #Diaco
+	}
+	8598.11.1010 = {
+		holder = lineofmeroaging12 #Bera
+	}
+	8634.1.1313 = {
+		holder = lineofmeroaging14 #Theodoricho
+	}
+	8673.9.44 = {
+		holder = lineofmeroaging16#Olmondo
+	}
+}
+
+c_enedhmen_i_naugrim = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6719.4.1616 = { #Some remnant Gargath linger along the central passage through the Greenwood
+		holder = linerakhol1
+		government = tribal_government
+		change_development_level = 5
+	}
+	6782.7.88 = {
+		holder = linerakhol3
+	}
+	6802.7.1212 = {
+		holder = linerakhol5
+	}
+	6857.2.55 = {
+		holder = linerakhol7
+	}
+	6873.10.2121 = { # Angmar Start Date Ruler
+		holder = linerakhol9
+	}
+	6916.1.1414 = {
+		holder = linerakhol12
+	}
+	7200.5.11 = { # The Gargath move on westwards
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8200.8.2828 = { #Orcs begin to spread
+		holder = linehornakh1 #Gazdush
+		government = tribal_government
+		change_development_level = 9
+	}
+	8278.2.1111 = { #Long Winter Start Date Ruler
+		holder = linehornakh3 #Gudul
+	}
+	8320.4.1313 = {
+		holder = linehornakh5 #Gazlag
+	}
+	8344.2.66 = {
+		holder = linehornakh7 #Gazdush
+	}
+	8378.7.88 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8555.5.2020 = {
+		holder = lineofolphang20 #Gesalecho
+		government = tribal_government
+		change_development_level = 3
+		liege = k_anduin_vale
+	}
+	8571.2.1717 = {
+		holder = lineoffriednand1 #Friednand
+	}
+	8591.5.2020 = {
+		holder = lineoffriednand3 #Alaricho
+	}
+	8621.10.55 = {
+		holder = lineoffriednand5 #Berengario
+	}
+	8664.10.1616 = {
+		holder = lineoffriednand8 #Silo
+	}
+}
+
+c_taurannon = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6797.3.2121 = { # Orcs trickle in from the Mts. of Mirkwood
+		holder = linegrozablokh1
+		government = orcish_government
+		change_development_level = 5
+	}
+	6847.5.1515 = {
+		holder = linegrozablokh3
+	}
+	6981.4.2424 = { # Angmar Start Date Ruler
+		holder = linegrozablokh6
+	}
+	8200.8.2828 = {
+		holder = linehornakh1 #Gazdush
+		change_development_level = 8
+	}
+	8278.2.1111 = { #Long Winter Start Date Ruler
+		holder = linehornakh3 #Gudul
+	}
+	8320.4.1313 = {
+		holder = linehornakh5 #Gazlag
+	}
+	8344.2.66 = {
+		holder = linehornakh7 #Gazdush
+	}
+	8475.4.1616 = { # Mirkwood Mountain orcs slowly creep back in, Shebrog, Bodyguard of Bolg, flees Battle of the Five Armies to Mirkwood and subdues local orcs
+		holder = lineukorg3
+		government = orcish_government
+		change_development_level = 4
+	}
+	8519.11.1212 = {
+		holder = lineukorg5
+	}
+	8552.3.2828 = { #Defeat of Dol Guldur
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8558.6.11 = {
+		holder = lineofolphang20 #Gesalecho
+		government = tribal_government
+		change_development_level = 3
+	}
+	8571.2.1717 = {
+		holder = lineoffriednand1 #Friednand
+	}
+	8591.5.2020 = {
+		holder = lineoffriednand3 #Alaricho
+	}
+	8621.10.55 = {
+		holder = lineoffriednand5 #Berengario
+	}
+	8664.10.1616 = {
+		holder = lineoffriednand8 #Silo
+	}
+}
+
+c_nidurn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6847.5.1515 = { # Orcs trickle in from the Mts. of Mirkwood
+		holder = linegrozablokh3
+		government = orcish_government
+		change_development_level = 5
+	}
+	6981.4.2424 = { # Angmar Start Date Ruler
+		holder = linegrozablokh6
+	}
+	8200.8.2828 = {
+		holder = linehornakh1 #Gazdush
+		change_development_level = 7
+	}
+	8278.2.1111 = { #Long Winter Start Date Ruler
+		holder = linehornakh3 #Gudul
+	}
+	8320.4.1313 = {
+		holder = linehornakh5 #Gazlag
+	}
+	8344.2.66 = {
+		holder = linehornakh7 #Gazdush
+	}
+	8475.4.1616 = { # Mirkwood Mountain orcs slowly creep back in, Shebrog, Bodyguard of Bolg, flees Battle of the Five Armies to Mirkwood and subdues local orcs
+		holder = lineukorg3
+		government = orcish_government
+		change_development_level = 5
+	}
+	8519.11.1212 = {
+		holder = lineukorg6
+		liege = d_fangs_of_the_forest
+	}
+	8552.3.2828 = { #Defeat of Dol Guldur
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8557.4.3030 = {
+		holder = lineofolphang20 #Gesalecho
+		government = tribal_government
+		change_development_level = 3
+	}
+	8571.2.1717 = {
+		holder = lineoffriednand1 #Friednand
+	}
+	8591.5.2020 = {
+		holder = lineoffriednand3 #Alaricho
+	}
+	8621.10.55 = {
+		holder = lineoffriednand5 #Berengario
+	}
+	8664.10.1616 = {
+		holder = lineoffriednand8 #Silo
+	}
+}
+
+c_carag_thoroth = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6715.12.2828 = { #Gargath migrate through the Greenwood
+		holder = linekholoz1 #Lu_u_thku
+	}
+	6796.5.2727 = {
+		holder = linekholoz3 #Kha_a_zath
+	}
+	6835.8.1313 = {
+		holder = linekholoz5 #Gorovo_o_d
+	}
+	6864.5.1010 = {
+		holder = linekholoz7 #Khioni_i_d
+	}
+	6870.12.99 = { #Angmar start date ruler
+		holder = linekholoz9 #Daio
+		change_development_level = 4
+	}
+	6923.5.77 = {
+		holder = linekholoz11 #Yotaen
+	}
+	8200.8.2828 = { #Orcs begin to spread
+		holder = linehornakh1 #Gazdush
+		change_development_level = 6
+	}
+	8278.2.1111 = { #Long Winter Start Date Ruler
+		holder = linehornakh3 #Gudul
+	}
+	8320.4.1313 = {
+		holder = linehornakh5 #Gazlag
+	}
+	8344.2.66 = {
+		holder = linehornakh7 #Gazdush
+	}
+
+	8355.2.66 = {
+		holder = prelineoffadiring1 #Fredol
+		change_development_level = 2
+	}
+	8388.6.1919 = {
+		holder = prelineoffadiring3 #Fruella
+	}
+	8420.10.2626 = {
+		holder = prelineoffadiring5 #Sisenando
+	}
+	8447.7.1515 = {
+		holder = prelineoffadiring7 #GonC_alo
+	}
+	8482.10.1212 = {
+		holder = lineoffadiring1 #Oppola
+	}
+	8528.1.3030 = {
+		holder = lineoffadiring2 #Oppas
+		change_development_level = 3
+	}
+	8567.6.99 = {
+		holder = lineoffadiring4 #Aoricho
+		liege = d_men_i_naugrim
+	}
+	8589.7.1616 = {
+		holder = lineoffadiring6 #Aloito
+	}
+	8606.4.2424 = {
+		holder = lineoffadiring8 #Athanaricho
+	}
+	8618.4.1515 = {
+		holder = lineoffadiring10 #Fruella
+	}
+}
+
+### Amon Lanc
+### k_amon_lanc
+
+k_amon_lanc = {
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+	}
+	4347.1.11 = {
+		holder = 0
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofelmo5 #Celeborn
+		effect = { set_title_name = cn_east_lorien }
+	}
+	8558.6.1414 = {
+		holder = lineoftirneldor8 #Meladorn
+	}
+}
+
+## Duchy of Amon Lanc
+## d_amon_lanc
+
+d_amon_lanc = {
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+	}
+	4347.1.11 = {
+		holder = 0
+	}
+
+	6533.1.11 = { # Sauron makes his abode in Dol Guldur
+		holder = lineofsauron
+	}
+	7596.1.11 = { # Sauron flees at the coming of Gandalf to investigate
+		holder = 0
+	}
+
+	7993.1.11 = { # Sauron returns to Dol Guldur again
+		holder = lineofsauron
+	}
+	8474.9.11 = { # T.A. 2941, The White Council dislodges Sauron from Dol Guldur, who returns to Mordor
+		holder = 0
+	}
+
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofelmo5 #Celeborn
+	}
+	8558.6.1414 = {
+		holder = lineoftirneldor8 #Meladorn
+	}
+}
+
+c_amon_lanc = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 18
+	}
+	6533.1.11 = { # Sauron makes his abode in Dol Guldur
+		holder = lineofsauron
+		change_development_level = 10
+	}
+	7596.1.11 = { # Sauron flees at the coming of Gandalf to investigate
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	7993.1.11 = { # Sauron returns to Dol Guldur again
+		holder = lineofsauron
+		government = feudal_government
+		change_development_level = 12
+	}
+	8474.9.11 = { # T.A. 2941, The White Council dislodges Sauron from Dol Guldur, who returns to Mordor
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		government = feudal_government
+		change_development_level = 15
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofelmo5 #Celeborn
+		government = elven_government
+		change_development_level = 10
+	}
+	8558.6.1414 = {
+		holder = lineoftirneldor8 #Meladorn
+	}
+}
+
+b_fennas_guldur = {
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		government = feudal_government
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofelmo5 #Celeborn
+		government = elven_government
+	}
+	8558.6.1414 = {
+		holder = lineoftirneldor8 #Meladorn
+	}
+}
+
+b_pel_umarth = {
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		government = feudal_government
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofelmo5 #Celeborn
+		government = elven_government
+	}
+	8558.6.1414 = {
+		holder = lineoftirneldor8 #Meladorn
+	}
+}
+
+c_gorogrod = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 3
+	}
+
+	#5033.1.1 = { # Sauron makes his abode in Dol Guldur
+	#	holder = lineofsauron
+	#}
+	6533.2.22 = { # Sauron selects Orc captains for local command
+		holder = linehugrakh1
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+		tributary_of = {
+			suzerain = d_amon_lanc
+			contract_group = tributary_subjugated
+		}
+	}
+	6881.10.2525 = { # Angmar Start Date Ruler
+		holder = linehugrakh3
+	}
+	6893.4.1111 = {
+		holder = linehugrakh6
+	}
+
+	#6493.1.1 = { # Sauron returns to Dol Guldur again
+	#	holder = lineofsauron
+	#}
+	8200.10.33 = { #Local Orcs under the influence of Dol Guldur
+		holder = linegreleb1 #Shagu_u_l
+		government = orcish_government
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+	}
+	8256.1.1111 = { #Long Winter start date ruler
+		holder = linegreleb3 #A_A_rlok
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		change_development_level = 6
+	}
+	8505.1.11= { # Khamul grants position as Captain of the Guard
+		holder = lineofmogdred1
+		government = tribal_government
+		liege = k_amon_lanc
+	}
+}
+
+c_dimbar = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 3
+	}
+
+	#5033.1.1 = { # Sauron makes his abode in Dol Guldur
+	#	holder = lineofsauron
+	#}
+	6533.2.22 = { # Sauron selects Orc captains for local command
+		holder = linerothrukh1
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+		tributary_of = {
+			suzerain = d_amon_lanc
+			contract_group = tributary_subjugated
+		}
+	}
+	6845.2.1212 = { # Angmar Start Date Ruler
+		holder = linerothrukh3
+	}
+	6914.2.1818 = {
+		holder = linerothrukh5
+	}
+
+	#6493.1.1 = { # Sauron returns to Dol Guldur again
+	#	holder = lineofsauron
+	#}
+	8200.10.33 = { #Local Orcs under the influence of Dol Guldur
+		holder = linegreleb1 #Shagu_u_l
+		government = orcish_government
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+	}
+	8256.1.1111 = { #Long Winter start date ruler
+		holder = linegreleb3 #A_A_rlok
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		change_development_level = 6
+	}
+	8495.1.11= { # Khamul grants command of Orcish garrison to Maghaz
+		holder = lineofmaghaz3
+		government = orcish_government
+		liege = k_amon_lanc
+	}
+}
+
+c_barad_angol = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 3
+	}
+	6533.1.11 = { # Sauron makes his abode in Dol Guldur
+		holder = lineofsauron
+	}
+	6531.2.22 = { # Sauron selects Orc captains for local command
+		holder = lineborkagh1
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+	}
+	6849.6.2323 = { #Angmar start date ruler
+		holder = lineborkagh3
+		tributary_of = {
+			suzerain = d_amon_lanc
+			contract_group = tributary_subjugated
+		}
+	}
+	6912.1.1414 = {
+		holder = lineborkagh5
+	}
+	7993.1.11 = { # Sauron returns to Dol Guldur
+		holder = lineofsauron
+	}
+	8200.6.2727 = { #Orcs are appointed to take command in Sauron's service
+		holder = linegrulukh1 #Zerl_uk
+		government = orcish_government
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+	}
+	8243.10.2626 = { #Long Winter Start date ruler
+		holder = linegrulukh3 #A_A_mbal
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		change_development_level = 6
+	}
+	#6995.1.1= { # Khamul grants command of Orcish garrison to Maghaz
+	#	holder = lineofmaghaz3
+	#	liege = k_amon_lanc
+	#}
+}
+
+c_naerorn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 3
+	}
+	6533.1.11 = { # Sauron makes his abode in Dol Guldur
+		holder = lineofsauron
+	}
+	6533.2.22 = { # Sauron selects Orc captains for local command
+		holder = linenorbog1
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+	}
+	6880.8.1717 = { # Angmar Start date ruler
+		holder = linenorbog3
+	}
+	6951.4.77 = {
+		holder = linenorbog5
+	}
+	7993.1.11 = { # Sauron returns to Dol Guldur
+		holder = lineofsauron
+	}
+	8200.6.2727 = { #Orcs are appointed to take command in Sauron's service
+		holder = linegrulukh1 #Zerl_uk
+		government = orcish_government
+		#liege = d_amon_lanc #Juke note: The Necromancers actual control of the area is loose, this will stop him from expanding
+		tributary_of = {
+			suzerain = d_amon_lanc
+			contract_group = tributary_subjugated
+		}
+	}
+	8243.10.2626 = { #Long Winter Start date ruler
+		holder = linegrulukh3 #A_A_mbal
+	}
+	8484.1.11 = { # T.A. 2951, Khamul is dispatched to rebuild and strengthen Dol Guldur as a stronghold for Mordor
+		holder = nazgul2
+		change_development_level = 6
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineoftirneldor8 #Meladorn
+		government = elven_government
+		change_development_level = 10
+		liege = k_amon_lanc
+	}
+	8558.6.1414 = {
+		holder = lineofargalad1 #Argalad
+	}
+}
+## Duchy of Gwath Anglennol
+## d_gwath_anglennol
+
+d_gwath_anglennol = {
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	5591.1.11 = {
+		holder = 0
+	}
+	8435.6.22 = {
+		holder = lineofsairthiuda1 #Diagero
+	}
+	8486.2.2525 = {
+		holder = lineofsairthiuda4 #Diasto
+	}
+	8505.11.1313 = {
+		holder = lineofsairthiuda6 #Diagero
+	}
+	8537.4.1919 = {
+		holder = lineofsairthiuda8 #Dalecho
+	}
+	8558.11.1515 = {
+		holder = lineofsairthiuda11 #Diaco
+	}
+	8584.6.1717 = {
+		holder = lineofsairthiuda21 #GonC_alo
+	}
+	8596.7.33 = {
+		holder = lineofsairthiuda23 #Aurelio
+	}
+	8642.8.2525 = {
+		holder = lineofsairthiuda25 #Gaton
+	}
+}
+
+c_gwathrad = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6711.6.22 = {
+		holder = lineholdrad1 #Wuilaric
+	}
+	6774.5.1414 = {
+		holder = lineholdrad3 #Edwodyn
+	}
+	6832.1.2525 = {
+		holder = lineholdrad5 #Eodoric
+	}
+	6843.7.1818 = { # Angmar start date ruler
+		holder = lineholdrad7 #Kylroi
+		change_development_level = 3
+	}
+	6909.10.99 = {
+		holder = lineholdrad10 #Halstein
+	}
+	6932.1.1919 = {
+		holder = lineholdrad12
+	}
+	7222.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = lineofargalad1 #Argalad
+		change_development_level = 4
+		government = elven_government
+		liege = k_amon_lanc
+	}
+}
+
+c_thon_gwaeren = { # Sairtheod the Hidden City, most important site of the Woodmen
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6722.6.2828 = {
+		holder = linehundrik1 #Ratahis
+	}
+	6811.11.22 = {
+		holder = linehundrik3 #Lindenkind
+	}
+	6818.9.22 = {
+		holder = linehundrik5 #Bladorthin
+	}
+	6866.2.1313 = {
+		holder = linehundrik7 #Landroi
+	}
+	6881.9.77 = { # Angmar start date ruler
+		holder = linehundrik9 #
+		change_development_level = 4
+	}
+	6921.11.2020 = {
+		holder = linehundrik11 #Tore
+	}
+	8220.6.1717 = {
+		holder = lineolvik1
+		change_development_level = 4
+	}
+	8251.1.66 = {
+		holder = lineolvik3
+	}
+	8284.7.77 = { # LW Ruler, old chiefs die in orc raid
+		holder = linemosi3
+	}
+	8309.6.44 = {
+		holder = linemosi6
+	}
+	8339.11.33 = {
+		holder = linemosi8
+	}
+	8345.4.22 = {
+		holder = linemosi9
+	}
+	8435.6.22 = {
+		holder = lineofsairthiuda1 #Diagero
+		government = tribal_government
+	}
+	8486.2.2525 = {
+		holder = lineofsairthiuda4 #Diasto
+	}
+	8505.11.1313 = {
+		holder = lineofsairthiuda6 #Diagero
+	}
+	8537.4.1919 = {
+		holder = lineofsairthiuda8 #Dalecho
+	}
+	8558.11.1515 = {
+		holder = lineofsairthiuda11 #Diaco
+	}
+	8584.6.1717 = {
+		holder = lineofsairthiuda21 #GonC_alo
+	}
+	8596.7.33 = {
+		holder = lineofsairthiuda23 #Aurelio
+	}
+	8642.8.2525 = {
+		holder = lineofsairthiuda25 #Gaton
+	}
+}
+
+c_emyn_dulin = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5700.1.11 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	# 5033.4.12 = { #Angmar Start Date Ruler
+		# holder = lineoflaerdan3
+		# change_development_level = 10
+		# government = elven_government
+	# }
+	# 5404.5.7 = {
+		# holder = k_wastelands_holder
+		# change_development_level = -100
+		# government = wastelands_government
+	# }
+	8560.10.33 = {
+		holder = lineoffredol1 #Fredol
+		change_development_level = 4
+		government = tribal_government
+	}
+	8609.2.1111 = {
+		holder = lineoffredol3 #Egica
+	}
+	8627.6.2828 = {
+		holder = lineoffredol5 #Oddilon
+	}
+	8628.6.88 = {
+		holder = lineoffredol8 #Eboric
+	}
+}
+
+## Duchy of Taur-e-Ndaedlos
+## d_taur_e_ndaedlos
+
+d_taur_e_ndaedlos = {
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6800.8.66 = {
+		holder = linegisilrik5 #Vogirion
+	}
+	6852.3.1212 = {
+		holder = linegisilrik7 #Gartila
+	}
+	6877.1.22 = { # Angmar Start Date Ruler
+		holder = linegisilrik10 # Freagar
+	}
+	6962.5.88 = {
+		holder = linegisilrik12
+	}
+	7200.1.11 = {
+		holder = 0
+	}
+	8200.12.1919 = { #Orcs begin to spread
+		holder = linebruluk1 #Gorduf
+		government = orcish_government
+	}
+	8244.7.1616 = {
+		holder = linebruluk3 #Mauduf
+	}
+	8270.11.1717 = { #Long Winter Start date ruler
+		holder = linebruluk5 #Ratak
+	}
+	8441.1.1919 = { #Corsechings
+		holder = lineofcorsech1 #Corsech
+		government = tribal_government
+	}
+	8485.3.55 = {
+		holder = lineofcorsech3 #Corsech
+	}
+	8489.4.1515 = {
+		holder = lineofcorsech5 #Corsech
+	}
+	8540.1.2929 = {
+		holder = lineofcorsech7 #Corsech
+	}
+	8552.3.2828 = {
+		holder = lineofcorsech12 #Rostan
+	}
+	8552.4.66 = {
+		holder = lineoffredol1 #Fredol
+	}
+	8609.2.1111 = {
+		holder = lineoffredol3 #Egica
+	}
+	8627.6.2828 = {
+		holder = lineoffredol5 #Oddilon
+	}
+	8628.6.88 = {
+		holder = lineoffredol8 #Eboric
+	}
+}
+
+c_galbrethin = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6720.12.99 = {
+		holder = linewaldamar1 #Gartila
+		government = tribal_government
+		change_development_level = 6
+	}
+	6803.2.1212 = {
+		holder = linewaldamar3 #Thalas
+	}
+	6843.2.22 = {
+		holder = linewaldamar5 #Hross
+	}
+	6863.2.11 = {
+		holder = linewaldamar7 #Haed
+	}
+	6865.3.2828 = { #Angmar Start Date Ruler
+		holder = linewaldamar9 #Thorald
+	}
+	8200.12.1919 = { #Orcs begin to spread
+		holder = linebruluk1 #Gorduf
+		government = orcish_government
+		change_development_level = 7
+	}
+	8244.7.1616 = {
+		holder = linebruluk3 #Mauduf
+	}
+	8270.11.1717 = { #Long Winter Start date ruler
+		holder = linebruluk5 #Ratak
+	}
+	8441.1.1919 = { #Corsechings
+		holder = lineofcorsech1 #Corsech
+		government = tribal_government
+		change_development_level = 4
+	}
+	8485.3.55 = {
+		holder = lineofcorsech3 #Corsech
+	}
+	8489.4.1515 = {
+		holder = lineofcorsech5 #Corsech
+	}
+	8540.1.2929 = {
+		holder = lineofcorsech7 #Corsech
+	}
+	8552.3.2828 = {
+		holder = lineofcorsech12 #Rostan
+	}
+	8552.4.66 = {
+		holder = lineoffredol1 #Fredol
+	}
+	8609.2.1111 = {
+		holder = lineoffredol3 #Egica
+	}
+	8627.6.2828 = {
+		holder = lineoffredol5 #Oddilon
+	}
+	8628.6.88 = {
+		holder = lineoffredol8 #Eboric
+	}
+}
+
+c_barad_dolni = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6843.2.22 = {
+		holder = linewaldamar5 #Hross
+	}
+	6863.2.11 = {
+		holder = linewaldamar7 #Haed
+	}
+	6865.3.2828 = { #Angmar Start Date Ruler
+		holder = linewaldamar9 #Thorald
+		change_development_level = 6
+	}
+	8150.4.66 = {
+		holder = linehagaldo1 #Thrain
+		change_development_level = 4
+	}
+	8224.1.1818 = {
+		holder = linehagaldo3 #Raendoric
+	}
+	8241.3.22 = {
+		holder = linehagaldo5 #Gustaw
+	}
+	8256.1.2424 = { #Long Winter start date ruler
+		holder = linehagaldo7 #Einar
+	}
+	8314.2.77 = {
+		holder = linehagaldo9 #Brathalwin
+	}
+	8388.10.1212 = {
+		holder = lineofwaldan1 #Waldan
+		change_development_level = 4
+		government = tribal_government
+	}
+	8422.12.2626 = {
+		holder = lineofwaldan2 #Wimarano
+	}
+	8464.6.2828 = {
+		holder = lineofwaldan3 #Witiza
+	}
+	8485.7.1111 = {
+		holder = lineofwaldan4 #Wittericho
+	}
+	8489.8.1414 = {
+		holder = lineofwaldan6 #Waldamiro
+	}
+	8540.8.44 = {
+		holder = lineofwaldan6a #Veremondo
+	}
+	8576.12.1818 = {
+		holder = lineoffredol1 #Fredol
+	}
+	8609.2.1111 = {
+		holder = lineoffredol3 #Egica
+	}
+	8627.6.2828 = {
+		holder = lineoffredol5 #Oddilon
+	}
+	8628.6.88 = {
+		holder = lineoffredol8 #Eboric
+	}
+}
+
+c_tawaroth = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	6699.11.66 = {
+		holder = linegoldabrand1 #Valamir
+		government = tribal_government
+		change_development_level = 6
+	}
+	6780.9.11 = {
+		holder = linegoldabrand3 #Uirdriks
+	}
+	6836.3.33 = {
+		holder = linegoldabrand5 #Sichar
+	}
+	6839.10.66 = {
+		holder = linegoldabrand7 #Marhere
+		liege = d_taur_e_ndaedlos
+	}
+	6855.9.33 = {
+		holder = linegoldabrand9 #Irkenwin
+	}
+	6866.8.1919 = { # Angmar Start Date Ruler
+		holder = linegoldabrand12 # Balecho
+	}
+	7500.1.11 = {
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	8441.1.1919 = { #Corsechings
+		holder = lineofcorsech1 #Corsech
+		government = tribal_government
+		liege = d_taur_e_ndaedlos
+		change_development_level = 4
+	}
+	8485.3.55 = {
+		holder = lineofcorsech3 #Corsech
+	}
+	8489.4.1515 = {
+		holder = lineofcorsech5 #Corsech
+	}
+	8543.9.11 = {
+		holder = lineofcorsech12 #Rostan
+	}
+	8578.3.1010 = {
+		holder = lineofcorsech20 #Euricho
+	}
+	8594.9.1111 = {
+		holder = lineofcorsech22 #Friednand
+	}
+	8635.9.77 = {
+		holder = lineofcorsech24 #Adelfonso
+	}
+	8670.12.1010 = {
+		holder = lineofcorsech26 #Alatheo
+	}
+}
+
+c_tharlag = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	5542.1.11 = {
+		holder = lineoffaderda1	#Faderda, legendary woodmen leader, allegedly led them into the greenwood
+	}
+	6771.1.2323 = {
+		holder = linegisilrik3 #Silvio
+		government = tribal_government
+		change_development_level = 5
+	}
+	6800.8.66 = {
+		holder = linegisilrik5 #Vogirion
+	}
+	6852.3.1212 = {
+		holder = linegisilrik7 #Gartila
+	}
+	6877.1.22 = { # Angmar Start Date Ruler
+		holder = linegisilrik10 # Freagar
+	}
+	6962.5.88 = {
+		holder = linegisilrik12
+	}
+	8200.12.1919 = { #Orcs begin to spread
+		holder = linebruluk1 #Gorduf
+		government = orcish_government
+		change_development_level = 7
+	}
+	8244.7.1616 = {
+		holder = linebruluk3 #Mauduf
+	}
+	8270.11.1717 = { #Long Winter Start date ruler
+		holder = linebruluk5 #Ratak
+	}
+	8485.3.55 = { #Corseching
+		holder = lineofcorsech8 #Corsech
+		liege = d_taur_e_ndaedlos
+		government = tribal_government
+		change_development_level = 3
+	}
+	8499.4.1212 = {
+		holder = lineofcorsech15 #Guttier
+	}
+	8552.4.66 = {
+		holder = lineoffredol1 #Fredol
+		change_development_level = 5
+	}
+	8609.2.1111 = {
+		holder = lineoffredol3 #Egica
+	}
+	8627.6.2828 = {
+		holder = lineoffredol5 #Oddilon
+	}
+	8628.6.88 = {
+		holder = lineoffredol8 #Eboric
+	}
+}
+
+c_minas_raug = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+	2779.1.11 = { # S.A. 750. The Sindar migrate East, and Oropher establishes his kingdom in Greenwood
+		holder = lineoforopher1 # Oropher
+		change_development_level = 3
+		government = elven_government
+	}
+	6702.1.2828 = {
+		holder = linegisilrik1 #Dudannis
+		government = tribal_government
+		change_development_level = 4
+	}
+	6771.1.2323 = {
+		holder = linegisilrik3 #Silvio
+	}
+	6800.8.66 = {
+		holder = linegisilrik5 #Vogirion
+	}
+	6852.3.1212 = {
+		holder = linegisilrik7 #Gartila
+	}
+	6877.1.22 = { # Angmar Start Date Ruler
+		holder = linegisilrik10 # Freagar
+	}
+	6962.5.88 = {
+		holder = linegisilrik12
+	}
+	8200.12.1919 = { #Orcs begin to spread
+		holder = linebruluk1 #Gorduf
+		government = orcish_government
+		change_development_level = 7
+	}
+	8244.7.1616 = {
+		holder = linebruluk3 #Mauduf
+	}
+	8270.11.1717 = { #Long Winter Start date ruler
+		holder = linebruluk5 #Ratak
+	}
+	8474.9.11 = { # T.A. 2941, The White Council dislodges Sauron from Dol Guldur, who returns to Mordor, Zimraphel takes residence
+		holder = lineofwaldan14
+		government = tribal_government
+	}
+	8552.4.66 = { #Establishment of East Lorien
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+	}
+}

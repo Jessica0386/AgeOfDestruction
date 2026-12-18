@@ -1,0 +1,6541 @@
+#### Empire of Calenardhon ####
+e_calenardhon = {
+	8102.6.1 = { # Meduseld is completed
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_kingstead }
+		}
+	}
+}
+
+### Kingdom of Rohan ###
+k_rohan = {
+	5411.1.1 = {
+		de_jure_liege = e_gondor
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+		liege = e_gondor
+		government = administrative_government
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 0 } # Balanced
+		}
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb #Arandur
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.4.15 = { # Last Roquendilioni lord of Calenardhon dies during the battle of Celebrant Fields at the age of 28
+		holder = 0
+	}
+
+	8043.10.20 = {
+		liege = 0
+	}
+	8043.7.15 = { # Oath of Eorl sworn 3 months after the battle of Celebrant
+		holder = lineofeorl1 #Eorl the Young
+		government = feudal_government
+		succession_laws = {
+			high_partition_succession_law
+		}
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_aldburg }
+		}
+		de_jure_liege = e_calenardhon
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+		succession_laws = {
+			single_heir_succession_law
+		}
+	}
+	8102.6.1 = { # Meduseld is completed
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_kingstead }
+		}
+	}
+	8103.5.15 = {
+		holder = lineofeorl4 #Aldor the Old
+	}
+	8178.6.1 = {
+		holder = lineofeorl5 #Fréa
+	}
+	8192.1.16 = {
+		holder = lineofeorl6 #Fréawine
+	}
+	8213.7.26 = {
+		holder = lineofeorl7 #Goldwine
+	}
+	8232.9.8 = {
+		holder = lineofeorl9 #Déor
+	}
+	8251.9.26 = {
+		holder = lineofeorl10 #Gram
+	}
+	8274.4.9 = {
+		holder = lineofeorl11 #Helm Hammerhand
+	}
+	8292.1.17 = {
+		holder = lineoffreca3 #Wulf
+		#Matt note: I have coded Wulf to start ruling when Helm dies, which is wrong.
+	}
+	8292.4.5 = {
+		holder = lineofeorl16 # Fréaláf Hildeson
+	}
+	8331.06.19 = {
+		holder = lineofeorl17 #Brytta Léofa
+	}
+	8375.9.22 = {
+		holder = lineofeorl18 #Walda
+	}
+	8384.7.19 = {
+		holder = lineofeorl19 #Folca
+	}
+	8397.1.22 = {
+		holder = lineofeorl20 #Folcwine
+	}
+	#Matt note: The events of The Hobbit (2941) happen during Fengel's reign.
+	8436.4.1 = {
+		holder = lineofeorl24 #Fengel
+	}
+	8486.3.7 = {
+		holder = lineofeorl27 #Thengel
+		effect = {
+			lotr_set_court_language_effect = { LANGUAGE = language_westron } #Thengel uses the speech of Gondor in his courts
+		}
+	}
+	8513.5.14 = {
+		holder = lineofeorl28 #Theoden Thengling
+	}
+	8552.3.15 = {
+		holder = lineofeofor17 #Éomer Éadig
+	}
+	8617.11.7 = {
+		holder = lineofeofor19 #Elfwine the Fair
+	}
+	8654.9.27 = {
+		holder = lineofeofor20 #Éofara
+	}
+}
+
+## Duchy of the Folde ##
+d_thefolde = {
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+		government = administrative_government
+		liege = k_rohan
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 0 } # Balanced
+		}
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb #Calantir
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.4.15 = { # Last Roquendilioni lord of Calenardhon dies during the battle of Celebrant Fields at the age of 28
+		holder = 0
+	}
+	8043.7.15 = {
+		holder = lineofeorl1 #Eorl the Young
+		government = feudal_government
+		liege = k_rohan
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+		succession_laws = {
+			single_heir_succession_law
+		}
+	}
+	8102.6.1 = { # Meduseld is completed
+		change_development_level = 8
+		effect = {
+			lotr_move_dejure_capital_effect = { COUNTY = c_kingstead }
+		}
+	}
+	8103.5.15 = {
+		holder = lineofeorl4 #Aldor the Old
+	}
+	8178.6.1 = {
+		holder = lineofeorl5 #Fréa
+	}
+	8192.1.16 = {
+		holder = lineofeorl6 #Fréawine
+	}
+	8213.7.26 = {
+		holder = lineofeorl7 #Goldwine
+	}
+	8232.9.8 = {
+		holder = lineofeorl9 #Déor
+	}
+	8251.9.26 = {
+		holder = lineofeorl10 #Gram
+	}
+	8274.4.9 = {
+		holder = lineofeorl11 #Helm Hammerhand
+	}
+	8292.1.17 = {
+		holder = lineoffreca3 #Wulf
+	}
+	8292.4.5 = {
+		holder = lineofeorl16 # Fréaláf Hildeson
+	}
+	8331.06.19 = {
+		holder = lineofeorl17 #Brytta Léofa
+	}
+	8375.9.22 = {
+		holder = lineofeorl18 #Walda
+	}
+	8384.7.19 = {
+		holder = lineofeorl19 #Folca
+	}
+	8397.1.22 = {
+		holder = lineofeorl20 #Folcwine
+	}
+	8436.4.1 = {
+		holder = lineofeorl24 #Fengel
+	}
+	8486.3.7 = {
+		holder = lineofeorl27 #Thengel
+	}
+	8513.5.14 = {
+		holder = lineofeorl28 #Theoden Thengling
+	}
+	8552.3.15 = {
+		holder = lineofeofor17 #Éomer Éadig
+	}
+	8617.11.7 = {
+		holder = lineofeofor19 #Elfwine the Fair
+	}
+	8654.9.27 = {
+		holder = lineofeofor20 #Éofara
+	}
+}
+# Dunharrow
+c_dunharrow = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5521.6.20 = {
+		holder = lineofborothor1 # Borothor. Danaine noble made ruler of Paluran after his noticeable skill in arms
+		government = administrative_government
+		change_development_level = 5
+	}
+	5580.1.6 = {
+		holder = lineofborothor3 #Drustan
+	}
+	5700.3.28 = {
+		holder = lineofborothor5 #Numendur
+	}
+	5805.11.6 = {
+		holder = lineofborothor7 #Daeron
+	}
+	5920.11.1 = {
+		holder = lineofborothor9 #Romemir
+	}
+	5950.1.15 = {
+		holder = lineofborothor11 #Valandur
+	}
+	6028.7.5 = {
+		holder = lineofborothor13 #Elrohir
+	}
+	6093.2.10 = {
+		holder = lineofborothor15 #Farlong
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6161.10.23 = {
+		holder = lineofborothor17 #Sulimar
+	}
+	6230.7.18 = {
+		holder = lineofborothor19 #Olorendil
+	}
+	6316.6.7 = {
+		holder = lineofborothor23 #Isilmo
+	}
+	6508.10.13 = {
+		holder = lineofborothor25 #Lintoron
+	}
+	6580.1.17 = {
+		holder = lineofborothor27 #Astandur
+	}
+	6677.5.12 = {
+		holder = lineofborothor29 #Herucalmo
+	}
+	6751.3.5 = {
+		holder = lineofborothor31 #Uldor
+	}
+	6825.4.11 = {
+		holder = lineofborothor33 #Mardil
+	}
+	6895.7.17 = {
+		holder = lineofborothor35 #Valandur
+	}
+	6960.5.25 = {
+		holder = lineofborothor37 #Forweg
+	}
+	7018.8.18 = {
+		holder = lineofborothor39 #Orrostar
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7057.6.16 = {
+		holder = lineofborothor41 #Boromir
+	}
+	7111.6.5 = {
+		holder = lineofborothor43 #Galion
+	}
+	7186.5.4 = {
+		holder = lineofborothor45 #Angamaite
+	}
+	7221.9.8 = {
+		holder = lineofborothor47 #Sulitar
+	}
+	7268.11.6 = {
+		holder = lineofborothor49 #Boron
+	}
+	7316.9.11 = {
+		holder = lineofborothor51 #Angbor
+	}
+	7367.7.28 = {
+		holder = lineofborothor53 #Thoronroval
+	}
+	7380.10.18 = {
+		holder = lineofborothor55 #Dorlad
+	}
+	7451.9.27 = {
+		holder = lineofborothor57 #Elenalcar
+	}
+	7499.10.6 = {
+		holder = lineofborothor59 #Mirendil
+	}
+	7529.7.27 = {
+		holder = lineofborothor61 #Feandil
+	}
+	7566.11.27 = {
+		holder = lineofborothor63 #Angelimir
+	}
+	7605.9.1 = {
+		holder = lineofborothor65 #Elentir
+	}
+	7640.7.4 = {
+		holder = lineofborothor67 #Malach
+	}
+	7680.1.24 = {
+		holder = lineofborothor69 #Mablung
+	}
+	7725.12.19 = {
+		holder = lineofborothor71 #Hundad
+	}
+	7761.9.16 = {
+		holder = lineofborothor73 #Ivrindil
+	}
+	7771.1.6 = {
+		holder = lineofborothor75 #Heruaryon
+	}
+	7817.8.18 = {
+		holder = lineofborothor77 #Ulwarth
+	}
+	7851.5.26 = {
+		holder = lineofborothor79 #Caramir
+	}
+	7885.2.8 = {
+		holder = lineofborothor81 #Turin
+	}
+	7918.2.22 = {
+		holder = lineofborothor83 #Alcarin
+	}
+	7939.10.24 = {
+		holder = lineofborothor85 #Huor
+	}
+	7966.5.8 = {
+		holder = lineofborothor87 #Sangahyando
+	}
+	7995.8.13 = {
+		holder = lineofborothor89 #Elatar
+	}
+	8014.1.28 = {
+		holder = lineofborothor91 #Gwindor
+	}
+	8028.2.25 = {
+		holder = lineofborothor93 #Olorendil
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = k_rohan
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8103.5.15 = {
+		holder = lineofeorl4 #Aldor the Old
+	}
+	8178.6.1 = {
+		holder = lineofeorl5 #Fréa
+	}
+	8192.1.16 = {
+		holder = lineofeorl6 #Fréawine
+	}
+	8213.7.26 = {
+		holder = lineofeorl7 #Goldwine
+	}
+	8232.9.8 = {
+		holder = lineofeorl9 #Déor
+	}
+	8254.1.1 = {
+		holder = linefrealaf0 #Freared, father of Frelaf
+	}
+	8277.7.7 = {
+		holder = lineofeorl16 # Fréalaf, nephew of Helm
+	}
+	8506.4.1 = {
+		holder = linedunhere0 # Osred
+	}
+	8513.5.14 = {
+		holder = linedunhere1 #Dúnhere
+	}
+}
+# Kingstead
+c_kingstead = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5521.6.20 = {
+		holder = lineofborothor1 # Borothor. Danaine noble made ruler of Paluran after his noticeable skill in arms
+		government = administrative_government
+		liege = e_gondor
+		change_development_level = 8
+	}
+	5580.1.6 = {
+		holder = lineofborothor3 #Drustan
+	}
+	5700.3.28 = {
+		holder = lineofborothor5 #Numendur
+	}
+	5805.11.6 = {
+		holder = lineofborothor7 #Daeron
+	}
+	5920.11.1 = {
+		holder = lineofborothor9 #Romemir
+	}
+	5950.1.15 = {
+		holder = lineofborothor11 #Valandur
+	}
+	6028.7.5 = {
+		holder = lineofborothor13 #Elrohir
+	}
+	6093.2.10 = {
+		holder = lineofborothor15 #Farlong
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6161.10.23 = {
+		holder = lineofborothor17 #Sulimar
+	}
+	6230.7.18 = {
+		holder = lineofborothor19 #Olorendil
+	}
+	6340.5.21 = {
+		holder = lineofborothor23 #Isilmo
+	}
+	6508.10.13 = {
+		holder = lineofborothor25 #Lintoron
+	}
+	6580.1.17 = {
+		holder = lineofborothor27 #Astandur
+	}
+	6677.5.12 = {
+		holder = lineofborothor29 #Herucalmo
+	}
+	6751.3.5 = {
+		holder = lineofborothor31 #Uldor
+	}
+	6825.4.11 = {
+		holder = lineofborothor33 #Mardil
+	}
+	6895.7.17 = {
+		holder = lineofborothor35 #Valandur
+	}
+	6960.5.25 = {
+		holder = lineofborothor37 #Forweg
+	}
+	7018.8.18 = {
+		holder = lineofborothor39 #Orrostar
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7057.6.16 = {
+		holder = lineofborothor41 #Boromir
+	}
+	7111.6.5 = {
+		holder = lineofborothor43 #Galion
+	}
+	7186.5.4 = {
+		holder = lineofborothor45 #Angamaite
+	}
+	7221.9.8 = {
+		holder = lineofborothor47 #Sulitar
+	}
+	7268.11.6 = {
+		holder = lineofborothor49 #Boron
+	}
+	7316.9.11 = {
+		holder = lineofborothor51 #Angbor
+	}
+	7367.7.28 = {
+		holder = lineofborothor53 #Thoronroval
+	}
+	7380.10.18 = {
+		holder = lineofborothor55 #Dorlad
+	}
+	7451.9.27 = {
+		holder = lineofborothor57 #Elenalcar
+	}
+	7499.10.6 = {
+		holder = lineofborothor59 #Mirendil
+	}
+	7529.7.27 = {
+		holder = lineofborothor61 #Feandil
+	}
+	7566.11.27 = {
+		holder = lineofborothor63 #Angelimir
+	}
+	7605.9.1 = {
+		holder = lineofborothor65 #Elentir
+	}
+	7640.7.4 = {
+		holder = lineofborothor67 #Malach
+	}
+	7680.1.24 = {
+		holder = lineofborothor69 #Mablung
+	}
+	7725.12.19 = {
+		holder = lineofborothor71 #Hundad
+	}
+	7761.9.16 = {
+		holder = lineofborothor73 #Ivrindil
+	}
+	7771.1.6 = {
+		holder = lineofborothor75 #Heruaryon
+	}
+	7817.8.18 = {
+		holder = lineofborothor77 #Ulwarth
+	}
+	7851.5.26 = {
+		holder = lineofborothor79 #Caramir
+	}
+	7885.2.8 = {
+		holder = lineofborothor81 #Turin
+	}
+	7918.2.22 = {
+		holder = lineofborothor83 #Alcarin
+	}
+	7939.10.24 = {
+		holder = lineofborothor85 #Huor
+	}
+	7966.5.8 = {
+		holder = lineofborothor87 #Sangahyando
+	}
+	7995.8.13 = {
+		holder = lineofborothor89 #Elatar
+	}
+	8014.1.28 = {
+		holder = lineofborothor91 #Gwindor
+	}
+	8028.2.25 = {
+		holder = lineofborothor93 #Olorendil
+	}
+	8043.7.15 = {
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8103.5.15 = {
+		holder = lineofeorl4 #Aldor the Old
+	}
+	8178.6.1 = {
+		holder = lineofeorl5 #Fréa
+	}
+	8192.1.16 = {
+		holder = lineofeorl6 #Fréawine
+	}
+	8213.7.26 = {
+		holder = lineofeorl7 #Goldwine
+	}
+	8232.9.8 = {
+		holder = lineofeorl9 #Déor
+	}
+	8251.9.26 = {
+		holder = lineofeorl10 #Gram
+	}
+	8274.4.9 = {
+		holder = lineofeorl11 #Helm Hammerhand
+	}
+	8292.1.17 = {
+		holder = lineoffreca3 #Wulf
+	}
+	8292.4.5 = {
+		holder = lineofeorl16 # Fréaláf Hildeson
+	}
+	8331.06.19 = {
+		holder = lineofeorl17 #Brytta Léofa
+	}
+	8375.9.22 = {
+		holder = lineofeorl18 #Walda
+	}
+	8384.7.19 = {
+		holder = lineofeorl19 #Folca
+	}
+	8397.1.22 = {
+		holder = lineofeorl20 #Folcwine
+	}
+	8436.4.1 = {
+		holder = lineofeorl24 #Fengel
+	}
+	8486.3.7 = {
+		holder = lineofeorl27 #Thengel
+	}
+	8513.5.14 = {
+		holder = lineofeorl28 #Theoden Thengling
+		change_development_level = 12
+	}
+	8552.3.15 = {
+		holder = lineofeofor17 #Éomer Éadig
+	}
+	8617.11.7 = {
+		holder = lineofeofor19 #Elfwine the Fair
+	}
+	8654.9.27 = {
+		holder = lineofeofor20 #Éofara
+	}
+}
+# Westweald
+c_westweald = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6320.1.6 = {
+		holder = lineoftargon1
+		government = administrative_government
+		change_development_level = 6
+		liege = k_rohan
+	}
+	6430.8.20 = {
+		holder = lineoftargon2 #Eruthimar
+	}
+	6518.6.9 = {
+		holder = lineoftargon4 #Anborn
+	}
+	6600.12.11 = {
+		holder = lineoftargon6 #Uinendil
+	}
+	6665.10.12 = {
+		holder = lineoftargon8 #Ciryon
+	}
+	6727.5.12 = {
+		holder = lineoftargon10 #Labadal
+	}
+	6792.9.22 = {
+		holder = lineoftargon12 #Nildondur
+	}
+	6846.5.9 = {
+		holder = lineoftargon14 #Eldamir
+	}
+	6910.1.1 = {
+		holder = lineoftargon16 #Haldan
+	}
+	6984.3.5 = {
+		holder = lineoftargon18 #Hostandil
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7063.2.18 = {
+		holder = lineoftargon20 #Argeleb
+	}
+	7126.9.17 = {
+		holder = lineoftargon22 #Alquarosse
+	}
+	7151.1.5 = {
+		holder = lineoftargon24 #Falandur
+	}
+	7169.8.11 = { # Targonionath die out in Great Plague
+		holder = lineofnedhroval4 #Derufin
+	}
+	7232.2.2 = {
+		holder = lineofnedhroval8 #Mellondir
+	}
+	7354.5.15 = {
+		holder = lineofnedhroval10 #Singollo
+	}
+	7408.7.9 = {
+		holder = lineofnedhroval12 #Hyarmendacil
+	}
+	7467.5.4 = {
+		holder = lineofnedhroval14 #Hirluin
+	}
+	7552.11.26 = {
+		holder = lineofnedhroval16 #Ossendur
+	}
+	7589.3.15 = {
+		holder = lineofnedhroval18 #Morlaen
+	}
+	7656.8.20 = {
+		holder = lineofnedhroval20 #Hermacil
+	}
+	7706.12.7 = {
+		holder = lineofnedhroval22 #Valamir
+	}
+	7720.1.8 = {
+		holder = lineofnedhroval24 #Minastir
+	}
+	7767.10.12 = {
+		holder = lineofnedhroval26 #Salmandur
+	}
+	7816.3.17 = {
+		holder = lineofnedhroval28 #Celepharn
+	}
+	7874.10.18 = {
+		holder = lineofnedhroval30 #Baramir
+	}
+	7913.3.18 = {
+		holder = lineofnedhroval32 #Ostonar
+	}
+	7946.11.20 = {
+		holder = lineofnedhroval34 #Telumehtar
+	}
+	8022.5.20 = {
+		holder = lineofnedhroval36 #Alandur
+	}
+	8043.7.15 = {
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8103.5.15 = {
+		holder = lineofeorl4 #Aldor the Old
+	}
+	8178.6.1 = {
+		holder = lineofeorl5 #Fréa
+	}
+	8192.1.16 = {
+		holder = lineofeorl6 #Fréawine
+	}
+	8213.7.26 = {
+		holder = lineofeorl7 #Goldwine
+	}
+	8232.9.8 = {
+		holder = lineofeorl9 #Déor
+	}
+	8251.9.26 = {
+		holder = lineofeorl10 #Gram
+	}
+	8274.4.9 = {
+		holder = lineofeorl11 #Helm Hammerhand
+	}
+	8292.1.17 = {
+		holder = lineoffreca3 #Wulf
+	}
+	8292.4.5 = {
+		holder = lineofeorl16 # Fréaláf Hildeson
+	}
+	8331.06.19 = {
+		holder = lineofeorl17 #Brytta Léofa
+	}
+	8375.9.22 = {
+		holder = lineofeorl18 #Walda
+	}
+	8384.7.19 = {
+		holder = lineofeorl19 #Folca
+	}
+	8397.1.22 = {
+		holder = lineofeorl20 #Folcwine
+	}
+	8436.4.1 = {
+		holder = lineofeorl24 #Fengel
+	}
+	8486.3.7 = {
+		holder = lineofeorl27 #Thengel
+	}
+	8513.5.14 = {
+		holder = lineofeorl28 #Theoden Thengling
+		change_development_level = 12
+	}
+	8552.3.15 = {
+		holder = lineofeofor17 #Éomer Éadig
+	}
+	8617.11.7 = {
+		holder = lineofeofor19 #Elfwine the Fair
+	}
+	8654.9.27 = {
+		holder = lineofeofor20 #Éofara
+	}
+}
+
+## Duchy of the Westfold ##
+d_westfold = { # Second Marshal of the Mark. T4A: Marshal of the West-mark.
+	5534.1.1 = {
+		holder = lineofmaratar1
+		government = administrative_government
+		liege = e_gondor
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 2 } # Military
+		}
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofhandir11
+		liege = k_rohan
+	}
+	6128.12.25 = {
+		holder = lineofhandir13
+	}
+	6262.3.23 = {
+		holder = lineofhandir15
+	}
+	6319.5.20 = {
+		holder = lineofhandir17
+	}
+	6394.7.8 = {
+		holder = lineofhandir19
+	}
+	6460.11.1 = {
+		holder = lineofhandir21
+	}
+	6469.6.23 = {
+		holder = lineofroquendil6 #Marvoron
+	}
+	6525.1.23 = {
+		holder = lineofhandir23
+	}
+	6597.7.1 = {
+		holder = lineofroquendil8 #Emecimo
+	}
+	6642.1.19 = {
+		holder = lineofhandir25
+	}
+	6731.12.7 = {
+		holder = lineofhandir27
+	}
+	6810.11.14 = {
+		holder = lineofhandir29
+	}
+	6881.8.19 = {
+		holder = lineofhandir31
+	}
+	6982.12.14 = {
+		holder = lineofhandir33 #Halbarad
+	}
+	7041.7.15 = {
+		holder = lineofhandir35 #Falastur
+	}
+	7053.1.1 = {
+		government = feudal_government
+	}
+	7126.8.7 = {
+		holder = lineofhandir37 #Namondur
+	}
+	7169.5.12 = {
+		holder = lineofhandir41 #Amdir
+	}
+	7277.5.2 = {
+		holder = lineofhandir43 #Hostandil
+	}
+	7320.12.22 = {
+		holder = lineofhandir45 #Beldir
+	}
+	7372.6.7 = {
+		holder = lineofhandir49 #Ornendil
+	}
+	7464.7.11 = {
+		holder = lineofhandir51 #Saelon
+	}
+	7518.7.1 = {
+		holder = lineofhandir53 #Tarmacil
+	}
+	7561.2.20 = {
+		holder = lineofhandir55 #Turambar
+	}
+	7612.2.7 = {
+		holder = lineofhandir57 #Uilomir
+	}
+	7658.3.10 = {
+		holder = lineofhandir59 #Hunthor
+	}
+	7673.7.27 = {
+		holder = lineofhandir61 #Amandur
+	}
+	7736.4.15 = {
+		holder = lineofhandir63 #Ardamir
+	}
+	7769.6.17 = {
+		holder = lineofhandir65 #Manwendil
+	}
+	7803.4.28 = {
+		holder = lineofhandir67 #Earendacil
+	}
+	7849.1.18 = {
+		holder = lineofhandir69 #Imlach
+	}
+	7853.7.27 = {
+		holder = lineofhandir71 #Hunthor
+	}
+	7935.2.18 = {
+		holder = lineofhandir73 #Sador
+	}
+	7955.5.23 = {
+		holder = lineofhandir75 #Golasdan
+	}
+	7988.3.28 = {
+		holder = lineofhandir77 #Sulendur
+	}
+	8032.12.24 = {
+		holder = lineofhandir81 #Valandil
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = k_rohan
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8090.3.22 = { change_development_level = 7 } # Golden Hall of Meduseld in Edoras is completed.
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8225.10.6 = {
+		holder = linefeorthwine15 #Harfast
+	}
+	8248.9.8 = {
+		holder = linefeorthwine17 #Freahar
+	}
+	8251.3.13 = { # Long Winter Start Date ~ Lord Gramhere from War of the Rohirrim
+		holder = linefeorthwine19 #Gramhere
+	}
+	8307.12.1 = {
+		holder = linefeorthwine23 # Thorburn
+	}
+	8532.2.5 = { # Théodred
+		holder = lineofeorl33
+		liege = k_rohan
+	}
+	8552.2.25 = { # Elfhelm (temporarily)
+		holder = lineelfhelm12
+	}
+	8552.3.15 = { # Erkenbrand, Marshal of the West-mark.
+		holder = lineerkenbrand10
+	}
+}
+# Helm's Deep
+c_helmsdeep = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofmaratar1
+		change_development_level = 10
+		government = feudal_government
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofhandir11
+		liege = k_rohan
+	}
+	6128.12.25 = {
+		holder = lineofhandir13
+	}
+	6262.3.23 = {
+		holder = lineofhandir15
+	}
+	6319.5.20 = {
+		holder = lineofhandir17
+	}
+	6394.7.8 = {
+		holder = lineofhandir19
+	}
+	6460.11.1 = {
+		holder = lineofhandir21
+	}
+	6469.6.23 = {
+		holder = lineofroquendil6 #Marvoron
+	}
+	6525.1.23 = {
+		holder = lineofhandir23
+	}
+	6597.7.1 = {
+		holder = lineofroquendil8 #Emecimo
+	}
+	6642.1.19 = {
+		holder = lineofhandir25
+	}
+	6731.12.7 = {
+		holder = lineofhandir27
+	}
+	6810.11.14 = {
+		holder = lineofhandir29
+	}
+	6881.8.19 = {
+		holder = lineofhandir31
+	}
+	6982.12.14 = {
+		holder = lineofhandir33 #Halbarad
+	}
+	7041.7.15 = {
+		holder = lineofhandir35 #Falastur
+	}
+	7126.8.7 = {
+		holder = lineofhandir37 #Namondur
+	}
+	7169.5.12 = {
+		holder = lineofhandir41 #Amdir
+	}
+	7277.5.2 = {
+		holder = lineofhandir43 #Hostandil
+	}
+	7320.12.22 = {
+		holder = lineofhandir45 #Beldir
+	}
+	7372.6.7 = {
+		holder = lineofhandir49 #Ornendil
+	}
+	7464.7.11 = {
+		holder = lineofhandir51 #Saelon
+	}
+	7518.7.1 = {
+		holder = lineofhandir53 #Tarmacil
+	}
+	7561.2.20 = {
+		holder = lineofhandir55 #Turambar
+	}
+	7612.2.7 = {
+		holder = lineofhandir57 #Uilomir
+	}
+	7658.3.10 = {
+		holder = lineofhandir59 #Hunthor
+	}
+	7673.7.27 = {
+		holder = lineofhandir61 #Amandur
+	}
+	7736.4.15 = {
+		holder = lineofhandir63 #Ardamir
+	}
+	7769.6.17 = {
+		holder = lineofhandir65 #Manwendil
+	}
+	7803.4.28 = {
+		holder = lineofhandir67 #Earendacil
+	}
+	7849.1.18 = {
+		holder = lineofhandir69 #Imlach
+	}
+	7853.7.27 = {
+		holder = lineofhandir71 #Hunthor
+	}
+	7935.2.18 = {
+		holder = lineofhandir73 #Sador
+	}
+	7955.5.23 = {
+		holder = lineofhandir75 #Golasdan
+	}
+	7988.3.28 = {
+		holder = lineofhandir77 #Sulendur
+	}
+	8032.12.24 = {
+		holder = lineofhandir81 #Valandil
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = d_westfold
+		change_development_level = 9
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8225.10.6 = {
+		holder = linefeorthwine15 #Harfast
+	}
+	8248.9.8 = {
+		holder = linefeorthwine17 #Freahar
+	}
+	8251.3.13 = { # Long Winter Start Date ~ Lord Gramhere from War of the Rohirrim
+		holder = linefeorthwine19 #Gramhere
+	}
+	8307.12.1 = {
+		holder = linefeorthwine23 # Thorburn
+		change_development_level = 10 # Rebuilding of Helm's Deep after the Long Winter
+		name = c_helmsdeep
+	}
+	8532.7.22 = { # Erkenbrand
+		holder = lineerkenbrand10
+	}
+	8552.3.15 = { # Erkenbrand's son.
+		holder = lineerkenbrand11
+	}
+}
+# Gap of Rohan
+c_gapofrohan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofmaratar1
+		change_development_level = 8
+		government = feudal_government
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofbeleg1
+		government = administrative_government
+		liege = d_westfold
+	}
+	6206.6.15 = {
+		holder = lineofbeleg3 #Sangahyandion
+	}
+	6305.10.11 = {
+		holder = lineofbeleg5 #Feandur
+	}
+	6395.8.24 = {
+		holder = lineofbeleg7 #Saerod
+	}
+	6471.8.3 = {
+		holder = lineofbeleg9 #Belatar
+	}
+	6540.7.11 = {
+		holder = lineofbeleg11 #Girion
+	}
+	6604.1.10 = {
+		holder = lineofbeleg13 #Halberen
+	}
+	6649.7.23 = {
+		holder = lineofbeleg15 #Forlong
+	}
+	6717.12.21 = {
+		holder = lineofbeleg17 #Faramir
+	}
+	6808.2.7 = {
+		holder = lineofbeleg19 #Tinnudir
+	}
+	6870.6.14 = {
+		holder = lineofbeleg21 #Mellondir
+	}
+	6914.3.21 = {
+		holder = lineofbeleg23 #
+	}
+	6983.5.10 = {
+		holder = lineofbeleg25 #Borondir
+	}
+	7041.3.17 = {
+		holder = lineofbeleg27 #Elendil
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7112.5.21 = {
+		holder = lineofbeleg29 #Esteldir
+	}
+	7115.8.19 = {
+		holder = lineofbeleg31 #Silmerano
+	}
+	7169.8.15 = {
+		holder = lineofnamondil5 #Aegion
+	}
+	7170.12.3 = {
+		holder = lineofnamondil7 #Tarmacil
+	}
+	7203.5.12 = {
+		holder = lineofnamondil9 #Ausir
+	}
+	7287.2.7 = {
+		holder = lineofnamondil11 #Ostoher
+	}
+	7325.6.13 = {
+		holder = lineofnamondil13 #Elentur
+	}
+	7379.11.20 = {
+		holder = lineofnamondil15 #Estel
+	}
+	7410.9.25 = {
+		holder = lineofnamondil17 #Sulendur
+	}
+	7441.5.23 = {
+		holder = lineofnamondil19 #Ingold
+	}
+	7507.7.27 = {
+		holder = lineofnamondil21 #Suldor
+	}
+	7552.3.13 = {
+		holder = lineofnamondil23 #Barahir
+	}
+	7593.2.11 = {
+		holder = lineofnamondil25 #Gaerdon
+	}
+	7634.6.16 = {
+		holder = lineofnamondil27 #Mallor
+	}
+	7660.11.2 = {
+		holder = lineofnamondil29 #Artanaro
+	}
+	7706.1.5 = {
+		holder = lineofnamondil31 #Thurin
+	}
+	7766.3.2 = {
+		holder = lineofnamondil33 #Maeglin
+	}
+	7807.1.21 = {
+		holder = lineofnamondil35 #Hurin
+	}
+	7845.10.21 = {
+		holder = lineofnamondil37 #Vardur
+	}
+	7882.10.22 = {
+		holder = lineofnamondil39 #Atanatar
+	}
+	7889.5.6 = {
+		holder = lineofnamondil41 #Araval
+	}
+	7928.4.2 = {
+		holder = lineofnamondil43 #Castamir
+	}
+	7970.9.16 = {
+		holder = lineofnamondil45 #Ecteleion
+	}
+	7996.6.26 = {
+		holder = lineofnamondil47 #Miryanar
+	}
+	8024.2.25 = {
+		holder = lineofnamondil49 #Mindacil
+	}
+	8042.6.22 = {
+		holder = lineofnamondil51 #Anaratan
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = d_westfold
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8225.10.6 = {
+		holder = linefeorthwine15 #Harfast
+	}
+	8248.9.8 = {
+		holder = linefeorthwine17 #Freahar
+	}
+	8251.3.13 = { # Long Winter Start Date ~ Lord Gramhere from War of the Rohirrim
+		holder = linefeorthwine19 #Gramhere
+	}
+	8307.12.1 = {
+		holder = linefeorthwine23 # Thorburn
+	}
+	8532.2.5 = { # Théodred
+		holder = lineofeorl33
+	}
+
+}
+# The Westfold Vale
+c_westfold_vale = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofmaratar1
+		change_development_level = 8
+		government = feudal_government
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofhandir11
+		liege = k_rohan
+	}
+	6128.12.25 = {
+		holder = lineofhandir13
+	}
+	6262.3.23 = {
+		holder = lineofhandir15
+	}
+	6319.5.20 = {
+		holder = lineofhandir17
+	}
+	6394.7.8 = {
+		holder = lineofhandir19
+	}
+	6460.11.1 = {
+		holder = lineofhandir21
+	}
+	6469.6.23 = {
+		holder = lineofroquendil6 #Marvoron
+	}
+	6525.1.23 = {
+		holder = lineofhandir23
+	}
+	6597.7.1 = {
+		holder = lineofroquendil8 #Emecimo
+	}
+	6642.1.19 = {
+		holder = lineofhandir25
+	}
+	6731.12.7 = {
+		holder = lineofhandir27
+	}
+	6810.11.14 = {
+		holder = lineofhandir29
+	}
+	6881.8.19 = {
+		holder = lineofhandir31
+	}
+	6982.12.14 = {
+		holder = lineofhandir33 #Halbarad
+	}
+	7041.7.15 = {
+		holder = lineofhandir35 #Falastur
+	}
+	7126.8.7 = {
+		holder = lineofhandir37 #Namondur
+	}
+	7169.5.12 = {
+		holder = lineofhandir41 #Amdir
+	}
+	7277.5.2 = {
+		holder = lineofhandir43 #Hostandil
+	}
+	7320.12.22 = {
+		holder = lineofhandir45 #Beldir
+	}
+	7372.6.7 = {
+		holder = lineofhandir49 #Ornendil
+	}
+	7464.7.11 = {
+		holder = lineofhandir51 #Saelon
+	}
+	7518.7.1 = {
+		holder = lineofhandir53 #Tarmacil
+	}
+	7561.2.20 = {
+		holder = lineofhandir55 #Turambar
+	}
+	7612.2.7 = {
+		holder = lineofhandir57 #Uilomir
+	}
+	7658.3.10 = {
+		holder = lineofhandir59 #Hunthor
+	}
+	7673.7.27 = {
+		holder = lineofhandir61 #Amandur
+	}
+	7736.4.15 = {
+		holder = lineofhandir63 #Ardamir
+	}
+	7769.6.17 = {
+		holder = lineofhandir65 #Manwendil
+	}
+	7803.4.28 = {
+		holder = lineofhandir67 #Earendacil
+	}
+	7849.1.18 = {
+		holder = lineofhandir69 #Imlach
+	}
+	7853.7.27 = {
+		holder = lineofhandir71 #Hunthor
+	}
+	7935.2.18 = {
+		holder = lineofhandir73 #Sador
+	}
+	7955.5.23 = {
+		holder = lineofhandir75 #Golasdan
+	}
+	7988.3.28 = {
+		holder = lineofhandir77 #Sulendur
+	}
+	8032.12.24 = {
+		holder = lineofhandir81 #Valandil
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = d_westfold
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8225.10.6 = {
+		holder = linefeorthwine15 #Harfast
+	}
+	8248.9.8 = {
+		holder = linefeorthwine17 #Freahar
+	}
+	8251.3.13 = { # Long Winter Start Date ~ Lord Gramhere from War of the Rohirrim
+		holder = linefeorthwine19 #Gramhere
+	}
+	8307.12.1 = {
+		holder = linefeorthwine23 # Thorburn
+	}
+	8532.2.5 = { # Théodred
+		holder = lineofeorl33
+	}
+}
+# Upfolde
+c_upfolde = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofmaratar1
+		change_development_level = 7
+		government = feudal_government
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofhandir11
+		liege = k_rohan
+	}
+	6128.12.25 = {
+		holder = lineofhandir13
+	}
+	6262.3.23 = {
+		holder = lineofhandir15
+	}
+	6319.5.20 = {
+		holder = lineofhandir17
+	}
+	6394.7.8 = {
+		holder = lineofhandir19
+	}
+	6460.11.1 = {
+		holder = lineofhandir21
+	}
+	6469.6.23 = {
+		holder = lineofroquendil6 #Marvoron
+	}
+	6525.1.23 = {
+		holder = lineofhandir23
+	}
+	6597.7.1 = {
+		holder = lineofroquendil8 #Emecimo
+	}
+	6642.1.19 = {
+		holder = lineofhandir25
+	}
+	6731.12.7 = {
+		holder = lineofhandir27
+	}
+	6810.11.14 = {
+		holder = lineofhandir29
+	}
+	6881.8.19 = {
+		holder = lineofhandir31
+	}
+	6982.12.14 = {
+		holder = lineofhandir33 #Halbarad
+	}
+	7041.7.15 = {
+		holder = lineofhandir35 #Falastur
+	}
+	7126.8.7 = {
+		holder = lineofhandir37 #Namondur
+	}
+	7169.5.12 = {
+		holder = lineofhandir41 #Amdir
+	}
+	7277.5.2 = {
+		holder = lineofhandir43 #Hostandil
+	}
+	7320.12.22 = {
+		holder = lineofhandir45 #Beldir
+	}
+	7372.6.7 = {
+		holder = lineofhandir49 #Ornendil
+	}
+	7464.7.11 = {
+		holder = lineofhandir51 #Saelon
+	}
+	7518.7.1 = {
+		holder = lineofhandir53 #Tarmacil
+	}
+	7561.2.20 = {
+		holder = lineofhandir55 #Turambar
+	}
+	7612.2.7 = {
+		holder = lineofhandir57 #Uilomir
+	}
+	7658.3.10 = {
+		holder = lineofhandir59 #Hunthor
+	}
+	7673.7.27 = {
+		holder = lineofhandir61 #Amandur
+	}
+	7736.4.15 = {
+		holder = lineofhandir63 #Ardamir
+	}
+	7769.6.17 = {
+		holder = lineofhandir65 #Manwendil
+	}
+	7803.4.28 = {
+		holder = lineofhandir67 #Earendacil
+	}
+	7849.1.18 = {
+		holder = lineofhandir69 #Imlach
+	}
+	7853.7.27 = {
+		holder = lineofhandir71 #Hunthor
+	}
+	7935.2.18 = {
+		holder = lineofhandir73 #Sador
+	}
+	7955.5.23 = {
+		holder = lineofhandir75 #Golasdan
+	}
+	7988.3.28 = {
+		holder = lineofhandir77 #Sulendur
+	}
+	8032.12.24 = {
+		holder = lineofhandir81 #Valandil
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = d_westfold
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8225.10.6 = {
+		holder = linefeorthwine15 #Harfast
+	}
+	8248.9.8 = {
+		holder = linefeorthwine17 #Freahar
+	}
+	8251.3.13 = { # Long Winter Start Date ~ Lord Gramhere from War of the Rohirrim
+		holder = linefeorthwine19 #Gramhere
+	}
+	8307.12.1 = {
+		holder = linefeorthwine23 # Thorburn
+	}
+
+	8525.5.14 = { # Temporary, until we decide to unland him.
+		holder = linegrima6 #Gríma Wormtongue
+		liege = "k_rohan"
+	}
+}
+# Grimslade
+c_grimslade = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofmaratar1
+		change_development_level = 6
+		government = feudal_government
+	}
+	5691.6.6 = {
+		holder = lineofmaratar3 #Soronto
+	}
+	5738.7.14 = {
+		holder = lineofmaratar5 #Romatar
+	}
+	5849.10.9 = {
+		holder = lineofmaratar7 #Algund
+	}
+	5944.5.2 = {
+		holder = lineofmaratar9 #Carthaen
+	}
+	6010.1.2 = {
+		holder = lineofmaratar11 #Aldarion
+	}
+	6095.8.7 = {
+		holder = lineofmaratar13 #Hunthor
+	}
+	6116.6.30 = {
+		holder = lineofbeleg1
+		government = administrative_government
+		liege = d_westfold
+	}
+	6206.6.15 = {
+		holder = lineofbeleg3 #Sangahyandion
+	}
+	6305.10.11 = {
+		holder = lineofbeleg5 #Feandur
+	}
+	6395.8.24 = {
+		holder = lineofbeleg7 #Saerod
+	}
+	6471.8.3 = {
+		holder = lineofbeleg9 #Belatar
+	}
+	6540.7.11 = {
+		holder = lineofbeleg11 #Girion
+	}
+	6604.1.10 = {
+		holder = lineofbeleg13 #Halberen
+	}
+	6649.7.23 = {
+		holder = lineofbeleg15 #Forlong
+	}
+	6717.12.21 = {
+		holder = lineofbeleg17 #Faramir
+	}
+	6808.2.7 = {
+		holder = lineofbeleg19 #Tinnudir
+	}
+	6870.6.14 = {
+		holder = lineofbeleg21 #Mellondir
+	}
+	6914.3.21 = {
+		holder = lineofbeleg23 #
+	}
+	6983.5.10 = {
+		holder = lineofbeleg25 #Borondir
+	}
+	7041.3.17 = {
+		holder = lineofbeleg27 #Elendil
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7112.5.21 = {
+		holder = lineofbeleg29 #Esteldir
+	}
+	7115.8.19 = {
+		holder = lineofbeleg31 #Silmerano
+	}
+	7169.8.15 = {
+		holder = lineofnamondil5 #Aegion
+	}
+	7170.12.3 = {
+		holder = lineofnamondil7 #Tarmacil
+	}
+	7203.5.12 = {
+		holder = lineofnamondil9 #Ausir
+	}
+	7287.2.7 = {
+		holder = lineofnamondil11 #Ostoher
+	}
+	7325.6.13 = {
+		holder = lineofnamondil13 #Elentur
+	}
+	7379.11.20 = {
+		holder = lineofnamondil15 #Estel
+	}
+	7410.9.25 = {
+		holder = lineofnamondil17 #Sulendur
+	}
+	7441.5.23 = {
+		holder = lineofnamondil19 #Ingold
+	}
+	7507.7.27 = {
+		holder = lineofnamondil21 #Suldor
+	}
+	7552.3.13 = {
+		holder = lineofnamondil23 #Barahir
+	}
+	7593.2.11 = {
+		holder = lineofnamondil25 #Gaerdon
+	}
+	7634.6.16 = {
+		holder = lineofnamondil27 #Mallor
+	}
+	7660.11.2 = {
+		holder = lineofnamondil29 #Artanaro
+	}
+	7706.1.5 = {
+		holder = lineofnamondil31 #Thurin
+	}
+	7766.3.2 = {
+		holder = lineofnamondil33 #Maeglin
+	}
+	7807.1.21 = {
+		holder = lineofnamondil35 #Hurin
+	}
+	7845.10.21 = {
+		holder = lineofnamondil37 #Vardur
+	}
+	7882.10.22 = {
+		holder = lineofnamondil39 #Atanatar
+	}
+	7889.5.6 = {
+		holder = lineofnamondil41 #Araval
+	}
+	7928.4.2 = {
+		holder = lineofnamondil43 #Castamir
+	}
+	7970.9.16 = {
+		holder = lineofnamondil45 #Ecteleion
+	}
+	7996.6.26 = {
+		holder = lineofnamondil47 #Miryanar
+	}
+	8024.2.25 = {
+		holder = lineofnamondil49 #Mindacil
+	}
+	8042.6.22 = {
+		holder = lineofnamondil51 #Anaratan
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = linefeorthwine3 #Ingar
+		liege = d_westfold
+	}
+	8047.6.5 = {
+		holder = linefeorthwine5 #Inwar
+	}
+	8061.7.18 = {
+		holder = linefeorthwine7 #Baldric
+	}
+	8110.2.8 = {
+		holder = linefeorthwine9 #Celmund
+	}
+	8149.7.11 = {
+		holder = linefeorthwine11 #Sigurand
+	}
+	8160.6.14 = {
+		holder = linefeorthwine13 #Gunderic
+	}
+	8197.3.1 = {
+		holder = linepregrimbold1 #Marhere
+		liege = d_westfold
+	}
+	8272.1.19 = {
+		holder = linepregrimbold3 #Inwar
+	}
+	8306.3.20 = {
+		holder = linepregrimbold5 #Stig
+	}
+	8321.11.14 = {
+		holder = linegrimbold1 #Athalward
+	}
+	8375.8.6 = {
+		holder = linegrimbold2 #Gramhere
+	}
+	8408.12.12 = {
+		holder = linegrimbold3 # Grimláf
+	}
+	8441.9.20 = {
+		holder = linegrimbold4 # Grimhorn
+	}
+	8476.5.23 = {
+		holder = linegrimbold5 # Grimbrand
+	}
+	8491.10.25 = {
+		holder = linegrimbold6 # Éogrim
+	}
+	8532.12.1 = { # Grimbold
+		holder = linegrimbold10
+	}
+}
+
+## Duchy of the West-Emnet ##
+d_westemnet = { # Second Marshal of the Mark. T4A: Marshal of the West-mark.
+	5534.1.1 = {
+		holder = lineofastandil1
+		government = administrative_government
+		liege = e_gondor
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 0 } # Balanced
+		}
+	}
+	5697.6.6 = {
+		holder = lineofastandil3 #Turin
+	}
+	5738.9.24 = {
+		holder = lineofastandil5 #Hador
+	}
+	5859.7.1 = {
+		holder = lineofastandil7 #Araglas
+	}
+	5950.2.14 = {
+		holder = lineofastandil9 #Valamir
+	}
+	6021.6.14 = {
+		holder = lineofastandil11 #Eldalote
+	}
+	6097.9.25 = {
+		holder = lineofastandil13 #Meneldur
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6163.11.22 = {
+		holder = lineofastandil15 #Anduchil
+	}
+	6269.4.22 = {
+		holder = lineofastandil17 #Aulendur
+	}
+	6348.2.1 = {
+		holder = lineofastandil21 #Castarion
+	}
+	6483.7.20 = {
+		holder = lineofastandil23 #Ulfang
+	}
+	6532.4.26 = {
+		holder = lineofastandil25 #Ciryatur
+	}
+	6609.6.8 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6642.1.19 = {
+		holder = lineofroquendil10 #Elemmacar
+	}
+	6698.12.11 = {
+		holder = lineofastandil29 #Umbardacil
+	}
+	6784.11.9 = {
+		holder = lineofastandil31 #Elrohir
+	}
+	6852.9.2 = {
+		holder = lineofastandil35 #Enthor
+	}
+	6950.8.12 = {
+		holder = lineofastandil37 #Eargon
+	}
+	6972.1.5 = {
+		holder = lineofastandil39 #Astandil
+	}
+	6980.8.22 = {
+		holder = lineofvoromir13 #Falmandil
+	}
+	6989.1.6 = {
+		holder = lineofvoromir15 #Celdrahil
+	}
+	7019.6.9 = {
+		holder = lineofvoromir17 #Nendur
+	}
+	7053.1.1 = {
+		government = feudal_government
+	}
+	7096.4.20 = {
+		holder = lineofvoromir19 #Penlodh
+	}
+	7156.3.24 = {
+		holder = lineofvoromir21 #Silmardur
+	}
+	7170.1.25 = {
+		holder = lineofhandir41 #Amdir
+	}
+	7277.5.2 = {
+		holder = lineofhandir43 #Hostandil
+	}
+	7320.12.22 = {
+		holder = lineofhandir45 #Beldir
+	}
+	7372.6.7 = {
+		holder = lineofhandir49 #Ornendil
+	}
+	7464.7.11 = {
+		holder = lineofhandir51 #Saelon
+	}
+	7518.7.1 = {
+		holder = lineofhandir53 #Tarmacil
+	}
+	7561.2.20 = {
+		holder = lineofhandir55 #Turambar
+	}
+	7612.2.7 = {
+		holder = lineofhandir57 #Uilomir
+	}
+	7658.3.10 = {
+		holder = lineofhandir59 #Hunthor
+	}
+	7673.7.27 = {
+		holder = lineofhandir61 #Amandur
+	}
+	7736.4.15 = {
+		holder = lineofhandir63 #Ardamir
+	}
+	7769.6.17 = {
+		holder = lineofhandir65 #Manwendil
+	}
+	7803.4.28 = {
+		holder = lineofhandir67 #Earendacil
+	}
+	7849.1.18 = {
+		holder = lineofhandir69 #Imlach
+	}
+	7853.7.27 = {
+		holder = lineofhandir71 #Hunthor
+	}
+	7935.2.18 = {
+		holder = lineofhandir73 #Sador
+	}
+	7955.5.23 = {
+		holder = lineofhandir75 #Golasdan
+	}
+	7988.3.28 = {
+		holder = lineofhandir77 #Sulendur
+	}
+	8032.12.24 = {
+		holder = lineofhandir81 #Valandil
+	}
+	8043.7.15 = { # Founding of Rohan
+		holder = lineordlac1 #Ordlac
+		liege = k_rohan
+	}
+	8097.11.6 = {
+		holder = lineordlac3 #deorwine
+	}
+	8141.4.2 = {
+		holder = lineordlac5 #Osweald
+	}
+	8190.7.7 = {
+		holder = lineordlac7 #Wulfhelm
+	}
+	8238.1.13 = { # Long Winter Start Date Ruler
+		holder = lineordlac9 #E_lfwine
+	}
+	8311.8.13 = {
+		holder = lineordlac11 #E_thelhere
+	}
+	8353.11.6 = {
+		holder = lineordlac13 #Eforwine
+	}
+	8388.2.20 = {
+		holder = lineordlac15 #Hacon
+	}
+	8419.3.3 = {
+		holder = lineordlac17 #Oscytel
+	}
+	8473.4.2 = {
+		holder = lineordlac19 #Leofwine
+	}
+	8500.1.19 = {
+		holder = lineordlac22 #CuthrE_d
+	}
+	8546.5.17 = {
+		holder = lineordlac24 #Sigeberht
+	}
+	8552.2.25 = { # Elfhelm (temporarily)
+		holder = lineelfhelm12
+	}
+	8552.3.15 = { # Erkenbrand, Marshal of the West-mark.
+		holder = lineerkenbrand10
+	}
+}
+# Ealdsele
+c_ealdsele = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofastandil1
+		change_development_level = 8
+		government = feudal_government
+	}
+	5697.6.6 = {
+		holder = lineofastandil3 #Turin
+	}
+	5738.9.24 = {
+		holder = lineofastandil5 #Hador
+	}
+	5859.7.1 = {
+		holder = lineofastandil7 #Araglas
+	}
+	5950.2.14 = {
+		holder = lineofastandil9 #Valamir
+	}
+	6021.6.14 = {
+		holder = lineofastandil11 #Eldalote
+	}
+	6097.9.25 = {
+		holder = lineofastandil13 #Meneldur
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6163.11.22 = {
+		holder = lineofastandil15 #Anduchil
+	}
+	6269.4.22 = {
+		holder = lineofastandil17 #Aulendur
+	}
+	6348.2.1 = {
+		holder = lineofastandil21 #Castarion
+	}
+	6483.7.20 = {
+		holder = lineofastandil23 #Ulfang
+	}
+	6532.4.26 = {
+		holder = lineofastandil25 #Ciryatur
+	}
+	6609.6.8 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6642.1.19 = {
+		holder = lineofroquendil10 #Elemmacar
+	}
+	6698.12.11 = {
+		holder = lineofastandil29 #Umbardacil
+	}
+	6784.11.9 = {
+		holder = lineofastandil31 #Elrohir
+	}
+	6852.9.2 = {
+		holder = lineofastandil35 #Enthor
+	}
+	6950.8.12 = {
+		holder = lineofastandil37 #Eargon
+	}
+	6972.1.5 = {
+		holder = lineofastandil39 #Astandil
+	}
+	6980.8.22 = {
+		holder = lineofvoromir13 #Falmandil
+	}
+	6989.1.6 = {
+		holder = lineofvoromir15 #Celdrahil
+	}
+	7019.6.9 = {
+		holder = lineofvoromir17 #Nendur
+	}
+	7096.4.20 = {
+		holder = lineofvoromir19 #Penlodh
+	}
+	7156.3.24 = {
+		holder = lineofvoromir21 #Silmardur
+	}
+	7170.1.25 = {
+		holder = lineoferoder4 #Duilin
+		liege = d_westemnet
+	}
+	7185.7.11 = {
+		holder = lineoferoder5 #Daeron
+	}
+	7250.4.27 = {
+		holder = lineoferoder6 #Bergil
+	}
+	7298.4.27 = {
+		holder = lineoferoder8 #Baranor
+	}
+	7344.4.27 = {
+		holder = lineoferoder9 #Handir
+	}
+	7383.6.25 = {
+		holder = lineoferoder11 #Daeron
+	}
+	7450.7.6 = {
+		holder = lineoferoder13 #Terendul
+	}
+	7491.4.20 = {
+		holder = lineoferoder15 #Artanaro
+	}
+	7537.11.18 = {
+		holder = lineoferoder17 #Mamandil
+	}
+	7576.3.2 = {
+		holder = lineoferoder19 #Tarion
+	}
+	7592.8.18 = {
+		holder = lineoferoder21 #Ciryaher
+	}
+	7655.10.22 = {
+		holder = lineoferoder23 #Voronwe
+	}
+	7676.12.1 = {
+		holder = lineoferoder25 #Turendur
+	}
+	7710.3.12 = {
+		holder = lineoferoder27 #Marmacil
+	}
+	7753.10.21 = {
+		holder = lineoferoder29 #Mardil
+	}
+	7770.11.15 = {
+		holder = lineoferoder31 #Alquarosse
+	}
+	7816.1.10 = {
+		holder = lineoferoder33 #Araphor
+	}
+	7855.10.16 = {
+		holder = lineoferoder35 #Lintoron
+	}
+	7892.3.8 = {
+		holder = lineoferoder37 #Ciryon
+	}
+	7913.9.23 = {
+		holder = lineoferoder39 #Ecteleion
+	}
+	7928.3.26 = {
+		holder = lineoferoder41 #Borodir
+	}
+	7965.4.23 = {
+		holder = lineoferoder43 #Herucar
+	}
+	7982.2.28 = {
+		holder = lineoferoder45 #Thorondir
+	}
+	8018.3.10 = {
+		holder = lineoferoder47 #Cunendur
+	}
+	8039.8.6 = {
+		holder = lineoferoder49 #Elphir
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_westemnet
+		holder = lineordlac1 #Ordlac
+	}
+	8097.11.6 = {
+		holder = lineordlac3 #deorwine
+	}
+	8141.4.2 = {
+		holder = lineordlac5 #Osweald
+	}
+	8190.7.7 = {
+		holder = lineordlac7 #Wulfhelm
+	}
+	8238.1.13 = {
+		holder = lineordlac9 #E_lfwine
+		liege = k_rohan
+	}
+	8311.8.13 = {
+		holder = lineordlac11 #E_thelhere
+	}
+	8353.11.6 = {
+		holder = lineordlac13 #Eforwine
+	}
+	8388.2.20 = {
+		holder = lineordlac15 #Hacon
+	}
+	8419.3.3 = {
+		holder = lineordlac17 #Oscytel
+	}
+	8473.4.2 = {
+		holder = lineordlac19 #Leofwine
+	}
+	8500.1.19 = {
+		holder = lineordlac22 #CuthrE_d
+	}
+	8546.5.17 = {
+		holder = lineordlac24 #Sigeberht
+	}
+}
+# Snowbourn
+c_snowbourn = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofastandil1
+		change_development_level = 7
+		government = tribal_government
+	}
+	5697.6.6 = {
+		holder = lineofastandil3 #Turin
+	}
+	5738.9.24 = {
+		holder = lineofastandil5 #Hador
+	}
+	5859.7.1 = {
+		holder = lineofastandil7 #Araglas
+	}
+	5950.2.14 = {
+		holder = lineofastandil9 #Valamir
+	}
+	6021.6.14 = {
+		holder = lineofastandil11 #Eldalote
+	}
+	6097.9.25 = {
+		holder = lineofastandil13 #Meneldur
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6163.11.22 = {
+		holder = lineofastandil15 #Anduchil
+	}
+	6269.4.22 = {
+		holder = lineofastandil17 #Aulendur
+	}
+	6348.2.1 = {
+		holder = lineofastandil21 #Castarion
+	}
+	6483.7.20 = {
+		holder = lineofastandil23 #Ulfang
+	}
+	6532.4.26 = {
+		holder = lineofastandil25 #Ciryatur
+	}
+	6609.6.8 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6642.1.19 = {
+		holder = lineofroquendil10 #Elemmacar
+	}
+	6698.12.11 = {
+		holder = lineofastandil29 #Umbardacil
+	}
+	6784.11.9 = {
+		holder = lineofastandil31 #Elrohir
+	}
+	6852.9.2 = {
+		holder = lineofastandil35 #Enthor
+	}
+	6950.8.12 = {
+		holder = lineofastandil37 #Eargon
+	}
+	6972.1.5 = {
+		holder = lineofastandil39 #Astandil
+	}
+	6980.8.22 = {
+		holder = lineofvoromir13 #Falmandil
+	}
+	6989.1.6 = {
+		holder = lineofvoromir15 #Celdrahil
+	}
+	7019.6.9 = {
+		holder = lineofvoromir17 #Nendur
+	}
+	7096.4.20 = {
+		holder = lineofvoromir19 #Penlodh
+	}
+	7156.3.24 = {
+		holder = lineofvoromir21 #Silmardur
+	}
+	7170.1.25 = {
+		holder = lineoferoder4 #Duilin
+		liege = d_westemnet
+	}
+	7185.7.11 = {
+		holder = lineoferoder5 #Daeron
+	}
+	7250.4.27 = {
+		holder = lineoferoder6 #Bergil
+	}
+	7298.4.27 = {
+		holder = lineoferoder8 #Baranor
+	}
+	7344.4.27 = {
+		holder = lineoferoder9 #Handir
+	}
+	7383.6.25 = {
+		holder = lineoferoder11 #Daeron
+	}
+	7450.7.6 = {
+		holder = lineoferoder13 #Terendul
+	}
+	7491.4.20 = {
+		holder = lineoferoder15 #Artanaro
+	}
+	7537.11.18 = {
+		holder = lineoferoder17 #Mamandil
+	}
+	7576.3.2 = {
+		holder = lineoferoder19 #Tarion
+	}
+	7592.8.18 = {
+		holder = lineoferoder21 #Ciryaher
+	}
+	7655.10.22 = {
+		holder = lineoferoder23 #Voronwe
+	}
+	7676.12.1 = {
+		holder = lineoferoder25 #Turendur
+	}
+	7710.3.12 = {
+		holder = lineoferoder27 #Marmacil
+	}
+	7753.10.21 = {
+		holder = lineoferoder29 #Mardil
+	}
+	7770.11.15 = {
+		holder = lineoferoder31 #Alquarosse
+	}
+	7816.1.10 = {
+		holder = lineoferoder33 #Araphor
+	}
+	7855.10.16 = {
+		holder = lineoferoder35 #Lintoron
+	}
+	7892.3.8 = {
+		holder = lineoferoder37 #Ciryon
+	}
+	7913.9.23 = {
+		holder = lineoferoder39 #Ecteleion
+	}
+	7928.3.26 = {
+		holder = lineoferoder41 #Borodir
+	}
+	7965.4.23 = {
+		holder = lineoferoder43 #Herucar
+	}
+	7982.2.28 = {
+		holder = lineoferoder45 #Thorondir
+	}
+	8018.3.10 = {
+		holder = lineoferoder47 #Cunendur
+	}
+	8039.8.6 = {
+		holder = lineoferoder49 #Elphir
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_westemnet
+		holder = lineofathellaf1 #a_thellaf
+	}
+	8096.3.4 = {
+		holder = lineofathellaf3 #Marhath
+	}
+	8138.4.21 = {
+		holder = lineofathellaf5 #E_thelbald
+	}
+	8185.7.5 = {
+		holder = lineofathellaf7 #Guthfrith
+	}
+	8249.10.17 = {
+		holder = lineofathellaf9 #Beornwulf
+	}
+	8268.4.17 = {
+		holder = lineofathellaf11 #Eoformer
+	}
+	8346.10.4 = {
+		holder = lineofathellaf13 #E_thelwold
+	}
+	8404.6.12 = {
+		holder = lineofathellaf15 #SwE_frE_d
+	}
+	8429.1.4 = {
+		holder = lineofathellaf18 #Ethelwine
+	}
+	8482.2.25 = {
+		holder = lineofathellaf20 #Gram
+	}
+	8510.12.15 = {
+		holder = lineofathellaf22 #E_lle
+	}
+	8547.8.12 = {
+		holder = lineofathellaf24 #E_lfstan
+	}
+}
+# The Entwash Vale
+c_entwash_vale = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofastandil1
+		change_development_level = 6
+		government = feudal_government
+	}
+	5697.6.6 = {
+		holder = lineofastandil3 #Turin
+	}
+	5738.9.24 = {
+		holder = lineofastandil5 #Hador
+	}
+	5859.7.1 = {
+		holder = lineofastandil7 #Araglas
+	}
+	5950.2.14 = {
+		holder = lineofastandil9 #Valamir
+	}
+	6021.6.14 = {
+		holder = lineofastandil11 #Eldalote
+	}
+	6097.9.25 = {
+		holder = lineofastandil13 #Meneldur
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6163.11.22 = {
+		holder = lineofastandil15 #Anduchil
+	}
+	6269.4.22 = {
+		holder = lineofastandil17 #Aulendur
+	}
+	6348.2.1 = {
+		holder = lineofastandil21 #Castarion
+	}
+	6483.7.20 = {
+		holder = lineofastandil23 #Ulfang
+	}
+	6532.4.26 = {
+		holder = lineofastandil25 #Ciryatur
+	}
+	6609.6.8 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6642.1.19 = {
+		holder = lineofroquendil10 #Elemmacar
+	}
+	6698.12.11 = {
+		holder = lineofastandil29 #Umbardacil
+	}
+	6784.11.9 = {
+		holder = lineofastandil31 #Elrohir
+	}
+	6852.9.2 = {
+		holder = lineofastandil35 #Enthor
+	}
+	6950.8.12 = {
+		holder = lineofastandil37 #Eargon
+	}
+	6972.1.5 = {
+		holder = lineofastandil39 #Astandil
+	}
+	6980.8.22 = {
+		holder = lineofvoromir13 #Falmandil
+	}
+	6989.1.6 = {
+		holder = lineofvoromir15 #Celdrahil
+	}
+	7019.6.9 = {
+		holder = lineofvoromir17 #Nendur
+	}
+	7096.4.20 = {
+		holder = lineofvoromir19 #Penlodh
+	}
+	7156.3.24 = {
+		holder = lineofvoromir21 #Silmardur
+	}
+	7170.1.25 = {
+		holder = lineoferoder4 #Duilin
+		liege = d_westemnet
+	}
+	7185.7.11 = {
+		holder = lineoferoder5 #Daeron
+	}
+	7250.4.27 = {
+		holder = lineoferoder6 #Bergil
+	}
+	7298.4.27 = {
+		holder = lineoferoder8 #Baranor
+	}
+	7344.4.27 = {
+		holder = lineoferoder9 #Handir
+	}
+	7383.6.25 = {
+		holder = lineoferoder11 #Daeron
+	}
+	7450.7.6 = {
+		holder = lineoferoder13 #Terendul
+	}
+	7491.4.20 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_westemnet
+		holder = lineordlac1 #Ordlac
+		government = feudal_government
+	}
+	8097.11.6 = {
+		holder = lineordlac3 #deorwine
+	}
+	8141.4.2 = {
+		holder = lineordlac5 #Osweald
+	}
+	8190.7.7 = {
+		holder = lineordlac7 #Wulfhelm
+	}
+	8238.1.13 = {
+		holder = lineordlac9 #E_lfwine
+		liege = k_rohan
+	}
+	8311.8.13 = {
+		holder = lineordlac11 #E_thelhere
+	}
+	8353.11.6 = {
+		holder = lineordlac13 #Eforwine
+	}
+	8388.2.20 = {
+		holder = lineordlac15 #Hacon
+	}
+	8419.3.3 = {
+		holder = lineordlac17 #Oscytel
+	}
+	8473.4.2 = {
+		holder = lineordlac19 #Leofwine
+	}
+	8500.1.19 = {
+		holder = lineordlac22 #CuthrE_d
+	}
+	8546.5.17 = {
+		holder = lineordlac24 #Sigeberht
+	}
+}
+# West-Emnet
+c_westemnet = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofastandil1
+		change_development_level = 6
+		government = tribal_government
+	}
+	5697.6.6 = {
+		holder = lineofastandil3 #Turin
+	}
+	5738.9.24 = {
+		holder = lineofastandil5 #Hador
+	}
+	5859.7.1 = {
+		holder = lineofastandil7 #Araglas
+	}
+	5950.2.14 = {
+		holder = lineofastandil9 #Valamir
+	}
+	6021.6.14 = {
+		holder = lineofastandil11 #Eldalote
+	}
+	6097.9.25 = {
+		holder = lineofastandil13 #Meneldur
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6163.11.22 = {
+		holder = lineofastandil15 #Anduchil
+	}
+	6269.4.22 = {
+		holder = lineofastandil17 #Aulendur
+	}
+	6348.2.1 = {
+		holder = lineofastandil21 #Castarion
+	}
+	6483.7.20 = {
+		holder = lineofastandil23 #Ulfang
+	}
+	6532.4.26 = {
+		holder = lineofastandil25 #Ciryatur
+	}
+	6609.6.8 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6642.1.19 = {
+		holder = lineofroquendil10 #Elemmacar
+	}
+	6698.12.11 = {
+		holder = lineofastandil29 #Umbardacil
+	}
+	6784.11.9 = {
+		holder = lineofastandil31 #Elrohir
+	}
+	6852.9.2 = {
+		holder = lineofastandil35 #Enthor
+	}
+	6950.8.12 = {
+		holder = lineofastandil37 #Eargon
+	}
+	6972.1.5 = {
+		holder = lineofastandil39 #Astandil
+	}
+	6980.8.22 = {
+		holder = lineofvoromir13 #Falmandil
+	}
+	6989.1.6 = {
+		holder = lineofvoromir15 #Celdrahil
+	}
+	7019.6.9 = {
+		holder = lineofvoromir17 #Nendur
+	}
+	7096.4.20 = {
+		holder = lineofvoromir19 #Penlodh
+	}
+	7156.3.24 = {
+		holder = lineofvoromir21 #Silmardur
+	}
+	7170.1.25 = {
+		liege = d_westemnet
+		holder = lineofnamondil5 #Aegion
+	}
+	7170.12.3 = {
+		holder = lineofnamondil7 #Tarmacil
+	}
+	7203.5.12 = {
+		holder = lineofnamondil9 #Ausir
+	}
+	7287.2.7 = {
+		holder = lineofnamondil11 #Ostoher
+	}
+	7325.6.13 = {
+		holder = lineofnamondil13 #Elentur
+	}
+	7379.11.20 = {
+		holder = lineofnamondil15 #Estel
+	}
+	7410.9.25 = {
+		holder = lineofnamondil17 #Sulendur
+	}
+	7441.5.23 = {
+		holder = lineofnamondil19 #Ingold
+	}
+	7507.7.27 = {
+		holder = lineofnamondil21 #Suldor
+	}
+	7552.3.13 = {
+		holder = lineofnamondil23 #Barahir
+	}
+	7593.2.11 = {
+		holder = lineofnamondil25 #Gaerdon
+	}
+	7634.6.16 = {
+		holder = lineofnamondil27 #Mallor
+	}
+	7660.11.2 = {
+		holder = lineofnamondil29 #Artanaro
+	}
+	7706.1.5 = {
+		holder = lineofnamondil31 #Thurin
+	}
+	7766.3.2 = {
+		holder = lineofnamondil33 #Maeglin
+	}
+	7807.1.21 = {
+		holder = lineofnamondil35 #Hurin
+	}
+	7845.10.21 = {
+		holder = lineofnamondil37 #Vardur
+	}
+	7882.10.22 = {
+		holder = lineofnamondil39 #Atanatar
+	}
+	7889.5.6 = {
+		holder = lineofnamondil41 #Araval
+	}
+	7928.4.2 = {
+		holder = lineofnamondil43 #Castamir
+	}
+	7970.9.16 = {
+		holder = lineofnamondil45 #Ecteleion
+	}
+	7996.6.26 = {
+		holder = lineofnamondil47 #Miryanar
+	}
+	8024.2.25 = {
+		holder = lineofnamondil49 #Mindacil
+	}
+	8042.6.22 = {
+		holder = lineofnamondil51 #Anaratan
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_westemnet
+		holder = lineofoscytel1 #Oscytel
+	}
+	8061.10.8 = {
+		holder = lineofoscytel3 #a_thelden
+	}
+	8135.5.20 = {
+		holder = lineofoscytel5 #E_lfweard
+	}
+	8163.4.3 = {
+		holder = lineofoscytel7 #Elfgar
+	}
+	8190.5.9 = {
+		holder = lineofoscytel9 #Thurcytel
+	}
+	8256.5.8 = {
+		holder = lineofoscytel11 #E_lfweard
+	}
+	8268.3.4 = {
+		holder = lineofoscytel13 #Cenfus
+	}
+	8327.12.19 = {
+		holder = lineofoscytel15 #galmod
+	}
+	8379.1.8 = {
+		holder = lineofoscytel18 #E_lfwine
+	}
+	8421.12.3 = {
+		holder = lineofoscytel20 #Herefara
+	}
+	8465.8.23 = {
+		holder = lineofoscytel22 #Godwine
+	}
+	8529.5.3 = {
+		holder = lineofoscytel24 #Eadwig
+	}
+}
+
+## Duchy of the Eastfold ##
+d_eastfold = { # Third Marshal of the Mark. T4A: Marshal of the East-mark.
+	5534.1.1 = {
+		holder = lineofhandir1 #Handir
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 1 } # Civilian
+		}
+		liege = e_gondor
+		government = administrative_government
+	}
+	5670.5.6 = {
+		holder = lineofhandir3 #Hurin
+	}
+	5723.8.22 = {
+		holder = lineofhandir5 #Beor
+	}
+	5868.10.6 = {
+		holder = lineofhandir7 #Aldamir
+	}
+	5959.2.26 = {
+		holder = lineofhandir9 #Imlach
+	}
+	6024.8.12 = {
+		holder = lineofhandir11 #Manwendil
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+		government = feudal_government
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.4.15 = {
+		holder = 0
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = "k_rohan"
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8090.3.22 = { # Golden Hall of Meduseld in Edoras is completed.
+		change_development_level = 8
+	}
+	8103.5.15 = {
+		holder = lineofeofor1	#Eoforing Founder
+	}
+	8180.1.5 = {
+		holder = lineofeofor2
+	}
+	8209.4.1 = {
+		holder = lineofeofor3
+	}
+	8249.9.1 = {
+		holder = lineofeofor5
+	}
+	8257.5.2 = {
+		holder = lineofeofor6
+	}
+	8278.11.11 = {
+		holder = lineofeofor7
+	}
+	8300.5.1 = {
+		holder = lineofeofor8
+	}
+	8327.4.1 = {
+		holder = lineofeofor9
+	}
+	8327.4.1 = {
+		holder = lineofeofor9
+	}
+	8355.8.4 = {
+		holder = lineofeofor10
+	}
+	8378.8.14 = {
+		holder = lineofeofor11
+	}
+	8394.7.5 = {
+		holder = lineofeofor12
+	}
+	8417.3.15 = {
+		holder = lineofeofor13
+	}
+	8450.4.20 = {
+		holder = lineofeofor14
+	}
+	8487.10.25 = {
+		holder = lineofeofor15
+	}
+	8519.4.4 = { # Éomund
+		holder = lineofeofor16
+	}
+	8535.8.8 = { # Éomer
+		holder = lineofeofor17
+	}
+	8552.3.15 = { # Elfhelm, Marshal of the East-mark.
+		holder = lineelfhelm12
+	}
+}
+# Aldburg
+c_aldburg = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofhandir1
+		change_development_level = 13
+		government = feudal_government
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = "k_rohan"
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8103.5.15 = {
+		holder = lineofeofor1	#Eoforing Founder
+	}
+	8180.1.5 = {
+		holder = lineofeofor2
+	}
+	8209.4.1 = {
+		holder = lineofeofor3
+	}
+	8249.9.1 = {
+		holder = lineofeofor5
+	}
+	8257.5.2 = {
+		holder = lineofeofor6
+	}
+	8278.11.11 = {
+		holder = lineofeofor7
+	}
+	8300.5.1 = {
+		holder = lineofeofor8
+	}
+	8327.4.1 = {
+		holder = lineofeofor9
+	}
+	8355.8.4 = {
+		holder = lineofeofor10
+	}
+	8378.8.14 = {
+		holder = lineofeofor11
+	}
+	8394.7.5 = {
+		holder = lineofeofor12
+	}
+	8417.3.15 = {
+		holder = lineofeofor13
+	}
+	8450.4.20 = {
+		holder = lineofeofor14
+	}
+	8487.10.25 = {
+		holder = lineofeofor15
+	}
+	8519.4.4 = { # Éomund
+		holder = lineofeofor16
+	}
+	8535.8.8 = { # Éomer
+		holder = lineofeofor17
+	}
+	8552.3.15 = { # Elfhelm, Marshal of the West-mark.
+		holder = lineelfhelm12
+	}
+}
+# Wisce
+c_wisce = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofhandir1
+		change_development_level = 10
+		government = tribal_government
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = "k_rohan"
+		holder = lineofeorl1 #Eorl the Young
+	}
+	8078.8.3 = {
+		holder = lineofeorl2 #Brego
+	}
+	8103.5.15 = {
+		holder = lineofeofor1	#Eoforing Founder
+	}
+	8180.1.5 = {
+		holder = lineofeofor2
+	}
+	8209.4.1 = {
+		holder = lineofeofor3
+	}
+	8249.9.1 = {
+		holder = lineofeofor5
+	}
+	8257.5.2 = {
+		holder = lineofeofor6
+	}
+	8278.11.11 = {
+		holder = lineofeofor7
+	}
+	8300.5.1 = {
+		holder = lineofeofor8
+	}
+	8327.4.1 = {
+		holder = lineofeofor9
+	}
+	8355.8.4 = {
+		holder = lineofeofor10
+	}
+	8378.8.14 = {
+		holder = lineofeofor11
+	}
+	8394.7.5 = {
+		holder = lineofeofor12
+	}
+	8417.3.15 = {
+		holder = lineofeofor13
+	}
+	8450.4.20 = {
+		holder = lineofeofor14
+	}
+	8487.10.25 = {
+		holder = lineofeofor15
+	}
+	8519.4.4 = { # Éomund
+		holder = lineofeofor16
+	}
+	8535.8.8 = { # Éomer
+		holder = lineofeofor17
+	}
+	8552.3.15 = { # Elfhelm, Marshal of the West-mark.
+		holder = lineelfhelm12
+	}
+}
+# Everholt
+c_everholt = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofhandir1
+		change_development_level = 9
+		government = tribal_government
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7856.11.5 = {
+		holder = lineoftauron1 #Tauron
+		liege = k_rohan
+	}
+	7969.6.1 = {
+		holder = lineoftauron2 #Dirhael
+	}
+	7997.7.4 = {
+		holder = lineoftauron4 #Orleg
+	}
+	8022.1.17 = {
+		holder = lineoftauron6 #Rodnor
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_eastfold
+		holder = linetordag1 #Tordag
+	}
+	8089.4.28 = {
+		holder = linetordag3 #Sighere
+	}
+	8144.9.7 = {
+		holder = linetordag5 #Eofordred
+	}
+	8196.7.16 = {
+		holder = linetordag7 #E_thelfrith
+	}
+	8217.7.16 = {
+		holder = linetordag9 #Elfhelm
+	}
+	8282.9.22 = {
+		holder = linetordag11 #Hereweard
+	}
+	8309.12.15 = {
+		holder = linetordag13 #Offa
+	}
+	8345.3.25 = {
+		holder = linetordag15 #E_lfmE_r
+	}
+	8366.7.25 = {
+		holder = linetordag17 #Edbert
+	}
+	8445.4.3 = {
+		holder = linetordag20 #theogar
+	}
+	8469.4.12 = {
+		holder = linetordag24 #E_lfstan
+	}
+	8509.6.28 = {
+		holder = linetordag27 #Cadda
+	}
+}
+# Fenmark
+c_fenmark = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofhandir1
+		change_development_level = 10
+		government = feudal_government
+	}
+	6116.6.30 = { # Granted to Turambar's second son on his 100th birthday
+		holder = lineofroquendil1 #Roquendil
+	}
+	6280.1.16 = {
+		holder = lineofroquendil2 #Artandil
+	}
+	6344.5.6 = {
+		holder = lineofroquendil2son #Morintur
+	}
+	6404.12.1 = {
+		holder = lineofroquendil4 #Armacil
+	}
+	6469.6.23 = {
+		holder = lineofhirgon4 #Brandir
+	}
+	6515.8.17 = {
+		holder = lineofhandir23father #Aradan
+	}
+	6521.2.6 = {
+		holder = lineofmaratar23 #Derufin
+	}
+	6575.5.2 = {
+		holder = lineofroquendil6sonb
+	}
+	6597.7.1 = {
+		holder = lineofhandir23 #Eradan
+	}
+	6642.8.23 = {
+		holder = lineofastandil27 #Almaryon
+	}
+	6713.2.23 = {
+		holder = lineofroquendil10nephew #Narmacar
+	}
+	6755.10.20 = {
+		holder = lineofroquendil12 #Armacar
+	}
+	6812.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6820.7.4 = { # Rauron retires after his unsuccesful tenure. Rauron is granted Pinnath Rain
+		holder = lineoferemir29 #Saeros
+	}
+	6836.8.21 = { # Roquendil II is appointed after Saeros Eremirionath dies
+		holder = lineofroquendil16 #Roquendil II
+	}
+	6970.1.1 = { # Roquendil II is declared a Traitor after fall of Osgiliath and Alandur Castamirioni is made the governor of Calenardhon. Roquendilioni flee to Tir Anduin
+		holder = lineofanarion61 # Alandur
+	}
+	6980.3.10 = { # Roquendil II returns to Calenardhon after meeting up with Eldacar and starts rallying his people, Alandur commits Suicide at his home in Calenardhon after he hears of return of Roquendil II
+		holder = lineofroquendil16 # Roquendil II
+	}
+	7008.12.5 = {
+		holder = lineofroquendil21 #Mahtariel
+	}
+	7068.12.28 = {
+		holder = lineofroquendil23 #Mormacil
+	}
+	7168.02.16 = {
+		change_development_level = 5 # The great plague
+	}
+	7113.11.24 = {
+		holder = lineofroquendil25
+	}
+	7183.5.5 = {
+		holder = lineofroquendil25nephew
+	}
+	7242.12.12 = {
+		holder = lineofroquendil27father
+	}
+	7291.12.6 = {
+		holder = lineofroquendil27
+	}
+	7344.8.3 = {
+		holder = lineofroquendil29 #Ragnir
+	}
+	7346.11.4 = {
+		holder = lineofroquendil29son #Armacar II
+	}
+	7415.6.10 = {
+		holder = lineofroquendil31father
+	}
+	7460.6.1 = {
+		holder = lineofroquendil31
+	}
+	7477.7.12 = {
+		holder = lineofroquendil33 #Anducal
+	}
+	7508.1.1 = {
+		holder = lineofroquendil35 #Tiliondur
+	}
+	7583.1.1 = { # The Stewards of Gondor take over rule of the Kingdom
+		de_jure_liege = e_gondor_steward
+		liege = e_gondor_steward
+	}
+	7623.5.1 = {
+		holder = lineofroquendil35son
+	}
+	7660.7.12 = {
+		holder = lineofroquendil37
+	}
+	7703.8.13 = {
+		holder = lineofroquendil39 #Electele
+	}
+	7740.1.21 = {
+		holder = lineofroquendil41 #Vingidur
+	}
+	7788.7.11 = {
+		holder = lineofroquendil43 #Arador
+	}
+	7829.8.20 = {
+		holder = lineofroquendil43son
+	}
+	7879.1.20 = {
+		holder = lineofroquendil43grandson
+	}
+	7915.6.20 = {
+		holder = lineofroquendil45father
+	}
+	7956.5.10 = {
+		holder = lineofroquendil45 #Arvagor
+	}
+	7985.5.20 = {
+		holder = lineofroquendil47 #Laurendil
+	}
+	8016.4.13 = {
+		holder = lineofroquendil49 #Dior
+	}
+	8030.1.2 = {
+		holder = lineofroquendil51 #Huor
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_eastfold
+		holder = lineofelfwig1 #E_lfwig
+	}
+	8104.7.24 = {
+		holder = lineofelfwig3 #Eormenred
+	}
+	8142.12.10 = {
+		holder = lineofelfwig5 #SwE_frE_d
+	}
+	8200.12.11 = {
+		holder = lineofelfwig7 #SE_bert
+	}
+	8208.9.15 = {
+		holder = lineofelfwig9 #Elfstan
+	}
+	8281.11.2 = {
+		holder = lineofelfwig11 #Baldhelm
+	}
+	8321.10.1 = {
+		holder = lineofelfwig13 #Cenwulf
+	}
+	8365.10.17 = {
+		holder = lineofelfwig15 #OsrE_d
+	}
+	8390.2.13 = {
+		holder = lineofelfwig17 #Bertric
+	}
+	8450.3.10 = {
+		holder = lineofelfwig21 #Eforhild
+	}
+	8517.9.10 = {
+		holder = lineofelfwig23 #Eadfrith
+	}
+	8550.5.2 = {
+		holder = lineofelfwig25 #Eadweald
+	}
+}
+
+## Duchy of the Wold ##
+d_thewold = {
+	5534.1.1 = {
+		holder = lineoferemir1
+		government = administrative_government
+		liege = e_gondor
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 3 } # Frontier
+		}
+	}
+	5695.6.6 = {
+		holder = lineoferemir3 #Arachon
+	}
+	5767.2.17 = {
+		holder = lineoferemir5 #Amlaith
+	}
+	5891.10.18 = {
+		holder = lineoferemir9 #Mavar
+	}
+	6056.5.23 = {
+		holder = lineoferemir11 #Eldacar
+	}
+	6115.7.22 = {
+		holder = lineoferemir13 #Hardang
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6234.2.14 = {
+		holder = lineoferemir15 #Hador
+	}
+	6316.4.26 = {
+		holder = lineoferemir17 #Derufin
+	}
+	6373.5.2 = {
+		holder = lineoferemir19 #Numemir
+	}
+	6430.12.17 = {
+		holder = lineoferemir21 #Arvegil
+	}
+	6555.11.20 = {
+		holder = lineoferemir25 #Nolondil
+	}
+	6615.10.13 = {
+		holder = lineoferemir27 #Elured
+	}
+	6674.2.25 = {
+		holder = lineoferemir29 #Saeros
+	}
+	6820.7.4 = {
+		holder = lineofroquendil14 #Rauron
+		effect = { # Capital moves to North Undeep as Romendacil fortifies the Anduin
+			lotr_move_dejure_capital_effect = { COUNTY = c_northundeep }
+		}
+	}
+	6836.8.21 = {
+		holder = lineoferemir31 #Laurendur
+	}
+	6881.8.12 = {
+		holder = lineoferemir33 #Barahir
+	}
+	6995.1.19 = {
+		holder = lineoferemir35 #Eadil
+	}
+	7053.1.1 = {
+		government = feudal_government
+	}
+	7046.10.16 = {
+		holder = lineoferemir37 #Mornuru
+	}
+	7149.7.19 = {
+		holder = lineoferemir39 #Arachon
+	}
+	7169.1.21 = { # Gets Granted the province after death of Eremirionath
+		holder = lineofbaranor6 #Laurendil
+	}
+	7260.2.19 = {
+		holder = lineofbaranor8 #Farlong
+	}
+	7310.6.19 = {
+		holder = lineofbaranor10 #Romer
+	}
+	7362.11.10 = {
+		holder = lineofbaranor12 #Maiandur
+	}
+	7386.9.20 = {
+		holder = lineofbaranor14 #Romestamo
+	}
+	7434.8.23 = {
+		holder = lineofbaranor16 #Boromir
+	}
+	7491.2.13 = {
+		holder = lineofbaranor18 #Arvedui
+	}
+	7526.7.28 = {
+		holder = lineofbaranor20 #Andunar
+	}
+	7567.11.10 = {
+		holder = lineofbaranor21 #Hirgon
+	}
+	7620.2.3 = {
+		holder = lineofbaranor23 #Harathor
+	}
+	7691.5.14 = {
+		holder = lineofbaranor25 #Laurendil
+	}
+	7734.10.8 = {
+		holder = lineofbaranor27 #Morvegil
+	}
+	7770.3.6 = {
+		holder = lineofbaranor29 #Ainundur
+	}
+	7816.2.10 = {
+		holder = lineofbaranor31 #Hyarmendacil
+	}
+	7836.5.2 = {
+		holder = lineofbaranor33 #Orchaldor
+	}
+	7894.1.4 = {
+		holder = lineofbaranor35 #Orchaldor
+	}
+	7925.8.14 = {
+		holder = lineofbaranor37 #Aldamir
+	}
+	7958.7.27 = {
+		holder = lineofbaranor39 #Araglas
+	}
+	8000.4.17 = {
+		holder = lineofbaranor41 #Gil-galad
+	}
+	8019.7.13 = {
+		holder = lineofbaranor43 #Carthaen
+	}
+	8043.7.15 = {
+		holder = 0
+	}
+	8079.9.4 = {
+		holder = linetorferthing1 #Harald
+		liege = k_rohan
+		effect = { # Capital moves to North Undeep as Romendacil fortifies the Anduin
+			lotr_move_dejure_capital_effect = { COUNTY = c_sutwold }
+		}
+	}
+	8157.11.12 = {
+		holder = linetorferthing3 #Balthere
+	}
+	8180.1.12 = {
+		holder = linetorferthing5 #Freagar
+	}
+	8223.10.24 = {
+		holder = linetorferthing7 #Biarn
+	}
+	8230.3.13 = { # The Wold is granted to House Thorne
+		holder = linethorne3
+	}
+	8277.1.17 = { #Long Winter start date ruler
+		holder = linethorne5 # Lord Thorne, Traitor of Rohan
+	}
+	8292.4.5 = { #Fréalaf banishes the traitor and restores House Torferthing
+		holder = linetorferthing9 #Gismund
+	}
+	8311.8.7 = {
+		holder = linetorferthing11 #E_lfwald
+	}
+	8340.12.19 = {
+		holder = linetorferthing13 #Arving
+	}
+	8357.6.20 = {
+		holder = linetorferthing15 #Gunnhild
+	}
+	8379.11.20 = { #Transfred to house Marhath with fall of Torferthing
+		holder = lineofmarhath15 #Guthfrith
+	}
+	8419.4.7 = {
+		holder = lineofmarhath17 #Erkenbrand
+	}
+	8471.2.20 = {
+		holder = lineofmarhath19 #Wiglaf
+	}
+	8515.2.11 = {
+		holder = lineofmarhath22 #Marhath
+	}
+	8548.7.5 = {
+		holder = lineofmarhath24 #Frumgar
+	}
+}
+# Sutwold
+c_sutwold = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineoferemir1
+		change_development_level = 5
+		government = feudal_government
+	}
+	5695.6.6 = {
+		holder = lineoferemir3 #Arachon
+	}
+	5767.2.17 = {
+		holder = lineoferemir5 #Amlaith
+	}
+	5891.10.18 = {
+		holder = lineoferemir9 #Mavar
+	}
+	6056.5.23 = {
+		holder = lineoferemir11 #Eldacar
+	}
+	6115.7.22 = {
+		holder = lineoferemir13 #Hardang
+	}
+	6234.2.14 = {
+		holder = lineoferemir15 #Hador
+	}
+	6316.4.26 = {
+		holder = lineoferemir17 #Derufin
+	}
+	6373.5.2 = {
+		holder = lineoferemir19 #Numemir
+	}
+	6430.12.17 = {
+		holder = lineoferemir21 #Arvegil
+	}
+	6555.11.20 = {
+		holder = lineoferemir25 #Nolondil
+	}
+	6615.10.13 = {
+		holder = lineoferemir27 #Elured
+	}
+	6674.2.25 = {
+		holder = lineoferemir29 #Saeros
+	}
+	6820.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6836.8.21 = {
+		holder = lineoferemir31 #Laurendur
+	}
+	6881.8.12 = {
+		holder = lineoferemir33 #Barahir
+	}
+	6995.1.19 = {
+		holder = lineoferemir35 #Eadil
+	}
+	7046.10.16 = {
+		holder = lineoferemir37 #Mornuru
+	}
+	7149.7.19 = {
+		holder = lineoferemir39 #Arachon
+	}
+	7169.1.21 = { # Gets Granted the province after death of Eremirionath
+		holder = lineofbaranor6 #Laurendil
+	}
+	7260.2.19 = {
+		holder = lineofbaranor8 #Farlong
+	}
+	7310.6.19 = {
+		holder = lineofbaranor10 #Romer
+	}
+	7362.11.10 = {
+		holder = lineofbaranor12 #Maiandur
+	}
+	7386.9.20 = {
+		holder = lineofbaranor14 #Romestamo
+	}
+	7434.8.23 = {
+		holder = lineofbaranor16 #Boromir
+	}
+	7491.2.13 = {
+		holder = lineofbaranor18 #Arvedui
+	}
+	7526.7.28 = {
+		holder = lineofbaranor20 #Andunar
+	}
+	7567.11.10 = {
+		holder = lineofbaranor21 #Hirgon
+	}
+	7620.2.3 = {
+		holder = lineofbaranor23 #Harathor
+	}
+	7691.5.14 = {
+		holder = lineofbaranor25 #Laurendil
+	}
+	7734.10.8 = {
+		holder = lineofbaranor27 #Morvegil
+	}
+	7770.3.6 = {
+		holder = lineofbaranor29 #Ainundur
+	}
+	7816.2.10 = {
+		holder = lineofbaranor31 #Hyarmendacil
+	}
+	7836.5.2 = {
+		holder = lineofbaranor33 #Orchaldor
+	}
+	7894.1.4 = {
+		holder = lineofbaranor35 #Orchaldor
+	}
+	7925.8.14 = {
+		holder = lineofbaranor37 #Aldamir
+	}
+	7958.7.27 = {
+		holder = lineofbaranor39 #Araglas
+	}
+	8000.4.17 = {
+		holder = lineofbaranor41 #Gil-galad
+	}
+	8019.7.13 = {
+		holder = lineofbaranor43 #Carthaen
+	}
+
+	8079.9.4 = {
+		holder = linetorferthing1 #Harald
+		liege = d_thewold
+		change_development_level = 6
+	}
+	8157.11.12 = {
+		holder = linetorferthing3 #Balthere
+	}
+	8180.1.12 = {
+		holder = linetorferthing5 #Freagar
+	}
+	8223.10.24 = {
+		holder = linetorferthing7 #Biarn
+	}
+	8230.3.13 = { # The Wold is granted to House Thorne
+		holder = linethorne3
+	}
+	8277.1.17 = { #Long Winter start date ruler
+		holder = linethorne5 # Lord Thorne, Traitor of Rohan
+	}
+	8292.4.5 = { #Fréalaf banishes the traitor and restores House Torferthing
+		holder = linetorferthing9 #Gismund
+	}
+	8311.8.7 = {
+		holder = linetorferthing11 #E_lfwald
+	}
+	8340.12.19 = {
+		holder = linetorferthing13 #Arving
+	}
+	8357.6.20 = {
+		holder = linetorferthing15 #Gunnhild
+	}
+	8487.4.12 = { # CK2 LotR Harding of the Wold
+		holder = linehaleth0a
+	}
+	8519.8.4 = {
+		holder = linehaleth0
+	}
+}
+# Estwold
+c_estwold = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofalrandir1
+		government = administrative_government
+		liege = d_thewold
+		change_development_level = 5
+	}
+	5670.7.1 = {
+		holder = lineofalrandir2
+	}
+	5738.7.1 = {
+		holder = lineofalrandir3
+	}
+	5799.7.1 = {
+		holder = lineofalrandir5 #Udalraph
+	}
+	5879.12.5 = {
+		holder = lineofalrandir7 #Baragund
+	}
+	5968.4.4 = {
+		holder = lineofalrandir9 #Haldad
+	}
+	6033.8.19 = {
+		holder = lineofalrandir11 #Dirhavel
+	}
+	6097.12.13 = {
+		holder = lineofalrandir15 #Handir
+	}
+	6280.12.4 = {
+		holder = lineofalrandir19 #Malvegil
+	}
+	6411.4.26 = {
+		holder = lineofalrandir21 #Thorondir
+	}
+	6447.11.11 = {
+		holder = lineofalrandir23 #Adanedhel
+	}
+	6514.2.10 = {
+		holder = lineofalrandir25 #Handir
+	}
+	6517.7.17 = {
+		holder = lineofalrandir27 #Belecthor
+	}
+	6646.12.23 = {
+		holder = lineofalrandir29 #Balan
+	}
+	6689.8.6 = {
+		holder = lineofalrandir31 #Adanaglar
+	}
+	6744.1.19 = {
+		holder = lineofalrandir33 #Mallor
+	}
+	6816.12.3 = {
+		holder = lineofalrandir35 #Labadal
+	}
+	6881.9.2 = {
+		holder = lineofalrandir37 #Electhel
+	}
+	6954.10.14 = {
+		holder = lineofalrandir39 #Olumir
+	}
+	7000.8.3 = {
+		holder = lineofalrandir41 #Alphorn
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7057.4.18 = {
+		holder = lineofalrandir45 #Alphros
+	}
+	7093.12.12 = {
+		holder = lineofalrandir47 #Erchirion
+	}
+	7169.5.13 = {
+		holder = lineofalrandir49 #Golasgil
+	}
+	7211.9.10 = {
+		holder = lineofalrandir51 #Orleg
+	}
+	7246.12.23 = {
+		holder = lineofalrandir53 #Eluchil
+	}
+	7293.3.23 = {
+		holder = lineofalrandir57 #Asgon
+	}
+	7391.9.28 = {
+		holder = lineofalrandir61 #Adrahil
+	}
+	7469.10.2 = {
+		holder = lineofalrandir63 #Caranthir
+	}
+	7519.7.11 = {
+		holder = lineofalrandir65 #Iorlas
+	}
+	7549.9.12 = {
+		holder = lineofalrandir69 #Ecthelion
+	}
+	7626.4.11 = {
+		holder = lineofalrandir73 #Elured
+	}
+	7691.5.14 = {
+		holder = lineofbaranor25 #Laurendil
+	}
+	7734.10.8 = {
+		holder = lineofbaranor27 #Morvegil
+	}
+	7770.3.6 = {
+		holder = lineofbaranor29 #Ainundur
+	}
+	7816.2.10 = {
+		holder = lineofbaranor31 #Hyarmendacil
+	}
+	7836.5.2 = {
+		holder = lineofbaranor33 #Orchaldor
+	}
+	7894.1.4 = {
+		holder = lineofbaranor35 #Orchaldor
+	}
+	7925.8.14 = {
+		holder = lineofbaranor37 #Aldamir
+	}
+	7958.7.27 = {
+		holder = lineofbaranor39 #Araglas
+	}
+	8000.4.17 = {
+		holder = lineofbaranor41 #Gil-galad
+	}
+	8019.7.13 = {
+		holder = lineofbaranor43 #Carthaen
+	}
+
+	8079.9.4 = {
+		holder = linetorferthing1 #Harald
+		liege = d_thewold
+		change_development_level = 6
+	}
+	8157.11.12 = {
+		holder = linetorferthing3 #Balthere
+	}
+	8180.1.12 = {
+		holder = linetorferthing5 #Freagar
+	}
+	8223.10.24 = {
+		holder = linetorferthing7 #Biarn
+	}
+	8253.10.11 = { #Long Winter start date ruler
+		holder = linetorferthing9 #Gismund
+	}
+	8311.8.7 = {
+		holder = linetorferthing11 #E_lfwald
+	}
+	8340.12.19 = {
+		holder = linetorferthing13 #Arving
+	}
+	8357.6.20 = {
+		holder = linetorferthing15 #Gunnhild
+	}
+	8487.4.12 = { # CK2 LotR Harding of the Wold
+		holder = linehaleth0a
+	}
+	8519.8.4 = {
+		holder = linehaleth0
+	}
+}
+# Norwold
+c_norwold = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		change_development_level = 5
+	}
+	6455.2.6 = {
+		holder = lineofhaldan1
+		government = administrative_government
+		liege = d_thewold
+	}
+	6591.9.10 = {
+		holder = lineofhaldan2 #Elendil
+	}
+	6653.2.22 = {
+		holder = lineofhaldan4 #Duilin
+	}
+	6746.3.14 = {
+		holder = lineofhaldan6 #Ulfang
+	}
+	6812.7.22 = {
+		holder = lineofhaldan8 #Aerennel
+	}
+	6814.3.9 = {
+		holder = lineofhaldan10 #Almaryon
+	}
+	6920.7.25 = {
+		holder = lineofhaldan12 #Nolondur
+	}
+	6942.7.25 = {
+		holder = lineofhaldan14 #Haldan
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7060.1.3 = {
+		holder = lineofhaldan16 #Alcarnir
+	}
+	7125.6.14 = {
+		holder = lineofhaldan18 #Castaher
+	}
+	7154.7.22 = {
+		holder = lineofhaldan20 #Veandil
+	}
+	7169.8.7 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8079.9.4 = {
+		holder = linetorferthing1 #Harald
+		government = feudal_government
+	}
+	8157.11.12 = {
+		holder = linetorferthing3 #Balthere
+	}
+	8180.1.12 = {
+		holder = linetorferthing5 #Freagar
+	}
+	8223.10.24 = {
+		holder = linetorferthing7 #Biarn
+	}
+	8230.3.13 = { # The Wold is granted to House Thorne
+		holder = linethorne3
+	}
+	8277.1.17 = { #Long Winter start date ruler
+		holder = linethorne5 # Lord Thorne, Traitor of Rohan
+	}
+	8292.4.5 = { #Fréalaf banishes the traitor and restores House Torferthing
+		holder = linetorferthing9 #Gismund
+	}
+	8311.8.7 = {
+		holder = linetorferthing11 #E_lfwald
+	}
+	8340.12.19 = {
+		holder = linetorferthing13 #Arving
+	}
+	8357.6.20 = {
+		holder = linetorferthing15 #Gunnhild
+	}
+	8501.4.28 = {
+		holder = linebeowyrt2 #Rungar
+	}
+	8528.10.25 = { # Béowyrt, of the Wold
+		holder = linebeowyrt0
+	}
+}
+
+# The North Undeep
+c_northundeep = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineoferemir1
+		change_development_level = 6
+		government = feudal_government
+	}
+	5695.6.6 = {
+		holder = lineoferemir3 #Arachon
+	}
+	5767.2.17 = {
+		holder = lineoferemir5 #Amlaith
+	}
+	5891.10.18 = {
+		holder = lineoferemir9 #Mavar
+	}
+	6056.5.23 = {
+		holder = lineoferemir11 #Eldacar
+	}
+	6115.7.22 = {
+		holder = lineoferemir13 #Hardang
+	}
+	6234.2.14 = {
+		holder = lineoferemir15 #Hador
+	}
+	6316.4.26 = {
+		holder = lineoferemir17 #Derufin
+	}
+	6373.5.2 = {
+		holder = lineoferemir19 #Numemir
+	}
+	6430.12.17 = {
+		holder = lineoferemir21 #Arvegil
+	}
+	6555.11.20 = {
+		holder = lineoferemir25 #Nolondil
+	}
+	6615.10.13 = {
+		holder = lineoferemir27 #Elured
+	}
+	6674.2.25 = {
+		holder = lineoferemir29 #Saeros
+	}
+	6820.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6836.8.21 = {
+		holder = lineoferemir31 #Laurendur
+		change_development_level = 7
+	}
+	6881.8.12 = {
+		holder = lineoferemir33 #Barahir
+	}
+	6995.1.19 = {
+		holder = lineoferemir35 #Eadil
+	}
+	7046.10.16 = {
+		holder = lineoferemir37 #Mornuru
+	}
+	7149.7.19 = {
+		holder = lineoferemir39 #Arachon
+	}
+	7169.1.21 = { # Gets Granted the province after death of Eremirionath
+		holder = lineofbaranor6 #Laurendil
+	}
+	7260.2.19 = {
+		holder = lineofbaranor8 #Farlong
+	}
+	7310.6.19 = {
+		holder = lineofbaranor10 #Romer
+	}
+	7362.11.10 = {
+		holder = lineofbaranor12 #Maiandur
+	}
+	7386.9.20 = {
+		holder = lineofbaranor14 #Romestamo
+	}
+	7434.8.23 = {
+		holder = lineofbaranor16 #Boromir
+	}
+	7491.2.13 = {
+		holder = lineofbaranor18 #Arvedui
+	}
+	7526.7.28 = {
+		holder = lineofbaranor20 #Andunar
+	}
+	7567.11.10 = {
+		holder = lineofbaranor21 #Hirgon
+	}
+	7620.2.3 = {
+		holder = lineofbaranor23 #Harathor
+	}
+	7691.5.14 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8186.10.2 = {
+		holder = linewolding1 #Halstein
+		government = feudal_government
+		change_development_level = 7
+		liege = d_thewold
+	}
+	8256.2.20 = { #Long Winter start date ruler
+		holder = linewolding3 #Bard
+	}
+	8299.12.17 = {
+		holder = linewolding5 #Halstein
+	}
+	8322.12.28 = {
+		holder = linewolding7 #Brathalwin
+	}
+	8354.3.19 = {
+		holder = linewolding9 #Ric
+	}
+	8364.1.4 = {
+		holder = linewolding11 #Hallam
+	}
+	8505.1.1 = { # Midde Court leofrings flee south to depopulated Wold
+		holder = linemorcargas5
+		government = tribal_government
+	}
+	8518.9.2 = {
+		holder = linemorcargas6 #Fasthelm
+	}
+	8541.2.1 = {
+		holder = linemorcargas7 #Morcar
+	}
+	8544.6.1 = { # Destroyed in a raid
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8557.5.29 = { # Resettled in a large push by Rohan to take back their lost lands
+		holder = lineofeofor17 #TEMP
+		government = feudal_government
+		change_development_level = 5
+	}
+}
+# The South Undeep
+c_southundeep = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineoferemir1
+		change_development_level = 6
+		government = feudal_government
+	}
+	5695.6.6 = {
+		holder = lineoferemir3 #Arachon
+	}
+	5767.2.17 = {
+		holder = lineoferemir5 #Amlaith
+	}
+	5891.10.18 = {
+		holder = lineoferemir9 #Mavar
+	}
+	6056.5.23 = {
+		holder = lineoferemir11 #Eldacar
+	}
+	6115.7.22 = {
+		holder = lineoferemir13 #Hardang
+	}
+	6234.2.14 = {
+		holder = lineoferemir15 #Hador
+	}
+	6316.4.26 = {
+		holder = lineoferemir17 #Derufin
+	}
+	6373.5.2 = {
+		holder = lineoferemir19 #Numemir
+	}
+	6430.12.17 = {
+		holder = lineoferemir21 #Arvegil
+	}
+	6555.11.20 = {
+		holder = lineoferemir25 #Nolondil
+	}
+	6615.10.13 = {
+		holder = lineoferemir27 #Elured
+	}
+	6674.2.25 = {
+		holder = lineoferemir29 #Saeros
+	}
+	6820.7.4 = {
+		holder = lineofroquendil14 #Rauron
+	}
+	6836.8.21 = {
+		holder = lineoferemir31 #Laurendur
+	}
+	6881.8.12 = {
+		holder = lineoferemir33 #Barahir
+	}
+	6995.1.19 = {
+		holder = lineoferemir35 #Eadil
+	}
+	7046.10.16 = {
+		holder = lineoferemir37 #Mornuru
+	}
+	7149.7.19 = {
+		holder = lineoferemir39 #Arachon
+	}
+	7169.1.21 = { # Gets Granted the province after death of Eremirionath
+		holder = lineofbaranor6 #Laurendil
+	}
+	7260.2.19 = {
+		holder = lineofbaranor8 #Farlong
+	}
+	7310.6.19 = {
+		holder = lineofbaranor10 #Romer
+	}
+	7362.11.10 = {
+		holder = lineofbaranor12 #Maiandur
+	}
+	7386.9.20 = {
+		holder = lineofbaranor14 #Romestamo
+	}
+	7434.8.23 = {
+		holder = lineofbaranor16 #Boromir
+	}
+	7491.2.13 = {
+		holder = lineofbaranor18 #Arvedui
+	}
+	7526.7.28 = {
+		holder = lineofbaranor20 #Andunar
+	}
+	7567.11.10 = {
+		holder = lineofbaranor21 #Hirgon
+	}
+	7620.2.3 = {
+		holder = lineofbaranor23 #Harathor
+	}
+	7691.5.14 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8186.10.2 = {
+		holder = linewolding1 #Halstein
+		government = feudal_government
+		change_development_level = 7
+		liege = d_thewold
+	}
+	8256.2.20 = { #Long Winter start date ruler
+		holder = linewolding3 #Bard
+	}
+	8299.12.17 = {
+		holder = linewolding5 #Halstein
+	}
+	8322.12.28 = {
+		holder = linewolding7 #Brathalwin
+	}
+	8354.3.19 = {
+		holder = linewolding9 #Ric
+	}
+	8364.1.4 = {
+		holder = linewolding11 #Hallam
+	}
+	8505.1.1 = { # Midde Court leofrings flee south to depopulated Wold
+		holder = linemorcargas5
+		government = tribal_government
+	}
+	8518.9.2 = {
+		holder = linemorcargas6 #Fasthelm
+	}
+	8541.2.1 = {
+		holder = linemorcargas7 #Morcar
+	}
+	8544.6.1 = { # Destroyed in a raid
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8557.5.29 = { # Resettled in a large push by Rohan to take back their lost lands
+		holder = lineofeofor17 #TEMP
+		government = feudal_government
+		change_development_level = 4
+	}
+}
+# Neahwold
+c_neahwold = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		change_development_level = 6
+	}
+	6455.2.6 = {
+		holder = lineofhaldan1
+		government = administrative_government
+		liege = d_thewold
+	}
+	6591.9.10 = {
+		holder = lineofhaldan2 #Elendil
+	}
+	6653.2.22 = {
+		holder = lineofhaldan4 #Duilin
+	}
+	6746.3.14 = {
+		holder = lineofhaldan6 #Ulfang
+	}
+	6826.7.22 = {
+		holder = lineofhaldan8 #Aerennel
+	}
+	6870.3.9 = {
+		holder = lineofhaldan10 #Almaryon
+	}
+	6920.7.25 = {
+		holder = lineofhaldan12 #Nolondur
+	}
+	6942.7.25 = {
+		holder = lineofhaldan14 #Haldan
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7060.1.3 = {
+		holder = lineofhaldan16 #Alcarnir
+	}
+	7125.6.14 = {
+		holder = lineofhaldan18 #Castaher
+	}
+	7154.7.22 = {
+		holder = lineofhaldan20 #Veandil
+	}
+	7169.8.7 = {
+		holder = lineofarandur4 #Falandur
+	}
+	7225.11.8 = {
+		holder = lineofarandur6 #Malbeth
+	}
+	7268.5.27 = {
+		holder = lineofarandur8 #Tiliondur
+	}
+	7330.9.4 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = k_rohan
+		holder = lineofmarhath1 #Marhath
+		government = feudal_government
+		change_development_level = 6
+	}
+	8092.11.22 = {
+		holder = lineofmarhath3 #Eofordred
+		liege = d_thewold
+	}
+	8143.2.23 = {
+		holder = lineofmarhath5 #Cearl
+	}
+	8173.4.17 = {
+		holder = lineofmarhath7 #Fram
+	}
+	8211.1.6 = {
+		holder = lineofmarhath9 #RE_dwald
+	}
+	8285.2.15 = {
+		holder = lineofmarhath11 #swigon
+	}
+	8319.12.21 = {
+		holder = lineofmarhath13 #Elfred
+	}
+	8378.1.18 = {
+		holder = lineofmarhath15 #Guthfrith
+	}
+	8419.4.7 = {
+		holder = lineofmarhath17 #Erkenbrand
+	}
+	8471.2.20 = {
+		holder = lineofmarhath19 #Wiglaf
+	}
+	8515.2.11 = {
+		holder = lineofmarhath22 #Marhad
+		liege = k_rohan
+	}
+	8548.7.5 = {
+		holder = lineofmarhath24 #Frumgar
+	}
+}
+
+## Duchy of the East-Emnet ##
+d_eastemnet = {
+	5534.1.1 = {
+		holder = lineofduilin1
+		government = administrative_government
+		liege = e_gondor
+		effect = {
+			administrative_government_dlc_check = { REPLACEMENT = feudal_government }
+			set_administrative_themes_type = { LEVEL = 3 } # Frontier
+		}
+	}
+	5682.6.6 = {
+		holder = lineofduilin3 #Magor
+	}
+	5737.10.17 = {
+		holder = lineofduilin5 #Ulmondil
+	}
+	5860.4.3 = {
+		holder = lineofduilin7 #Ithilbor
+	}
+	5932.3.13 = {
+		holder = lineofduilin9 #Beleg
+	}
+	6007.4.11 = {
+		holder = lineofduilin11 #Vardur
+	}
+	6084.4.23 = {
+		holder = lineofduilin13 #Caramir
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6150.3.13 = {
+		holder = lineofduilin15 #Elessar
+	}
+	6249.12.12 = {
+		holder = lineofduilin17 #Annael
+	}
+	6318.2.27 = {
+		holder = lineofduilin19 #Mormegil
+	}
+	6386.1.15 = {
+		holder = lineofduilin21 #Balan
+	}
+	6463.1.21 = {
+		holder = lineofduilin23 #Elatar
+	}
+	6530.6.7 = {
+		holder = lineofduilin25 #Ulbar
+	}
+	6604.3.7 = {
+		holder = lineofduilin27 #Berenor
+	}
+	6682.9.11 = {
+		holder = lineofduilin29 #Electhel
+	}
+	6749.9.15 = {
+		holder = lineofduilin31 #Tinnudir
+	}
+	6811.4.7 = {
+		holder = lineofduilin33 #Glorfindel
+	}
+	6853.1.20 = {
+		holder = lineofduilin35 #Vardur
+	}
+	6953.11.11 = {
+		holder = lineofduilin39 #Calimehtar
+	}
+	7053.1.1 = {
+		government = feudal_government
+	}
+	7081.6.23 = {
+		holder = lineofduilin41 #Galion
+	}
+	7117.4.20 = {
+		holder = lineofduilin43 #Veandil
+	}
+	7169.10.12 = { # Gets Granted the province after death of Duilinionath, Large part of population is wiped out
+		holder = lineofvakuankka44 #Malandil
+	}
+	7232.12.11 = {
+		holder = lineofvakuankka46 #Estel
+	}
+	7289.6.13 = {
+		holder = lineofvakuankka48 #Ancalimon
+	}
+	7345.1.15 = {
+		holder = lineofvakuankka50 #Fuinur
+	}
+	7396.11.28 = {
+		holder = lineofvakuankka52 #Corintur
+	}
+	7445.12.15 = {
+		holder = lineofvakuankka54 #Numendur
+	}
+	7458.7.2 = {
+		holder = lineofvakuankka56 #Romendur
+	}
+	7544.5.26 = {
+		holder = lineofvakuankka58 #Herenion
+	}
+	7596.10.13 = {
+		holder = lineofvakuankka60 #Mardil
+	}
+	7633.4.7 = {
+		holder = lineofvakuankka62 #Celdrahil
+	}
+	7680.12.14 = {
+		holder = lineofvakuankka64 #Cunendil
+	}
+	7730.6.3 = {
+		holder = lineofvakuankka66 #Elentur
+	}
+	7774.2.20 = {
+		holder = lineofvakuankka68 #Isildil
+	}
+	7835.10.19 = {
+		holder = lineofvakuankka70 #Arathorn
+	}
+	7873.10.27 = {
+		holder = lineofvakuankka72 #Dorlas
+	}
+	7910.9.1 = {
+		holder = lineofvakuankka76 #Anardur
+	}
+	7991.10.3 = {
+		holder = lineofvakuankka78 #Gundor
+	}
+	8042.2.19 = {
+		holder = lineofvakuankka82 #Sommor
+	}
+	8043.7.15 = {
+		holder = lineofcelmund1 #Celmund, founder of Celmunding house
+		liege = k_rohan
+	}
+	8080.9.17 = {
+		holder = lineofcelmund3 #A_theldred
+	}
+	8134.3.23 = {
+		holder = lineofcelmund5 #Ulf
+	}
+	8172.9.6 = {
+		holder = lineofcelmund7 #Ordstan
+	}
+	8210.12.3 = {
+		holder = lineofcelmund9 #Baldwine
+	}
+	8264.1.3 = { # Long Winter start date ruler
+		holder = lineofcelmund11 #Everbrand
+	}
+	8296.8.24 = {
+		holder = lineofcelmund13 #Brytta
+	}
+	8358.9.1 = {
+		holder = lineofcelmund15 #Copsige
+	}
+	8381.7.2 = {
+		holder = lineofcelmund17 #Elfhelm
+	}
+	8411.11.17 = {
+		holder = lineofcelmund19 #Hereweald
+	}
+	8474.7.16 = {
+		holder = lineofcelmund22 #leod
+	}
+	8492.3.15 = {
+		holder = lineofcelmund25 #Wulf
+	}
+}
+# Steornemark
+c_steornemark = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofduilin1
+		change_development_level = 8
+		government = tribal_government
+	}
+	5682.6.6 = {
+		holder = lineofduilin3 #Magor
+	}
+	5737.10.17 = {
+		holder = lineofduilin5 #Ulmondil
+	}
+	5860.4.3 = {
+		holder = lineofduilin7 #Ithilbor
+	}
+	5932.3.13 = {
+		holder = lineofduilin9 #Beleg
+	}
+	6007.4.11 = {
+		holder = lineofduilin11 #Vardur
+	}
+	6084.4.23 = {
+		holder = lineofduilin13 #Caramir
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6150.3.13 = {
+		holder = lineofduilin15 #Elessar
+	}
+	6249.12.12 = {
+		holder = lineofduilin17 #Annael
+	}
+	6318.2.27 = {
+		holder = lineofduilin19 #Mormegil
+	}
+	6386.1.15 = {
+		holder = lineofduilin21 #Balan
+	}
+	6463.1.21 = {
+		holder = lineofduilin23 #Elatar
+	}
+	6530.6.7 = {
+		holder = lineofduilin25 #Ulbar
+	}
+	6604.3.7 = {
+		holder = lineofduilin27 #Berenor
+	}
+	6682.9.11 = {
+		holder = lineofduilin29 #Electhel
+	}
+	6749.9.15 = {
+		holder = lineofduilin31 #Tinnudir
+	}
+	6811.4.7 = {
+		holder = lineofduilin33 #Glorfindel
+	}
+	6853.1.20 = {
+		holder = lineofduilin35 #Vardur
+	}
+	6953.11.11 = {
+		holder = lineofduilin39 #Calimehtar
+	}
+	7081.6.23 = {
+		holder = lineofduilin41 #Galion
+	}
+	7117.4.20 = {
+		holder = lineofduilin43 #Veandil
+	}
+	7169.10.12 = {
+		holder = lineofeodoric4 #Derufin
+		liege = d_eastemnet
+	}
+	7263.3.1 = {
+		holder = lineofeodoric5 #Tuor
+	}
+	7335.6.9 = {
+		holder = lineofeodoric6 #Celepharn
+	}
+	7356.4.25 = {
+		holder = lineofeodoric8 #Mirendil
+	}
+	7430.2.11 = {
+		holder = lineofeodoric10 #Borthand
+	}
+	7454.2.13 = {
+		holder = lineofeodoric12 #Vorondur
+	}
+	7494.10.7 = {
+		holder = lineofeodoric14 #Llotendil
+	}
+	7537.8.25 = {
+		holder = lineofeodoric16 #Mirendur
+	}
+	7570.4.1 = {
+		holder = lineofeodoric18 #Magor
+	}
+	7635.12.8 = {
+		holder = lineofeodoric20 #Maglor
+	}
+	7659.6.28 = {
+		holder = lineofeodoric22 #Udalraph
+	}
+	7688.3.9 = {
+		holder = lineofeodoric24 #Valandil
+	}
+	7721.3.26 = {
+		holder = lineofeodoric26 #Nildondil
+	}
+	7780.4.14 = {
+		holder = lineofeodoric28 #Valandur
+	}
+	7826.3.23 = {
+		holder = lineofeodoric30 #Mallor
+	}
+	7854.8.16 = {
+		holder = lineofeodoric32 #Ardamin
+	}
+	7876.4.20 = {
+		holder = lineofeodoric34 #Vorondur
+	}
+	7915.2.25 = {
+		holder = lineofeodoric36 #Drustan
+	}
+	7947.11.2 = {
+		holder = lineofeodoric38 #Vorondil
+	}
+	7992.8.19 = {
+		holder = lineofeodoric40 #Eadil
+	}
+	8023.3.21 = {
+		holder = lineofeodoric42 #Morlaen
+	}
+	8040.6.3 = {
+		holder = lineofeodoric44 #Udalraph
+	}
+	8043.7.15 = { # Founding of Rohan
+		liege = d_eastemnet
+		change_development_level = 6
+	}
+	8150.1.1 = {
+		holder = lineeofalda2 #Hunthelm
+	}
+	8186.6.2 = {
+		holder = lineeofalda3 #Dernric
+	}
+	8212.9.15 = {
+		holder = lineeofalda4 #Darmód
+	}
+	8238.12.21 = {
+		holder = lineeofalda5 #Isenbert
+	}
+	8276.1.12 = { # Long Winter Start Date ruler
+		holder = lineeofalda6 #Baldeg
+	}
+	8301.3.1 = {
+		holder = lineeofalda7 #Byrnstan
+	}
+	8336.11.17 = {
+		holder = lineeofalda8 #L_eofma_e_r
+	}
+	8397.4.22 = {
+		holder = lineeofalda9 #Fa_e_rdigar
+	}
+	8410.6.12 = {
+		holder = lineeofalda10 #Wídfor
+	}
+	8437.2.4 = {
+		holder = lineeofalda11 #Godmund
+	}
+	8457.12.14 = {
+		holder = lineeofalda12 #Foldwine
+	}
+	8484.6.10 = { # Éofolda, Lady of Stotfold
+		holder = lineeofalda20
+	}
+}
+# Eormengrund
+c_eormengrund = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		holder = lineofduilin1
+		change_development_level = 6
+		government = feudal_government
+	}
+	5682.6.6 = {
+		holder = lineofduilin3 #Magor
+	}
+	5737.10.17 = {
+		holder = lineofduilin5 #Ulmondil
+	}
+	5860.4.3 = {
+		holder = lineofduilin7 #Ithilbor
+	}
+	5932.3.13 = {
+		holder = lineofduilin9 #Beleg
+	}
+	6007.4.11 = {
+		holder = lineofduilin11 #Vardur
+	}
+	6084.4.23 = {
+		holder = lineofduilin13 #Caramir
+	}
+	6116.6.30 = {
+		liege = k_rohan
+	}
+	6150.3.13 = {
+		holder = lineofduilin15 #Elessar
+	}
+	6249.12.12 = {
+		holder = lineofduilin17 #Annael
+	}
+	6318.2.27 = {
+		holder = lineofduilin19 #Mormegil
+	}
+	6386.1.15 = {
+		holder = lineofduilin21 #Balan
+	}
+	6463.1.21 = {
+		holder = lineofduilin23 #Elatar
+	}
+	6530.6.7 = {
+		holder = lineofduilin25 #Ulbar
+	}
+	6604.3.7 = {
+		holder = lineofduilin27 #Berenor
+	}
+	6682.9.11 = {
+		holder = lineofduilin29 #Electhel
+	}
+	6749.9.15 = {
+		holder = lineofduilin31 #Tinnudir
+	}
+	6811.4.7 = {
+		holder = lineofduilin33 #Glorfindel
+	}
+	6853.1.20 = {
+		holder = lineofduilin35 #Vardur
+	}
+	6953.11.11 = {
+		holder = lineofduilin39 #Calimehtar
+	}
+	7081.6.23 = {
+		holder = lineofduilin41 #Galion
+	}
+	7117.4.20 = {
+		holder = lineofduilin43 #Veandil
+	}
+	7169.10.12 = {
+		holder = lineofeodoric4 #Derufin
+		liege = d_eastemnet
+	}
+	7263.3.1 = {
+		holder = lineofeodoric5 #Tuor
+	}
+	7335.6.9 = {
+		holder = lineofeodoric6 #Celepharn
+	}
+	7356.4.25 = {
+		holder = lineofeodoric8 #Mirendil
+	}
+	7430.2.11 = {
+		holder = lineofeodoric10 #Borthand
+	}
+	7454.2.13 = {
+		holder = lineofeodoric12 #Vorondur
+	}
+	7494.10.7 = {
+		holder = lineofeodoric14 #Llotendil
+	}
+	7537.8.25 = {
+		holder = lineofeodoric16 #Mirendur
+	}
+	7570.4.1 = {
+		holder = lineofeodoric18 #Magor
+	}
+	7635.12.8 = {
+		holder = lineofeodoric20 #Maglor
+	}
+	7659.6.28 = {
+		holder = lineofeodoric22 #Udalraph
+	}
+	7688.3.9 = {
+		holder = lineofeodoric24 #Valandil
+	}
+	7721.3.26 = {
+		holder = lineofeodoric26 #Nildondil
+	}
+	7780.4.14 = {
+		holder = lineofeodoric28 #Valandur
+	}
+	7826.3.23 = {
+		holder = lineofeodoric30 #Mallor
+	}
+	7854.8.16 = {
+		holder = lineofeodoric32 #Ardamin
+	}
+	7876.4.20 = {
+		holder = lineofeodoric34 #Vorondur
+	}
+	7915.2.25 = {
+		holder = lineofeodoric36 #Drustan
+	}
+	7947.11.2 = {
+		holder = lineofeodoric38 #Vorondil
+	}
+	7992.8.19 = {
+		holder = lineofeodoric40 #Eadil
+	}
+	8023.3.21 = {
+		holder = lineofeodoric42 #Morlaen
+	}
+	8040.6.3 = {
+		holder = lineofeodoric44 #Udalraph
+	}
+	8043.9.17 = { #Retainers of Eorl from the Anduin Vale
+		holder = lineetheodmar15 #Gunderic
+		government = feudal_government
+		change_development_level = 12
+		liege = d_eastemnet
+	}
+	8061.7.11 = {
+		holder = lineetheodmar17 #Godomar
+	}
+	8104.5.6 = {
+		holder = lineetheodmar19 #Serenoa
+	}
+	8154.2.18 = {
+		holder = lineetheodmar21 #Stig
+	}
+	8184.3.22 = {
+		holder = lineetheodmar23 #Stanric
+	}
+	8203.7.8 = {
+		holder = lineetheodmar25 #Valemar
+	}
+	8237.6.24 = {
+		holder = lineetheodmar27 #Sigurd
+	}
+	8278.6.20 = { #Long winter start date ruler
+		holder = lineetheodmar29 #Byrhtnoth
+	}
+	8313.11.26 = {
+		holder = lineetheodmar33 #Thorald
+	}
+	8377.7.11 = { #Last of his line
+		holder = lineetheodmar35 #Halward
+		change_development_level = 6
+	}
+	8523.9.21 = { # Fróda, Warden of Halifirien
+		holder = linefroda4a
+	}
+}
+# Tirith Anduin
+c_tirith_anduin = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5535.1.1 = {
+		holder = lineofvakuankka1 #Sommorwen
+		liege = d_eastemnet
+		government = administrative_government
+		change_development_level = 6
+	}
+	5661.8.11 = {
+		holder = lineofvakuankka2 #Sommorion
+	}
+	5720.11.22 = {
+		holder = lineofvakuankka4 #Arlong
+	}
+	5848.6.26 = {
+		holder = lineofvakuankka8 #Elrond
+	}
+	6000.8.13 = {
+		holder = lineofvakuankka10 #Sulion
+	}
+	6060.11.3 = {
+		holder = lineofvakuankka12 #Hostamir
+	}
+	6135.12.20 = {
+		holder = lineofvakuankka14 #Edhelion
+	}
+	6205.9.3 = {
+		holder = lineofvakuankka16 #Galion
+	}
+	6267.12.1 = {
+		holder = lineofvakuankka18 #Hallatan
+	}
+	6335.3.9 = {
+		holder = lineofvakuankka20 #Ithilbor
+	}
+	6400.5.13 = {
+		holder = lineofvakuankka24 #Iorthor
+	}
+	6547.8.13 = {
+		holder = lineofvakuankka26 #Bor
+	}
+	6612.12.18 = {
+		holder = lineofvakuankka28 #Raion
+	}
+	6672.11.27 = {
+		holder = lineofvakuankka30 #Lintoron
+	}
+	6741.2.27 = {
+		holder = lineofvakuankka32 #Astandil
+	}
+	6809.2.14 = {
+		holder = lineofvakuankka34 #Sulimar
+	}
+	6810.2.8 = {
+		holder = lineofvakuankka36 #Sommor
+		change_development_level = 7
+	}
+	6882.1.9 = {
+		holder = lineofvakuankka38 #Sommorion
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7054.11.16 = {
+		holder = lineofvakuankka40 #Belegommor
+	}
+	7100.10.5 = {
+		holder = lineofvakuankka42 #Manwendil
+	}
+	7140.4.19 = {
+		holder = lineofvakuankka44 #Malandil
+	}
+	7232.12.11 = {
+		holder = lineofvakuankka46 #Estel
+	}
+	7289.6.13 = {
+		holder = lineofvakuankka48 #Ancalimon
+	}
+	7345.1.15 = {
+		holder = lineofvakuankka50 #Fuinur
+	}
+	7396.11.28 = {
+		holder = lineofvakuankka52 #Corintur
+	}
+	7445.12.15 = {
+		holder = lineofvakuankka54 #Numendur
+	}
+	7458.7.2 = {
+		holder = lineofvakuankka56 #Romendur
+	}
+	7544.5.26 = {
+		holder = lineofvakuankka58 #Herenion
+	}
+	7596.10.13 = {
+		holder = lineofvakuankka60 #Mardil
+	}
+	7633.4.7 = {
+		holder = lineofvakuankka62 #Celdrahil
+	}
+	7680.12.14 = {
+		holder = lineofvakuankka64 #Cunendil
+	}
+	7730.6.3 = {
+		holder = lineofvakuankka66 #Elentur
+	}
+	7774.2.20 = {
+		holder = lineofvakuankka68 #Isildil
+	}
+	7835.10.19 = {
+		holder = lineofvakuankka70 #Arathorn
+	}
+	7873.10.27 = {
+		holder = lineofvakuankka72 #Dorlas
+	}
+	7910.9.1 = {
+		holder = lineofvakuankka76 #Anardur
+	}
+	7991.10.3 = {
+		holder = lineofvakuankka78 #Gundor
+	}
+	8042.2.19 = {
+		holder = lineofvakuankka82 #Sommor
+	}
+	8043.7.15 = {
+		holder = lineofeorl1
+	}
+	8094.4.23 = {
+		holder = lineeasthere1 #Sigismund
+		liege = d_eastemnet
+		change_development_level = 10
+	}
+	8165.2.19 = {
+		holder = lineeasthere3 #Haed
+	}
+	8188.4.8 = {
+		holder = lineeasthere5 #Halward
+	}
+	8216.11.26 = {
+		holder = lineeasthere9 #Augimund
+	}
+	8286.9.20 = { #Long winter start date ruler
+		holder = lineeasthere11 #Torwald
+	}
+	8309.2.25 = {
+		holder = lineeasthere13 #Elfstan
+	}
+	8321.6.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+		liege = 0
+	}
+	8500.8.14 = {
+		holder = lineleofr3
+		change_development_level = 4
+		government = tribal_government
+		liege = d_eastemnet
+	}
+	8518.12.3 = {
+		holder = lineleofr5
+	}
+	8544.6.1 = { # Destroyed in a raid
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8557.5.29 = { # Resettled in a large push by Rohan to take back their lost lands
+		holder = lineofeofor17 #TEMP
+		government = feudal_government
+		change_development_level = 5
+	}
+}
+# The East Wall
+c_theeasternwall = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5535.1.1 = {
+		holder = lineofvakuankka1 #Sommorwen
+		government = administrative_government
+		liege = d_eastemnet
+		change_development_level = 5
+	}
+	5661.8.11 = {
+		holder = lineofvakuankka2 #Sommorion
+	}
+	5720.11.22 = {
+		holder = lineofvakuankka4 #Arlong
+	}
+	5848.6.26 = {
+		holder = lineofvakuankka8 #Elrond
+	}
+	6000.8.13 = {
+		holder = lineofvakuankka10 #Sulion
+	}
+	6060.11.3 = {
+		holder = lineofvakuankka12 #Hostamir
+	}
+	6135.12.20 = {
+		holder = lineofvakuankka14 #Edhelion
+	}
+	6205.9.3 = {
+		holder = lineofvakuankka16 #Galion
+	}
+	6267.12.1 = {
+		holder = lineofvakuankka18 #Hallatan
+	}
+	6335.3.9 = {
+		holder = lineofvakuankka20 #Ithilbor
+	}
+	6400.5.13 = {
+		holder = lineofvakuankka24 #Iorthor
+	}
+	6547.8.13 = {
+		holder = lineofvakuankka26 #Bor
+	}
+	6612.12.18 = {
+		holder = lineofvakuankka28 #Raion
+	}
+	6672.11.27 = {
+		holder = lineofvakuankka30 #Lintoron
+	}
+	6741.2.27 = {
+		holder = lineofvakuankka32 #Astandil
+	}
+	6809.2.14 = {
+		holder = lineofvakuankka34 #Sulimar
+	}
+	6810.2.8 = {
+		holder = lineofvakuankka36 #Sommor
+	}
+	6882.1.9 = {
+		holder = lineofvakuankka38 #Sommorion
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7054.11.16 = {
+		holder = lineofvakuankka40 #Belegommor
+	}
+	7100.10.5 = {
+		holder = lineofvakuankka42 #Manwendil
+	}
+	7140.4.19 = {
+		holder = lineofvakuankka44 #Malandil
+	}
+	7232.12.11 = {
+		holder = lineofvakuankka46 #Estel
+	}
+	7289.6.13 = {
+		holder = lineofvakuankka48 #Ancalimon
+	}
+	7345.1.15 = {
+		holder = lineofvakuankka50 #Fuinur
+	}
+	7396.11.28 = {
+		holder = lineofvakuankka52 #Corintur
+	}
+	7445.12.15 = {
+		holder = lineofvakuankka54 #Numendur
+	}
+	7458.7.2 = {
+		holder = lineofvakuankka56 #Romendur
+	}
+	7544.5.26 = {
+		holder = lineofvakuankka58 #Herenion
+	}
+	7596.10.13 = {
+		holder = lineofvakuankka60 #Mardil
+	}
+	7633.4.7 = {
+		holder = lineofvakuankka62 #Celdrahil
+	}
+	7680.12.14 = {
+		holder = lineofvakuankka64 #Cunendil
+	}
+	7730.6.3 = {
+		holder = lineofvakuankka66 #Elentur
+	}
+	7774.2.20 = {
+		holder = lineofvakuankka68 #Isildil
+	}
+	7835.10.19 = {
+		holder = lineofvakuankka70 #Arathorn
+	}
+	7873.10.27 = {
+		holder = lineofvakuankka72 #Dorlas
+	}
+	7910.9.1 = {
+		holder = lineofvakuankka76 #Anardur
+	}
+	7991.10.3 = {
+		holder = lineofvakuankka78 #Gundor
+	}
+	8042.2.19 = {
+		holder = lineofvakuankka82 #Sommor
+	}
+	8043.7.15 = {
+		holder = lineofeorl1
+	}
+	8094.4.23 = {
+		holder = lineeasthere1 #Sigismund
+		liege = d_eastemnet
+		change_development_level = 10
+	}
+	8165.2.19 = {
+		holder = lineeasthere3 #Haed
+	}
+	8188.4.8 = {
+		holder = lineeasthere5 #Halward
+	}
+	8216.11.26 = {
+		holder = lineeasthere9 #Augimund
+	}
+	8286.9.20 = { #Long winter start date ruler
+		holder = lineeasthere11 #Torwald
+	}
+	8309.2.25 = {
+		holder = lineeasthere13 #Elfstan
+	}
+	8321.6.1 = { # Transfers to the dukes after the local lords die out
+		holder = lineofcelmund13 #Brytta
+		change_development_level = 5
+	}
+	8358.9.1 = {
+		holder = lineofcelmund15 #Copsige
+	}
+	8381.7.2 = {
+		holder = lineofcelmund17 #Elfhelm
+	}
+	8411.11.17 = {
+		holder = lineofcelmund19 #Hereweald
+	}
+	8474.7.16 = {
+		holder = lineofcelmund22 #leod
+	}
+	8492.3.15 = {
+		holder = lineofcelmund25 #Wulf
+	}
+	8544.6.1 = { # Destroyed in a raid
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+	8557.5.29 = { # Resettled in a large push by Rohan to take back their lost lands
+		holder = lineofeofor17 #TEMP
+		government = feudal_government
+		change_development_level = 6
+	}
+}
+# Fortalf
+c_fortalf = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5535.1.1 = {
+		holder = lineofvakuankka1 #Sommorwen
+		government = administrative_government
+		change_development_level = 5
+		liege = d_eastemnet
+	}
+	5661.8.11 = {
+		holder = lineofvakuankka2 #Sommorion
+	}
+	5720.11.22 = {
+		holder = lineofvakuankka4 #Arlong
+	}
+	5848.6.26 = {
+		holder = lineofvakuankka8 #Elrond
+	}
+	6000.8.13 = {
+		holder = lineofvakuankka10 #Sulion
+	}
+	6060.11.3 = {
+		holder = lineofvakuankka12 #Hostamir
+	}
+	6135.12.20 = {
+		holder = lineofvakuankka14 #Edhelion
+	}
+	6205.9.3 = {
+		holder = lineofvakuankka16 #Galion
+	}
+	6267.12.1 = {
+		holder = lineofvakuankka18 #Hallatan
+	}
+	6335.3.9 = {
+		holder = lineofvakuankka20 #Ithilbor
+	}
+	6400.5.13 = {
+		holder = lineofvakuankka24 #Iorthor
+	}
+	6547.8.13 = {
+		holder = lineofvakuankka26 #Bor
+	}
+	6612.12.18 = {
+		holder = lineofvakuankka28 #Raion
+	}
+	6672.11.27 = {
+		holder = lineofvakuankka30 #Lintoron
+	}
+	6741.2.27 = {
+		holder = lineofvakuankka32 #Astandil
+	}
+	6809.2.14 = {
+		holder = lineofvakuankka34 #Sulimar
+	}
+	6810.2.8 = {
+		holder = lineofvakuankka36 #Sommor
+	}
+	6882.1.9 = {
+		holder = lineofvakuankka38 #Sommorion
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7054.11.16 = {
+		holder = lineofvakuankka40 #Belegommor
+	}
+	7100.10.5 = {
+		holder = lineofvakuankka42 #Manwendil
+	}
+	7140.4.19 = {
+		holder = lineofvakuankka44 #Malandil
+	}
+	7232.12.11 = {
+		holder = lineofvakuankka46 #Estel
+	}
+	7289.6.13 = {
+		holder = lineofvakuankka48 #Ancalimon
+	}
+	7345.1.15 = {
+		holder = lineofvakuankka50 #Fuinur
+	}
+	7396.11.28 = {
+		holder = lineofvakuankka52 #Corintur
+	}
+	7445.12.15 = {
+		holder = lineofvakuankka54 #Numendur
+	}
+	7458.7.2 = {
+		holder = lineofvakuankka56 #Romendur
+	}
+	7544.5.26 = {
+		holder = lineofvakuankka58 #Herenion
+	}
+	7596.10.13 = {
+		holder = lineofvakuankka60 #Mardil
+	}
+	7633.4.7 = {
+		holder = lineofvakuankka62 #Celdrahil
+	}
+	7680.12.14 = {
+		holder = lineofvakuankka64 #Cunendil
+	}
+	7730.6.3 = {
+		holder = lineofvakuankka66 #Elentur
+	}
+	7774.2.20 = {
+		holder = lineofvakuankka68 #Isildil
+	}
+	7835.10.19 = {
+		holder = lineofvakuankka70 #Arathorn
+	}
+	7873.10.27 = {
+		holder = lineofvakuankka72 #Dorlas
+	}
+	7910.9.1 = {
+		holder = lineofvakuankka76 #Anardur
+	}
+	7991.10.3 = {
+		holder = lineofvakuankka78 #Gundor
+	}
+	8042.2.19 = {
+		holder = lineofvakuankka82 #Sommor
+	}
+	8043.9.17 = { #Retainers of Eorl from the Anduin Vale
+		holder = lineetheodmar15 #Gunderic
+		government = feudal_government
+		change_development_level = 11
+		liege = d_eastemnet
+	}
+	8061.7.11 = {
+		holder = lineetheodmar17 #Godomar
+	}
+	8104.5.6 = {
+		holder = lineetheodmar19 #Serenoa
+	}
+	8154.2.18 = {
+		holder = lineetheodmar21 #Stig
+	}
+	8184.3.22 = {
+		holder = lineetheodmar23 #Stanric
+	}
+	8203.7.8 = {
+		holder = lineetheodmar25 #Valemar
+	}
+	8237.6.24 = {
+		holder = lineetheodmar27 #Sigurd
+	}
+	8278.6.20 = { #Long winter start date ruler
+		holder = lineetheodmar29 #Byrhtnoth
+	}
+	8313.11.26 = {
+		holder = lineetheodmar33 #Thorald
+	}
+	8377.7.11 = { #Last of his line
+		holder = lineetheodmar35 #Halward
+	}
+	8480.1.1 = { # Matt note: ancient random character.
+		holder = linebregdan0
+		government = tribal_government
+		change_development_level = 6
+	}
+	8511.4.2 = {
+		holder = linebregdan1
+	}
+	8558.9.12 = {
+		holder = linebregdan4
+	}
+}
+# Croft
+c_croft = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		change_development_level = 6
+	}
+	5954.2.6 = {
+		holder = lineofgaldor1 #Galdor
+		government = administrative_government
+		liege = d_eastemnet
+	}
+	6054.5.1 = {
+		holder = lineofgaldor3 #Romer
+	}
+	6147.10.25 = {
+		holder = lineofgaldor5 #Feanor
+	}
+	6242.5.2 = {
+		holder = lineofgaldor7 #Anaratan
+	}
+	6305.7.2 = {
+		holder = lineofgaldor9 #Ingold
+	}
+	6363.6.14 = {
+		holder = lineofgaldor11 #Esteldir
+	}
+	6433.9.19 = {
+		holder = lineofgaldor13 #Terendul
+	}
+	6492.9.10 = {
+		holder = lineofgaldor15 #Mirlong
+	}
+	6550.11.7 = {
+		holder = lineofgaldor17 #Halberen
+	}
+	6637.7.17 = {
+		holder = lineofgaldor19 #Ortollote
+	}
+	6690.4.2 = {
+		holder = lineofgaldor21 #Saeros
+	}
+	6755.2.25 = {
+		holder = lineofgaldor23 #Miryanar
+	}
+	6815.5.15 = {
+		holder = lineofgaldor25 #Umbardacil
+	}
+	6874.5.1 = {
+		holder = lineofgaldor27 #Galdor
+	}
+	6935.5.1 = {
+		holder = lineofgaldor29 #Herendil
+	}
+	6985.1.8 = {
+		holder = lineofgaldor31 #Turendil
+	}
+	7014.2.11 = {
+		holder = lineofgaldor33 #Numentur
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7116.4.10 = {
+		holder = lineofgaldor35 #Atanamir
+	}
+	7176.1.22 = {
+		holder = lineofgaldor37 #Aldamir
+	}
+	7222.7.9 = {
+		holder = lineofgaldor39 #Araunnur
+	}
+	7275.2.8 = {
+		holder = lineofgaldor41 #Silmardil
+	}
+	7336.1.21 = {
+		holder = lineofgaldor43 #Herucar
+	}
+	7387.6.17 = {
+		holder = lineofgaldor45 #Falandil
+	}
+	7428.4.2 = {
+		holder = lineofgaldor47 #Calimehtar
+	}
+	7467.2.10 = {
+		holder = lineofgaldor49 #Elentur
+	}
+	7477.7.16 = {
+		holder = lineofgaldor51 #Ancalimon
+	}
+	7547.2.26 = {
+		holder = lineofgaldor53 #Vinyaher
+	}
+	7586.6.15 = {
+		holder = lineofgaldor55 #Irmondur
+	}
+	7616.1.25 = {
+		holder = lineofgaldor57 #Herucalmo
+	}
+	7653.7.10 = {
+		holder = lineofgaldor59 #Aragost
+	}
+	7694.4.4 = {
+		holder = lineofgaldor61 #Vingintur
+	}
+	7745.6.25 = {
+		holder = lineofgaldor63 #Heruaryon
+	}
+	7757.1.18 = {
+		holder = lineofgaldor65 #Ossendil
+	}
+	7798.5.2 = {
+		holder = lineofgaldor67 #Vorommaite
+	}
+	7820.6.17 = {
+		holder = lineofgaldor69 #Ondoher
+	}
+	7859.7.26 = {
+		holder = lineofgaldor71 #Aulendur
+	}
+	7881.12.27 = {
+		holder = lineofgaldor73 #Arahael
+	}
+	7934.3.4 = {
+		holder = lineofgaldor75 #Ulfast
+	}
+	7984.9.15 = {
+		holder = lineofgaldor77 #Belegar
+	}
+	8002.1.19 = {
+		holder = lineofgaldor79 #Duranil
+	}
+	8011.8.10 = {
+		holder = lineofgaldor81 #Maiendil
+	}
+	8042.7.13 = {
+		holder = lineofgaldor83 #Irmondil
+	}
+
+	8071.2.11 = {
+		holder = lineofcelmund1 #Celmund, founder of Celmunding house
+		liege = d_eastemnet
+		change_development_level = 5
+	}
+	8080.9.17 = {
+		holder = lineofcelmund3 #a_theldred
+	}
+	8134.3.23 = {
+		holder = lineofcelmund5 #Ulf
+	}
+	8172.9.6 = {
+		holder = lineofcelmund7 #Ordstan
+	}
+	8210.12.3 = {
+		holder = lineofcelmund9 #Baldwine
+	}
+	8264.1.3 = { # Long Winter start date ruler
+		holder = lineofcelmund11 #Everbrand
+	}
+	8296.8.24 = {
+		holder = lineofcelmund13 #Brytta
+	}
+	8358.9.1 = {
+		holder = lineofcelmund15 #Copsige
+	}
+	8381.7.2 = {
+		holder = lineofcelmund17 #Elfhelm
+	}
+	8411.11.17 = {
+		holder = lineofcelmund19 #Hereweald
+	}
+	8474.7.16 = {
+		holder = lineofcelmund22 #leod
+	}
+	8492.3.15 = {
+		holder = lineofcelmund25 #Wulf
+	}
+	8511.3.11 = { # Wídmund, Lord of Mistham.
+		holder = linewidmund0
+	}
+}
+# Hartalf
+c_hartalf = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	5534.1.1 = {
+		change_development_level = 5
+	}
+	5954.2.6 = {
+		holder = lineofgaldor1 #Galdor
+		government = administrative_government
+		liege = d_eastemnet
+	}
+	6054.5.1 = {
+		holder = lineofgaldor3 #Romer
+	}
+	6147.10.25 = {
+		holder = lineofgaldor5 #Feanor
+	}
+	6242.5.2 = {
+		holder = lineofgaldor7 #Anaratan
+	}
+	6305.7.2 = {
+		holder = lineofgaldor9 #Ingold
+	}
+	6363.6.14 = {
+		holder = lineofgaldor11 #Esteldir
+	}
+	6433.9.19 = {
+		holder = lineofgaldor13 #Terendul
+	}
+	6492.9.10 = {
+		holder = lineofgaldor15 #Mirlong
+	}
+	6550.11.7 = {
+		holder = lineofgaldor17 #Halberen
+	}
+	6637.7.17 = {
+		holder = lineofgaldor19 #Ortollote
+	}
+	6690.4.2 = {
+		holder = lineofgaldor21 #Saeros
+	}
+	6755.2.25 = {
+		holder = lineofgaldor23 #Miryanar
+	}
+	6815.5.15 = {
+		holder = lineofgaldor25 #Umbardacil
+	}
+	6874.5.1 = {
+		holder = lineofgaldor27 #Galdor
+	}
+	6935.5.1 = {
+		holder = lineofgaldor29 #Herendil
+	}
+	6985.1.8 = {
+		holder = lineofgaldor31 #Turendil
+	}
+	7014.2.11 = {
+		holder = lineofgaldor33 #Numentur
+	}
+	7053.1.1 = { # One of the first provinces Feudalizes. When Mahtariel the Governor is 210. She is made the high lady of the province.
+		government = feudal_government
+	}
+	7116.4.10 = {
+		holder = lineofgaldor35 #Atanamir
+	}
+	7176.1.22 = {
+		holder = lineofgaldor37 #Aldamir
+	}
+	7222.7.9 = {
+		holder = lineofgaldor39 #Araunnur
+	}
+	7275.2.8 = {
+		holder = lineofgaldor41 #Silmardil
+	}
+	7336.1.21 = {
+		holder = lineofgaldor43 #Herucar
+	}
+	7387.6.17 = {
+		holder = lineofgaldor45 #Falandil
+	}
+	7428.4.2 = {
+		holder = lineofgaldor47 #Calimehtar
+	}
+	7467.2.10 = {
+		holder = lineofgaldor49 #Elentur
+	}
+	7477.7.16 = {
+		holder = lineofgaldor51 #Ancalimon
+	}
+	7547.2.26 = {
+		holder = lineofgaldor53 #Vinyaher
+	}
+	7586.6.15 = {
+		holder = lineofgaldor55 #Irmondur
+	}
+	7616.1.25 = {
+		holder = lineofgaldor57 #Herucalmo
+	}
+	7653.7.10 = {
+		holder = lineofgaldor59 #Aragost
+	}
+	7694.4.4 = {
+		holder = lineofgaldor61 #Vingintur
+	}
+	7745.6.25 = {
+		holder = lineofgaldor63 #Heruaryon
+	}
+	7757.1.18 = {
+		holder = lineofgaldor65 #Ossendil
+	}
+	7798.5.2 = {
+		holder = lineofgaldor67 #Vorommaite
+	}
+	7820.6.17 = {
+		holder = lineofgaldor69 #Ondoher
+	}
+	7859.7.26 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	8043.7.15 = {
+		liege = k_rohan
+		government = feudal_government
+		holder = lineofcelmund1 #Celmund, founder of Celmunding house
+		change_development_level = 6
+	}
+	8080.9.17 = {
+		holder = lineofcelmund3 #a_theldred
+	}
+	8134.3.23 = {
+		holder = lineofcelmund5 #Ulf
+	}
+	8172.9.6 = {
+		holder = lineofcelmund7 #Ordstan
+	}
+	8210.12.3 = {
+		holder = lineofcelmund9 #Baldwine
+	}
+	8264.1.3 = { # Long winter start date ruler
+		holder = lineofcelmund11 #Everbrand
+	}
+	8296.8.24 = {
+		holder = lineofcelmund13 #Brytta
+	}
+	8358.9.1 = {
+		holder = lineofcelmund15 #Copsige
+	}
+	8381.7.2 = {
+		holder = lineofcelmund17 #Elfhelm
+	}
+	8411.11.17 = {
+		holder = lineofcelmund19 #Hereweald
+	}
+	8474.7.16 = {
+		holder = lineofcelmund22 #leod
+	}
+	8492.3.15 = {
+		holder = lineofcelmund25 #Wulf
+	}
+}
+
+## Duchy of Emyn Muil
+d_emyn_muil = {
+	6832.1.1 = { # Anduin fortifed by Romendacil
+		holder = lineofanarion24
+		government = administrative_government
+	}
+	6842.5.1 = {
+		holder = lineofcaranmir63
+		liege = e_gondor
+	}
+	7691.5.14 = { # Garrisons abandoned during Watchful Peace
+		holder = 0
+	}
+}
+c_amon_hen = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6832.1.1 = { # Anduin fortifed by Romendacil
+		holder = lineofanarion24
+		government = administrative_government
+		change_development_level = 3
+	}
+	6842.5.1 = {
+		holder = lineofcaranmir63
+	}
+	7691.5.14 = { # Garrisons abandoned during Watchful Peace
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+}
+c_argonath = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6832.1.1 = { # Anduin fortifed by Romendacil
+		holder = lineofanarion24
+		government = administrative_government
+		change_development_level = 3
+	}
+	6842.5.1 = {
+		holder = lineofcaranmir63
+	}
+	7691.5.14 = { # Garrisons abandoned during Watchful Peace
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+}
+c_amon_lhaw = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		government = wastelands_government
+		liege = 0
+	}
+	6832.1.1 = { # Anduin fortifed by Romendacil
+		holder = lineofanarion24
+		government = administrative_government
+		change_development_level = 3
+	}
+	6842.5.1 = {
+		holder = lineofcaranmir63
+	}
+	7691.5.14 = { # Garrisons abandoned during Watchful Peace
+		holder = k_wastelands_holder
+		government = wastelands_government
+		change_development_level = -100
+		liege = 0
+	}
+}

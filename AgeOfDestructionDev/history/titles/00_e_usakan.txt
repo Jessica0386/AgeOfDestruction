@@ -1,0 +1,2923 @@
+﻿###	Dudol Iga (d_dudol_iga)
+c_dudol_iga = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_dudol_iga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_b_oiga = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_dudol_iga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_iga_durisisab = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_dudol_iga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+###	Modûne (d_modune)
+d_modune = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = k_usakan
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	8260.10.1 = {
+		holder = linegumahar1 #Jabaka
+		government = wanua_government
+	}
+	8292.2.23 = {
+		holder = linegumahar3 #Adeg
+	}
+	8349.7.11 = {
+		holder = lineolamma1 #Mihar
+	}
+	8430.9.7 = {
+		holder = lineolamma3 #Kulakamuul
+	}
+	8436.5.6 = {
+		holder = lineolamma5 #Segun
+	}
+	8513.1.16 = {
+		holder = lineolamma7 #Segun
+	}
+	8539.2.28 = {
+		holder = lineolamma9 #Kuleer
+	}
+	8560.12.17 = {
+		holder = lineolamma11 #Diganyad
+	}
+}
+
+c_guishas = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -1000
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6600.1.1 = { # Lom'Chy Migration
+		change_development_level = 8
+		government = wanua_government
+	}
+	8260.10.1 = {
+		holder = linegumahar1 #Jabaka
+	}
+	8292.2.23 = {
+		holder = linegumahar3 #Adeg
+	}
+	8349.7.11 = {
+		holder = lineolamma1 #Mihar
+	}
+	8430.9.7 = {
+		holder = lineolamma3 #Kulakamuul
+	}
+	8436.5.6 = {
+		holder = lineolamma5 #Segun
+	}
+	8513.1.16 = {
+		holder = lineolamma7 #Segun
+	}
+	8539.2.28 = {
+		holder = lineolamma9 #Kuleer
+	}
+	8560.12.17 = {
+		holder = lineolamma11 #Diganyad
+	}
+}
+c_nol_klust = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -1000
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6600.1.1 = { # Lom'Chy Migration
+		change_development_level = 5
+		government = wanua_government
+	}
+	8260.10.1 = {
+		holder = linegumahar1 #Jabaka
+	}
+	8292.2.23 = {
+		holder = linegumahar3 #Adeg
+	}
+	8349.7.11 = {
+		holder = lineolamma1 #Mihar
+	}
+	8430.9.7 = {
+		holder = lineolamma3 #Kulakamuul
+	}
+	8436.5.6 = {
+		holder = lineolamma5 #Segun
+	}
+	8513.1.16 = {
+		holder = lineolamma7 #Segun
+	}
+	8539.2.28 = {
+		holder = lineolamma9 #Kuleer
+	}
+	8560.12.17 = {
+		holder = lineolamma11 #Diganyad
+	}
+}
+c_che_chy = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -1000
+		government = wastelands_government
+		liege = 0
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6600.1.1 = { # Lom'Chy Migration
+		change_development_level = 4
+		government = wanua_government
+	}
+	8260.10.1 = {
+		holder = linegumahar1 #Jabaka
+	}
+	8292.2.23 = {
+		holder = linegumahar3 #Adeg
+	}
+	8349.7.11 = {
+		holder = lineolamma1 #Mihar
+	}
+	8430.9.7 = {
+		holder = lineolamma3 #Kulakamuul
+	}
+	8436.5.6 = {
+		holder = lineolamma5 #Segun
+	}
+	8513.1.16 = {
+		holder = lineolamma7 #Segun
+	}
+	8539.2.28 = {
+		holder = lineolamma9 #Kuleer
+	}
+	8560.12.17 = {
+		holder = lineolamma11 #Diganyad
+	}
+}
+c_nolil_duda = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_sa_gowil = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_ndam_kulakal = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = d_modune
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+
+###	Gard-Kinn (d_gard_kinn)
+d_gard_kinn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = k_usakan
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai (happened on the 310th anniversary of Tainalann and Tivpai's auspicious wedding)
+		holder = lineoftainalann3 # Shelepinn
+	}
+}
+c_kelun = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_gard_kinn
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai (happened on the 310th anniversary of Tainalann and Tivpai's auspicious wedding)
+		change_development_level = 6
+		holder = lineoftainalann3 # Shelepinn
+	}
+	8400.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_taullonn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_gard_kinn
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai (happened on the 310th anniversary of Tainalann and Tivpai's auspicious wedding)
+		change_development_level = 7
+		holder = lineoftainalann3 # Shelepinn
+	}
+}
+c_balann_del = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_gard_kinn
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai
+		holder = lineofoyabiikuul1
+		liege = d_gard_kinn
+	}
+	5270.1.1 = {
+		change_development_level = 6
+		holder = lineofoyabiikuul2
+	}
+	7000.1.1 = {
+		liege = 0
+	}
+}
+c_malna_tinn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_gard_kinn
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai
+		holder = lineofoyabiikuul1
+		liege = d_gard_kinn
+	}
+	5270.1.1 = {
+		change_development_level = 5
+		holder = lineofoyabiikuul2
+	}
+	7000.1.1 = {
+		liege = 0
+	}
+}
+c_eln_lai = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_gard_kinn
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+###	Unnalgald (d_unnalgald)
+c_unnalgald = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_unnalgald
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_unnaltinn = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_unnalgald
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 5
+		holder = lineoflodveg3
+		liege = d_gard_kinn
+	}
+	7000.1.1 = {
+		liege = 0
+	}
+}
+c_unnalolen = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_unnalgald
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 5
+		holder = lineoflodveg3
+		liege = d_gard_kinn
+	}
+	7000.1.1 = {
+		liege = 0
+	}
+}
+
+###	Ôkân (d_okan)
+d_okan = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = k_usakan
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6881.3.9 = {
+		holder = tanturakliberator1
+	}
+	6947.12.14 = {
+		holder = 0
+	}
+}
+c_osum = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_okan
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_okan = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_okan
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	8273.8.6 = {
+		holder = linedirsakounika4
+		change_development_level = 4
+		government = tribal_government
+	}
+	8280.1.2 = {
+		liege = d_tam_wamo
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_durche = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_okan
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6881.3.9 = {
+		holder = tanturakliberator1
+		change_development_level = 4
+	}
+	8280.1.1 = {
+		holder = linedirsakounika3
+	}
+	8280.1.2 = {
+		liege = d_tam_wamo
+	}
+	8333.12.1 = {
+		liege = 0
+	}
+	8526.4.28 = {
+		holder = lineogori9
+		government = wanua_government
+	}
+
+}
+c_deghuka = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_okan
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6881.3.9 = {
+		holder = tanturakliberator1
+		change_development_level = 4
+	}
+
+	8280.1.1 = {
+		holder = linemasamavin3 #Dartoyir
+		change_development_level = 5
+	}
+	8280.1.2 = {
+		liege = d_tanturak
+	}
+	8333.12.1 = {
+		liege = 0
+	}
+	8526.4.28 = {
+		holder = lineogori9
+		government = wanua_government
+	}
+}
+
+####	Tantûrak (k_tanturak)
+###	Tantûrak (d_tanturak)
+k_tanturak = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = e_kinnlai
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		liege = 0
+		holder = lineoftainalann3
+	}
+	5191.5.2 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = tanturakigovernor3
+	}
+	5361.2.11 = {
+		holder = tanturakigovernor4
+	}
+	5413.8.2 = {
+		holder = linearkinyarn4
+	}
+	5415.1.19 = {
+		holder = linearkinyarn7
+	}
+	5508.8.3 = {
+		holder = linearkinyarn11
+	}
+	5613.4.5 = {
+		holder = linearkinyarn12
+	}
+	5617.6.3 = {
+		holder = linearkinyarn13
+	}
+	5700.9.21 = {
+		holder = linearkinyarn14
+	}
+	5728.7.25 = {
+		holder = linearkinyarn15
+	}
+	5729.2.1 = {
+		holder = linearkinyarnbastard4
+	}
+	5771.10.2 = {
+		holder = linearkinyarnbastard5
+	}
+	5924.12.11 = {
+		holder = linearkinyarnbastard6
+	}
+	5958.5.5 = {
+		holder = linearkinyarnyoungbro8
+	}
+	5980.4.25 = {
+		holder = linearkinyarnyoungbro10
+	}
+	6064.7.2 = {
+		holder = linearkinyarnyoungbro11
+	}
+	6149.1.27 = {
+		holder = linearkinyarnyoungbro12
+	}
+	6165.10.15 = {
+		holder = linearkinyarn21
+	}
+	6237.5.17 = {
+		holder = linearkinyarnbrother13
+	}
+	6256.5.16 = {
+		holder = linearkinyarnyoungbro14
+	}
+	6303.11.26 = {
+		holder = linearkinyarnyoungbro15
+	}
+	6433.7.13 = {
+		holder = linearkinyarnbrothersecond14
+	}
+	6472.10.18 = {
+		holder = linearkinyarnbrothersecond15
+	}
+	6526.1.2 = {
+		holder = linearkinyarnbrothersecond16
+	}
+	6535.9.1 = {
+		holder = linearkinyarnyoungbro16
+	}
+	6543.5.8 = {
+		holder = linearkinyarnyoungbro17
+	}
+	6602.6.23 = {
+		holder = linearkinyarnbrotherthird13
+	}
+	6683.12.12 = {
+		holder = linearkinyarnbrotherthird14
+	}
+	6781.2.23 = {
+		holder = linearkinyarnbrotherthird15
+	}
+	6784.4.15 = {
+		holder = linearkinyarnbrothersecond18
+	}
+	6813.8.8 = {
+		holder = linearkinyarnbrotherthird16
+	}
+	6875.4.15 = {
+		holder = linearkinyarnbrotherthird17
+	}
+	6881.6.18 = {
+		holder = linearkinyarnbrothersecond20
+	}
+	6908.2.6 = {
+		holder = tanturakliberator1
+	}
+	6947.12.14 = {
+		holder = 0
+	}
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan (Vimana)
+	}
+	8333.12.1= {
+		holder = 0
+	}
+}
+k_tanturakusurper = {
+	6882.1.23 = {
+		holder = lineofwariga23
+		de_jure_liege = e_usakan
+	}
+	6908.2.6 = {
+		holder = 0
+	}
+}
+d_tanturak = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Sided with Shelepinn
+		holder = lineoftainalann3 # Shelepinn
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai (happened on the 310th anniversary of Tainalann and Tivpai's auspicious wedding)
+		holder = 0
+	}
+
+	5191.5.2 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = tanturakigovernor3
+	}
+	5361.2.11 = {
+		holder = tanturakigovernor4
+	}
+	5413.8.2 = {
+		holder = linearkinyarn4
+	}
+	5415.1.19 = {
+		holder = linearkinyarn7
+	}
+	5508.8.3 = {
+		holder = linearkinyarn11
+	}
+	5613.4.5 = {
+		holder = linearkinyarn12
+	}
+	5617.6.3 = {
+		holder = linearkinyarn13
+	}
+	5700.9.21 = {
+		holder = linearkinyarn14
+	}
+	5728.7.25 = {
+		holder = linearkinyarn15
+	}
+	5729.2.1 = {
+		holder = linearkinyarnbastard4
+	}
+	5771.10.2 = {
+		holder = linearkinyarnbastard5
+	}
+	5924.12.11 = {
+		holder = linearkinyarnbastard6
+	}
+	5958.5.5 = {
+		holder = linearkinyarnyoungbro8
+	}
+	5980.4.25 = {
+		holder = linearkinyarnyoungbro10
+	}
+	6064.7.2 = {
+		holder = linearkinyarnyoungbro11
+	}
+	6149.1.27 = {
+		holder = linearkinyarnyoungbro12
+	}
+	6165.10.15 = {
+		holder = linearkinyarn21
+	}
+	6237.5.17 = {
+		holder = linearkinyarnbrother13
+	}
+	6256.5.16 = {
+		holder = linearkinyarnyoungbro14
+	}
+	6303.11.26 = {
+		holder = linearkinyarnyoungbro15
+	}
+	6433.7.13 = {
+		holder = linearkinyarnbrothersecond14
+	}
+	6472.10.18 = {
+		holder = linearkinyarnbrothersecond15
+	}
+	6526.1.2 = {
+		holder = linearkinyarnbrothersecond16
+	}
+	6535.9.1 = {
+		holder = linearkinyarnyoungbro16
+	}
+	6543.5.8 = {
+		holder = linearkinyarnyoungbro17
+	}
+	6602.6.23 = {
+		holder = linearkinyarnbrotherthird13
+	}
+	6683.12.12 = {
+		holder = linearkinyarnbrotherthird14
+	}
+	6781.2.23 = {
+		holder = linearkinyarnbrotherthird15
+	}
+	6784.4.15 = {
+		holder = linearkinyarnbrothersecond18
+	}
+	6813.8.8 = {
+		holder = linearkinyarnbrotherthird16
+	}
+	6875.4.15 = {
+		holder = linearkinyarnbrotherthird17
+	}
+	6881.6.18 = {
+		holder = linearkinyarnbrothersecond20
+	}
+	6908.2.6 = {
+		holder = tanturakliberator1
+	}
+	6947.12.14 = {
+		holder = 0
+	}
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan (Vimana)
+	}
+	8333.12.1= {
+		holder = 0
+	}
+}
+c_sarul = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5140.1.1 = {
+		change_development_level = 8
+	}
+	5191.5.2 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = tanturakigovernor3
+	}
+	5361.2.11 = {
+		holder = tanturakigovernor4
+	}
+	5413.8.2 = {
+		holder = linearkinyarn4
+	}
+	5415.1.19 = {
+		holder = linearkinyarn7
+	}
+	5508.8.3 = {
+		holder = linearkinyarn11
+	}
+	5613.4.5 = {
+		holder = linearkinyarn12
+	}
+	5617.6.3 = {
+		holder = linearkinyarn13
+	}
+	5700.9.21 = {
+		holder = linearkinyarn14
+	}
+	5728.7.25 = {
+		holder = linearkinyarn15
+	}
+	5729.2.1 = {
+		holder = linearkinyarnbastard4
+	}
+	5771.10.2 = {
+		holder = linearkinyarnbastard5
+	}
+	5924.12.11 = {
+		holder = linearkinyarnbastard6
+	}
+	5958.5.5 = {
+		holder = linearkinyarnyoungbro8
+	}
+	5980.4.25 = {
+		holder = linearkinyarnyoungbro10
+	}
+	6064.7.2 = {
+		holder = linearkinyarnyoungbro11
+	}
+	6149.1.27 = {
+		holder = linearkinyarnyoungbro12
+	}
+	6165.10.15 = {
+		holder = linearkinyarn21
+	}
+	6237.5.17 = {
+		holder = linearkinyarnbrother13
+	}
+	6256.5.16 = {
+		holder = linearkinyarnyoungbro14
+	}
+	6303.11.26 = {
+		holder = linearkinyarnyoungbro15
+	}
+	6433.7.13 = {
+		holder = linearkinyarnbrothersecond14
+	}
+	6472.10.18 = {
+		holder = linearkinyarnbrothersecond15
+	}
+	6526.1.2 = {
+		holder = linearkinyarnbrothersecond16
+	}
+	6535.9.1 = {
+		holder = linearkinyarnyoungbro16
+	}
+	6543.5.8 = {
+		holder = linearkinyarnyoungbro17
+	}
+	6602.6.23 = {
+		holder = linearkinyarnbrotherthird13
+	}
+	6683.12.12 = {
+		holder = linearkinyarnbrotherthird14
+	}
+	6781.2.23 = {
+		holder = linearkinyarnbrotherthird15
+	}
+	6784.4.15 = {
+		holder = linearkinyarnbrothersecond18
+	}
+	6813.8.8 = {
+		holder = linearkinyarnbrotherthird16
+	}
+	6875.4.15 = {
+		holder = linearkinyarnbrotherthird17
+	}
+	6881.6.18 = {
+		holder = linearkinyarnbrothersecond20
+	}
+	6908.2.6 = {
+		holder = tanturakliberator1
+	}
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan (Vimana)
+	}
+	8344.1.12 = {
+		holder = linediganyadi1 #Diganjad
+	}
+	8406.8.26 = {
+		holder = linediganyadi3 #Ayamido
+	}
+	8450.10.18 = {
+		holder = linediganyadi5 #Gumahar
+	}
+	8453.1.6 = {
+		holder = linediganyadi7 #Jolen
+	}
+	8511.10.5 = {
+		holder = linediganyadi9 #Ludaji
+	}
+}
+c_bata_an_sarul = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5140.1.1 = {
+		change_development_level = 7
+	}
+	5191.5.2 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = tanturakigovernor3
+	}
+	5361.2.11 = {
+		holder = tanturakigovernor4
+	}
+	5413.8.2 = {
+		holder = linearkinyarn4
+	}
+	5415.1.19 = {
+		holder = linearkinyarn7
+	}
+	5508.8.3 = {
+		holder = linearkinyarn11
+	}
+	5613.4.5 = {
+		holder = linearkinyarn12
+	}
+	5617.6.3 = {
+		holder = linearkinyarn13
+	}
+	5700.9.21 = {
+		holder = linearkinyarn14
+	}
+	5728.7.25 = {
+		holder = linearkinyarn15
+	}
+	5729.2.1 = {
+		holder = linearkinyarnbastard4
+	}
+	5771.10.2 = {
+		holder = linearkinyarnbastard5
+	}
+	5924.12.11 = {
+		holder = linearkinyarnbastard6
+	}
+	5958.5.5 = {
+		holder = linearkinyarnyoungbro8
+	}
+	5980.4.25 = {
+		holder = linearkinyarnyoungbro10
+	}
+	6064.7.2 = {
+		holder = linearkinyarnyoungbro11
+	}
+	6149.1.27 = {
+		holder = linearkinyarnyoungbro12
+	}
+	6165.10.15 = {
+		holder = linearkinyarn21
+	}
+	6237.5.17 = {
+		holder = linearkinyarnbrother13
+	}
+	6256.5.16 = {
+		holder = linearkinyarnyoungbro14
+	}
+	6303.11.26 = {
+		holder = linearkinyarnyoungbro15
+	}
+	6433.7.13 = {
+		holder = linearkinyarnbrothersecond14
+	}
+	6472.10.18 = {
+		holder = linearkinyarnbrothersecond15
+	}
+	6526.1.2 = {
+		holder = linearkinyarnbrothersecond16
+	}
+	6535.9.1 = {
+		holder = linearkinyarnyoungbro16
+	}
+	6543.5.8 = {
+		holder = linearkinyarnyoungbro17
+	}
+	6602.6.23 = {
+		holder = linearkinyarnbrotherthird13
+	}
+	6683.12.12 = {
+		holder = linearkinyarnbrotherthird14
+	}
+	6781.2.23 = {
+		holder = linearkinyarnbrotherthird15
+	}
+	6784.4.15 = {
+		holder = linearkinyarnbrothersecond18
+	}
+	6813.8.8 = {
+		holder = linearkinyarnbrotherthird16
+	}
+	6875.4.15 = {
+		holder = linearkinyarnbrotherthird17
+	}
+	6881.6.18 = {
+		holder = linearkinyarnbrothersecond20
+	}
+	6908.2.6 = {
+		holder = tanturakliberator1
+	}
+
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan
+	}
+	8344.1.12 = {
+		holder = linediganyadi1 #Diganjad
+	}
+	8406.8.26 = {
+		holder = linediganyadi3 #Ayamido
+	}
+	8450.10.18 = {
+		holder = linediganyadi5 #Gumahar
+	}
+	8453.1.6 = {
+		holder = linediganyadi7 #Jolen
+	}
+	8511.10.5 = {
+		holder = linediganyadi9 #Ludaji
+	}
+}
+c_narsacha = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5140.1.1 = {
+		change_development_level = 6
+	}
+	6457.4.25 = {
+		holder = linelomibari1 #Ephalzo_o_r
+	}
+	6588.8.1 = {
+		holder = linelomibari3 #Be_e_lzagar
+	}
+	6640.1.6 = {
+		holder = linelomibari7 #Bana_a_thin
+	}
+	6688.2.24 = {
+		holder = linelomibari9 #Gimlibe_e_n
+	}
+	6723.5.21 = {
+		holder = linelomibari13 #Aba_a_ruzi_i_r
+	}
+	6816.11.28 = {
+		holder = linelomibari15 #Imruzi_i_r
+	}
+	6857.11.13 = { #RoA ruler
+		holder = linelomibari17 #Bala_a_kha_a_n
+		liege = k_tanturakusurper
+	}
+	6916.1.20 = {
+		holder = linelomibari19 #Aba_a_zagar
+	}
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan
+	}
+	8333.3.24 = {
+		holder = lineeguundayo1 #Gayin
+	}
+	8404.8.10 = {
+		holder = lineeguundayo3 #Diganyad
+	}
+	8452.2.5 = {
+		holder = lineeguundayo5 #Kulakamuul
+	}
+	8459.4.14 = {
+		holder = lineeguundayo7 #Eguundayo
+	}
+	8506.9.21 = {
+		holder = lineeguundayo9 #Rugani
+	}
+}
+c_hye_uvar = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5140.1.1 = {
+		change_development_level = 5
+	}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6381.6.27 = {
+		holder = lineofwariga15
+	}
+	6424.8.11 = {
+		holder = lineofwariga16
+	}
+	6490.10.20 = {
+		holder = lineofwariga17
+	}
+	6561.12.16 = {
+		holder = lineofwariga18
+	}
+	6624.2.1 = {
+		holder = lineofwariga19
+	}
+	6697.4.9 = {
+		holder = lineofwariga20
+	}
+	6732.6.15 = {
+		holder = lineofwariga21
+	}
+	6794.8.16 = {
+		holder = lineofwariga22
+	}
+	6856.2.20 = {
+		holder = lineofwariga23
+	}
+	6983.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8283.6.6 = {
+		holder = linemusanes1
+		change_development_level = 4
+		government = tribal_government
+	}
+	8380.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_azu_uri = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5140.1.1 = {
+		change_development_level = 4
+	}
+	5191.5.2 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = tanturakigovernor3
+	}
+	5361.2.11 = {
+		holder = tanturakigovernor4
+	}
+	5413.8.2 = {
+		holder = linearkinyarn4
+	}
+	5415.1.19 = {
+		holder = linearkinyarn7
+	}
+	5508.8.3 = {
+		holder = linearkinyarn11
+	}
+	5613.4.5 = {
+		holder = linearkinyarn12
+	}
+	5617.6.3 = {
+		holder = linearkinyarn13
+	}
+	5700.9.21 = {
+		holder = linearkinyarn14
+	}
+	5728.7.25 = {
+		holder = linearkinyarn15
+	}
+	5729.2.1 = {
+		holder = linearkinyarnbastard4
+	}
+	5771.10.2 = {
+		holder = linearkinyarnbastard5
+	}
+	5924.12.11 = {
+		holder = linearkinyarnbastard6
+	}
+	5958.5.5 = {
+		holder = linearkinyarnyoungbro8
+	}
+	5980.4.25 = {
+		holder = linearkinyarnyoungbro10
+	}
+	6064.7.2 = {
+		holder = linearkinyarnyoungbro11
+	}
+	6149.1.27 = {
+		holder = linearkinyarnyoungbro12
+	}
+	6165.10.15 = {
+		holder = linearkinyarn21
+	}
+	6237.5.17 = {
+		holder = linearkinyarnbrother13
+	}
+	6256.5.16 = {
+		holder = linearkinyarnyoungbro14
+	}
+	6303.11.26 = {
+		holder = linearkinyarnyoungbro15
+	}
+	6433.7.13 = {
+		holder = linearkinyarnbrothersecond14
+	}
+	6472.10.18 = {
+		holder = linearkinyarnbrothersecond15
+	}
+	6510.7.8 = {
+		holder = linephazganihin1 #Agandu_u_r
+	}
+	6646.12.4 = {
+		holder = linephazganihin3 #Zimrupa_a_n
+	}
+	6651.8.27 = {
+		holder = linephazganihin7 #Balkazi_i_r
+	}
+	6761.2.11 = {
+		holder = linephazganihin9 #Aphanuzi_i_r
+	}
+	6794.2.26 = {
+		holder = linephazganihin11 #Bala_a_kha_a_n
+	}
+	6826.3.12 = {
+		holder = linephazganihin13 #Imruzi_i_r
+	}
+	6870.12.21 = { # RoA ruler
+		holder = linephazganihin15 #Azgarzi_i_r
+		liege = k_tanturak
+	}
+	6905.6.15 = {
+		holder = linephazganihin17 #Zabatha_a_n
+	}
+	6908.2.6 = {
+		holder = tanturakliberator1
+	}
+	6983.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8283.6.6 = {
+		holder = linemasamavin1 #Radovan
+		change_development_level = 4
+		government = tribal_government
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_miena_uri = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 6
+	}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6455.6.27 = {
+		holder = linebelzorhin1 #Be_e_lkho_o_r
+	}
+	6577.3.15 = {
+		holder = linebelzorhin3 #Be_e_lnardu_u_
+	}
+	6628.6.1 = {
+		holder = linebelzorhin5 #Gimlibe_e_n
+	}
+	6682.2.1 = {
+		holder = linebelzorhin7 #Bana_a_thin
+	}
+	6711.12.18 = {
+		holder = linebelzorhin9 #Be_e_lphaza_a_n
+	}
+	6724.11.13 = {
+		holder = linebelzorhin11 #Aba_a_zagar
+	}
+	6769.8.28 = {
+		holder = linebelzorhin13 #Minulzo_o_r
+	}
+	6800.9.8 = {
+		holder = linebelzorhin15 #Na_a_lo_o_da_a_n
+	}
+	6814.9.8 = {
+		holder = linebelzorhin17 #Bala_a_kha_a_n
+	}
+	6876.1.11 = { # RoA ruler
+		holder = linebelzorhin19 #Gimlibe_e_n
+		liege = k_tanturakusurper
+	}
+	6983.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_lwohebata = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_tanturak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 3
+	}
+	6450.9.9 = {
+		holder = lineazruthor1 #Aba_a_ruzi_i_r
+	}
+	6554.3.2 = {
+		holder = lineazruthor3 #Na_a_lo_o_da_a_n
+	}
+	6616.9.20 = {
+		holder = lineazruthor7 #I_I_bal
+	}
+	6690.2.17 = {
+		holder = lineazruthor9 #Khibilatho_o_r
+	}
+	6722.8.27 = {
+		holder = lineazruthor11 #Azu_u_lzi_i_r
+	}
+	6733.6.17 = {
+		holder = lineazruthor13 #Izinduzo_o_r
+	}
+	6816.2.28 = {
+		holder = lineazruthor15 #Inzilzu_u_r
+	}
+	6841.12.18 = {
+		holder = lineazruthor17 #Khibilun
+		liege = k_tanturakusurper
+	}
+	6883.8.3 = { # RoA ruler
+		holder = lineazruthor19 #I_I_bal
+		liege = k_tanturakusurper
+	}
+	6983.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8283.6.6 = {
+		holder = linemusanes1
+		change_development_level = 4
+		government = tribal_government
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+###	Ardinâk (d_ardinak)
+c_ardinak = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = d_ardinak
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+
+###	Tâm Wâmo (d_tam_wamo)
+d_tam_wamo = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	6521.4.9 = {
+		holder = lineoftamwamotantu1
+	}
+	6606.2.9 = {
+		holder = lineoftamwamotantu2
+	}
+	6666.4.13 = {
+		holder = lineoftamwamotantu3
+	}
+	6726.6.18 = {
+		holder = lineoftamwamotantu4
+	}
+	6804.7.17 = {
+		holder = lineoftamwamotantu5
+	}
+	6872.10.16 = {
+		holder = lineoftamwamotantu6
+	}
+	6882.1.24 = {
+		liege = k_tanturakusurper
+	}
+	#5404.1.12 = {
+	#	holder = 0
+	#}
+	8253.6.6 = {
+		holder = linedirsakounika1
+	}
+	8354.1.1 = {
+		holder = 0
+	}
+}
+c_tam_wamo = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_tam_wamo
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 8
+	}
+	6521.4.9 = {
+		holder = lineoftamwamotantu1
+	}
+	6606.2.9 = {
+		holder = lineoftamwamotantu2
+	}
+	6666.4.13 = {
+		holder = lineoftamwamotantu3
+	}
+	6726.6.18 = {
+		holder = lineoftamwamotantu4
+	}
+	6804.7.17 = {
+		holder = lineoftamwamotantu5
+		liege = k_tanturakusurper
+	}
+	6872.10.16 = {
+		holder = lineoftamwamotantu6
+		liege = k_tanturakusurper
+	}
+	#5404.1.12 = {
+	#	holder = 0
+	#}
+
+	6983.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8253.6.6 = {
+		holder = linedirsakounika1
+		change_development_level = 4
+		government = tribal_government
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_wamo_vasa = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_tam_wamo
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 5
+	}
+	6521.4.9 = {
+		holder = lineoftamwamotantu1
+	}
+	6606.2.9 = {
+		holder = lineoftamwamotantu2
+	}
+	6666.4.13 = {
+		holder = lineoftamwamotantu3
+	}
+	6726.6.18 = {
+		holder = lineoftamwamotantu4
+	}
+	6804.7.17 = {
+		holder = lineoftamwamotantu5
+		liege = k_tanturakusurper
+	}
+	6872.10.16 = {
+		holder = lineoftamwamotantu6
+		liege = k_tanturakusurper
+	}
+	#5404.1.12 = {
+	#	holder = 0
+	#}
+
+	8280.1.1 = {
+		holder = linemasamavin3 #Dartoyir
+	}
+	8280.1.2 = {
+		liege = d_tanturak
+	}
+	8333.3.24 = {
+		holder = lineeguundayo1 #Gayin
+	}
+	8404.8.10 = {
+		holder = lineeguundayo3 #Diganyad
+	}
+	8452.2.5 = {
+		holder = lineeguundayo5 #Kulakamuul
+	}
+	8459.4.14 = {
+		holder = lineeguundayo7 #Eguundayo
+	}
+	8506.9.21 = {
+		holder = lineeguundayo9 #Rugani
+	}
+}
+c_hideg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_tam_wamo
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 2
+	}
+	6500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	8253.6.6 = {
+		holder = linedirsakounika1
+		change_development_level = 4
+		government = tribal_government
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_jodeg = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_tam_wamo
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 4
+	}
+	6500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+c_iga_jowil = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_tam_wamo
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 5
+	}
+	6500.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+
+### Gowil Ado (d_gowil_ado)
+# d_gowil_ado = {}
+c_gowil_ado = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_gowil_ado
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_aludeg = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_gowil_ado
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+c_wamoru = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = d_gowil_ado
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	8253.6.6 = {
+		holder = linedirsakounika1
+		change_development_level = 4
+		government = tribal_government
+	}
+	8354.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+}
+
+###	Azra-Zhê (d_azra_zhe)
+d_azra_zhe = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Sided with Shelepinn
+		holder = lineoftainalann3 # Shelepinn
+	}
+	1813.1.1 = { # The Sundering of the Kinn-lai (happened on the 310th anniversary of Tainalann and Tivpai's auspicious wedding)
+		holder = 0
+	}
+
+	5113.5.3 = {
+		holder = lineazrazhe1
+	}
+	5259.2.26 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = lineazrazhe2
+	}
+	5405.4.11 = {
+		holder = lineazrazhe3
+		liege = k_tanturak
+	}
+	5413.8.2 = {
+		holder = lineazrazhe6
+	}
+	5523.10.10 = {
+		holder = lineazrazhe7
+	}
+	5606.1.7 = {
+		holder = lineazrazhe8
+	}
+	5686.3.3 = {
+		holder = lineazrazhe10
+	}
+	5748.6.8 = {
+		holder = lineazrazhe11
+	}
+	5771.10.2 = {
+		holder = lineazrasecond4
+	}
+	5851.3.23 = {
+		holder = lineazrasecond5
+	}
+	5950.12.6 = {
+		holder = lineazrasecond6
+	}
+	6017.1.1 = {
+		holder = lineazrasecond7
+	}
+	6100.3.25 = {
+		holder = lineazrasecond8
+	}
+	6209.7.11 = {
+		holder = lineazrasecond9
+	}
+	6296.6.7 = {
+		holder = lineazrasecond10
+	}
+	6373.2.13 = {
+		holder = lineazrasecond11
+	}
+	6478.3.20 = {
+		holder = lineazrasecond12
+	}
+	6543.12.27 = {
+		holder = lineazrasecond13
+	}
+	6602.6.23 = {
+		holder = lineazrasecond15
+	}
+	6611.11.11 = {
+		holder = lineazrasecond16
+	}
+	6701.9.4 = {
+		holder = lineazrasecond17
+	}
+	6767.7.12 = {
+		holder = lineazrasecond18
+		liege = k_tanturak
+	}
+	6836.5.11 = {
+		holder = lineazrasecond19
+		liege = k_tanturak
+	}
+	6906.9.5 = {
+		holder = lineazrasecond20
+		liege = k_tanturak
+	}
+	6908.2.6 = {
+		holder = 0
+	}
+	8280.1.1 = {
+		holder = linemasamavin1 #Radovan
+	}
+	8333.12.1 = {
+		holder = 0
+	}
+}
+c_azra_zhe = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_azra_zhe
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 8
+	}
+	5113.5.3 = {
+		holder = lineazrazhe1
+	}
+	5259.2.26 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = lineazrazhe2
+	}
+	5405.4.11 = {
+		holder = lineazrazhe3
+		liege = k_tanturak
+	}
+	5413.8.2 = {
+		holder = lineazrazhe6
+	}
+	5523.10.10 = {
+		holder = lineazrazhe7
+	}
+	5606.1.7 = {
+		holder = lineazrazhe8
+	}
+	5686.3.3 = {
+		holder = lineazrazhe10
+	}
+	5748.6.8 = {
+		holder = lineazrazhe11
+	}
+	5771.10.2 = {
+		holder = lineazrasecond4
+	}
+	5851.3.23 = {
+		holder = lineazrasecond5
+	}
+	5950.12.6 = {
+		holder = lineazrasecond6
+	}
+	6017.1.1 = {
+		holder = lineazrasecond7
+	}
+	6100.3.25 = {
+		holder = lineazrasecond8
+	}
+	6209.7.11 = {
+		holder = lineazrasecond9
+	}
+	6296.6.7 = {
+		holder = lineazrasecond10
+	}
+	6373.2.13 = {
+		holder = lineazrasecond11
+	}
+	6478.3.20 = {
+		holder = lineazrasecond12
+	}
+	6543.12.27 = {
+		holder = lineazrasecond13
+	}
+	6602.6.23 = {
+		holder = lineazrasecond15
+	}
+	6611.11.11 = {
+		holder = lineazrasecond16
+	}
+	6701.9.4 = {
+		holder = lineazrasecond17
+	}
+	6767.7.12 = {
+		holder = lineazrasecond18
+	}
+	6836.5.11 = {
+		holder = lineazrasecond19
+	}
+	6906.9.5 = {
+		holder = lineazrasecond20
+	}
+	8210.2.13 = {
+		holder = lineoludajin1 #Ayamido
+		change_development_level = 6
+	}
+	8259.2.25 = {
+		holder = lineoludajin3 #Ojahar
+	}
+	8280.1.1 = {
+		liege = d_tanturak
+	}
+	8284.7.12 = { #Long winter start date ruler
+		holder = lineoludajin5 #Diganyad
+	}
+	8332.10.3 = {
+		holder = lineoludajin7 #Ayo
+	}
+	8373.9.10 = {
+		holder = lineoludajin9 #Kiwano
+	}
+	8426.11.24 = {
+		holder = lineoludajin11 #Ayo
+	}
+	8450.12.10 = {
+		holder = lineoludajin13 #Ayamido
+	}
+	8497.9.28 = {
+		holder = lineoludajin17 #Igo
+	}
+	8532.5.6 = {
+		holder = lineoludajin20
+	}
+}
+c_hwozaya = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_azra_zhe
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 5
+	}
+	5113.5.3 = {
+		holder = lineazrazhe1
+	}
+	5259.2.26 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = lineazrazhe2
+	}
+	5405.4.11 = {
+		holder = lineazrazhe3
+		liege = k_tanturak
+	}
+	5413.8.2 = {
+		holder = lineazrazhe6
+	}
+	5523.10.10 = {
+		holder = lineazrazhe7
+	}
+	5606.1.7 = {
+		holder = lineazrazhe8
+	}
+	5686.3.3 = {
+		holder = lineazrazhe10
+	}
+	5748.6.8 = {
+		holder = lineazrazhe11
+	}
+	5771.10.2 = {
+		holder = lineazrasecond4
+	}
+	5851.3.23 = {
+		holder = lineazrasecond5
+	}
+	5950.12.6 = {
+		holder = lineazrasecond6
+	}
+	6017.1.1 = {
+		holder = lineazrasecond7
+	}
+	6100.3.25 = {
+		holder = lineazrasecond8
+	}
+	6209.7.11 = {
+		holder = lineazrasecond9
+	}
+	6296.6.7 = {
+		holder = lineazrasecond10
+	}
+	6373.2.13 = {
+		holder = lineazrasecond11
+	}
+	6478.3.20 = {
+		holder = lineazrasecond12
+	}
+	6515.10.19 = {
+		holder = linezorzathon1 #Azu_u_lzi_i_r
+	}
+	6615.7.4 = {
+		holder = linezorzathon3 #Aba_a_ruzo_o_r
+	}
+	6679.6.10 = {
+		holder = linezorzathon5 #Marme_e_do_o_n
+	}
+	6716.11.28 = {
+		holder = linezorzathon7 #Ni_i_lo_o_zi_i_r
+	}
+	6744.7.22 = {
+		holder = linezorzathon9 #Khibilun
+	}
+	6771.4.23 = {
+		holder = linezorzathon13 #Gimlibe_e_n
+	}
+	6854.6.25 = { # RoA ruler
+		holder = linezorzathon15 #Bala_a_kha_a_n
+		liege = d_azra_zhe
+	}
+	6910.10.27 = {
+		holder = linezorzathon17 #Zimrupa_a_n
+	}
+	8210.2.13 = {
+		holder = lineoludajin1 #Ayamido
+		change_development_level = 5
+	}
+	8259.2.25 = {
+		holder = lineoludajin3 #Ojahar
+	}
+	8280.1.1 = {
+		liege = d_tanturak
+	}
+	8284.7.12 = { #Long winter start date ruler
+		holder = lineoludajin5 #Diganyad
+	}
+	8332.10.3 = {
+		holder = lineoludajin7 #Ayo
+	}
+	8373.9.10 = {
+		holder = lineoludajin9 #Kiwano
+	}
+	8426.11.24 = {
+		holder = lineoludajin11 #Ayo
+	}
+	8450.12.10 = {
+		holder = lineoludajin13 #Ayamido
+	}
+	8497.9.28 = {
+		holder = lineoludajin17 #Igo
+	}
+	8532.5.6 = {
+		holder = lineoludajin20
+	}
+}
+c_rathane = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_azra_zhe
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 7
+	}
+	5113.5.3 = {
+		holder = lineazrazhe1
+	}
+	5259.2.26 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = lineazrazhe2
+	}
+	5405.4.11 = {
+		holder = lineazrazhe3
+		liege = k_tanturak
+	}
+	5413.8.2 = {
+		holder = lineazrazhe6
+	}
+	5523.10.10 = {
+		holder = lineazrazhe7
+	}
+	5606.1.7 = {
+		holder = lineazrazhe8
+	}
+	5686.3.3 = {
+		holder = lineazrazhe10
+	}
+	5748.6.8 = {
+		holder = lineazrazhe11
+	}
+	5771.10.2 = {
+		holder = lineazrasecond4
+	}
+	5851.3.23 = {
+		holder = lineazrasecond5
+	}
+	5950.12.6 = {
+		holder = lineazrasecond6
+	}
+	6017.1.1 = {
+		holder = lineazrasecond7
+	}
+	6100.3.25 = {
+		holder = lineazrasecond8
+	}
+	6209.7.11 = {
+		holder = lineazrasecond9
+	}
+	6296.6.7 = {
+		holder = lineazrasecond10
+	}
+	6373.2.13 = {
+		holder = lineazrasecond11
+	}
+	6478.3.20 = {
+		holder = lineazrasecond12
+	}
+	6543.12.27 = {
+		holder = lineazrasecond13
+	}
+	6602.6.23 = {
+		holder = lineazrasecond15
+	}
+	6611.11.11 = {
+		holder = lineazrasecond16
+	}
+	6701.9.4 = {
+		holder = lineazrasecond17
+	}
+	6767.7.12 = {
+		holder = lineazrasecond18
+	}
+	6836.5.11 = {
+		holder = lineazrasecond19
+	}
+	6906.9.5 = {
+		holder = lineazrasecond20
+	}
+	8210.2.13 = {
+		holder = lineoludajin1 #Ayamido
+	}
+	8259.2.25 = {
+		holder = lineoludajin3 #Ojahar
+	}
+	8280.1.1 = {
+		liege = d_tanturak
+	}
+	8284.7.12 = { #Long winter start date ruler
+		holder = lineoludajin5 #Diganyad
+	}
+
+	8353.12.12 = {
+		holder = linekulakamuui1 #Niwahar
+	}
+	8413.4.2 = {
+		holder = linekulakamuui3 #Ade
+	}
+	8458.2.17 = {
+		holder = linekulakamuui5 #Ojahar
+	}
+	8516.2.9 = {
+		holder = linekulakamuui7 #Igo
+	}
+	8544.8.13 = {
+		holder = linekulakamuui9 #Enitaan
+	}
+}
+c_bata_jeme = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_azra_zhe
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 4
+	}
+	5113.5.3 = {
+		holder = lineazrazhe1
+	}
+	5259.2.26 = {
+		holder = linearkinyarn2
+	}
+	5345.3.8 = {
+		holder = lineazrazhe2
+	}
+	5405.4.11 = {
+		holder = lineazrazhe3
+		liege = k_tanturak
+	}
+	5413.8.2 = {
+		holder = lineazrazhe6
+	}
+	5523.10.10 = {
+		holder = lineazrazhe7
+	}
+	5606.1.7 = {
+		holder = lineazrazhe8
+	}
+	5686.3.3 = {
+		holder = lineazrazhe10
+	}
+	5748.6.8 = {
+		holder = lineazrazhe11
+	}
+	5771.10.2 = {
+		holder = lineazrasecond4
+	}
+	5851.3.23 = {
+		holder = lineazrasecond5
+	}
+	5950.12.6 = {
+		holder = lineazrasecond6
+	}
+	6017.1.1 = {
+		holder = lineazrasecond7
+	}
+	6100.3.25 = {
+		holder = lineazrasecond8
+	}
+	6209.7.11 = {
+		holder = lineazrasecond9
+	}
+	6296.6.7 = {
+		holder = lineazrasecond10
+	}
+	6373.2.13 = {
+		holder = lineazrasecond11
+	}
+	6478.3.20 = {
+		holder = lineazrasecond12
+	}
+	6500.4.4 = {
+		holder = linenithorhin1 #Minulzo_o_r
+	}
+	6635.11.27 = {
+		holder = linenithorhin3 #Inzilzu_u_r
+	}
+	6670.7.2 = {
+		holder = linenithorhin5 #Do_o_lguzagar
+	}
+	6713.11.19 = {
+		holder = linenithorhin7 #Agandu_u_r
+	}
+	6721.4.10 = {
+		holder = linenithorhin9 #Aba_a_ragar
+	}
+	6770.10.24 = {
+		holder = linenithorhin13 #Gimla_a_n
+	}
+	6832.9.21 = {
+		holder = linenithorhin15 #Karbazi_i_r
+	}
+	6860.11.5 = { # RoA ruler
+		holder = linenithorhin17 #Na_a_lo_o_da_a_n
+		liege = d_azra_zhe
+	}
+	6916.10.11 = {
+		holder = linenithorhin19 #Zabatha_a_n
+	}
+	6906.9.5 = {
+		holder = lineazrasecond20
+	}
+	8210.2.13 = {
+		holder = lineoludajin1 #Ayamido
+		change_development_level = 4
+	}
+	8259.2.25 = {
+		holder = lineoludajin3 #Ojahar
+	}
+	8280.1.1 = {
+		liege = d_tanturak
+	}
+	8284.7.12 = { #Long winter start date ruler
+		holder = lineoludajin5 #Diganyad
+	}
+	8332.10.3 = {
+		holder = lineoludajin7 #Ayo
+	}
+	8373.9.10 = {
+		holder = lineoludajin9 #Kiwano
+	}
+	8426.11.24 = {
+		holder = lineoludajin11 #Ayo
+	}
+	8450.12.10 = {
+		holder = lineoludajin13 #Ayamido
+	}
+	8497.9.28 = {
+		holder = lineoludajin17 #Igo
+	}
+	8532.5.6 = {
+		holder = lineoludajin20
+	}
+}
+
+###	Wâriga (d_wariga)
+d_wariga = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6381.6.27 = {
+		holder = lineofwariga15
+	}
+	6424.8.11 = {
+		holder = lineofwariga16
+	}
+	6490.10.20 = {
+		holder = lineofwariga17
+	}
+	6561.12.16 = {
+		holder = lineofwariga18
+	}
+	6624.2.1 = {
+		holder = lineofwariga19
+	}
+	6697.4.9 = {
+		holder = lineofwariga20
+	}
+	6732.6.15 = {
+		holder = lineofwariga21
+	}
+	6794.8.16 = {
+		holder = lineofwariga22
+	}
+	6856.2.20 = {
+		holder = lineofwariga23
+	}
+	6908.2.6 = {
+		holder = 0
+	}
+	8203.1.12 = {
+		holder = lineraghash1 #Radnag
+	}
+	8286.10.8 = {
+		holder = 0
+	}
+}
+
+c_hwomo = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_wariga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8203.1.12 = {
+		holder = lineraghash1 #Radnag
+		government = orcish_government
+		change_development_level = 4
+	}
+	8286.10.8 = {
+		holder = lineraghash4 #Radnu
+	}
+	8399.9.24 = {
+		holder = linemarku1 #Argdush
+	}
+	8438.11.18 = {
+		holder = linemarku3 #Gazdush
+	}
+	8472.2.22 = {
+		holder = linemarku5 #Lu_u_nthak
+	}
+	8497.10.21 = {
+		holder = linemarku7 #Gazduf
+	}
+}
+c_mbara = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_wariga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		holder = k_wastelands_holder
+		change_development_level = -100
+		government = wastelands_government
+	}
+
+	8203.1.12 = {
+		holder = lineraghash1 #Radnag
+		government = orcish_government
+		change_development_level = 4
+	}
+	8286.10.8 = {
+		holder = lineraghash5 #Radzag
+	}
+	8409.3.22 = {
+		holder = linerulum1 #Mauduf
+	}
+	8468.9.20 = {
+		holder = linerulum3 #Lagrad
+	}
+	8484.6.23 = {
+		holder = linerulum5 #Gazdush
+	}
+	8531.1.11 = {
+		holder = linerulum7 #Yagrat
+	}
+
+}
+c_godega = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_wariga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 3
+	}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6381.6.27 = {
+		holder = lineofwariga15
+	}
+	6424.8.11 = {
+		holder = lineofwariga16
+	}
+	6490.10.20 = {
+		holder = lineofwariga17
+	}
+	6561.12.16 = {
+		holder = lineofwariga18
+	}
+	6624.2.1 = {
+		holder = lineofwariga19
+	}
+	6697.4.9 = {
+		holder = lineofwariga20
+	}
+	6732.6.15 = {
+		holder = lineofwariga21
+	}
+	6794.8.16 = {
+		holder = lineofwariga22
+	}
+	6856.2.20 = {
+		holder = lineofwariga23
+	}
+	#5408.2.6 = {
+	#	holder = 0
+	#}
+	8203.1.12 = {
+		holder = lineraghash1 #Radnag
+		government = orcish_government
+	}
+	8286.10.8 = {
+		holder = lineraghash4 #Radnu
+		government = orcish_government
+	}
+	8409.3.22 = {
+		holder = linerulum1 #Mauduf
+		government = orcish_government
+	}
+	8468.9.20 = {
+		holder = linerulum3 #Lagrad
+	}
+	8484.6.23 = {
+		holder = linerulum5 #Gazdush
+	}
+	8531.1.11 = {
+		holder = linerulum7 #Yagrat
+	}
+}
+c_ramorth = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = d_wariga
+		government = elven_government
+		change_development_level = 5
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+	5270.1.1 = {
+		change_development_level = 7
+	}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6381.6.27 = {
+		holder = lineofwariga15
+	}
+	6424.8.11 = {
+		holder = lineofwariga16
+	}
+	6490.10.20 = {
+		holder = lineofwariga17
+	}
+	6561.12.16 = {
+		holder = lineofwariga18
+	}
+	6624.2.1 = {
+		holder = lineofwariga19
+	}
+	6697.4.9 = {
+		holder = lineofwariga20
+	}
+	6732.6.15 = {
+		holder = lineofwariga21
+	}
+	6794.8.16 = {
+		holder = lineofwariga22
+	}
+	6856.2.20 = {
+		holder = lineofwariga23
+	}
+	#5408.2.6 = {
+	#	holder = 0
+	#}
+	5413.8.2 = {
+		holder = lineofwariga1
+	}
+	5419.2.15 = {
+		holder = lineofwariga2
+	}
+	5546.6.25 = {
+		holder = lineofwariga3
+	}
+	5581.8.23 = {
+		holder = lineofwariga4
+	}
+	5650.10.4 = {
+		holder = lineofwariga5
+	}
+	5706.12.5 = {
+		holder = lineofwariga6
+	}
+	5778.2.4 = {
+		holder = lineofwariga7
+	}
+	5857.4.1 = {
+		holder = lineofwariga8
+	}
+	5925.6.2 = {
+		holder = lineofwariga9
+	}
+	5989.8.9 = {
+		holder = lineofwariga10
+	}
+	6133.10.13 = {
+		holder = lineofwariga11
+	}
+	6174.12.26 = {
+		holder = lineofwariga12
+	}
+	6234.2.8 = {
+		holder = lineofwariga13
+	}
+	6272.4.19 = {
+		holder = lineofwariga14
+	}
+	6381.6.27 = {
+		holder = lineofwariga15
+	}
+	6424.8.11 = {
+		holder = lineofwariga16
+	}
+	6490.10.20 = {
+		holder = lineofwariga17
+	}
+	6561.12.16 = {
+		holder = lineofwariga18
+	}
+	6624.2.1 = {
+		holder = lineofwariga19
+	}
+	6697.4.9 = {
+		holder = lineofwariga20
+	}
+	6732.6.15 = {
+		holder = lineofwariga21
+	}
+	6794.8.16 = {
+		holder = lineofwariga22
+	}
+	6856.2.20 = {
+		holder = lineofwariga23
+	}
+
+	8203.1.12 = {
+		holder = lineraghash1 #Radnag
+		government = orcish_government
+		change_development_level = 5
+	}
+	8286.10.8 = {
+		holder = lineraghash3 #Rhukar
+	}
+	8411.10.20 = {
+		holder = linemorakh1 #Gazdush
+		government = orcish_government
+	}
+	8483.8.3 = {
+		holder = linemorakh3 #Wrask_u
+	}
+	8510.8.3 = {
+		holder = linemorakh5 #Yaglu_u_n
+	}
+}
+
+
+k_usakan = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoftainalann1
+		liege = e_kinnlai
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		liege = 0
+		holder = lineoftainalann3
+	}
+}
+
+d_dudol_iga = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = k_usakan
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+
+d_unnalgald = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofalatatinn1
+		liege = k_usakan
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+
+d_ardinak = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineofeltavash1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}
+
+d_gowil_ado = {
+	1495.1.1 = { # Years of the Trees setup
+		holder = lineoflatanal1
+		liege = k_tanturak
+		government = elven_government
+	}
+	1759.4.10 = { # Succession of Tainalaann
+		holder = lineoftainalann3
+	}
+}

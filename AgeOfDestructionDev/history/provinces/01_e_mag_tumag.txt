@@ -1,0 +1,1175 @@
+﻿#####	Twin Kingdoms of Mag and Tűmag (e_mag_tumag)
+####	Mag (k_mag)
+###		Ugab Mag (d_ugab_mag)
+##		Akos (c_akos)
+
+5640 = {	#Akos (b_akos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5641 = {	#Pul Ongeg (b_pul_ongeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5642 = {	#Sopuji (b_sopuji)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5643 = {	#Fupul (b_fupul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Gepelek (c_gepelek)
+
+5644 = {	#Gepehopa (b_gepehopa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+5645 = {	#Pul Gepe (b_pul_gepe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5646 = {	#Nôl Sopu (b_nol_sopu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ongekan (c_ongekan)
+
+5647 = {	#Ongegak (b_ongegak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5648 = {	#Mbaru (b_mbaru)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5649 = {	#Mbaji (b_mbaji)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5650 = {	#Iga Ongeg (b_iga_ongeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ugab Vasa (c_ugab_vasa)
+
+5651 = {	#Ngihopa (b_ngihopa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5652 = {	#Vasa (b_vasa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5653 = {	#Vasa Deg (b_vasa_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sa Tâji (c_sa_taji)
+
+5654 = {	#Mbatâji (b_mbataji)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		troll_cave
+	}
+}
+
+5655 = {	#B'ogab (b_b_ogab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5656 = {	#Ongeg Pul (b_ongeg_pul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Chupiga Deg (d_chupiga_deg)
+##	Fupudeg (c_fupudeg)
+
+5657 = {	#Fuhopa (b_fuhopa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5658 = {	#Hopa Deg (b_hopa_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5659 = {	#Huka Ndâm (b_huka_ndam)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Chupiga Deg (c_chupiga_deg)
+
+5660 = {	#Mbafu (b_mbafu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5661 = {	#Hidega (b_hidega)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5662 = {	#Hiche (b_hiche)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Fugowil (c_fugowil)
+
+5663 = {	#Mbachupiga (b_mbachupiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5664 = {	#Nôl Chupiga (b_nol_chupiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5665 = {	#Fugow (b_fugow_)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Rusekân (d_rusekan)
+##	Rusekak (c_rusekak)
+
+5666 = {	#Rusekak (b_rusekak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5667 = {	#Ngugab (b_ngugab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5668 = {	#Tâmiga (b_tamiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5669 = {	#Ngiga (b_ngiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rusal (c_rusal)
+
+5670 = {	#Mbarusek (b_mbarusek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5671 = {	#Mbangi (b_mbangi)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5672 = {	#Deg Rusek (b_deg_rusek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5673 = {	#Deg Ji (b_deg_ji)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Jebutu (c_jebutu)
+
+5674 = {	#Jebutu (b_jebutu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		bear_den
+	}
+}
+
+5675 = {	#Deg Yęlogu (b_deg_yelogu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5676 = {	#Pulado (b_pulado)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ojava (c_ojava)
+
+5677 = {	#Ojavak (b_ojavak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5678 = {	#Ojaleg (b_ojaleg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5679 = {	#Vayęlogu (b_vayelogu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Iga Kuya (c_iga_kuya)
+
+5680 = {	#Iga Kuya (b_iga_kuya)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+5681 = {	#Kuya Huka (b_kuya_huka)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Durkândig (d_durkandig)
+##	Chika Mag (c_chika_mag)
+
+5682 = {	#Chikahopa (b_chikahopa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5683 = {	#Chika (b_chika)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5684 = {	#Iga Chika (b_iga_chika)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5685 = {	#Nôlil Chika (b_nolil_chika)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nôlil Aluda (c_nolil_aluda)
+
+5686 = {	#Rakak (b_rakak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5687 = {	#Aludal (b_aludal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Jiraka (c_jiraka)
+
+5688 = {	#Jiraka (b_jiraka)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		dense_growth
+	}
+}
+
+5689 = {	#Okawango (b_okawango)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kulasa (c_kulasa)
+
+5692 = {	#Dejab-Ado (b_dejab_ado)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+5690 = {	#Mbasopu (b_mbasopu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5691 = {	#Kuyu Nôlil (b_kuyu_nolil_)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Hosis (c_hosis)
+
+5693 = {	#Hosis (b_hosis)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		dense_growth
+	}
+}
+
+5694 = {	#Nôl Wem (b_nol_wem)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5695 = {	#Wem Degil (b_wem_degil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+####	Tűmag (k_tumag)
+###	Aya Ugab (d_aya_ugab)
+##	Ayahopa (c_ayahopa)
+
+5696 = {	#Ayahopa (b_ayahopa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5697 = {	#Aya Cos (b_aya_cos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5698 = {	#Nôlil Cos (b_nolil_cos)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5699 = {	#Ta Huka (b_ta_huka)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5700 = {	#Rusek (b_rusek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sajok Pul (c_sajok_pul)
+
+5701 = {	#Mbasajok (b_mbasajok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5702 = {	#Rupul (b_rupul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5703 = {	#Deg Rupul (b_deg_rupul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5704 = {	#Pul Rusek (b_pul_rusek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Lub'el (c_lub_el)
+
+5705 = {	#Lub'e (b_lub_e)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5706 = {	#Ludeg (b_ludeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5707 = {	#Nôl Nde (b_nol_nde)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kôrul (c_korul)
+
+5708 = {	#Kôrul (b_korul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+		troll_cave
+	}
+}
+
+5709 = {	#Deg Kôr (b_deg_kor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5710 = {	#Nôl Kôrul (b_nol_korul)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tâhabor (c_tahabor)
+
+5711 = {	#Tâhabor (b_tahabor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5712 = {	#Gepeb'e (b_gepeb_e)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5713 = {	#Valeg Huka (b_valeg_huka)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5714 = {	#Deg Gepe (b_deg_gepe)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Uwângab (c_uwangab)
+
+5715 = {	#Uwângab (b_uwangab)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5716 = {	#Deg Uwânu (b_deg_uwanu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Putorak (d_putorak)
+##	Sesîkan (c_sesikan)
+
+5717 = {	#Sesin (b_sesin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5718 = {	#Vasesin (b_vasesin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5719 = {	#Deg Sesin (b_deg_sesin)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Paga-Deg (c_paga_deg)
+
+5720 = {	#Mbapaga (b_mbapaga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5721 = {	#Saratira (b_saratira)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5722 = {	#Che Pagal (b_che_pagal)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kîmeji (c_kimeji)
+
+5723 = {	#Kîmeji (b_kimeji)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+		dense_growth
+	}
+}
+
+5724 = {	#Nôl Kîmel (b_nol_kimel)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5725 = {	#Borovat (b_borovat)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Tâdeg (c_tadeg)
+
+5726 = {	#Vasa Tâdeg (b_vasa_tadeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+5727 = {	#Deg Oduluda (b_deg_oduluda)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5728 = {	#Rak ikog Deg (b_rak_ikog_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Putorak (c_putorak)
+
+5729 = {	#Putorak (b_putorak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5730 = {	#Vasayu Putor (b_vasayu_putor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5731 = {	#Ndâm Putorak (b_ndam_putorak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nôlil Jedil (c_nolil_jedil)
+
+5732 = {	#Nôlil Jedil (b_nolil_jedil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+5733 = {	#Hijedil (b_hijedil)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Tűmag Habor (d_tumag_habor)
+##	Tega (c_tega)
+
+5734 = {	#Tega (b_tega)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+5735 = {	#B'e Tega (b_b_e_tega)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5736 = {	#Nôlil Vakaj (b_nolil_vakaj)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5737 = {	#Nôl Sajoku (b_nol_sajoku)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5754 = {	#Alagik Deg (b_alagik_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rusajok (c_rusajok)
+
+5738 = {	#Rusajok (b_rusajok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		scorpion_bed
+	}
+}
+
+5739 = {	#Deg Ndâm (b_deg_ndam)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5740 = {	#Tânde (b_tande)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sajokak (c_sajokak)
+
+5741 = {	#Sajokak (b_sajokak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5742 = {	#B'e Sajok (b_b_e_sajok)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5743 = {	#Ngiru (b_ngiru)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Ngichika (c_ngichika)
+
+5744 = {	#Deg Ngichika (b_deg_ngichika)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		wolf_den
+	}
+}
+
+5745 = {	#Nôl Ngichika (b_nol_ngichika)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Chika Jak (c_chika_jak)
+
+5746 = {	#Mbajak (b_mbajak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_lake_jak
+	special_building = wonder_lake_jak
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5747 = {	#Gow Jak (b_gow_jak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5748 = {	#Chikagow (b_chikagow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Nôlil Osutug (c_nolil_osutug)
+
+5749 = {	#Nôlil Osutug (b_nolil_osutug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5750 = {	#Ndâm Osutug (b_ndam_osutug)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Kurusek (d_kurusek)
+##	Alagisa (c_alagisa)
+
+5751 = {	#Nji-Yęlogu (b_nji_yelogu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5752 = {	#Alagik ikog Yęlogu (b_alagik_ikog_yelogu)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	special_building_slot = wonder_tumag_waterfall
+	special_building = wonder_tumag_waterfall
+	buildings = {
+		wilderness_01
+		bear_den
+	}
+}
+
+5753 = {	#Ânjigow (b_anjigow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kulasa Rusek (c_kulasa_rusek)
+
+5757 = {	#Gow Kula (b_gow_kula)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5755 = {	#Kuruak (b_kuruak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5756 = {	#Kulasa Rusek (b_kulasa_rusek)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5758 = {	#Gunasa (b_gunasa)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Rusek Habor (c_rusek_habor)
+
+5759 = {	#Dudonôl (b_dudonol)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		troll_cave
+	}
+}
+
+5760 = {	#Mbahabor (b_mbahabor)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5761 = {	#Lugigow (b_lugigow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5762 = {	#Bo'ogow (b_bo_ogow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Wamo-Kula-Deg (d_wamo_kula_deg)
+##	Wamo-Kula-Deg (c_wamo_kula_deg)
+
+5763 = {	#Che Wamo-Kula (b_che_wamo_kula)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+		spider_nest
+	}
+}
+
+5764 = {	#Kula-Deg (b_kula_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5765 = {	#Âlu ikog Deg (b_alu_ikog_deg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Kuya Nôlil (c_kuya_nolil)
+
+5766 = {	#Kuya Gow (b_kuya_gow)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+5767 = {	#Nde Kula (b_nde_kula)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Weduluma (c_weduluma)
+
+5768 = {	#Weduluma (b_weduluma)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+		spider_nest
+	}
+}
+
+5769 = {	#Deg Weduluma (b_deg_weduluma)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5770 = {	#Nôl Weduluma (b_nol_weduluma)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Hi'chy (c_hi_chy)
+
+5771 = {	#Mba-Hi'chy (b_mba_hi_chy)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+	}
+}
+
+5772 = {	#Deg Hi'chy (b_deg_hi_chy)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Sa-Hukaf (c_sa_hukaf)
+
+5773 = {	#Hukafak (b_hukafak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		wolf_den
+		dense_growth
+	}
+}
+
+5774 = {	#Che Hukaf (b_che_hukaf)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5775 = {	#Nôlil Che (b_nolil_che)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+##	Dyshakân (c_dyshakan)
+
+5776 = {	#Dyshak (b_dyshak)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		scorpion_bed
+	}
+}
+
+5777 = {	#Nôlil Dysh (b_nolil_dysh)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+5778 = {	#B'oyudeg (b_b_oyudeg)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = none
+}
+
+###	Mbarasa (d_mbarasa)
+##	Tarango (c_tarango)
+
+6008 = {	#Tarango (b_tarango)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}
+
+##	Ngoru (c_ngoru)
+
+6009 = {	#Ngoru (b_ngoru)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		spider_nest
+	}
+}
+
+##	Chichiga (c_chichiga)
+
+6016 = {	#441 (b_chichiga)
+	culture = wastelands
+	religion = faith_wastelands_pagan
+	holding = wastelands_holding
+	buildings = {
+		wilderness_01
+		dense_growth
+	}
+}

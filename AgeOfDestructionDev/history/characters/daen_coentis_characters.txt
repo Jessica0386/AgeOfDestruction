@@ -1,0 +1,12357 @@
+﻿#############################
+#############################
+########## COENTIS ##########
+#############################
+#############################
+
+
+### In order:
+
+## Eredrim
+# House of Norn Arelaidh						# Old rulers of both duchies, split on succession
+# House of Norn Eleya, Lords of Nan-i-Feryn		# Cadet, founded by junior branch
+# House of Hundarion, Lords of Hairavercien		# Bastard dynasty, continuing senior branch
+# House of Borladon, Chieftains of Marr-hu		# Angmar start date house
+# House of Rogadran, Chieftains of Geann		# Angmar start date house
+# House of Erthorn, Chieftains of Emyn Dunendor	# Angmar start date house
+# House of Birad, Chieftains of Tharadorn		# Long Winter start date house
+
+## Dônan
+# House of Bedû, Chieftains of the Aegardh Mountains
+# House of Naron, Chieftains of the Ephel Duath Foothills
+# House of Ban, Chieftains of the Forest of Ered Eryn
+
+## Andrathrim
+# Clan Norn Vudrîn
+# Clan Tonredin
+# Clan Argedrin
+# Clan Cadvan
+# Clan Rhodri
+# Clan Daeran
+# Clan Gilrin
+
+###########################
+######### Eredrim #########
+###########################
+
+# House of Norn Arelaidh
+
+lineofarelaidh1 = {
+	name = Adorn
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	dna = adorn_mountainfather_dna
+
+	trait = education_diplomacy_4
+	trait = beauty_good_2
+	trait = physique_good_3
+	trait = whole_of_body
+	trait = family_first
+
+	trait = eccentric
+	trait = zealous
+	trait = lustful
+
+	diplomacy = 5
+	martial = 10
+	stewardship = 5
+	intrigue = 6
+	learning = 3
+	prowess = 12
+
+	8250.1.1 = {
+		birth = yes
+	}
+
+	8270.4.26 = {
+		effect = {
+			give_nickname = nick_the_mountainfather
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	8275.1.1 = {
+		add_spouse = lineofarelaidh1wife
+		set_relation_friend = character:lineofarelaidh1wife
+	}
+
+	8335.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofarelaidh1wife = {
+	name = Hokfrit
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = temperate
+	trait = lustful
+
+	trait = beauty_good_1
+	trait = intellect_good_1
+
+	8249.2.8 = {
+		birth = yes
+	}
+
+	8339.4.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofarelaidh1a1 = {
+	name = Ate_e_n
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofarelaidh1
+	mother = lineofarelaidh1wife
+
+	trait = physique_good_2
+	trait = twin
+
+	8281.3.16 = {
+		birth = yes
+	}
+
+	8305.4.16 = {
+		death = { death_reason = death_duel }
+	}
+}
+
+lineofarelaidh1b1 = {
+	name = Aliz
+	female = yes
+
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	dna = aliz_mountaindaughter_dna
+
+	father = lineofarelaidh1
+	mother = lineofarelaidh1wife
+
+	trait = physique_good_1
+	trait = intellect_good_1
+	trait = twin
+
+	8281.3.16 = {
+		birth = yes
+	}
+
+	8316.3.24 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+lineofarelaidh2 = {
+	name = Kodiz
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofarelaidh1
+	mother = lineofarelaidh1wife
+
+	trait = physique_good_1
+
+	8307.1.1 = {
+		birth = yes
+	}
+
+	8323.12.4 = {
+		add_spouse = linenorrinkarak1a5a3
+	}
+
+	8376.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofarelaidh3 = {
+	name = Odro_o_z
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofarelaidh2
+	mother = linenorrinkarak1a5a3
+
+	trait = education_stewardship_3
+	trait = physique_good_1
+	trait = beauty_good_1
+	trait = administrator
+
+	8325.12.18 = {
+		birth = yes
+	}
+	8385.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofarelaidh4 = {
+	name = Ru_u_ralharn
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofarelaidh3
+
+	trait = beauty_good_1
+
+	8360.1.1={
+		birth = yes
+	}
+	8427.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofarelaidh5 = {
+	name = Sernorn
+	dynasty = dynasty_norn_arelaidh
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofarelaidh4
+
+	trait = lustful
+	trait = lazy
+	trait = content
+	trait = education_diplomacy_2
+	trait = rakish
+	trait = beauty_good_1
+
+	8381.1.1 = {
+		birth = yes
+	}
+	8447.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# Cadet House of Non Eleca	(Norn Eleya)
+
+lineofeleca1 = {
+	name = Kodiz # Lord of Nan-i-Feryn, Cadet Founder
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofarelaidh3
+
+	trait = physique_good_3
+
+	8393.1.1={
+		birth = yes
+	}
+	8460.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca2 = {
+	name = Odro_o_z # Lord of Nan-i-Feryn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca1
+
+	trait = physique_good_1
+
+	8412.1.1={
+		birth = yes
+	}
+	8479.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca3 = {
+	name = Adorn # Lord of Nan-i-Feryn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca2
+
+	8440.1.1={
+		birth = yes
+	}
+	8501.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca4 = {
+	name = Diyel # Lord of Nan-i-Feryn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca3
+
+	trait = physique_good_2
+	8473.1.1={
+		birth = yes
+	}
+	8530.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca5 = {
+	name = Armadoyo_o_z # Lord of Nan-i-Feryn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca4
+
+	trait = education_martial_2
+	trait = content
+	trait = cynical
+	trait = wrathful
+	trait = physique_good_1
+	trait = lifestyle_blademaster
+
+	8497.1.1={
+		birth = yes
+	}
+	8552.1.1={
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofeleca6 = {
+	name = Ermakoyo_o_z
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca5
+
+	8520.1.1={
+		birth = yes
+	}
+	8552.1.1={
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofeleca7 = {
+	name = Hedrin
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca5
+
+	8526.1.1={
+		birth = yes
+	}
+	8552.1.1={
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofeleca8 = {
+	name = Da_a_llu_u_z
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca4
+
+	trait = physique_good_1
+	trait = lifestyle_blademaster
+
+	8503.1.1={
+		birth = yes
+	}
+	8552.1.1={
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofeleca9 = {
+	name = Krarnon
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	female = yes
+
+	father = lineofeleca8
+
+	8521.1.1={
+		birth = yes
+	}
+	8590.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca10 = {
+	name = Salu_u_zi
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	female = yes
+
+	father = lineofeleca8
+
+	8529.1.1={
+		birth = yes
+	}
+	8620.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca11 = {
+	name = Tekla
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	female = yes
+
+	father = lineofeleca3
+
+	8470.1.1={
+		birth = yes
+	}
+	8533.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca12 = {
+	name = Sernorn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca2
+
+	8445.1.1={
+		birth = yes
+	}
+	8510.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca13 = {
+	name = Medoyo_o_z
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca2
+
+	8453.1.1={
+		birth = yes
+	}
+	8520.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca14 = {
+	name = Salu_u_zi
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	female = yes
+
+	father = lineofeleca12
+
+	8470.1.1={
+		birth = yes
+	}
+	8532.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca15 = {
+	name = Helvi
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	female = yes
+
+	father = lineofeleca12
+
+	8474.1.1={
+		birth = yes
+	}
+	8537.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca16 = {
+	name = Di_i_yilaz
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca12
+
+	8479.1.1={
+		birth = yes
+	}
+	8529.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofeleca17 = {
+	name = Ru_u_ralharn
+	dynasty_house = house_nan_i_feryn
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = lineofeleca16
+
+	8510.1.1={
+		birth = yes
+	}
+	8552.1.1={
+		death = { death_reason = death_battle }
+	}
+}
+
+
+# House of Hundarion
+
+lineofhundarion1 = {	# Bastard founder
+	name = U_U_ntaz
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father =lineofarelaidh5
+
+	trait = wrathful
+	trait = lazy
+	trait = honest
+
+	trait = education_martial_1
+	trait = irritable
+	trait = bastard_founder
+
+	8410.1.1 = {
+		birth = yes
+	}
+
+	8477.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion2 = {
+	name = Ru_u_ralharn
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion1
+
+	trait = education_learning_2
+	trait = lifestyle_mystic
+
+	8445.1.1 = {
+		birth = yes
+	}
+
+	8565.1.1 = {
+		add_spouse = lineofhundarion15
+	}
+
+	8509.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion3 = {
+	name = Sharmaz
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion2
+	mother = lineofhundarion15
+
+	trait = zealous
+	trait = wrathful
+	trait = sadistic
+	trait = education_learning_4
+	trait = lifestyle_mystic
+	trait = intellect_good_2
+
+	8472.1.1 = {
+		birth = yes
+	}
+
+	8502.1.1 = {
+		add_spouse = lineofeleca15
+	}
+
+	8527.1.1 = {
+		death = {
+			death_reason = death_murder
+			killer = lineofhundarion5
+		}
+	}
+}
+
+lineofhundarion4 = {
+	name = Kazerok
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion3
+	mother = lineofeleca15
+
+	trait = craven
+	trait = zealous
+	trait = vengeful
+	trait = education_learning_3
+	trait = lifestyle_mystic
+	trait = intellect_good_1
+
+	8505.1.1 = {
+		birth = yes
+	}
+
+	8528.1.1 = {
+		add_spouse = lineofhundarion6
+	}
+
+	8568.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion5 = {
+	name = Ma_a_lmadon
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion3
+	mother = lineofeleca15
+
+	trait = cynical
+	trait = ambitious
+	trait = deceitful
+	trait = education_intrigue_3
+	trait = intellect_good_2
+	trait = possessed_1
+	trait = kinslayer_3
+
+	8509.1.1 = {
+		birth = yes
+	}
+
+	8527.1.1 = {
+		effect = {
+			#imprison = {	#juke note: this caused errors as he is not landed
+			#	target = character:lineofhundarion8
+			#	type = house_arrest
+			#}
+			set_relation_rival = character:lineofhundarion8
+			set_relation_rival = character:lineofhundarion4
+		}
+	}
+
+	8548.1.1 = {
+		death = {
+			death_reason = death_battle
+			killer = lineofhundarion4
+		}
+	}
+}
+
+lineofhundarion6 = {
+	name = Di_i_nak
+
+	female = yes
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	trait = just
+	trait = paranoid
+	trait = vengeful
+	trait = education_learning_1
+
+	8507.1.1 = {
+		birth = yes
+	}
+
+	8571.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion7 = {
+	name = Ermorn
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion4
+	mother = lineofhundarion6
+
+	trait = intellect_good_2
+
+	8530.1.1 = {
+		birth = yes
+	}
+
+	8599.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion8 = {
+	name = Erliz
+
+	female = yes
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion3
+	mother = lineofeleca15
+
+	trait = beauty_good_2
+
+	8519.1.1 = {
+		birth = yes
+	}
+
+	8548.1.1 = {
+		death = {
+			death_reason = death_murder
+			killer = lineofhundarion5
+		}
+	}
+}
+
+lineofhundarion9 = {
+	name = Sondvild
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion2
+	mother = lineofhundarion15
+
+	trait = education_diplomacy_2
+	trait = intellect_good_1
+
+	8478.1.1 = {
+		birth = yes
+	}
+
+	8512.1.1 = {
+		add_spouse = lineofhundarion10
+	}
+
+	8540.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion10 = {
+	name = A_A_za
+
+	female = yes
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8484.1.1 = {
+		birth = yes
+	}
+
+	8532.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion11 = {
+	name = Larnen
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion9
+	mother = lineofhundarion10
+
+	8514.1.1 = {
+		birth = yes
+	}
+
+	8570.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion12 = {
+	name = Kernnen
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion9
+	mother = lineofhundarion10
+
+	8518.1.1 = {
+		birth = yes
+	}
+
+	8570.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion13 = {
+	name = Kariz
+
+	female = yes
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion9
+	mother = lineofhundarion10
+
+	8525.1.1 = {
+		birth = yes
+	}
+
+	8570.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion14 = {
+	name = Aru_u_ndi_i_rd
+
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion9
+	mother = lineofhundarion10
+
+	8528.1.1 = {
+		birth = yes
+	}
+
+	8570.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion15 = {
+	name = Sirnna
+
+	female = yes
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8445.1.1 = {
+		birth = yes
+	}
+
+	8532.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+lineofhundarion16 = {
+	name = Helet
+
+	female = yes
+	dynasty = dynasty_hairavercien
+	religion = faith_daen_coentis
+	culture = eredrim
+	father = lineofhundarion2
+	mother = lineofhundarion15
+
+	trait = infertile
+	trait = intellect_good_1
+	trait = education_stewardship_1
+
+	8488.1.1 = {
+		birth = yes
+	}
+
+	8549.1.1 = {
+		death = {
+			death_reason = death_natural_causes
+		}
+	}
+}
+
+### House Norrin Karak ~ Vassals of Adorn, chieftains of Thorod and Tirith Menel
+
+linenorrinkarak1 = {
+	name = Karak
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = arrogant
+	trait = wrathful
+
+	diplomacy = 8
+	martial = 15
+	stewardship = 10
+	intrigue = 8
+	learning = 3
+	prowess = 14
+
+	trait = education_martial_3
+
+	8001.4.16 = {
+		birth = yes
+	}
+
+	8029.12.16 = {
+		add_spouse = linenorrinkarak1wife
+	}
+
+	8099.2.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1wife = {
+	name = Ninfria
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8005.1.13 = {
+		birth = yes
+	}
+
+	8048.3.12 = {
+		death = { death_reason = death_childbirth }
+	}
+}
+linenorrinkarak2 = {
+	name = Karadon
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1
+	mother = linenorrinkarak1wife
+
+	8031.5.14 = {
+		birth = yes
+	}
+
+	8070.4.18 = {
+		add_spouse = linenorrinkarak2wife
+	}
+
+	8119.12.1 = {
+		death = { death_reason = death_heart_attack }
+	}
+}
+linenorrinkarak2wife = {
+	name = Glerniz
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8032.1.13 = {
+		birth = yes
+	}
+
+	8121.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak3 = {
+	name = Karak
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak2
+	mother = linenorrinkarak2wife
+
+	8072.5.18 = {
+		birth = yes
+	}
+
+	8100.12.11 = {
+		add_spouse = linenorrinkarak3wife
+	}
+
+	8159.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak3wife = {
+	name = Golebrin
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8073.1.13 = {
+		birth = yes
+	}
+
+	8149.3.12 = {
+		death = { death_reason = death_ill }
+	}
+}
+linenorrinkarak4 = {
+	name = Kodiz
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak3
+	mother = linenorrinkarak3wife
+
+	8105.8.27 = {
+		birth = yes
+	}
+
+	8138.1.16 = {
+		add_spouse = linenorrinkarak4wife
+	}
+
+	8148.3.2 = {
+		death = { death_reason = death_raid }
+	}
+}
+linenorrinkarak4wife = {
+	name = A_A_za
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8103.1.13 = {
+		birth = yes
+	}
+
+	8189.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak5 = {
+	name = Garnok
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak4
+	mother = linenorrinkarak4wife
+
+	8141.4.18 = {
+		birth = yes
+	}
+
+	8178.3.27 = {
+		add_spouse = linenorrinkarak5wife
+	}
+
+	8229.12.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak5wife = {
+	name = Teyarn
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8148.12.1 = {
+		birth = yes
+	}
+
+	8231.12.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak6 = {
+	name = Kernaz
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5
+	mother = linenorrinkarak5wife
+
+	8182.12.1 = {
+		birth = yes
+	}
+
+	8204.4.19 = {
+		add_spouse = linenorrinkarak6wife
+	}
+
+	8263.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak6wife = {
+	name = Vilern
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8185.8.26 = {
+		birth = yes
+	}
+
+	8287.1.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak7 = {
+	name = Karak
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak6
+	mother = linenorrinkarak6wife
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 12
+	intrigue = 1
+	learning = 17
+	prowess = 6
+
+	trait = diligent
+	trait = paranoid
+	trait = shy
+
+	trait = education_learning_3
+
+	8210.1.12 = {
+		birth = yes
+	}
+
+	8242.3.16 = {
+		add_spouse = linenorrinkarak7wife
+		set_relation_friend = character:linenorrinkarak7wife
+	}
+
+	8301.8.19 = {
+		death = { death_reason = death_heart_attack }
+	}
+}
+linenorrinkarak7wife = {
+	name = Falan
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	diplomacy = 12
+	martial = 1
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 2
+
+	trait = gregarious
+	trait = temperate
+	trait = humble
+
+	trait = education_diplomacy_2
+
+	8210.1.26 = {
+		birth = yes
+	}
+
+	8293.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkaraklongwinteradventure = {
+	name = Pafrand
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak6
+	# mother = linenorrinkarak6wife
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 4
+	intrigue = 9
+	learning = 2
+	prowess = 13
+
+	trait = wrathful
+	trait = impatient
+	trait = deceitful
+
+	trait = education_intrigue_5
+
+	trait = gallowsbait
+	trait = legitimized_bastard
+
+	8250.1.12 = {
+		birth = yes
+		add_trait_xp = {
+			trait = gallowsbait
+			track = bandit
+			value = {
+				integer_range = {
+					min = medium_lifestyle_random_xp_low
+					max = medium_lifestyle_random_xp_high
+				}
+			}
+		}
+		add_trait_xp = {
+			trait = gallowsbait
+			track = thief
+			value = {
+				integer_range = {
+					min = medium_lifestyle_random_xp_high
+					max = medium_lifestyle_random_xp_high
+				}
+			}
+		}
+		add_trait_xp = {
+			trait = lifestyle_traveler
+			track = travel
+			value = 100
+		}
+		add_trait_xp = {
+			trait = lifestyle_traveler
+			track = danger
+			value = 100
+		}
+	}
+
+	8242.3.16 = {
+		set_relation_rival = character:linenorrinkarak1a5a1
+	}
+
+	8301.8.19 = {
+		death = { death_reason = death_spider }
+	}
+}
+linenorrinkarak8 = {
+	name = Kodiz
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak7
+	mother = linenorrinkarak7wife
+
+	diplomacy = 4
+	martial = 10
+	stewardship = 10
+	intrigue = 3
+	learning = 6
+	prowess = 10
+
+	trait = zealous
+	trait = diligent
+	trait = stubborn
+
+	trait = education_stewardship_2
+
+	8245.4.15 = {
+		birth = yes
+	}
+
+	8332.3.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak7a1 = {
+	name = Kefarnnarn
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = homosexual
+
+	diplomacy = 3
+	martial = 10
+	stewardship = 5
+	intrigue = 10
+	learning = 1
+	prowess = 10
+
+	trait = stubborn
+	trait = wrathful
+	trait = arrogant
+
+	trait = education_martial_prowess_2
+	trait = education_martial_3
+
+	father = linenorrinkarak7
+	mother = linenorrinkarak7wife
+
+	8252.5.1 = {
+		birth = yes
+	}
+
+	8348.1.1 = {
+		death = { death_reason = death_fall }
+	}
+}
+linenorrinkarak7b1 = {
+	name = Ga_a_lan
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak7
+	mother = linenorrinkarak7wife
+
+	diplomacy = 10
+	martial = 2
+	stewardship = 4
+	intrigue = 9
+	learning = 7
+	prowess = 5
+
+	trait = zealous
+	trait = wrathful
+	trait = gregarious
+
+	trait = education_diplomacy_3
+
+	8257.4.14 = {
+		birth = yes
+	}
+
+	8341.4.12 = {
+		death = { death_reason = death_ill }
+	}
+}
+linenorrinkarak6a1 = {
+	name = Gabrern
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = asexual
+
+	father = linenorrinkarak6
+	mother = linenorrinkarak6wife
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 1
+	intrigue = 11
+	learning = 3
+	prowess = 4
+
+	trait = gregarious
+	trait = deceitful
+	trait = paranoid
+
+	trait = education_intrigue_2
+
+	8213.2.13 = {
+		birth = yes
+	}
+
+	8305.5.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak5a1 = {
+	name = Da_a_gla
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5
+	mother = linenorrinkarak5wife
+
+	8190.3.14 = {
+		birth = yes
+	}
+
+	8224.4.19 = {
+		add_spouse = linenorrinkarak5a1wife
+	}
+
+	8270.2.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak5a1wife = {
+	name = Get
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8191.1.12 = {
+		birth = yes
+	}
+
+	8286.5.13 = {
+		death = { death_reason = death_ill }
+	}
+}
+linenorrinkarak5a2 = {
+	name = Da_a_ll
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5a1
+	mother = linenorrinkarak5a1wife
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 7
+	prowess = 8
+
+	trait = shy
+	trait = just
+	trait = diligent
+
+	trait = education_stewardship_2
+	trait = lifestyle_herbalist
+
+	8230.3.28 = {
+		birth = yes
+	}
+
+	8259.4.18 = {
+		add_spouse = linenorrinkarak5a2wife
+	}
+
+	8311.12.11 = {
+		death = { death_reason = death_siege }
+	}
+}
+linenorrinkarak5a2wife = {
+	name = Ma_a_ru_u_rn
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	8235.5.14 = {
+		birth = yes
+	}
+
+	8311.12.11 = {
+		death = { death_reason = death_siege }
+	}
+}
+linenorrinkarak5a3 = {
+	name = Da_a_llu_u_z
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5a2
+	mother = linenorrinkarak5a2wife
+
+	diplomacy = 6
+	martial = 10
+	stewardship = 9
+	intrigue = 5
+	learning = 2
+	prowess = 10
+
+	trait = brave
+	trait = arrogant
+	trait = stubborn
+
+	trait = education_martial_4
+	trait = education_martial_prowess_3
+	trait = lifestyle_blademaster
+
+	8263.3.14 = {
+		birth = yes
+	}
+
+	8311.12.11 = {
+		death = { death_reason = death_siege }
+	}
+}
+linenorrinkarak5a2a1 = {
+	name = Du_u_rmnofa
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5a2
+	mother = linenorrinkarak5a2wife
+
+	diplomacy = 7
+	martial = 9
+	stewardship = 3
+	intrigue = 5
+	learning = 10
+	prowess = 9
+
+	trait = diligent
+	trait = temperate
+	trait = content
+
+	trait = education_martial_2
+	trait = education_martial_prowess_1
+	trait = loyal
+
+	8268.9.13 = {
+		birth = yes
+	}
+
+	8311.12.11 = {
+		death = { death_reason = death_siege }
+	}
+}
+linenorrinkarak5a2b1 = {
+	name = Tu_u_rern
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak5a2
+	mother = linenorrinkarak5a2wife
+
+	diplomacy = 10
+	martial = 3
+	stewardship = 4
+	intrigue = 8
+	learning = 4
+	prowess = 3
+
+	trait = gregarious
+	trait = arrogant
+	trait = stubborn
+	trait = charming
+
+	disallow_random_traits = yes
+
+	trait = education_diplomacy_3
+
+	8272.3.15 = {
+		birth = yes
+	}
+
+	8311.12.11 = {
+		death = { death_reason = death_siege }
+	}
+}
+linenorrinkarak3a1 = {
+	name = Ru_u_rik
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak3
+	mother = linenorrinkarak3wife
+
+	8110.1.16 = {
+		birth = yes
+	}
+
+	8148.3.2 = {
+		death = { death_reason = death_raid }
+	}
+}
+linenorrinkarak1a1 = {
+	name = Ku_u_lman
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1
+	mother = linenorrinkarak1wife
+
+	8048.3.12 = {
+		birth = yes
+	}
+
+	8083.1.16 = {
+		add_spouse = linenorrinkarak1a1wife
+	}
+
+	8123.5.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a1wife = {
+	name = Neriz
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8050.12.1 = {
+		birth = yes
+	}
+
+	8123.5.18 = {
+		death = { death_reason = death_heart_attack }
+	}
+}
+linenorrinkarak1a2 = {
+	name = Kan
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a1
+	mother = linenorrinkarak1a1wife
+
+	8090.4.18 = {
+		birth = yes
+	}
+
+	8112.3.14 = {
+		add_spouse = linenorrinkarak1a2wife
+	}
+
+	8171.4.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a2wife = {
+	name = Ermerna
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8089.1.12 = {
+		birth = yes
+	}
+
+	8172.3.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a3 = {
+	name = Karirnn
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a2
+	mother = linenorrinkarak1a2wife
+
+	8120.3.26 = {
+		birth = yes
+	}
+
+	8152.3.3 = {
+		add_spouse = linenorrinkarak1a3wife
+	}
+
+	8201.1.1 = {
+		death = { death_reason = death_cancer }
+	}
+}
+linenorrinkarak1a3wife = {
+	name = Erliz
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8122.12.2 = {
+		birth = yes
+	}
+
+	8210.1.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a4 = {
+	name = Kan
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a3
+	mother = linenorrinkarak1a3wife
+
+	8160.4.14 = {
+		birth = yes
+	}
+
+	8200.1.12 = {
+		add_spouse = linenorrinkarak1a4wife
+	}
+
+	8239.3.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a4wife = {
+	name = Vernarn
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8169.1.19 = {
+		birth = yes
+	}
+
+	8236.4.18 = {
+		death = { death_reason = death_ill }
+	}
+}
+linenorrinkarak1a5 = {
+	name = Ku_u_lman
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a4
+	mother = linenorrinkarak1a4wife
+
+	diplomacy = 9
+	martial = 8
+	stewardship = 7
+	intrigue = 6
+	learning = 7
+	prowess = 8
+
+	trait = arrogant
+	trait = vengeful
+	trait = arbitrary
+
+	trait = education_diplomacy_2
+
+	8205.5.18 = {
+		birth = yes
+	}
+
+	8244.3.20 = {
+		add_spouse = linenorrinkarak1a5wife
+	}
+
+	8289.1.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a5wife = {
+	name = Su_u_lu_u_rn
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8210.1.12 = {
+		birth = yes
+	}
+
+	8290.3.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a6 = {
+	name = Glarnmo
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a5
+	mother = linenorrinkarak1a5wife
+
+	diplomacy = 10
+	martial = 7
+	stewardship = 6
+	intrigue = 4
+	learning = 6
+	prowess = 10
+
+	trait = brave
+	trait = stubborn
+	trait = diligent
+	trait = wrathful
+
+	trait = education_martial_3
+
+	8248.4.18 = {
+		birth = yes
+	}
+
+	8279.3.16 = {
+		add_spouse = linenorrinkarak1a6wife
+	}
+
+	8300.1.14 = {
+		death = { death_reason = death_murder }
+	}
+}
+linenorrinkarak1a6wife = {
+	name = Siya
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8248.1.12 = {
+		birth = yes
+	}
+
+	8300.1.15 = {
+		death = { death_reason = death_murder }
+	}
+}
+linenorrinkarak1a7 = {
+	name = Getirn
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a6
+	mother = linenorrinkarak1a6wife
+
+	8281.8.13 = {
+		birth = yes
+	}
+
+	8299.3.13 = {
+		death = { death_reason = death_drank_to_death }
+	}
+}
+linenorrinkarak1a6a1 = {
+	name = Ga_a_lan
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a6
+	mother = linenorrinkarak1a6wife
+
+	8286.8.13 = {
+		birth = yes
+	}
+
+	8369.4.18 = {
+		death = { death_reason = death_cancer }
+	}
+}
+linenorrinkarak1a5a1 = {
+	name = Karak
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a5
+	mother = linenorrinkarak1a5wife
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 6
+	intrigue = 10
+	learning = 6
+	prowess = 9
+
+	trait = paranoid
+	trait = deceitful
+	trait = vengeful
+
+	trait = education_intrigue_4
+
+	8252.3.16 = {
+		birth = yes
+		set_relation_friend = character:linenorrinkarak1a6
+	}
+
+	8281.1.14 = {
+		add_spouse = linenorrinkarak1a5a1wife
+	}
+
+	8333.4.19 = {
+		death = { death_reason = death_disappearance }
+	}
+}
+linenorrinkarak1a5a1wife = {
+	name = Gu_u_fo
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8249.3.15 = {
+		birth = yes
+	}
+
+	8333.4.19 = {
+		death = { death_reason = death_disappearance }
+	}
+}
+linenorrinkarak1a5a2 = {
+	name = Kariz
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a5a1
+	mother = linenorrinkarak1a5a1wife
+
+	8284.8.13 = {
+		birth = yes
+	}
+
+	8302.3.14 = {
+		add_matrilineal_spouse = linenorrinkarak1a5a2hub
+	}
+
+	8371.6.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a5a2hub = {
+	name = Balvu_u_
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	8287.1.2 = {
+		birth = yes
+	}
+
+	8352.6.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a5a3 = {
+	name = Karakiz
+	female = yes
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = beauty_good_2
+
+	father = linenorrinkarak1a5a2hub
+	mother = linenorrinkarak1a5a2
+
+	8302.12.14 = {
+		birth = yes
+	}
+
+	8401.3.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+linenorrinkarak1a1a1 = {
+	name = Kernaz
+
+	dynasty = dynasty_norrin_karak
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	father = linenorrinkarak1a1
+	mother = linenorrinkarak1a1wife
+
+	8100.3.13 = {
+		birth = yes
+	}
+
+	8102.12.1 = {
+		death = { death_reason = death_sickly }
+	}
+}
+
+
+### House Borladon ~ Minor chieftains of Marr-hu // Angmar Start Date ###
+
+lineborladon1 = {
+	name = _Afralon
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 22
+	martial = 25
+	stewardship = 22
+	intrigue = 8
+	learning = 15
+	prowess = 16
+
+	trait = education_martial_4
+
+	6700.1.27 = {
+		birth = yes
+	}
+
+	6720.2.4 = {
+		add_spouse = lineborladon2
+	}
+
+	6790.2.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon2 = {
+	name = Ninfria
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = bisexual
+
+	trait = zealous
+	trait = craven
+	trait = callous
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 7
+	intrigue = 3
+	learning = 6
+	prowess = 6
+
+	trait = education_stewardship_2
+
+	6703.2.4 = {
+		birth = yes
+	}
+
+	6799.1.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon3 = {
+	name = Batarn
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon1
+	mother = lineborladon2
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = paranoid
+	trait = humble
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 7
+	intrigue = 10
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	6744.5.2 = {
+		birth = yes
+	}
+
+	6774.11.18 = {
+		add_spouse = lineborladon4
+	}
+
+	6833.7.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon4 = {
+	name = _Eira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = wrathful
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 9
+
+	trait = education_diplomacy_4
+
+	6757.4.11 = {
+		birth = yes
+	}
+
+	6834.8.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon5 = {
+	name = Cenfranain
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon3
+	mother = lineborladon4
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = just
+	trait = generous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 7
+	intrigue = 4
+	learning = 4
+	prowess = 6
+
+	trait = education_diplomacy_1
+
+	6775.2.24 = {
+		birth = yes
+	}
+
+	6803.9.22 = {
+		add_spouse = lineborladon6
+	}
+
+	6866.10.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon6 = {
+	name = Nifrild
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = vengeful
+	trait = fickle
+
+	diplomacy = 9
+	martial = 7
+	stewardship = 7
+	intrigue = 6
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	6786.2.7 = {
+		birth = yes
+	}
+
+	6885.12.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon7 = {
+	name = Pru_u_drern
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon5
+	mother = lineborladon6
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = compassionate
+	trait = greedy
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 5
+	learning = 6
+	prowess = 5
+
+	trait = education_diplomacy_1
+
+	6813.8.9 = {
+		birth = yes
+	}
+
+	6834.10.22 = {
+		add_spouse = lineborladon8
+	}
+
+	6879.12.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon8 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = vengeful
+	trait = shy
+	trait = lustful
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 7
+	intrigue = 6
+	learning = 4
+	prowess = 9
+
+	trait = education_stewardship_3
+
+	6817.6.4 = {
+		birth = yes
+	}
+
+	6907.12.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon9 = { #Angmar start date ruler
+	name = Nevirn
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon7
+	mother = lineborladon8
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = gregarious
+	trait = humble
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 4
+
+	trait = education_learning_1
+
+	6837.5.10 = {
+		birth = yes
+	}
+
+	6863.1.21 = {
+		add_spouse = lineborladon10
+	}
+	6882.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_subjugated
+				suzerain = character:lineofanarion24
+			}
+			tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 }
+			tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 0 }
+		}
+	}
+	6927.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon10 = {
+	name = Sina
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = calm
+	trait = content
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 5
+	intrigue = 4
+	learning = 7
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	6846.11.13 = {
+		birth = yes
+	}
+
+	6930.10.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon11 = {
+	name = Caduin
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon9
+	mother = lineborladon10
+
+	sexuality = heterosexual
+
+	trait = bossy
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 9
+	intrigue = 3
+	learning = 6
+	prowess = 5
+
+	trait = education_stewardship_4
+
+	6876.12.20 = {
+		birth = yes
+	}
+
+	6892.12.20 = {
+		trait = gregarious
+		trait = ambitious
+		trait = stubborn
+	}
+
+	6911.2.28 = {
+		add_spouse = lineborladon12
+	}
+
+	6937.2.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon12 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = wrathful
+	trait = craven
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 6
+	prowess = 5
+
+	trait = education_martial_2
+
+	6894.1.7 = {
+		birth = yes
+	}
+
+	6976.9.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineborladon13 = {
+	name = Guira
+	female = yes
+
+	dynasty = dynasty_borladon
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineborladon7
+	mother = lineborladon8
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = humble
+	trait = temperate
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 6
+	intrigue = 3
+	learning = 7
+	prowess = 6
+
+	trait = education_diplomacy_4
+
+	6838.5.2 = {
+		birth = yes
+	}
+
+	6910.12.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### House Rogadran ~ Minor chieftains of Geann // Angmar start date ###
+
+linerogadran1 = {
+	name = Rodrir
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = lustful
+	trait = gregarious
+
+	diplomacy = 11
+	martial = 4
+	stewardship = 2
+	intrigue = 5
+	learning = 6
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	6700.11.11 = {
+		birth = yes
+	}
+
+	6735.9.8 = {
+		add_spouse = linerogadran2
+	}
+
+	6756.4.28 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+linerogadran2 = {
+	name = Tora
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = impatient
+	trait = sadistic
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 6
+	intrigue = 7
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_3
+
+	6718.6.20 = {
+		birth = yes
+	}
+
+	6797.7.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran3 = {
+	name = Baiddan
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran1
+	mother = linerogadran2
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = ambitious
+	trait = arrogant
+
+	diplomacy = 7
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_3
+
+	6750.7.27 = {
+		birth = yes
+	}
+
+	6784.10.7 = {
+		add_spouse = linerogadran4
+	}
+
+	6837.5.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran4 = {
+	name = _Elen
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = gregarious
+	trait = content
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 7
+	intrigue = 8
+	learning = 4
+	prowess = 8
+
+	trait = education_intrigue_2
+
+	6767.5.22 = {
+		birth = yes
+	}
+
+	6839.9.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran5 = {
+	name = _Aldrid
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran3
+	mother = linerogadran4
+
+	sexuality = heterosexual
+
+	trait = vengeful
+	trait = gregarious
+	trait = chaste
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 7
+	intrigue = 6
+	learning = 6
+	prowess = 4
+
+	trait = education_stewardship_3
+
+	6809.9.24 = {
+		birth = yes
+	}
+
+	6839.8.4 = {
+		add_spouse = linerogadran6
+	}
+
+	6857.12.1 = {
+		death = { death_reason = death_smallpox }
+	}
+}
+
+linerogadran6 = {
+	name = _Arena
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = temperate
+	trait = wrathful
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 2
+	intrigue = 6
+	learning = 6
+	prowess = 5
+
+	trait = education_diplomacy_4
+
+	6822.12.5 = {
+		birth = yes
+	}
+
+	6893.1.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran7 = { # Angmar start date ruler
+	name = Haldin
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran5
+	mother = linerogadran6
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = lazy
+	trait = forgiving
+
+	diplomacy = 9
+	martial = 4
+	stewardship = 7
+	intrigue = 5
+	learning = 4
+	prowess = 4
+
+	trait = education_diplomacy_1
+
+	6856.3.26 = {
+		birth = yes
+	}
+
+	6881.2.20 = {
+		add_spouse = linerogadran8
+	}
+	6882.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_subjugated
+				suzerain = character:lineofanarion24
+			}
+			tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 }
+			tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 0 }
+		}
+	}
+	6937.6.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran8 = {
+	name = Dalfra
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = sadistic
+	trait = ambitious
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 6
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_4
+
+	6862.12.5 = {
+		birth = yes
+	}
+
+	6963.9.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran9 = {
+	name = Rodrir
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran7
+	mother = linerogadran8
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = patient
+	trait = calm
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 4
+	intrigue = 5
+	learning = 5
+	prowess = 8
+
+	trait = education_diplomacy_1
+
+	6886.11.20 = {
+		birth = yes
+	}
+
+	6907.3.12 = {
+		add_spouse = linerogadran10
+	}
+
+	6948.8.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran10 = {
+	name = _Arena
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = sadistic
+	trait = trusting
+
+	diplomacy = 7
+	martial = 9
+	stewardship = 8
+	intrigue = 6
+	learning = 4
+	prowess = 9
+
+	trait = education_martial_3
+
+	6890.5.26 = {
+		birth = yes
+	}
+
+	6980.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran11 = {
+	name = Cenfranain
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran9
+	mother = linerogadran10
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = shy
+	trait = generous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 8
+	intrigue = 6
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	6915.5.12 = {
+		birth = yes
+	}
+
+	6948.1.8 = {
+		add_spouse = linerogadran12
+	}
+
+	7015.9.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran12 = {
+	name = _Eira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = diligent
+	trait = zealous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 5
+	intrigue = 8
+	learning = 6
+	prowess = 9
+
+	trait = education_intrigue_3
+
+	6931.7.23 = {
+		birth = yes
+	}
+
+	7003.4.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran13 = {
+	name = Heledd
+	female = yes
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran9
+	mother = linerogadran10
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = content
+	trait = forgiving
+
+	diplomacy = 1
+	martial = 7
+	stewardship = 8
+	intrigue = 5
+	learning = 7
+	prowess = 6
+
+	trait = education_stewardship_4
+
+	6922.7.20 = {
+		birth = yes
+	}
+
+	7022.5.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran14 = {
+	name = _Asdan
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran7
+	mother = linerogadran8
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = stubborn
+	trait = patient
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 6
+	intrigue = 9
+	learning = 5
+	prowess = 9
+
+	trait = education_intrigue_2
+
+	6891.11.20 = {
+		birth = yes
+	}
+
+	6892.5.14 = {
+		give_nickname = nick_the_fowler
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6913.2.4 = {
+		add_spouse = linerogadran15
+	}
+
+	6968.1.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran15 = {
+	name = Shona
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = humble
+	trait = diligent
+
+	diplomacy = 8
+	martial = 3
+	stewardship = 6
+	intrigue = 7
+	learning = 5
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	6896.7.21 = {
+		birth = yes
+	}
+
+	6988.1.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran16 = {
+	name = Brant
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran14
+	mother = linerogadran15
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = calm
+	trait = cynical
+
+	diplomacy = 7
+	martial = 9
+	stewardship = 5
+	intrigue = 9
+	learning = 8
+	prowess = 6
+
+	trait = education_martial_3
+
+	6920.7.16 = {
+		birth = yes
+	}
+
+	6948.1.20 = {
+		add_spouse = linerogadran17
+	}
+
+	7007.4.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran17 = {
+	name = Cadrin
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = stubborn
+	trait = generous
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 3
+	intrigue = 4
+	learning = 7
+	prowess = 6
+
+	trait = education_martial_2
+
+	6931.3.13 = {
+		birth = yes
+	}
+
+	7022.5.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran18 = {
+	name = Pafrand
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran14
+	mother = linerogadran15
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = fickle
+	trait = temperate
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 4
+	intrigue = 2
+	learning = 4
+	prowess = 5
+
+	trait = education_diplomacy_2
+
+	6922.1.25 = {
+		birth = yes
+	}
+
+	6923.8.1 = {
+		give_nickname = nick_the_diplomat
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6952.3.9 = {
+		add_spouse = linerogadran19
+	}
+
+	7017.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran19 = {
+	name = Redin
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = lustful
+	trait = lazy
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 8
+	intrigue = 8
+	learning = 5
+	prowess = 6
+
+	trait = education_martial_3
+
+	6935.12.18 = {
+		birth = yes
+	}
+
+	7019.2.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran20 = {
+	name = Galaur
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran14
+	mother = linerogadran15
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = forgiving
+	trait = humble
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 3
+	learning = 6
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	6926.11.20 = {
+		birth = yes
+	}
+
+	6952.7.26 = {
+		add_spouse = linerogadran21
+	}
+
+	7006.8.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran21 = {
+	name = _Ermena
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = trusting
+	trait = sadistic
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 7
+	intrigue = 2
+	learning = 5
+	prowess = 7
+
+	trait = education_stewardship_2
+
+	6935.4.27 = {
+		birth = yes
+	}
+
+	7000.8.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerogadran22 = {
+	name = _Ermena
+	female = yes
+
+	dynasty = dynasty_rogadran
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = linerogadran7
+	mother = linerogadran8
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = fickle
+	trait = trusting
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 6
+	intrigue = 8
+	learning = 6
+	prowess = 7
+
+	trait = education_intrigue_3
+
+	6897.8.24 = {
+		birth = yes
+	}
+
+	6981.2.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### House Erthorn ~ minor chieftains of Emyn Dunendor // Angmar Start Date ###
+
+lineerthorn1 = {
+	name = _Ainon
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = bisexual
+
+	trait = just
+	trait = honest
+	trait = ambitious
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 9
+	intrigue = 5
+	learning = 7
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	6700.4.20 = {
+		birth = yes
+	}
+
+	6729.2.25 = {
+		add_spouse = lineerthorn2
+	}
+
+	6777.7.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn2 = {
+	name = Glenis
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = asexual
+
+	trait = temperate
+	trait = humble
+	trait = lazy
+
+	diplomacy = 6
+	martial = 8
+	stewardship = 8
+	intrigue = 3
+	learning = 6
+	prowess = 6
+
+	trait = education_martial_1
+
+	6712.8.13 = {
+		birth = yes
+	}
+
+	6795.3.13 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+lineerthorn3 = {
+	name = Braneg
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn1
+	mother = lineerthorn2
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = callous
+	trait = humble
+
+	diplomacy = 7
+	martial = 3
+	stewardship = 4
+	intrigue = 5
+	learning = 2
+	prowess = 4
+
+	trait = education_diplomacy_3
+
+	6748.7.4 = {
+		birth = yes
+	}
+
+	6774.12.11 = {
+		add_spouse = lineerthorn4
+	}
+
+	6830.10.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn4 = {
+	name = _Eril
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = generous
+	trait = calm
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 6
+	intrigue = 6
+	learning = 5
+	prowess = 9
+
+	trait = education_martial_3
+
+	6757.7.22 = {
+		birth = yes
+	}
+
+	6836.4.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn5 = {
+	name = Bedron
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn3
+	mother = lineerthorn4
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = calm
+	trait = diligent
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 7
+	intrigue = 8
+	learning = 2
+	prowess = 8
+
+	trait = education_diplomacy_3
+
+	6788.1.7 = {
+		birth = yes
+	}
+
+	6823.7.1 = {
+		add_spouse = lineerthorn6
+	}
+
+	6877.2.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn6 = {
+	name = Seren
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = just
+	trait = brave
+
+	diplomacy = 7
+	martial = 10
+	stewardship = 1
+	intrigue = 9
+	learning = 3
+	prowess = 5
+
+	trait = education_martial_3
+
+	6806.11.12 = {
+		birth = yes
+	}
+
+	6880.11.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn7 = {
+	name = Moru_u_rn
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn5
+	mother = lineerthorn6
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = generous
+	trait = shy
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 3
+	intrigue = 6
+	learning = 6
+	prowess = 7
+
+	trait = education_diplomacy_3
+
+	6826.6.20 = {
+		birth = yes
+	}
+
+	6850.6.24 = {
+		add_spouse = lineerthorn8
+	}
+
+	6869.9.6 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+lineerthorn8 = {
+	name = _Efra
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = impatient
+	trait = content
+
+	diplomacy = 7
+	martial = 3
+	stewardship = 5
+	intrigue = 9
+	learning = 8
+	prowess = 4
+
+	trait = education_intrigue_2
+
+	6833.11.24 = {
+		birth = yes
+	}
+
+	6895.8.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn9 = { # Angmar start date ruler
+	name = Ene_e_hon
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn7
+	mother = lineerthorn8
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = impatient
+	trait = arbitrary
+	trait = physique_good_2
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 8
+	intrigue = 7
+	learning = 8
+	prowess = 5
+
+	trait = education_stewardship_2
+
+	6858.7.27 = {
+		birth = yes
+	}
+
+	6881.11.15 = {
+		add_spouse = lineerthorn10
+	}
+	6882.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_subjugated
+				suzerain = character:lineofanarion24
+			}
+			tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 }
+			tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 0 }
+		}
+	}
+	6956.1.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn10 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = just
+	trait = chaste
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 8
+	intrigue = 7
+	learning = 6
+	prowess = 4
+
+	trait = education_stewardship_3
+
+	6863.1.20 = {
+		birth = yes
+	}
+
+	6955.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn11 = {
+	name = _Erirban
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn9
+	mother = lineerthorn10
+
+	sexuality = heterosexual
+
+	diplomacy = 7
+	martial = 8
+	stewardship = 5
+	intrigue = 4
+	learning = 6
+	prowess = 7
+
+	trait = education_martial_2
+
+	6881.1.4 = {
+		birth = yes
+	}
+
+	6897.1.4 = {
+		trait = gregarious
+		trait = deceitful
+		trait = arbitrary
+	}
+
+	6917.8.14 = {
+		add_spouse = lineerthorn12
+	}
+
+	6980.7.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn12 = {
+	name = Dera
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = shy
+	trait = content
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 10
+	intrigue = 5
+	learning = 7
+	prowess = 5
+
+	trait = education_stewardship_4
+
+	6900.7.23 = {
+		birth = yes
+	}
+
+	6996.8.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn13 = {
+	name = Gaelad
+	female = yes
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn9
+	mother = lineerthorn10
+
+	sexuality = heterosexual
+
+	trait = fickle
+	trait = calm
+	trait = shy
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 2
+	intrigue = 5
+	learning = 4
+	prowess = 5
+
+	trait = education_diplomacy_3
+
+	6887.6.5 = {
+		birth = yes
+	}
+
+	6966.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn14 = {
+	name = Penridd
+
+	dynasty = dynasty_erthorn
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	father = lineerthorn9
+	mother = lineerthorn10
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = arrogant
+	trait = content
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 6
+	intrigue = 7
+	learning = 7
+	prowess = 7
+
+	trait = education_martial_3
+
+	6891.11.4 = {
+		birth = yes
+	}
+
+	6920.10.8 = {
+		add_spouse = lineerthorn15
+	}
+
+	6980.12.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineerthorn15 = {
+	name = _Ifsa
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = coenfir
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = lazy
+	trait = generous
+
+	diplomacy = 5
+	martial = 10
+	stewardship = 6
+	intrigue = 6
+	learning = 6
+	prowess = 2
+
+	trait = education_martial_2
+
+	6903.9.19 = {
+		birth = yes
+	}
+
+	6993.4.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### House Birad ~ Chieftains of Tharadorn fallen under the influence of the Westmarches // Long Winter start date ###
+
+linebirad1 = {
+	name = Freahar
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = lustful
+	trait = temperate
+
+	diplomacy = 2
+	martial = 2
+	stewardship = 5
+	intrigue = 7
+	learning = 4
+	prowess = 7
+
+	trait = education_intrigue_4
+
+	7999.1.8 = {
+		birth = yes
+	}
+
+	8030.9.27 = {
+		add_spouse = linebirad2
+	}
+
+	8078.5.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad2 = {
+	name = _Edelin
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = arbitrary
+	trait = generous
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 6
+	intrigue = 3
+	learning = 4
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	8013.3.27 = {
+		birth = yes
+	}
+
+	8045.6.11 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+linebirad3 = {
+	name = Baiddan
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad1
+	mother = linebirad2
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = compassionate
+	trait = fickle
+
+	diplomacy = 8
+	martial = 3
+	stewardship = 4
+	intrigue = 4
+	learning = 3
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	8033.2.18 = {
+		birth = yes
+	}
+
+	8063.7.8 = {
+		add_spouse = linebirad4
+	}
+
+	8082.10.14 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+linebirad4 = {
+	name = Brina
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = impatient
+	trait = diligent
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	8035.9.25 = {
+		birth = yes
+	}
+
+	8088.10.16 = {
+		death = { death_reason = death_drowned }
+	}
+}
+
+linebirad5 = {
+	name = Galaur
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad3
+	mother = linebirad4
+
+	sexuality = heterosexual
+
+	trait = calm
+	trait = lustful
+	trait = craven
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 3
+	intrigue = 8
+	learning = 4
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	8074.10.9 = {
+		birth = yes
+	}
+
+	8098.12.20 = {
+		add_spouse = linebirad6
+	}
+
+	8147.5.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad6 = {
+	name = Dalfra
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = sadistic
+	trait = diligent
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 8
+	intrigue = 5
+	learning = 1
+	prowess = 7
+
+	trait = education_stewardship_1
+
+	8071.6.14 = {
+		birth = yes
+	}
+
+	8108.11.21 = {
+		death = { death_reason = death_dog_attack }
+	}
+}
+
+linebirad7 = {
+	name = Cenfranain
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad5
+	mother = linebirad6
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = compassionate
+	trait = temperate
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 4
+	intrigue = 2
+	learning = 1
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	8101.4.16 = {
+		birth = yes
+	}
+
+	8130.10.21 = {
+		add_spouse = linebirad8
+	}
+
+	8166.1.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad8 = {
+	name = _Eril
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = lustful
+	trait = callous
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 6
+	intrigue = 6
+	learning = 3
+	prowess = 7
+
+	trait = education_stewardship_4
+
+	8099.12.7 = {
+		birth = yes
+	}
+
+	8172.11.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad9 = {
+	name = Ddridan
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad7
+	mother = linebirad8
+
+	sexuality = heterosexual
+
+	trait = cynical
+	trait = compassionate
+	trait = shy
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 6
+	intrigue = 6
+	learning = 7
+	prowess = 3
+
+	trait = education_learning_3
+
+	8135.6.25 = {
+		birth = yes
+	}
+
+	8156.12.17 = {
+		add_spouse = linebirad10
+	}
+
+	8206.8.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad10 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = gregarious
+	trait = impatient
+
+	diplomacy = 4
+	martial = 3
+	stewardship = 3
+	intrigue = 5
+	learning = 7
+	prowess = 7
+
+	trait = education_learning_2
+
+	8137.10.22 = {
+		birth = yes
+	}
+
+	8217.8.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad11 = {
+	name = Toranen
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad9
+	mother = linebirad10
+
+	sexuality = asexual
+
+	trait = greedy
+	trait = gluttonous
+	trait = fickle
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 6
+	intrigue = 7
+	learning = 6
+	prowess = 8
+
+	trait = education_intrigue_1
+
+	8173.11.1 = {
+		birth = yes
+	}
+
+	8196.10.26 = {
+		add_spouse = linebirad12
+	}
+
+	8252.6.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad12 = {
+	name = Ninfria
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = cynical
+	trait = sadistic
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 3
+	intrigue = 4
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_3
+
+	8171.8.6 = {
+		birth = yes
+	}
+
+	8244.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad13 = {
+	name = Ceridd
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad11
+	mother = linebirad12
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = just
+	trait = gregarious
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 6
+	prowess = 7
+
+	trait = education_stewardship_3
+
+	8199.5.23 = {
+		birth = yes
+	}
+
+	8234.4.14 = {
+		add_spouse = linebirad14
+	}
+
+	8276.1.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad14 = {
+	name = Heledd
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = calm
+	trait = paranoid
+
+	diplomacy = 1
+	martial = 3
+	stewardship = 3
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_intrigue_1
+
+	8202.10.4 = {
+		birth = yes
+	}
+
+	8275.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad15 = {
+	name = Ddridan
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad13
+	mother = linebirad14
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = chaste
+	trait = arbitrary
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 5
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_1
+
+	8237.3.11 = {
+		birth = yes
+	}
+
+	8266.9.27 = {
+		add_spouse = linebirad16
+	}
+
+	8296.1.13 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+linebirad16 = {
+	name = Ralsora
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = cynical
+	trait = shy
+
+	diplomacy = 4
+	martial = 8
+	stewardship = 3
+	intrigue = 5
+	learning = 1
+	prowess = 7
+
+	trait = education_martial_2
+
+	8239.10.2 = {
+		birth = yes
+	}
+
+	8322.2.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad17 = {
+	name = Ansovald
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad15
+	mother = linebirad16
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = ambitious
+	trait = stubborn
+	trait = rowdy
+
+	disallow_random_traits = yes
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 4
+	intrigue = 7
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	8271.11.23 = {
+		birth = yes
+	}
+
+	8287.3.12 = {
+		add_spouse = linebirad18
+	}
+
+	8342.4.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad18 = {
+	name = _Alis
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = patient
+	trait = forgiving
+	trait = just
+
+	diplomacy = 2
+	martial = 8
+	stewardship = 3
+	intrigue = 7
+	learning = 2
+	prowess = 5
+
+	trait = education_martial_1
+
+	8270.11.3 = {
+		birth = yes
+	}
+
+	8334.11.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad19 = {
+	name = Baiddan
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad17
+	mother = linebirad18
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = shy
+	trait = brave
+
+	diplomacy = 8
+	martial = 3
+	stewardship = 6
+	intrigue = 2
+	learning = 8
+	prowess = 11
+
+	trait = education_diplomacy_3
+
+	8299.9.20 = {
+		birth = yes
+	}
+
+	8317.4.22 = {
+		add_spouse = linebirad20
+	}
+
+	8374.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad20 = {
+	name = Tora
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = patient
+	trait = zealous
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 3
+	intrigue = 2
+	learning = 3
+	prowess = 8
+
+	trait = education_martial_2
+
+	8300.8.15 = {
+		birth = yes
+	}
+
+	8384.1.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad21 = {
+	name = Freahar
+
+	dynasty = dynasty_birad
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	father = linebirad17
+	mother = linebirad18
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = ambitious
+	trait = wrathful
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 4
+	intrigue = 8
+	learning = 3
+	prowess = 4
+
+	trait = education_intrigue_3
+
+	8300.2.2 = {
+		birth = yes
+	}
+
+	8316.5.10 = {
+		add_spouse = linebirad22
+	}
+
+	8371.2.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linebirad22 = {
+	name = _Edelin
+	female = yes
+
+	religion = faith_daen_coentis
+	culture = eredrim
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = callous
+	trait = impatient
+
+	diplomacy = 4
+	martial = 5
+	stewardship = 4
+	intrigue = 7
+	learning = 4
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	8299.6.18 = {
+		birth = yes
+	}
+
+	8374.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+###########################
+########## Dônan ##########
+###########################
+# House of Bedû, Chieftains of the Aegardh Mountains
+
+lineofbedu1 = {
+	name = Bedu_u_
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	8413.1.1={
+		birth = yes
+	}
+	8478.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu2 = {
+	name = Kor
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu1
+
+	trait = scaly
+
+	8444.1.1={
+		birth = yes
+	}
+	8523.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu3 = {
+	name = Alhen
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu1
+
+	8448.1.1={
+		birth = yes
+	}
+	8525.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu4 = {
+	name = Konnen
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu2
+
+	diplomacy = 7
+
+	trait = gregarious
+	trait = arrogant
+	trait = ambitious
+
+	trait = education_diplomacy_2
+	trait = scaly
+
+	8479.1.1={
+		birth = yes
+	}
+	8551.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu5 = {
+	name = Orah
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofbedu2
+
+	intrigue = 7
+
+	trait = vengeful
+	trait = callous
+	trait = calm
+
+	trait = education_intrigue_1
+
+	8481.1.1={
+		birth = yes
+	}
+	8544.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu6 = {
+	name = Morin
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu2
+
+	martial = 7
+
+	trait = gregarious
+	trait = arrogant
+	trait = ambitious
+
+	trait = education_martial_3
+
+	trait = scaly
+
+	8484.1.1={
+		birth = yes
+	}
+	8556.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu7 = {
+	name = Ori_i_ben
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu3
+
+	trait = scaly
+
+	8484.1.1={
+		birth = yes
+	}
+	8545.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu8 = {
+	name = Brannah
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofbedu3
+
+	8488.1.1={
+		birth = yes
+	}
+	8571.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu9 = {
+	name = Djen
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofbedu4
+
+	trait = gregarious
+	trait = calm
+	trait = patient
+
+	trait = education_learning_2
+
+	8513.1.1={
+		birth = yes
+	}
+	8590.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofbedu10 = {
+	name = Kor
+	dynasty = dynasty_bedu
+	religion = faith_donan
+	culture = donan
+
+	father = lineofbedu6
+
+	trait = diligent
+	trait = forgiving
+	trait = honest
+
+	trait = education_diplomacy_3
+
+	trait = one_eyed
+	trait = scaly
+
+	8516.1.1={
+		birth = yes
+		effect = {
+			add_character_flag = one_eyed_healed
+		}
+	}
+	8588.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# House of Naron, Chieftains of the Ephel Duath Foothills
+
+lineofnaron1 = {
+	name = Naron
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	trait = gregarious
+	trait = ambitious
+	trait = patient
+
+	trait = education_diplomacy_3
+
+	trait = physique_bad_2
+	trait = dwarf
+
+	8436.1.1={
+		birth = yes
+	}
+	8499.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron2 = {
+	name = Bedron
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	father = lineofnaron1
+
+	trait = shy
+	trait = paranoid
+	trait = deceitful
+
+	trait = education_intrigue_1
+
+	trait = physique_bad_3
+	trait = dwarf
+
+	8465.1.1={
+		birth = yes
+	}
+	8530.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron3 = {
+	name = Balah
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	father = lineofnaron1
+
+	trait = gluttonous
+	trait = generous
+	trait = forgiving
+
+	trait = education_diplomacy_3
+
+	trait = physique_bad_1
+	trait = lifestyle_reveler
+
+	diplomacy = 7
+
+	8469.1.1={
+		birth = yes
+		add_trait_xp = {
+				trait = lifestyle_reveler
+				value = 55
+			}
+	}
+	8537.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron4 = {
+	name = Djummennah
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	father = lineofnaron1
+
+	trait = honest
+	trait = generous
+	trait = forgiving
+
+	trait = education_learning_1
+
+	learning = 5
+
+	trait = physique_bad_1
+	trait = lifestyle_herbalist
+
+	8471.1.1={
+		birth = yes
+	}
+	8549.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron5 = {
+	name = Ene_e_hon
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	father = lineofnaron2
+
+	trait = deceitful
+	trait = stubborn
+	trait = paranoid
+
+	trait = education_intrigue_1
+
+	trait = physique_bad_2
+	trait = dwarf
+	trait = lifestyle_mystic
+
+	intrigue = 7
+
+	8497.1.1={
+		birth = yes
+		add_trait_xp = {
+			trait = lifestyle_mystic
+			value = 100
+		}
+	}
+	8579.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron6 = {
+	name = A_A_von
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofnaron2
+
+	trait = gluttonous
+	trait = impatient
+	trait = chaste
+
+	trait = education_diplomacy_2
+
+	trait = physique_bad_1
+
+
+	8506.1.1={
+		birth = yes
+	}
+	8587.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron7 = {
+	name = Ka_a_lan
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofnaron3
+
+	trait = physique_bad_1
+
+	8501.1.1={
+		birth = yes
+	}
+	8597.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron8 = {
+	name = Ronah
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofnaron4
+
+	8500.1.1={
+		birth = yes
+	}
+	8559.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofnaron9 = {
+	name = Orah
+	dynasty = dynasty_naron
+	religion = faith_donan
+	culture = donan
+
+	father = lineofnaron4
+
+	8505.1.1={
+		birth = yes
+	}
+	8578.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# House of Leigim Chieftains of Ered Eryn & Dirnen
+
+lineofleigim = {
+	name = Ibhalen
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	trait = humble
+	trait = diligent
+	trait = ambitious
+	trait = giant
+
+	7901.10.16 = {
+		birth = yes
+	}
+
+	7917.10.16 = {
+		trait = education_stewardship_2
+	}
+
+	7921.7.3 = {
+		add_spouse = lineofleigimwife
+	}
+
+	7962.4.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigimwife = {
+	name = Eren
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = humble
+	trait = diligent
+	trait = ambitious
+
+	7903.5.21 = {
+		birth = yes
+	}
+
+	7964.3.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim1 = {
+	name = Ibhalen
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim
+	mother = lineofleigimwife
+
+	trait = patient
+	trait = brave
+	trait = calm
+	trait = giant
+
+	7922.4.3 = {
+		birth = yes
+	}
+
+	7939.4.3 = {
+		trait = education_martial_2
+	}
+
+	7947.8.27 = {
+		add_spouse = lineofleigim1wife
+	}
+
+	7992.10.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim1wife = {
+	name = Siyah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = compassionate
+	trait = content
+	trait = brave
+
+	7923.2.5 = {
+		birth = yes
+	}
+
+	7979.10.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim2 = {
+	name = Ketan
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim1
+	mother = lineofleigim1wife
+
+	trait = patient
+	trait = brave
+	trait = wrathful
+
+	7948.8.27 = {
+		birth = yes
+	}
+
+	7964.8.27 = {
+		trait = education_martial_3
+	}
+
+	7966.1.10 = {
+		add_spouse = lineofleigim2wife
+	}
+
+	8022.6.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim2wife = {
+	name = Sannah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = temperate
+	trait = lazy
+	trait = forgiving
+	trait = beauty_good_1
+
+	7949.1.6 = {
+		birth = yes
+	}
+
+	8020.9.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim3 = {
+	name = Adah
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim2
+	mother = lineofleigim2wife
+
+	trait = honest
+	trait = stubborn
+	trait = diligent
+	trait = beauty_good_1
+
+	7967.1.13 = {
+		birth = yes
+	}
+
+	7983.1.13 = {
+		trait = education_martial_3
+	}
+
+	7973.4.4 = {
+		add_spouse = lineofleigim3wife
+	}
+
+	8049.2.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim3wife = {
+	name = Sannah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = temperate
+	trait = lazy
+	trait = forgiving
+
+	7967.8.2 = {
+		birth = yes
+	}
+
+	8041.4.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim4 = {
+	name = Balvu_u_
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim3
+	mother = lineofleigim3wife
+
+	trait = ambitious
+	trait = brave
+	trait = diligent
+	trait = beauty_good_1
+
+	7974.10.4 = {
+		birth = yes
+	}
+
+	7990.10.4 = {
+		trait = education_martial_3
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 35
+			}
+		}
+	}
+
+	8001.2.17 = {
+		add_spouse = lineofleigim4wife
+	}
+
+	8055.7.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim4wife = {
+	name = Adu_u_n
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = lustful
+	trait = patient
+	trait = honest
+	trait = beauty_good_2
+
+	7975.5.1 = {
+		birth = yes
+	}
+
+	8045.11.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim5 = {
+	name = Ene_e_hon
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim4
+	mother = lineofleigim4wife
+
+	trait = stubborn
+	trait = brave
+	trait = humble
+	trait = beauty_good_2
+
+	8002.10.6 = {
+		birth = yes
+	}
+
+	8018.10.6 = {
+		trait = education_martial_2
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 100
+			}
+		}
+	}
+
+	8026.5.8 = {
+		add_spouse = lineofleigim5wife
+	}
+
+	8060.12.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim5wife = {
+	name = Helez
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = generous
+	trait = compassionate
+	trait = honest
+
+	8001.8.4 = {
+		birth = yes
+	}
+
+	8064.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim6 = {
+	name = Da_a_klah
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim5
+	mother = lineofleigim5wife
+
+	trait = stubborn
+	trait = brave
+	trait = lustful
+
+	8027.2.9 = {
+		birth = yes
+	}
+
+	8043.2.9 = {
+		trait = education_martial_4
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 100
+			}
+		}
+	}
+
+	8057.6.22 = {
+		add_spouse = lineofleigim6wife
+	}
+
+	8098.2.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim6wife = {
+	name = Ma_a_ru_u_n
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = stubborn
+	trait = honest
+	trait = lustful
+
+	8028.9.1 = {
+		birth = yes
+	}
+
+	8090.1.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim7 = {
+	name = Da_a_klah
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim6
+	mother = lineofleigim6wife
+
+	trait = wrathful
+	trait = brave
+	trait = ambitious
+
+	8058.3.22 = {
+		birth = yes
+	}
+
+	8074.3.22 = {
+		trait = education_martial_1
+	}
+
+	8080.3.8 = {
+		add_spouse = lineofleigim7wife
+	}
+
+	8107.7.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim7wife = {
+	name = Ronah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = fickle
+	trait = shy
+	trait = generous
+
+	8059.12.4 = {
+		birth = yes
+	}
+
+	8109.2.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim8 = {
+	name = Dran
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim7
+	mother = lineofleigim7wife
+
+	trait = stubborn
+	trait = brave
+	trait = ambitious
+
+	8082.7.12 = {
+		birth = yes
+	}
+
+	8098.7.12 = {
+		trait = education_diplomacy_2
+	}
+
+	8104.1.5 = {
+		add_spouse = lineofleigim8wife
+	}
+
+	8150.6.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim8wife = {
+	name = Izah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = fickle
+	trait = shy
+	trait = generous
+
+	8083.2.4 = {
+		birth = yes
+	}
+
+	8145.5.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim9 = {
+	name = Bennon
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim8
+	mother = lineofleigim8wife
+
+	trait = diligent
+	trait = brave
+	trait = generous
+
+	8105.10.5 = {
+		birth = yes
+	}
+
+	8121.10.5 = {
+		trait = education_stewardship_2
+	}
+
+	8133.4.11 = {
+		add_spouse = lineofleigim9wife
+	}
+
+	8176.7.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim9wife = {
+	name = Benu_u_n
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = humble
+	trait = diligent
+	trait = compassionate
+
+	8107.10.1 = {
+		birth = yes
+	}
+
+	8187.1.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim10 = {
+	name = Adu_u_z
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim9
+	mother = lineofleigim9wife
+
+	trait = callous
+	trait = vengeful
+	trait = deceitful
+
+	8134.1.11 = {
+		birth = yes
+	}
+
+	8150.1.11 = {
+		trait = education_intrigue_2
+	}
+
+	8165.12.3 = {
+		add_spouse = lineofleigim10wife
+	}
+
+	8224.2.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim10wife = {
+	name = Bariz
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = lustful
+	trait = gregarious
+	trait = wrathful
+
+	8134.8.1 = {
+		birth = yes
+	}
+
+	8194.3.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim11 = {
+	name = Azen
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim10
+	mother = lineofleigim10wife
+
+	trait = shy
+	trait = just
+	trait = humble
+
+	8166.9.3 = {
+		birth = yes
+	}
+
+	8182.9.3 = {
+		trait = education_intrigue_2
+	}
+
+	8195.2.16 = {
+		add_spouse = lineofleigim11wife
+	}
+
+	8235.4.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim11wife = {
+	name = Teklah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = shy
+	trait = chaste
+	trait = content
+
+	8165.6.19 = {
+		birth = yes
+	}
+
+	8236.2.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim12 = {
+	name = Adu_u_z
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim11
+	mother = lineofleigim11wife
+
+	trait = vengeful
+	trait = diligent
+	trait = brave
+
+	8196.11.17 = {
+		birth = yes
+	}
+
+	8211.3.9 = {
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 35
+			}
+		}
+	}
+
+	8212.11.17 = {
+		trait = education_martial_2
+	}
+
+	8220.8.5 = {
+		add_spouse = lineofleigim12wife
+	}
+
+	8278.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim12wife = {
+	name = Ronah
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = patient
+	trait = ambitious
+	trait = honest
+
+	8196.5.2 = {
+		birth = yes
+	}
+
+	8279.6.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim13 = {
+	name = Skarr
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim12
+	mother = lineofleigim12wife
+
+	trait = brave
+	trait = stubborn
+	trait = wrathful
+
+	8221.5.5 = {
+		birth = yes
+	}
+
+	8236.2.19 = {
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 100
+			}
+		}
+	}
+
+	8237.5.5 = {
+		trait = education_martial_2
+	}
+
+	8240.9.7 = {
+		effect = {
+			add_trait = lifestyle_hunter
+			add_trait_xp = {
+				trait = lifestyle_hunter
+				track = falconer
+				value = 100
+			}
+		}
+	}
+
+	8242.9.12 = {
+		add_spouse = lineofleigim13wife
+	}
+
+	8263.10.2 = {
+		death = { death_reason = death_antelope }
+	}
+}
+
+lineofleigim13wife = {
+	name = Vannataz
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = patient
+	trait = ambitious
+	trait = honest
+
+	8223.10.2 = {
+		birth = yes
+	}
+
+	8299.6.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim14 = {
+	name = Vilon
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	father = lineofleigim12
+	mother = lineofleigim12wife
+
+	trait = gregarious
+	trait = arbitrary
+	trait = stubborn
+	trait = beauty_good_2
+	trait = intellect_good_2
+
+	8222.1.4 = {
+		birth = yes
+	}
+
+	8238.1.4 = {
+		trait = education_learning_2
+	}
+
+	8240.2.16 = {
+		add_trait = lifestyle_herbalist
+	}
+
+	8241.6.3 = { # After the feast she left her home willingly with Lord Morimaite after he promised to marry her and make her lady of Eredir.
+		employer = lineamdirvel2
+	}
+
+	8279.6.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim15 = {
+	name = Skarr
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim13
+	mother = lineofleigim13wife
+
+	trait = patient
+	trait = honest
+	trait = stubborn
+	trait = strong
+
+	trait = reaver
+
+	8243.6.12 = {
+		birth = yes
+	}
+
+	8255.9.9 = {
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 55
+			}
+		}
+	}
+
+	8259.6.12 = {
+		trait = education_martial_2
+	}
+
+	8262.8.1 = {
+		add_spouse = lineofleigim15wife
+		effect = {
+			add_trait_xp = {
+				trait = reaver
+				value = 36
+			}
+		}
+	}
+
+	8268.5.1 = {
+		effect = {
+			set_relation_ward = character:lineofleigim16
+		}
+	}
+
+	8291.8.1 = { # death reason is WIP
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofleigim15wife = {
+	name = Teyen
+	religion = faith_donan
+	culture = donan
+
+	female = yes
+
+	trait = trusting
+	trait = compassionate
+	trait = zealous
+
+	8244.3.7 = {
+		birth = yes
+	}
+
+	8245.11.6 = {
+		effect = {
+			set_relation_ward = character:lineofleigim17
+		}
+	}
+
+	8297.10.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim16 = {
+	name = Ibhalen
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim15
+	mother = lineofleigim15wife
+
+	trait = impatient
+	trait = brave
+	trait = stubborn
+	trait = strong
+
+	8263.5.1 = {
+		birth = yes
+	}
+
+	8278.9.9 = { # He became a good swordsmen after being trained by his father.
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 100
+			}
+		}
+	}
+
+	8280.5.1 = {
+		trait = education_martial_3
+		effect = {
+			remove_relation_guardian = character:lineofleigim15
+		}
+	}
+
+	8283.2.11 = {
+		add_spouse = lineofleigim16wife
+	}
+
+	8285.8.9 = {
+		effect = {
+			set_relation_ward = character:lineofleigim19
+		}
+	}
+
+	8291.8.1 = { # death reason is WIP
+		death = { death_reason = death_battle }
+	}
+}
+
+lineofleigim16wife = {
+	name = Siyah
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	trait = craven
+	trait = generous
+	trait = temperate
+
+	8263.12.4 = {
+		birth = yes
+	}
+
+	8333.1.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim17 = {
+	name = Brannah
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofleigim15
+	mother = lineofleigim15wife
+
+	trait = calm
+	trait = honest
+	trait = stubborn
+
+	8265.11.6 = {
+		birth = yes
+	}
+
+	8261.6.12 = {
+		trait = education_learning_3
+	}
+
+	8327.8.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim18 = {
+	name = Ridran
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim15
+	mother = lineofleigim15wife
+
+	trait = lustful
+	trait = arrogant
+	trait = eccentric
+	trait = strong
+
+	8268.3.25 = {
+		birth = yes
+	}
+
+	8254.3.25 = {
+		effect = {
+			set_relation_guardian = character:lineofleigim15
+		}
+	}
+
+	8258.1.1 = { # They became inseparable from each other.
+		effect = {
+			set_relation_friend = character:lineofleigim17
+		}
+	}
+
+	8262.7.13 = {
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 55
+			}
+		}
+	}
+
+	8265.3.19 = { # They secretly fell in love knowing that it was wrong for them to do so.
+		effect = {
+			set_relation_lover = character:lineofleigim17
+		}
+	}
+
+	8265.3.25 = {
+		trait = education_martial_2
+		effect = {
+			remove_relation_guardian = character:lineofleigim15
+		}
+	}
+
+	8323.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim19 = {
+	name = Alhen
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim16
+	mother = lineofleigim16wife
+
+	trait = strong
+
+	8285.8.9 = {
+		birth = yes
+	}
+
+	8301.8.9 = {
+		trait = impatient
+		trait = brave
+		trait = stubborn
+	}
+
+	8357.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofleigim20 = {
+	name = Kadu_u_n
+	dynasty = dynasty_leigim
+	religion = faith_donan
+	culture = donan
+
+	mother = lineofleigim17
+
+	trait = bastard
+	trait = strong
+
+	8286.1.1 = {
+		birth = yes
+		effect = {
+			set_real_father = character:lineofleigim18 # Ridran
+			set_relation_guardian = character:lineofleigim18
+		}
+	}
+
+	8345.10.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# House of Ban, Chieftains of the Forest of Ered Eryn
+
+lineofban1 = {
+	name = Ban
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+
+	trait = gregarious
+	trait = callous
+	trait = deceitful
+
+	trait = education_diplomacy_3
+
+	trait = beauty_good_2
+
+	8390.1.1={
+		birth = yes
+	}
+	8458.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofban2 = {
+	name = Klenmo
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+
+	father = lineofban1
+
+	trait = stubborn
+	trait = zealous
+	trait = deceitful
+
+	trait = education_intrigue_1
+
+	trait = inbred
+	trait = intellect_bad_2
+	trait = beauty_good_1
+
+	8429.1.1={
+		birth = yes
+	}
+	8491.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofban3 = {
+	name = Voko
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+
+	father = lineofban2
+
+	trait = wrathful
+	trait = impatient
+	trait = stubborn
+
+	trait = education_martial_1
+
+	martial = 9
+	diplomacy = 4
+	stewardship 9
+
+	trait = intellect_bad_3
+
+	8466.1.1={
+		birth = yes
+	}
+	8529.1.1 = {
+		effect = {
+			start_tributary = {
+				contract_group = tributary_subjugated
+				suzerain = character:lineofsauron
+			}
+		}
+	}
+	8551.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofban4 = {
+	name = Lenked
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+
+	father = lineofban3
+
+	trait = wrathful
+	trait = impatient
+	trait = stubborn
+
+	trait = education_martial_2
+
+	trait = intellect_bad_3
+
+	martial = 9
+	stewardship = 8
+	diplomacy = 8
+
+
+	8502.1.1={
+		birth = yes
+	}
+
+	8578.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofban5 = {
+	name = Wan
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+
+	father = lineofban3
+
+	trait = deceitful
+	trait = impatient
+	trait = zealous
+
+	trait = education_intrigue_2
+
+	trait = intellect_bad_2
+	trait = infertile
+
+	8506.1.1={
+		birth = yes
+	}
+	8578.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofban6 = {
+	name = U_U_nnah
+	dynasty = dynasty_ban
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	father = lineofban3
+
+	trait = shy
+	trait = patient
+	trait = calm
+
+	learning = 9
+
+	trait = education_learning_4
+
+	trait = intellect_bad_1
+	trait = beauty_bad_1
+
+	8509.1.1={
+		birth = yes
+	}
+	8591.1.1={
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+
+### House of Galogim Lords of Farcarnen ###
+
+lineofgalogimmother = {
+	name = Nivil
+	religion = faith_donan
+	culture = donan
+	female = yes
+
+	trait = brave
+	trait = lustful
+	trait = ambitious
+	trait = intellect_good_2
+
+	8223.4.7 = {
+		birth = yes
+	}
+
+	8279.6.2 = {
+		death = { death_reason = death_ill }
+	}
+}
+
+lineofgalogim = {
+	name = Brennen
+
+	dynasty = dynasty_galogim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofleigim13
+	mother = lineofgalogimmother
+
+	trait = calm
+	trait = arbitrary
+	trait = ambitious
+	trait = education_intrigue_3
+	trait = lifestyle_blademaster
+	trait = schemer
+	trait = intellect_good_2
+	trait = bastard_founder
+
+	8245.5.9 = {
+		birth = yes
+	}
+
+	8268.2.11 = {
+		add_spouse = lineofgalogimwife
+	}
+
+	8338.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofgalogimwife = {
+	name = Nokban
+	female = yes
+
+	religion = faith_donan
+	culture = donan
+
+	trait = lustful
+	trait = honest
+	trait = compassionate
+
+	8245.7.29 = {
+		birth = yes
+	}
+
+	8342.8.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofgalogim1 = {
+	name = Brennen
+
+	dynasty = dynasty_galogim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofgalogim
+	mother = lineofgalogimwife
+
+	trait = calm
+	trait = brave
+	trait = just
+	trait = intellect_good_1
+
+	disallow_random_traits = yes
+
+	8269.11.10 = {
+		birth = yes
+	}
+
+	8285.11.10 = {
+		add_trait = education_martial_2
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = 60
+			}
+		}
+	}
+
+	8352.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofgalogim2 = {
+	name = Kebah
+
+	dynasty = dynasty_galogim
+	religion = faith_donan
+	culture = donan
+
+	father = lineofgalogim
+	mother = lineofgalogimwife
+
+	trait = chaste
+	trait = content
+	trait = temperate
+	trait = bossy
+
+	#trait = education_stewardship_3
+	trait = intellect_good_1
+
+	8271.1.19 = {
+		birth = yes
+	}
+
+	8356.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### House of Themion Lords of Gonngaran ###
+
+lineofthemion = {
+	name = Balabron
+
+	dynasty = dynasty_themion
+	religion = faith_donan
+	culture = donan
+
+	trait = chaste
+	trait = gregarious
+	trait = vengeful
+
+	8200.9.17 = {
+		birth = yes
+	}
+
+	8221.1.3 = {
+		add_spouse = lineofthemionwife
+	}
+
+	8276.3.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthemionwife = {
+	name = Omonah
+	female = yes
+
+	religion = faith_donan
+	culture = donan
+
+	trait = compassionate
+	trait = arrogant
+	trait = paranoid
+
+	8202.5.6 = {
+		birth = yes
+	}
+
+	8278.10.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthemion1 = {
+	name = Adjun
+
+	dynasty = dynasty_themion
+	religion = faith_donan
+	culture = donan
+
+	father = lineofthemion
+	mother = lineofthemionwife
+
+	trait = fickle
+	trait = wrathful
+	trait = lustful
+
+	8222.10.3 = {
+		birth = yes
+	}
+
+	8246.2.18 = {
+		add_spouse = lineofthemion1wife
+	}
+
+	8280.8.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthemion1wife = {
+	name = Kalen
+	female = yes
+
+	religion = faith_donan
+	culture = donan
+
+	trait = gluttonous
+	trait = just
+	trait = patient
+
+	8222.7.5 = {
+		birth = yes
+	}
+
+	8282.1.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthemion2 = {
+	name = Viz
+
+	dynasty = dynasty_themion
+	religion = faith_donan
+	culture = donan
+
+	father = lineofthemion1
+	mother = lineofthemion1wife
+
+	trait = impatient
+	trait = brave
+	trait = callous
+
+	disallow_random_traits = yes
+
+	8247.11.18 = {
+		birth = yes
+	}
+
+	8263.11.18 = {
+		add_trait = education_diplomacy_2
+	}
+
+	8266.1.9 = {
+		add_spouse = lineofgalogim2wife
+	}
+
+	8333.9.29 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofgalogim2wife = {
+	name = Totriz
+	female = yes
+
+	religion = faith_donan
+	culture = donan
+
+	trait = gregarious
+	trait = fickle
+	trait = zealous
+
+	8246.5.5 = {
+		birth = yes
+	}
+
+	8329.2.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+lineofthemion3 = {
+	name = Ayah
+
+	dynasty = dynasty_themion
+	religion = faith_donan
+	culture = donan
+
+	father = lineofthemion1
+	mother = lineofthemion1wife
+
+	8250.7.4 = {
+		birth = yes
+	}
+
+	8250.7.6 = {
+		death = { death_reason = death_sickly }
+	}
+}
+
+lineofthemion4 = {
+	name = Viz
+
+	dynasty = dynasty_themion
+	religion = faith_donan
+	culture = donan
+
+	father = lineofthemion2
+	mother = lineofgalogim2wife
+
+	trait = humble
+	trait = brave
+	trait = diligent
+
+	disallow_random_traits = yes
+
+	8267.10.9 = {
+		birth = yes
+	}
+
+	8283.10.9 = {
+		add_trait = education_learning_2
+	}
+
+	8340.3.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+###########################
+####### Andrathrim ########
+###########################
+
+
+### Clan Norn Vudrîn ###
+
+line_norn_vudrin1 = {
+	name = Alharn
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = calm
+	trait = vengeful
+	trait = fickle
+	trait = education_learning_4
+	trait = lifestyle_herbalist
+	trait = whole_of_body
+	trait = depressed_1
+
+	8314.3.6 = {
+		birth = yes
+	}
+
+	8334.6.17 = {
+		add_spouse = line_norn_vudrin2
+	}
+
+	8375.5.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin2 = {
+	name = Ararnu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = arrogant
+	trait = generous
+	trait = wrathful
+
+	8317.2.14 = {
+		birth = yes
+	}
+
+	8378.10.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin3 = {
+	name = Dru_u_z
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin1
+	mother = line_norn_vudrin2
+
+	trait = cynical
+	trait = paranoid
+	trait = brave
+
+	8350.7.16 = {
+		birth = yes
+	}
+
+	8381.7.24 = {
+		add_spouse = line_norn_vudrin4
+	}
+
+	8423.2.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin4 = {
+	name = Tekla
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = greedy
+	trait = arbitrary
+	trait = shy
+
+	8347.5.3 = {
+		birth = yes
+	}
+
+	8417.2.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin5 = {
+	name = Gergerna
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin3
+	mother = line_norn_vudrin4
+
+	trait = forgiving
+	trait = generous
+	trait = lazy
+
+	8385.9.25 = {
+		birth = yes
+	}
+
+	8403.1.6 = {
+		add_spouse = line_norn_vudrin6
+	}
+
+	8451.3.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin6 = {
+	name = Lakda
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = sadistic
+	trait = calm
+	trait = vengeful
+
+	8386.8.27 = {
+		birth = yes
+	}
+
+	8451.12.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin7 = {
+	name = Glarnmo
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin5
+	mother = line_norn_vudrin6
+
+	trait = lustful
+	trait = gregarious
+	trait = lazy
+
+	8420.12.27 = {
+		birth = yes
+	}
+
+	8439.9.16 = {
+		add_spouse = line_norn_vudrin8
+	}
+
+	8483.7.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin8 = {
+	name = Deriz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = lustful
+	trait = compassionate
+	trait = just
+
+	8422.11.13 = {
+		birth = yes
+	}
+
+	8493.4.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin9 = {
+	name = Adirn
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin7
+	mother = line_norn_vudrin8
+
+	trait = wrathful
+	trait = gluttonous
+	trait = gregarious
+
+	8442.9.21 = {
+		birth = yes
+	}
+
+	8458.10.25 = {
+		add_spouse = line_norn_vudrin10
+	}
+
+	8522.1.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin10 = {
+	name = Redirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = paranoid
+	trait = brave
+	trait = ambitious
+
+	8438.4.2 = {
+		birth = yes
+	}
+
+	8513.1.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin11 = {
+	name = Glerniz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin9
+	mother = line_norn_vudrin10
+
+	trait = chaste
+	trait = brave
+	trait = honest
+
+	8459.3.25 = {
+		birth = yes
+	}
+
+	8519.10.11 = {
+		death = { death_reason = death_murder }
+	}
+}
+
+line_norn_vudrin12 = {
+	name = Dormarna
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin9
+	mother = line_norn_vudrin10
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 2
+	learning = 2
+	prowess = 3
+
+	trait = ambitious
+	trait = calm
+	trait = patient
+	trait = education_diplomacy_3
+
+	8463.8.21 = {
+		birth = yes
+	}
+
+	8495.10.5 = {
+		add_spouse = line_norn_vudrin13
+	}
+
+	8545.10.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin13 = {
+	name = Nokfan
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = forgiving
+	trait = lustful
+	trait = patient
+
+	8463.8.20 = {
+		birth = yes
+	}
+
+	8546.6.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin14 = {
+	name = Da_a_llu_u_z
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin12
+	mother = line_norn_vudrin13
+
+	diplomacy = 2
+	martial = 5
+	stewardship = 3
+	intrigue = 2
+	learning = 3
+	prowess = 3
+
+	trait = wrathful
+	trait = temperate
+	trait = brave
+	trait = education_martial_2
+
+	8497.2.22 = {
+		birth = yes
+	}
+
+	8523.4.2 = {
+		add_spouse = line_norn_vudrin15
+	}
+
+	8575.9.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin15 = {
+	name = Serern
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = ambitious
+	trait = stubborn
+	trait = wrathful
+
+	8497.9.20 = {
+		birth = yes
+	}
+
+	8572.4.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin16 = {
+	name = Gergerna
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin14
+	mother = line_norn_vudrin15
+
+	8526.10.11 = {
+		birth = yes
+	}
+
+	8558.10.4 = {
+		death = { death_reason = death_great_pox }
+	}
+}
+
+line_norn_vudrin17 = {
+	name = Golebrin
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin14
+	mother = line_norn_vudrin15
+
+	8529.4.23 = {
+		birth = yes
+	}
+
+	8604.7.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin18 = {
+	name = Derve
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin12
+	mother = line_norn_vudrin13
+
+	diplomacy = 2
+	martial = 3
+	stewardship = 2
+	intrigue = 2
+	learning = 2
+	prowess = 5
+
+	trait = berserker
+	trait = strong
+	trait = impatient
+	trait = callous
+	trait = honest
+	trait = education_martial_1
+
+	8499.7.11 = {
+		birth = yes
+	}
+
+	8524.2.7 = {
+		add_spouse = line_norn_vudrin19
+	}
+
+	8550.3.20 = {
+		death = { death_reason = death_battle killer = linerothpharaz2brother }
+	}
+}
+
+line_norn_vudrin19 = {
+	name = Kelat
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = gluttonous
+	trait = fickle
+	trait = diligent
+
+	8500.8.1 = {
+		birth = yes
+	}
+
+	8567.10.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin20 = {
+	name = Bletyn
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin18
+	mother = line_norn_vudrin19
+
+	8531.3.19 = {
+		birth = yes
+	}
+
+	8612.2.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin21 = {
+	name = Ma_a_lan
+	female = yes
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin12
+	mother = line_norn_vudrin13
+
+	diplomacy = 7
+	martial = 2
+	stewardship = 5
+	intrigue = 3
+	learning = 2
+	prowess = 2
+
+	trait = ambitious
+	trait = zealous
+	trait = gregarious
+	trait = education_diplomacy_2
+
+	8500.12.16 = {
+		birth = yes
+	}
+
+	8548.12.28 = {
+		death = { death_reason = death_raid killer = lineeruholion12 }
+	}
+}
+
+line_norn_vudrin22 = {
+	name = Da_a_llu_u_z
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin12
+	mother = line_norn_vudrin13
+
+	diplomacy = 1
+	martial = 2
+	stewardship = 5
+	intrigue = 4
+	learning = 1
+	prowess = 0
+
+	trait = stubborn
+	trait = deceitful
+	trait = calm
+	trait = education_stewardship_2
+
+	8501.2.17 = {
+		birth = yes
+	}
+
+	8517.3.20 = {
+		add_spouse = line_norn_vudrin23
+	}
+
+	8572.8.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin23 = {
+	name = Elu_u_rnen
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = callous
+	trait = chaste
+	trait = arrogant
+
+	8497.9.5 = {
+		birth = yes
+	}
+
+	8562.2.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin24 = {
+	name = Kari
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin22
+	mother = line_norn_vudrin23
+
+	8520.6.19 = {
+		birth = yes
+	}
+
+	8559.4.9 = {
+		death = { death_reason = death_disappearance }
+	}
+}
+
+line_norn_vudrin25 = {
+	name = Du_u_rnu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin22
+	mother = line_norn_vudrin23
+
+	8525.8.13 = {
+		birth = yes
+	}
+
+	8609.4.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin26 = {
+	name = Su_u_lu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin22
+	mother = line_norn_vudrin23
+
+	8527.4.17 = {
+		birth = yes
+	}
+
+	8572.2.14 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+line_norn_vudrin27 = {
+	name = Balvu_u_
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin22
+	mother = line_norn_vudrin23
+
+	8528.7.26 = {
+		birth = yes
+	}
+
+	8594.1.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin28 = {
+	name = Nokfan
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin7
+	mother = line_norn_vudrin8
+
+	trait = trusting
+	trait = arbitrary
+	trait = impatient
+
+	8444.12.13 = {
+		birth = yes
+	}
+
+	8521.12.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin29 = {
+	name = Du_u_rmnofa
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin7
+	mother = line_norn_vudrin8
+
+	trait = shy
+	trait = generous
+	trait = patient
+
+	8445.10.21 = {
+		birth = yes
+	}
+
+	8466.2.21 = {
+		add_spouse = line_norn_vudrin30
+	}
+
+	8525.3.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin30 = {
+	name = Gu_u_ra
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = deceitful
+	trait = trusting
+	trait = generous
+
+	8444.2.14 = {
+		birth = yes
+	}
+
+	8508.6.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin31 = {
+	name = Gidorn
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin29
+	mother = line_norn_vudrin30
+
+	trait = shy
+	trait = arbitrary
+	trait = cynical
+
+	8480.11.14 = {
+		birth = yes
+	}
+
+	8509.2.2 = {
+		add_spouse = line_norn_vudrin32
+	}
+
+	8530.4.5 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+line_norn_vudrin32 = {
+	name = Dera
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = fickle
+	trait = lustful
+	trait = honest
+
+	8478.11.7 = {
+		birth = yes
+	}
+
+	8546.7.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin33 = {
+	name = Lotan
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin31
+	mother = line_norn_vudrin32
+
+	trait = forgiving
+	trait = zealous
+	trait = gregarious
+
+	8509.7.5 = {
+		birth = yes
+	}
+
+	8590.11.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin34 = {
+	name = Afri
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin31
+	mother = line_norn_vudrin32
+
+	trait = temperate
+	trait = arrogant
+	trait = lustful
+
+	8512.10.13 = {
+		birth = yes
+	}
+
+	8583.9.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin35 = {
+	name = Breve
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin31
+	mother = line_norn_vudrin32
+
+	diplomacy = 0
+	martial = 6
+	stewardship = 3
+	intrigue = 3
+	learning = 1
+	prowess = 4
+
+	trait = zealous
+	trait = gluttonous
+	trait = vengeful
+	trait = organizer
+	trait = education_martial_3
+
+	8513.5.11 = {
+		birth = yes
+	}
+
+	8532.11.13 = {
+		add_spouse = line_norn_vudrin51
+	}
+
+	8537.7.19 = {
+		death = { death_reason = death_cloven_in_half killer = line_norn_vudrin18 }
+	}
+}
+
+line_norn_vudrin36 = {
+	name = Afri
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin7
+	mother = line_norn_vudrin8
+
+	trait = craven
+	trait = impatient
+	trait = honest
+
+	8450.1.17 = {
+		birth = yes
+	}
+
+	8524.2.12 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+# secondary norn vudrin line
+
+line_norn_vudrin37 = {
+	name = Aza
+
+	father = line_norn_vudrin3
+	mother = line_norn_vudrin4
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = sadistic
+	trait = stubborn
+	trait = forgiving
+
+	8378.5.6 = {
+		birth = yes
+	}
+
+	8379.6.27 = {
+		give_nickname = nick_the_sword_of_god
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	8408.11.14 = {
+		add_spouse = line_norn_vudrin38
+	}
+
+	8454.3.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin38 = {
+	name = Ru_u_rnet
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = lazy
+	trait = arbitrary
+	trait = honest
+
+	8391.1.4 = {
+		birth = yes
+	}
+
+	8455.1.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin39 = {
+	name = Nerniford
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin37
+	mother = line_norn_vudrin38
+
+	trait = humble
+	trait = stubborn
+	trait = content
+
+	8417.1.11 = {
+		birth = yes
+	}
+
+	8440.3.6 = {
+		add_spouse = line_norn_vudrin40
+	}
+
+	8485.11.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin40 = {
+	name = Den
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = gregarious
+	trait = greedy
+	trait = forgiving
+
+	8416.9.5 = {
+		birth = yes
+	}
+
+	8480.1.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin41 = {
+	name = Pru_u_drern
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin39
+	mother = line_norn_vudrin40
+
+	trait = humble
+	trait = lazy
+	trait = gregarious
+
+	8444.9.2 = {
+		birth = yes
+	}
+
+	8475.8.9 = {
+		add_spouse = line_norn_vudrin42
+	}
+
+	8512.4.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin42 = {
+	name = Serern
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = patient
+	trait = zealous
+	trait = ambitious
+
+	8443.5.14 = {
+		birth = yes
+	}
+
+	8504.3.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin43 = {
+	name = Tu_u_rvert
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin41
+	mother = line_norn_vudrin42
+
+	diplomacy = 3
+	martial = 0
+	stewardship = 2
+	intrigue = 1
+	learning = 2
+	prowess = 2
+
+	trait = chaste
+	trait = shy
+	trait = paranoid
+	trait = education_diplomacy_1
+
+	8476.1.14 = {
+		birth = yes
+	}
+
+	8511.6.25 = {
+		add_spouse = line_norn_vudrin44
+	}
+
+	8540.3.2 = {
+		death = { death_reason = death_punishment killer = lineohtarion8 }
+	}
+}
+
+line_norn_vudrin44 = {
+	name = A_A_za
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = craven
+	trait = diligent
+	trait = humble
+
+	8475.10.4 = {
+		birth = yes
+	}
+
+	8545.12.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin45 = {
+	name = Lon
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin43
+	mother = line_norn_vudrin44
+
+	trait = content
+	trait = arrogant
+	trait = arbitrary
+
+	8512.5.26 = {
+		birth = yes
+	}
+
+	8532.11.13 = {
+		add_spouse = line_norn_vudrin46
+	}
+
+	8540.2.24 = {
+		death = { death_reason = death_battle killer = line_norn_vudrin18 }
+	}
+}
+
+line_norn_vudrin46 = {
+	name = Ararnu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = honest
+	trait = vengeful
+	trait = shy
+
+	8514.3.3 = {
+		birth = yes
+	}
+
+	8597.2.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_norn_vudrin50 = {
+	name = Boyarn
+
+	dynasty = dynasty_norn_vudrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin43
+	mother = line_norn_vudrin44
+
+	trait = sadistic
+	trait = generous
+	trait = patient
+
+	8513.5.8 = {
+		birth = yes
+	}
+
+	8540.2.28 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+line_norn_vudrin51 = {
+	name = Kariz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin43
+	mother = line_norn_vudrin44
+
+	trait = temperate
+	trait = arbitrary
+	trait = honest
+
+	8514.4.7 = {
+		birth = yes
+	}
+
+	8537.7.19 = {
+		death = { death_reason = death_siege }
+	}
+}
+
+line_norn_vudrin52 = {
+	name = Erarnu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_norn_vudrin43
+	mother = line_norn_vudrin44
+
+	trait = cynical
+	trait = stubborn
+	trait = greedy
+
+	8515.8.6 = {
+		birth = yes
+	}
+
+	8580.3.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+
+
+### Clan Tonredin ###
+
+line_tonredin03 = {
+	name = Tonred
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = brave
+	trait = ambitious
+	trait = stubborn
+	trait = education_diplomacy_3
+
+	8244.4.4 = {
+		birth = yes
+	}
+
+	8265.3.13 = {
+		add_spouse = line_tonredin04
+	}
+
+	8284.4.14 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+line_tonredin04 = {
+	name = Lakda
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = impatient
+	trait = humble
+	trait = cynical
+
+	8249.3.23 = {
+		birth = yes
+	}
+
+	8339.6.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin01 = { # Long winter start date ruler
+	name = Batarn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin03
+	mother = line_tonredin04
+
+	trait = just
+	trait = gluttonous
+	trait = paranoid
+	trait = education_martial_3
+	trait = education_martial_prowess_2
+	trait = lifestyle_traveler
+
+	8265.7.9 = {
+		birth = yes
+	}
+
+	8286.3.13 = {
+		add_spouse = line_tonredin02
+		give_nickname = nick_the_just
+		effect = {
+			add_character_flag = had_nickname_event
+		}
+	}
+
+	8344.4.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin02 = {
+	name = Heledd
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = calm
+	trait = greedy
+	trait = forgiving
+
+	8269.10.22 = {
+		birth = yes
+	}
+
+	8359.5.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin1 = {
+	name = Tonred
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin01
+	mother = line_tonredin02
+
+	trait = education_stewardship_3
+	trait = shrewd
+
+	8280.6.2 = {
+		birth = yes
+	}
+
+	8296.6.2 = {
+		trait = just
+		trait = content
+		trait = diligent
+	}
+
+	8319.2.16 = {
+		add_spouse = line_tonredin2
+	}
+
+	8364.8.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin2 = {
+	name = Gu_u_rnet
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = callous
+	trait = generous
+	trait = craven
+
+	8302.11.12 = {
+		birth = yes
+	}
+
+	8379.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin3 = {
+	name = Madirn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin1
+	mother = line_tonredin2
+
+	trait = arrogant
+	trait = forgiving
+	trait = honest
+
+	8330.8.12 = {
+		birth = yes
+	}
+
+	8357.7.6 = {
+		add_spouse = line_tonredin4
+	}
+
+	8421.9.9 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+line_tonredin4 = {
+	name = Narn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = callous
+	trait = temperate
+	trait = generous
+
+	8340.2.2 = {
+		birth = yes
+	}
+
+	8424.4.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin5 = {
+	name = Oldernan
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin3
+	mother = line_tonredin4
+
+	trait = greedy
+	trait = craven
+	trait = forgiving
+
+	8380.7.16 = {
+		birth = yes
+	}
+
+	8408.9.2 = {
+		add_spouse = line_tonredin6
+	}
+
+	8448.9.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin6 = {
+	name = Blotu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = just
+	trait = content
+	trait = greedy
+
+	8382.2.3 = {
+		birth = yes
+	}
+
+	8453.12.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin7 = {
+	name = Gu_u_mga
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin5
+	mother = line_tonredin6
+
+	trait = lazy
+	trait = calm
+	trait = trusting
+
+	8410.8.20 = {
+		birth = yes
+	}
+
+	8431.8.22 = {
+		add_spouse = line_tonredin8
+	}
+
+	8479.5.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin8 = {
+	name = Delu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = gluttonous
+	trait = zealous
+	trait = sadistic
+
+	8409.7.27 = {
+		birth = yes
+	}
+
+	8476.8.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin9 = {
+	name = Frorn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin7
+	mother = line_tonredin8
+
+	trait = cynical
+	trait = compassionate
+	trait = shy
+
+	8435.5.8 = {
+		birth = yes
+	}
+
+	8469.7.1 = {
+		add_spouse = line_tonredin10
+	}
+
+	8517.11.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin10 = {
+	name = Brirna
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = generous
+	trait = trusting
+	trait = impatient
+
+	8433.7.18 = {
+		birth = yes
+	}
+
+	8511.2.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin11 = {
+	name = Len
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin9
+	mother = line_tonredin10
+
+	trait = arbitrary
+	trait = cynical
+	trait = paranoid
+
+	8470.12.11 = {
+		birth = yes
+	}
+
+	8490.8.21 = {
+		add_spouse = line_tonredin12
+	}
+
+	8529.3.15 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+line_tonredin12 = {
+	name = Iza
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = gregarious
+	trait = impatient
+	trait = deceitful
+
+	8471.4.10 = {
+		birth = yes
+	}
+
+	8546.10.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin13 = {
+	name = A_A_lru_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin11
+	mother = line_tonredin12
+
+	trait = gregarious
+	trait = cynical
+	trait = vengeful
+
+	8492.3.9 = {
+		birth = yes
+	}
+
+	8553.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin14 = {
+	name = Derve
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin11
+	mother = line_tonredin12
+
+	trait = sadistic
+	trait = greedy
+	trait = gluttonous
+
+	8493.10.10 = {
+		birth = yes
+	}
+
+	8523.8.3 = {
+		add_spouse = line_tonredin15
+	}
+
+	8559.2.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin15 = {
+	name = Nokfan
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = humble
+	trait = zealous
+	trait = trusting
+
+	8491.4.15 = {
+		birth = yes
+	}
+
+	8557.3.7 = {
+		death = { death_reason = death_ill }
+	}
+}
+
+line_tonredin16 = {
+	name = Ate_e_n
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin14
+	mother = line_tonredin15
+
+	8525.7.5 = {
+		birth = yes
+	}
+
+	8588.5.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin17 = {
+	name = Batarn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin14
+	mother = line_tonredin15
+
+	8527.6.6 = {
+		birth = yes
+	}
+
+	8572.1.25 = {
+		death = { death_reason = death_dungeon }
+	}
+}
+
+line_tonredin18 = {
+	name = Tru_u_z
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin14
+	mother = line_tonredin15
+
+	8528.3.26 = {
+		birth = yes
+	}
+
+	8592.3.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin19 = {
+	name = Du_u_k
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin9
+	mother = line_tonredin10
+
+	trait = ambitious
+	trait = chaste
+	trait = arrogant
+
+	8471.8.3 = {
+		birth = yes
+	}
+
+	8504.3.18 = {
+		add_spouse = line_tonredin20
+	}
+
+	8555.2.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin20 = {
+	name = Han
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = wrathful
+	trait = ambitious
+	trait = just
+
+	8471.8.22 = {
+		birth = yes
+	}
+
+	8543.3.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin21 = {
+	name = Kari
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin19
+	mother = line_tonredin20
+
+	trait = paranoid
+	trait = fickle
+	trait = sadistic
+
+	8504.12.13 = {
+		birth = yes
+	}
+
+	8570.3.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin22 = {
+	name = Telirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin19
+	mother = line_tonredin20
+
+	trait = trusting
+	trait = arrogant
+	trait = forgiving
+
+	8505.7.15 = {
+		birth = yes
+	}
+
+	8587.6.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin23 = {
+	name = Aldrin
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin19
+	mother = line_tonredin20
+
+	trait = humble
+	trait = calm
+	trait = paranoid
+
+	8506.2.20 = {
+		birth = yes
+	}
+
+	8578.1.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin24 = {
+	name = Brernu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin19
+	mother = line_tonredin20
+
+	trait = greedy
+	trait = paranoid
+	trait = craven
+
+	8507.4.15 = {
+		birth = yes
+	}
+
+	8581.10.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin25 = {
+	name = Brarnen
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin9
+	mother = line_tonredin10
+
+	trait = gluttonous
+	trait = craven
+	trait = chaste
+
+	8472.12.20 = {
+		birth = yes
+	}
+
+	8499.5.24 = {
+		add_spouse = line_tonredin26
+	}
+
+	8528.12.25 = {
+		death = { death_reason = death_accident }
+	}
+}
+
+line_tonredin26 = {
+	name = Rozirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = paranoid
+	trait = ambitious
+	trait = shy
+
+	8469.7.18 = {
+		birth = yes
+	}
+
+	8541.2.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# tonredin secondary line
+
+line_tonredin27 = {
+	name = Tu_u_du_u_
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin5
+	mother = line_tonredin6
+
+	trait = paranoid
+	trait = fickle
+	trait = ambitious
+
+	8414.2.10 = {
+		birth = yes
+	}
+
+	8445.3.27 = {
+		add_spouse = line_tonredin28
+	}
+
+	8479.2.23 = {
+		death = { death_reason = death_strangled_with_own_intestines }
+	}
+}
+
+line_tonredin28 = {
+	name = Moru_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = lazy
+	trait = callous
+	trait = content
+
+	8428.1.2 = {
+		birth = yes
+	}
+
+	8507.4.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin29 = {
+	name = Kadfha
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin27
+	mother = line_tonredin28
+
+	trait = craven
+	trait = shy
+	trait = wrathful
+
+	8468.9.1 = {
+		birth = yes
+	}
+
+	8488.12.15 = {
+		add_spouse = line_tonredin30
+	}
+
+	8528.2.21 = {
+		death = { death_reason = death_duel }
+	}
+}
+
+line_tonredin30 = {
+	name = Kolu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = craven
+	trait = callous
+	trait = humble
+
+	8465.4.10 = {
+		birth = yes
+	}
+
+	8540.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin31 = {
+	name = Gere
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin29
+	mother = line_tonredin30
+
+	trait = temperate
+	trait = vengeful
+	trait = deceitful
+
+	8502.6.6 = {
+		birth = yes
+	}
+
+	8519.6.9 = {
+		add_spouse = line_tonredin32
+	}
+
+	8568.5.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin32 = {
+	name = Dera
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = ambitious
+	trait = humble
+	trait = paranoid
+
+	8499.3.12 = {
+		birth = yes
+	}
+
+	8572.6.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin33 = {
+	name = Ermorn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin31
+	mother = line_tonredin32
+
+	8523.11.5 = {
+		birth = yes
+	}
+
+	8606.5.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_tonredin34 = {
+	name = Eri_i_rbarn
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin31
+	mother = line_tonredin32
+
+	8527.11.21 = {
+		birth = yes
+	}
+
+	8559.6.17 = {
+		death = { death_reason = death_pneumonic }
+	}
+}
+
+line_tonredin35 = {
+	name = Garnok
+
+	dynasty = dynasty_tonredin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_tonredin31
+	mother = line_tonredin32
+
+	8528.6.28 = {
+		birth = yes
+	}
+
+	8588.2.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Argedrin
+
+line_argedrin03 = {
+	name = A_A_lru_u_rn
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = calm
+	trait = just
+	trait = compassionate
+	trait = wheezing
+	trait = education_diplomacy_3
+
+	diplomacy = 9
+	martial = 3
+	stewardship = 8
+	intrigue = 4
+	learning = 11
+	prowess = 2
+
+	8233.3.13 = {
+		birth = yes
+	}
+
+	8262.3.3 = {
+		add_spouse = line_argedrin04
+	}
+
+	8283.3.13 = {
+		death = { death_reason = death_wheezing }
+	}
+}
+
+line_argedrin04 = {
+	name = Erra
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = calm
+	trait = shy
+	trait = eccentric
+	trait = education_stewardship_3
+	trait = beauty_good_2
+
+	diplomacy = 3
+	martial = 2
+	stewardship = 7
+	intrigue = 5
+	learning = 9
+	prowess = 1
+
+	8240.7.17 = {
+		birth = yes
+	}
+
+	8311.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin01 = {
+	name = Mara
+	female = yes
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin03
+	mother = line_argedrin04
+
+	trait = calm
+	trait = brave
+	trait = compassionate
+	trait = education_stewardship_3
+	trait = beauty_good_2
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 9
+	intrigue = 7
+	learning = 6
+	prowess = 3
+
+	8265.2.14 = {
+		birth = yes
+	}
+
+	8284.11.4 = {
+		add_matrilineal_spouse = line_argedrin02
+	}
+
+	8345.4.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin02 = {
+	name = Aldrin
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = stubborn
+	trait = brave
+	trait = content
+	trait = education_martial_2
+	trait = lifestyle_mariner
+
+	diplomacy = 4
+	martial = 9
+	stewardship = 7
+	intrigue = 8
+	learning = 3
+	prowess = 8
+
+	8263.3.13 = {
+		birth = yes
+	}
+
+	8333.3.13 = {
+		death = { death_reason = death_walked_the_plank }
+	}
+}
+
+line_argedrin1 = {
+	name = Ermorn
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin02
+	mother = line_argedrin01
+
+	trait = education_diplomacy_2
+	trait = beauty_good_2
+
+	8284.12.24 = {
+		birth = yes
+	}
+
+	8300.12.24 = {
+		trait = content
+		trait = generous
+		trait = compassionate
+		trait = family_first
+	}
+
+	8305.11.4 = {
+		add_spouse = line_argedrin2
+	}
+
+	8355.9.7 = {
+		death = { death_reason = death_fight }
+	}
+}
+
+line_argedrin2 = {
+	name = Ermerna
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = craven
+	trait = trusting
+	trait = gregarious
+
+	8288.8.5 = {
+		birth = yes
+	}
+
+	8367.11.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin3 = {
+	name = Brirni_i_rd
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin1
+	mother = line_argedrin2
+
+	trait = lustful
+	trait = impatient
+	trait = ambitious
+	trait = beauty_good_1
+
+	8310.4.5 = {
+		birth = yes
+	}
+
+	8343.10.20 = {
+		add_spouse = line_argedrin4
+	}
+
+	8373.7.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin4 = {
+	name = Nivild
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = generous
+	trait = impatient
+	trait = chaste
+
+	8311.2.9 = {
+		birth = yes
+	}
+
+	8381.7.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin5 = {
+	name = Vergo
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin3
+	mother = line_argedrin4
+
+	trait = humble
+	trait = temperate
+	trait = fickle
+
+	8343.10.27 = {
+		birth = yes
+	}
+
+	8360.6.21 = {
+		add_spouse = line_argedrin6
+	}
+
+	8412.6.20 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin6 = {
+	name = Ru_u_rnet
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = shy
+	trait = patient
+	trait = forgiving
+
+	8343.8.27 = {
+		birth = yes
+	}
+
+	8419.3.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin7 = {
+	name = Garnok
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin5
+	mother = line_argedrin6
+
+	trait = forgiving
+	trait = trusting
+	trait = lustful
+	trait = beauty_good_2
+
+	8367.10.5 = {
+		birth = yes
+	}
+
+	8388.5.21 = {
+		add_spouse = line_argedrin8
+	}
+
+	8442.3.14 = {
+		death = { death_reason = death_gout_ridden }
+	}
+}
+
+line_argedrin8 = {
+	name = Ma_a_rbrak
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = paranoid
+	trait = fickle
+	trait = generous
+
+	8370.4.1 = {
+		birth = yes
+	}
+
+	8425.11.22 = {
+		death = { death_reason = death_pneumonic }
+	}
+}
+
+line_argedrin9 = {
+	name = Brirni_i_rd
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin7
+	mother = line_argedrin8
+
+	trait = sadistic
+	trait = wrathful
+	trait = gluttonous
+	trait = beauty_good_1
+
+	8390.4.24 = {
+		birth = yes
+	}
+
+	8418.8.8 = {
+		add_spouse = line_argedrin10
+	}
+
+	8456.9.21 = {
+		death = { death_reason = death_maimed }
+	}
+}
+
+line_argedrin10 = {
+	name = Eru_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = sadistic
+	trait = patient
+	trait = content
+
+	8387.7.4 = {
+		birth = yes
+	}
+
+	8470.6.5 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin11 = {
+	name = Lakda
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin9
+	mother = line_argedrin10
+
+	trait = patient
+	trait = zealous
+	trait = chaste
+
+	8421.4.1 = {
+		birth = yes
+	}
+
+	8483.2.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin12 = {
+	name = Freya
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin9
+	mother = line_argedrin10
+
+	trait = craven
+	trait = stubborn
+	trait = cynical
+	trait = beauty_good_1
+
+	8424.5.3 = {
+		birth = yes
+	}
+
+	8455.7.3 = {
+		add_spouse = line_argedrin13
+	}
+
+	8501.11.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin13 = {
+	name = Neriz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = paranoid
+	trait = wrathful
+	trait = ambitious
+
+	8426.4.22 = {
+		birth = yes
+	}
+
+	8509.9.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin14 = {
+	name = A_A_rvern
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin12
+	mother = line_argedrin13
+
+	trait = calm
+	trait = arrogant
+	trait = gregarious
+	trait = beauty_good_2
+
+	8458.8.8 = {
+		birth = yes
+	}
+
+	8521.11.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin15 = {
+	name = Ermakoyo_o_z
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin12
+	mother = line_argedrin13
+
+	trait = arrogant
+	trait = diligent
+	trait = fickle
+
+	8461.6.20 = {
+		birth = yes
+	}
+
+	8487.8.14 = {
+		add_spouse = line_argedrin16
+	}
+
+	8515.11.20 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+line_argedrin16 = {
+	name = Deriz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = impatient
+	trait = generous
+	trait = gregarious
+
+	8462.2.26 = {
+		birth = yes
+	}
+
+	8529.8.11 = {
+		death = { death_reason = death_treatment }
+	}
+}
+
+line_argedrin17 = {
+	name = Gu_u_rnet
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin15
+	mother = line_argedrin16
+
+	trait = generous
+	trait = patient
+	trait = vengeful
+	trait = beauty_good_1
+
+	8489.10.16 = {
+		birth = yes
+	}
+
+	8552.9.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin18 = {
+	name = Brernu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin15
+	mother = line_argedrin16
+
+	trait = ambitious
+	trait = calm
+	trait = gluttonous
+
+	8490.1.4 = {
+		birth = yes
+	}
+
+	8560.9.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin19 = {
+	name = Su_u_ntra
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin15
+	mother = line_argedrin16
+
+	trait = generous
+	trait = sadistic
+	trait = patient
+
+	8491.12.24 = {
+		birth = yes
+	}
+
+	8507.2.1 = {
+		add_spouse = line_argedrin20
+	}
+
+	8568.12.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin20 = {
+	name = Ga_a_no
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = stubborn
+	trait = lustful
+	trait = cynical
+
+	8490.11.2 = {
+		birth = yes
+	}
+
+	8553.2.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin21 = {
+	name = Erra
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin19
+	mother = line_argedrin20
+
+	trait = beauty_good_1
+
+	8525.10.6 = {
+		birth = yes
+	}
+
+	8588.4.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin22 = {
+	name = Elu_u_rnen
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin15
+	mother = line_argedrin16
+
+	trait = forgiving
+	trait = fickle
+	trait = ambitious
+
+	8494.1.11 = {
+		birth = yes
+	}
+
+	8561.11.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin23 = {
+	name = Ermorn
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin12
+	mother = line_argedrin13
+
+	trait = wrathful
+	trait = cynical
+	trait = arrogant
+
+	8463.6.10 = {
+		birth = yes
+	}
+
+	8489.3.7 = {
+		add_spouse = line_argedrin24
+	}
+
+	8526.11.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin24 = {
+	name = Ma_a_r
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = stubborn
+	trait = honest
+	trait = trusting
+
+	8461.2.14 = {
+		birth = yes
+	}
+
+	8534.6.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin25 = {
+	name = Razora
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin23
+	mother = line_argedrin24
+
+	trait = greedy
+	trait = deceitful
+	trait = calm
+	trait = beauty_good_1
+
+	8492.11.1 = {
+		birth = yes
+	}
+
+	8566.7.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin26 = {
+	name = Virnataz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin23
+	mother = line_argedrin24
+
+	trait = sadistic
+	trait = brave
+	trait = just
+	trait = beauty_good_1
+
+	8493.6.22 = {
+		birth = yes
+	}
+
+	8554.10.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin27 = {
+	name = Belarn
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin23
+	mother = line_argedrin24
+
+	trait = shy
+	trait = cynical
+	trait = lustful
+
+	8495.12.26 = {
+		birth = yes
+	}
+
+	8521.9.26 = {
+		add_spouse = line_argedrin28
+	}
+
+	8562.1.25 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+line_argedrin28 = {
+	name = Rozirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = ambitious
+	trait = craven
+	trait = cynical
+
+	8492.5.13 = {
+		birth = yes
+	}
+
+	8553.11.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin29 = {
+	name = Deriz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin27
+	mother = line_argedrin28
+	trait = beauty_good_1
+
+	8523.3.1 = {
+		birth = yes
+	}
+
+	8591.11.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin30 = {
+	name = Gu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin27
+	mother = line_argedrin28
+
+	8524.4.3 = {
+		birth = yes
+	}
+
+	8582.8.14 = {
+		death = { death_reason = death_treatment }
+	}
+}
+
+line_argedrin31 = {
+	name = Gu_u_ra
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin27
+	mother = line_argedrin28
+
+	8525.12.12 = {
+		birth = yes
+	}
+
+	8604.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin32 = {
+	name = A_A_verg
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin27
+	mother = line_argedrin28
+
+	trait = beauty_good_1
+
+	8527.5.27 = {
+		birth = yes
+	}
+
+	8600.12.8 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+line_argedrin33 = {
+	name = Drant
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin23
+	mother = line_argedrin24
+
+	trait = forgiving
+	trait = zealous
+	trait = generous
+
+	8496.9.16 = {
+		birth = yes
+	}
+
+	8518.3.27 = {
+		add_spouse = line_argedrin34
+	}
+
+	8573.1.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin34 = {
+	name = Nevirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = callous
+	trait = lazy
+	trait = brave
+
+	8497.10.15 = {
+		birth = yes
+	}
+
+	8581.11.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+# argedrin secondary line
+
+line_argedrin35 = {
+	name = Pru_u_drern
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+	father = line_argedrin7
+	mother = line_argedrin8
+
+	trait = trusting
+	trait = forgiving
+	trait = lustful
+	trait = education_learning_3
+	trait = lifestyle_mystic
+	trait = possessed_genetic
+	trait = beauty_good_1
+
+	8393.11.19 = {
+		birth = yes
+	}
+
+	8426.10.21 = {
+		add_spouse = line_argedrin36
+	}
+
+	8445.12.17 = {
+		death = { death_reason = death_pneumonic }
+	}
+}
+
+line_argedrin36 = {
+	name = Brirna
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = cynical
+	trait = trusting
+	trait = ambitious
+
+	8409.5.18 = {
+		birth = yes
+	}
+
+	8471.9.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin37 = {
+	name = Gu_u_retri
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin35
+	mother = line_argedrin36
+
+	trait = chaste
+	trait = calm
+	trait = diligent
+	trait = possessed_genetic
+
+	8437.1.1 = {
+		birth = yes
+	}
+
+	8455.1.23 = {
+		add_spouse = line_argedrin38
+	}
+
+	8521.5.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin38 = {
+	name = Rozirn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = shy
+	trait = fickle
+	trait = arrogant
+
+	8433.6.20 = {
+		birth = yes
+	}
+
+	8491.5.23 = {
+		death = { death_reason = death_cancer }
+	}
+}
+
+line_argedrin39 = {
+	name = A_A_ni
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin37
+	mother = line_argedrin38
+
+	trait = calm
+	trait = honest
+	trait = humble
+	trait = beauty_good_1
+
+	8455.10.17 = {
+		birth = yes
+	}
+
+	8487.4.20 = {
+		add_spouse = line_argedrin40
+	}
+
+	8523.2.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin40 = {
+	name = Gu_u_rn
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = diligent
+	trait = sadistic
+	trait = stubborn
+
+	8454.12.18 = {
+		birth = yes
+	}
+
+	8537.12.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin41 = {
+	name = Senbra
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin39
+	mother = line_argedrin40
+
+	trait = greedy
+	trait = temperate
+	trait = chaste
+	trait = possessed_genetic
+
+	8494.9.16 = {
+		birth = yes
+	}
+
+	8526.4.10 = {
+		add_spouse = line_argedrin42
+	}
+
+	8559.1.4 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin42 = {
+	name = Lakda
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	trait = calm
+	trait = ambitious
+	trait = craven
+
+	8493.1.9 = {
+		birth = yes
+	}
+
+	8556.5.27 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin43 = {
+	name = Virnataz
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin41
+	mother = line_argedrin42
+
+	trait = beauty_good_1
+
+	8529.6.11 = {
+		birth = yes
+	}
+
+	8597.5.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+line_argedrin44 = {
+	name = Aru_u_nd
+
+	dynasty = dynasty_argedrin
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = line_argedrin41
+	mother = line_argedrin42
+
+	trait = possessed_genetic
+	trait = beauty_good_1
+
+	8531.7.26 = {
+		birth = yes
+	}
+
+	8597.7.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Cadvan ~ Parth-i-Cermetar // Angmar start date ###
+
+linecadvan1 = {
+	name = Alharn
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = fickle
+	trait = gluttonous
+
+	diplomacy = 20
+	martial = 13
+	stewardship = 23
+	intrigue = 13
+	learning = 17
+	prowess = 20
+
+	trait = education_stewardship_4
+
+	6750.10.15 = {
+		birth = yes
+	}
+
+	6782.6.10 = {
+		add_spouse = linecadvan2
+	}
+
+	6820.2.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan2 = {
+	name = _Eril
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = bisexual
+
+	trait = zealous
+	trait = craven
+	trait = callous
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 7
+	intrigue = 3
+	learning = 6
+	prowess = 6
+
+	trait = education_stewardship_2
+
+	6765.1.4 = {
+		birth = yes
+	}
+
+	6860.1.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan3 = {
+	name = _Amlodd
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linecadvan1
+	mother = linecadvan2
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = paranoid
+	trait = humble
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 7
+	intrigue = 10
+	learning = 5
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	6789.11.9 = {
+		birth = yes
+	}
+
+	6817.8.6 = {
+		add_spouse = linecadvan4
+	}
+
+	6880.11.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan4 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = wrathful
+	trait = gluttonous
+
+	diplomacy = 5
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 9
+
+	trait = education_diplomacy_4
+
+	6800.10.10 = {
+		birth = yes
+	}
+
+	6888.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan5 = { # Angmar start date ruler
+	name = Telirn
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linecadvan3
+	mother = linecadvan4
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = just
+	trait = generous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 7
+	intrigue = 4
+	learning = 4
+	prowess = 6
+
+	trait = education_diplomacy_1
+
+	6842.10.2 = {
+		birth = yes
+	}
+
+	6854.1.7 = {
+		add_spouse = linecadvan6
+	}
+
+	6899.5.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan6 = {
+	name = Guinedd
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = vengeful
+	trait = fickle
+
+	diplomacy = 9
+	martial = 7
+	stewardship = 7
+	intrigue = 6
+	learning = 3
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	6837.12.23 = {
+		birth = yes
+	}
+
+	6937.12.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan7 = {
+	name = Baiddan
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linecadvan5
+	mother = linecadvan6
+
+	sexuality = heterosexual
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 5
+	learning = 6
+	prowess = 5
+
+	trait = education_diplomacy_1
+
+	6879.7.18 = {
+		birth = yes
+	}
+
+	6895.7.18 = {
+		trait = deceitful
+		trait = compassionate
+		trait = greedy
+	}
+
+	6898.2.7 = {
+		add_spouse = linecadvan8
+	}
+
+	6942.4.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan8 = {
+	name = _Ifsa
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 7
+	intrigue = 6
+	learning = 4
+	prowess = 9
+
+	trait = education_stewardship_3
+
+	6881.11.1 = {
+		birth = yes
+	}
+
+	6897.11.1 = {
+		trait = vengeful
+		trait = shy
+		trait = lustful
+	}
+
+	6946.3.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan9 = {
+	name = Gidorn
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linecadvan7
+	mother = linecadvan8
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = gregarious
+	trait = humble
+
+	diplomacy = 2
+	martial = 4
+	stewardship = 3
+	intrigue = 4
+	learning = 5
+	prowess = 4
+
+	trait = education_learning_1
+
+	6915.4.6 = {
+		birth = yes
+	}
+
+	6942.9.8 = {
+		add_spouse = linecadvan10
+	}
+
+	7003.10.15 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan10 = {
+	name = Roslin
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = calm
+	trait = content
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 5
+	intrigue = 4
+	learning = 7
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	6925.4.14 = {
+		birth = yes
+	}
+
+	6991.3.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan11 = {
+	name = Toranen
+
+	dynasty = dynasty_cadvan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linecadvan9
+	mother = linecadvan10
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = ambitious
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 9
+	intrigue = 3
+	learning = 6
+	prowess = 5
+
+	trait = education_stewardship_4
+
+	6958.9.3 = {
+		birth = yes
+	}
+
+	6988.5.4 = {
+		add_spouse = linecadvan12
+	}
+
+	7036.12.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linecadvan12 = {
+	name = Cadrin
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = diligent
+	trait = wrathful
+	trait = craven
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 6
+	prowess = 5
+
+	trait = education_martial_2
+
+	6971.7.18 = {
+		birth = yes
+	}
+
+	7036.3.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Govan ~ Annúlefnui // Angmar start date ###
+
+linegovan1 = {
+	name = Ermorn
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = humble
+	trait = temperate
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 3
+	intrigue = 7
+	learning = 6
+	prowess = 10
+
+	trait = education_intrigue_2
+
+	6711.5.2 = {
+		birth = yes
+	}
+
+	6733.5.20 = {
+		add_spouse = linegovan2
+	}
+
+	6743.2.9 = {
+		death = { death_reason = death_wounds }
+	}
+}
+
+linegovan2 = {
+	name = Gaelad
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = gregarious
+	trait = ambitious
+
+	diplomacy = 11
+	martial = 4
+	stewardship = 2
+	intrigue = 5
+	learning = 6
+	prowess = 9
+
+	trait = education_diplomacy_3
+
+	6716.11.5 = {
+		birth = yes
+	}
+
+	6787.3.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan3 = {
+	name = Pru_u_drern
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan1
+	mother = linegovan2
+
+	sexuality = heterosexual
+
+	trait = arbitrary
+	trait = impatient
+	trait = sadistic
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 7
+	intrigue = 4
+	learning = 6
+	prowess = 6
+
+	trait = education_stewardship_4
+
+	6741.8.20 = {
+		birth = yes
+	}
+
+	6768.10.10 = {
+		add_spouse = linegovan4
+	}
+
+	6819.11.23 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan4 = {
+	name = Ronah
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = ambitious
+	trait = arrogant
+	trait = shy
+
+	diplomacy = 7
+	martial = 8
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 4
+
+	trait = education_martial_3
+
+	6751.9.26 = {
+		birth = yes
+	}
+
+	6811.10.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan5 = {
+	name = _Asdan
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan3
+	mother = linegovan4
+
+	sexuality = heterosexual
+
+	trait = zealous
+	trait = gregarious
+	trait = content
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 8
+	intrigue = 4
+	learning = 8
+	prowess = 4
+
+	trait = education_stewardship_4
+
+	6785.11.10 = {
+		birth = yes
+	}
+
+	6805.12.19 = {
+		add_spouse = linegovan6
+	}
+
+	6859.3.24 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan6 = {
+	name = Guira
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = chaste
+	trait = content
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 6
+	intrigue = 6
+	learning = 4
+	prowess = 6
+
+	trait = education_martial_3
+
+	6788.6.17 = {
+		birth = yes
+	}
+
+	6855.10.22 = {
+		death = { death_reason = death_leper }
+	}
+}
+
+linegovan7 = {
+	name = Pafrand
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan5
+	mother = linegovan6
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = wrathful
+	trait = just
+
+	diplomacy = 2
+	martial = 6
+	stewardship = 6
+	intrigue = 5
+	learning = 10
+	prowess = 8
+
+	trait = education_learning_3
+
+	6816.3.11 = {
+		birth = yes
+	}
+
+	6847.11.7 = {
+		add_spouse = linegovan8
+	}
+
+	6881.3.25 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan8 = {
+	name = Senbra
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = greedy
+	trait = callous
+
+	diplomacy = 4
+	martial = 7
+	stewardship = 5
+	intrigue = 4
+	learning = 4
+	prowess = 3
+
+	trait = education_martial_3
+
+	6830.3.14 = {
+		birth = yes
+	}
+
+	6922.4.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan9 = {
+	name = A_A_verg
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan7
+	mother = linegovan8
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = ambitious
+	trait = vengeful
+
+	diplomacy = 5
+	martial = 6
+	stewardship = 4
+	intrigue = 6
+	learning = 10
+	prowess = 6
+
+	trait = education_learning_4
+
+	6852.5.9 = {
+		birth = yes
+	}
+
+	6880.8.7 = {
+		add_spouse = linegovan10
+	}
+
+	6926.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan10 = {
+	name = Brina
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = calm
+	trait = temperate
+	trait = patient
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 5
+	intrigue = 5
+	learning = 8
+	prowess = 3
+
+	trait = education_learning_3
+
+	6863.9.25 = {
+		birth = yes
+	}
+
+	6949.3.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan11 = {
+	name = Delu_u_rn
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan9
+	mother = linegovan10
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = trusting
+	trait = arbitrary
+
+	diplomacy = 8
+	martial = 6
+	stewardship = 4
+	intrigue = 9
+	learning = 8
+	prowess = 7
+
+	trait = education_intrigue_3
+
+	6882.6.21 = {
+		birth = yes
+	}
+
+	6903.11.6 = {
+		add_spouse = linegovan12
+	}
+
+	6949.7.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan12 = {
+	name = Mara
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = generous
+	trait = wrathful
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 8
+	intrigue = 6
+	learning = 4
+	prowess = 8
+
+	trait = education_stewardship_2
+
+	6886.6.4 = {
+		birth = yes
+	}
+
+	6959.10.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegovan13 = {
+	name = Ru_u_rnet
+	female = yes
+
+	dynasty = dynasty_govan
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linegovan9
+	mother = linegovan10
+
+	sexuality = heterosexual
+
+	trait = greedy
+	trait = diligent
+	trait = zealous
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 5
+	intrigue = 8
+	learning = 6
+	prowess = 9
+
+	trait = education_intrigue_3
+
+	6886.12.2 = {
+		birth = yes
+	}
+
+	6986.2.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Rhodri ~ Tawartelch // Angmar start date ##
+
+linerhodri1 = {
+	name = _Asdan
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = content
+	trait = forgiving
+
+	diplomacy = 26
+	martial = 24
+	stewardship = 20
+	intrigue = 23
+	learning = 18
+	prowess = 18
+
+	trait = education_diplomacy_4
+
+	6731.7.18 = {
+		birth = yes
+	}
+
+	6762.12.19 = {
+		add_spouse = linerhodri2
+	}
+
+	6804.3.28 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri2 = {
+	name = Calan
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = stubborn
+	trait = patient
+
+	diplomacy = 5
+	martial = 8
+	stewardship = 4
+	intrigue = 6
+	learning = 9
+	prowess = 5
+
+	trait = education_learning_4
+
+	6745.6.18 = {
+		birth = yes
+	}
+
+	6808.12.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri3 = {
+	name = Balafrard
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri1
+	mother = linerhodri2
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = cynical
+	trait = diligent
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 7
+	intrigue = 5
+	learning = 5
+	prowess = 5
+
+	trait = education_stewardship_3
+
+	6775.2.22 = {
+		birth = yes
+	}
+
+	6800.8.4 = {
+		add_spouse = linerhodri4
+	}
+
+	6854.12.26 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri4 = {
+	name = Nifrild
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = calm
+	trait = cynical
+	trait = just
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 9
+	intrigue = 8
+	learning = 6
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	6783.8.24 = {
+		birth = yes
+	}
+
+	6869.8.21 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri5 = {
+	name = Toranen
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri3
+	mother = linerhodri4
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = generous
+	trait = lustful
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 7
+	intrigue = 6
+	learning = 4
+	prowess = 11
+
+	trait = education_stewardship_3
+
+	6811.1.9 = {
+		birth = yes
+	}
+
+	6833.7.5 = {
+		add_spouse = linerhodri6
+	}
+
+	6881.4.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri6 = {
+	name = _Aelsa
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = cynical
+	trait = trusting
+
+	diplomacy = 4
+	martial = 4
+	stewardship = 2
+	intrigue = 4
+	learning = 5
+	prowess = 4
+
+	trait = education_learning_4
+
+	6816.6.8 = {
+		birth = yes
+	}
+
+	6886.8.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri7 = {
+	name = Nefrid
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri5
+	mother = linerhodri6
+
+	sexuality = heterosexual
+
+	trait = lustful
+	trait = lazy
+	trait = brave
+
+	diplomacy = 8
+	martial = 8
+	stewardship = 5
+	intrigue = 6
+	learning = 6
+	prowess = 8
+
+	trait = education_diplomacy_3
+
+	6845.9.20 = {
+		birth = yes
+	}
+
+	6868.10.28 = {
+		add_spouse = linerhodri8
+	}
+
+	6913.7.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri8 = {
+	name = _Eril
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = forgiving
+	trait = honest
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 4
+	prowess = 10
+
+	trait = education_diplomacy_4
+
+	6851.12.16 = {
+		birth = yes
+	}
+
+	6947.1.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri9 = {
+	name = Frorn
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri7
+	mother = linerhodri8
+
+	sexuality = heterosexual
+
+	diplomacy = 7
+	martial = 2
+	stewardship = 5
+	intrigue = 7
+	learning = 4
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	trait = charming
+
+	disallow_random_traits = yes
+
+	6873.11.12 = {
+		birth = yes
+	}
+
+	6889.11.12 = {
+		trait = trusting
+		trait = sadistic
+		trait = lazy
+	}
+
+	6902.9.3 = {
+		add_spouse = linerhodri10
+	}
+
+	6936.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri10 = {
+	name = Shona
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = fickle
+	trait = trusting
+	trait = vengeful
+
+	diplomacy = 6
+	martial = 8
+	stewardship = 6
+	intrigue = 7
+	learning = 7
+	prowess = 6
+
+	trait = education_martial_4
+
+	6885.10.25 = {
+		birth = yes
+	}
+
+	6970.12.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri11 = {
+	name = Halfrad
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri9
+	mother = linerhodri10
+
+	sexuality = heterosexual
+
+	trait = humble
+	trait = temperate
+	trait = greedy
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 8
+	intrigue = 5
+	learning = 5
+	prowess = 2
+
+	trait = education_stewardship_2
+
+	6910.12.10 = {
+		birth = yes
+	}
+
+	6911.1.10 = {
+		give_nickname = nick_the_fearless
+		effect = {
+			add_character_flag = {
+				flag = had_nickname_event
+			}
+		}
+	}
+
+	6933.1.17 = {
+		add_spouse = linerhodri12
+	}
+
+	6973.9.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri12 = {
+	name = Shona
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = arrogant
+	trait = lazy
+	trait = shy
+
+	diplomacy = 8
+	martial = 8
+	stewardship = 3
+	intrigue = 6
+	learning = 6
+	prowess = 3
+
+	trait = education_diplomacy_3
+
+	6916.8.27 = {
+		birth = yes
+	}
+
+	7013.12.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri13 = {
+	name = Nefrid
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri9
+	mother = linerhodri10
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = humble
+	trait = honest
+
+	diplomacy = 3
+	martial = 4
+	stewardship = 5
+	intrigue = 2
+	learning = 4
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	6919.12.3 = {
+		birth = yes
+	}
+
+	6946.12.13 = {
+		add_spouse = linerhodri14
+	}
+
+	7014.10.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri14 = {
+	name = _Aelsa
+	female = yes
+
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = calm
+	trait = fickle
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 6
+	intrigue = 5
+	learning = 9
+	prowess = 7
+
+	trait = education_learning_3
+
+	6929.10.20 = {
+		birth = yes
+	}
+
+	6994.11.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri15 = {
+	name = _Efra
+	female = yes
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri7
+	mother = linerhodri8
+
+	sexuality = heterosexual
+
+	trait = charming
+
+	diplomacy = 9
+	martial = 5
+	stewardship = 7
+	intrigue = 8
+	learning = 2
+	prowess = 8
+
+	trait = education_diplomacy_3
+
+	6879.3.27 = {
+		birth = yes
+	}
+
+	6895.3.27 = {
+		trait = calm
+		trait = diligent
+		trait = temperate
+	}
+
+	6941.3.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linerhodri16 = {
+	name = _Alis
+	female = yes
+
+	dynasty = dynasty_rhodri
+	religion = faith_daen_gaoth
+	culture = andrastrim
+
+	father = linerhodri7
+	mother = linerhodri8
+
+	sexuality = heterosexual
+
+	trait = callous
+	trait = just
+	trait = brave
+
+	diplomacy = 7
+	martial = 10
+	stewardship = 1
+	intrigue = 9
+	learning = 3
+	prowess = 5
+
+	trait = education_martial_3
+
+	6884.12.26 = {
+		birth = yes
+	}
+
+	6980.3.14 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Daeran ~ Adarubar // Angmar Start Date
+
+linedaeran1 = {
+	name = Ori_i_ben
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = deceitful
+	trait = stubborn
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 6
+	intrigue = 5
+	learning = 3
+	prowess = 6
+
+	trait = education_martial_3
+
+	6720.6.1 = {
+		birth = yes
+	}
+
+	6739.2.14 = {
+		add_spouse = linedaeran2
+	}
+
+	6805.10.9 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran2 = {
+	name = Mara
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = trusting
+	trait = generous
+	trait = gluttonous
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 7
+	intrigue = 4
+	learning = 7
+	prowess = 3
+
+	trait = education_diplomacy_2
+
+	6722.3.19 = {
+		birth = yes
+	}
+
+	6813.2.22 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran3 = {
+	name = Galaur
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linedaeran1
+	mother = linedaeran2
+
+	sexuality = heterosexual
+
+	trait = content
+	trait = diligent
+	trait = compassionate
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 7
+	intrigue = 7
+	learning = 7
+	prowess = 5
+
+	trait = education_martial_4
+
+	6752.12.16 = {
+		birth = yes
+	}
+
+	6786.6.16 = {
+		add_spouse = linedaeran4
+	}
+
+	6820.9.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran4 = {
+	name = Nifrild
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = forgiving
+	trait = deceitful
+	trait = ambitious
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 4
+	intrigue = 3
+	learning = 7
+	prowess = 8
+
+	trait = education_martial_3
+
+	6769.8.14 = {
+		birth = yes
+	}
+
+	6863.1.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran5 = {
+	name = Brant
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linedaeran3
+	mother = linedaeran4
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = temperate
+	trait = vengeful
+
+	diplomacy = 6
+	martial = 7
+	stewardship = 2
+	intrigue = 7
+	learning = 8
+	prowess = 5
+
+	trait = education_learning_2
+
+	6804.3.11 = {
+		birth = yes
+	}
+
+	6822.8.22 = {
+		add_spouse = linedaeran6
+	}
+
+	6868.9.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran6 = {
+	name = Caril
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = generous
+	trait = temperate
+	trait = impatient
+
+	diplomacy = 6
+	martial = 4
+	stewardship = 5
+	intrigue = 3
+	learning = 10
+	prowess = 5
+
+	trait = education_learning_3
+
+	6805.6.11 = {
+		birth = yes
+	}
+
+	6889.9.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran7 = {
+	name = Ermorn
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linedaeran5
+	mother = linedaeran6
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = content
+	trait = fickle
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 6
+	intrigue = 2
+	learning = 5
+	prowess = 4
+
+	trait = education_diplomacy_2
+
+	6824.4.20 = {
+		birth = yes
+	}
+
+	6845.6.15 = {
+		add_spouse = linedaeran8
+	}
+
+	6881.6.13 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran8 = {
+	name = _Edelin
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = bisexual
+
+	trait = trusting
+	trait = deceitful
+	trait = arrogant
+
+	diplomacy = 4
+	martial = 9
+	stewardship = 5
+	intrigue = 7
+	learning = 6
+	prowess = 7
+
+	trait = education_martial_3
+
+	6828.6.15 = {
+		birth = yes
+	}
+
+	6906.1.8 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran9 = {
+	name = Braneg
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linedaeran7
+	mother = linedaeran8
+
+	sexuality = heterosexual
+
+	trait = deceitful
+	trait = shy
+	trait = lazy
+
+	diplomacy = 5
+	martial = 10
+	stewardship = 6
+	intrigue = 6
+	learning = 6
+	prowess = 2
+
+	trait = education_martial_2
+
+	6865.10.23 = {
+		birth = yes
+	}
+
+	6896.9.3 = {
+		add_spouse = linedaeran10
+	}
+
+	6946.6.12 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran10 = {
+	name = Shona
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	diplomacy = 7
+	martial = 7
+	stewardship = 6
+	intrigue = 6
+	learning = 5
+	prowess = 7
+
+	trait = education_diplomacy_2
+
+	6879.9.6 = {
+		birth = yes
+	}
+
+	6895.9.6 = {
+		trait = content
+		trait = vengeful
+		trait = wrathful
+	}
+
+	6965.1.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran11 = {
+	name = Braneg
+
+	dynasty = dynasty_daeran
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linedaeran9
+	mother = linedaeran10
+
+	sexuality = heterosexual
+
+	trait = gregarious
+	trait = impatient
+	trait = temperate
+
+	diplomacy = 4
+	martial = 6
+	stewardship = 8
+	intrigue = 8
+	learning = 6
+	prowess = 6
+
+	trait = education_stewardship_2
+
+	6915.3.8 = {
+		birth = yes
+	}
+
+	6935.7.11 = {
+		add_spouse = linedaeran12
+	}
+
+	7004.7.2 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linedaeran12 = {
+	name = _Arena
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = honest
+	trait = arrogant
+	trait = wrathful
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 3
+	intrigue = 5
+	learning = 10
+	prowess = 5
+
+	trait = education_learning_3
+
+	6918.7.19 = {
+		birth = yes
+	}
+
+	7009.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+### Clan Gilrin ~ Nornin // Angmar Start Date
+
+linegilrin1 = {
+	name = Colan
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = stubborn
+	trait = ambitious
+	trait = generous
+
+	diplomacy = 5
+	martial = 7
+	stewardship = 6
+	intrigue = 7
+	learning = 3
+	prowess = 3
+
+	trait = education_martial_2
+
+	6700.2.10 = {
+		birth = yes
+	}
+
+	6718.10.19 = {
+		add_spouse = linegilrin2
+	}
+
+	6780.9.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin2 = {
+	name = Nifrild
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = fickle
+	trait = paranoid
+	trait = cynical
+
+	diplomacy = 6
+	martial = 5
+	stewardship = 1
+	intrigue = 5
+	learning = 4
+	prowess = 7
+
+	trait = education_diplomacy_4
+
+	6701.3.8 = {
+		birth = yes
+	}
+
+	6798.3.17 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin3 = {
+	name = Baiddan
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin1
+	mother = linegilrin2
+
+	sexuality = heterosexual
+
+	trait = chaste
+	trait = deceitful
+	trait = arrogant
+
+	diplomacy = 7
+	martial = 8
+	stewardship = 3
+	intrigue = 5
+	learning = 8
+	prowess = 5
+
+	trait = education_martial_3
+
+	6733.4.25 = {
+		birth = yes
+	}
+
+	6759.3.1 = {
+		add_spouse = linegilrin4
+	}
+
+	6818.5.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin4 = {
+	name = Gaelad
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = ambitious
+	trait = impatient
+
+	diplomacy = 8
+	martial = 4
+	stewardship = 10
+	intrigue = 10
+	learning = 8
+	prowess = 6
+
+	trait = education_stewardship_3
+
+	6742.7.4 = {
+		birth = yes
+	}
+
+	6838.12.19 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin5 = {
+	name = _Amlodd
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin3
+	mother = linegilrin4
+
+	sexuality = heterosexual
+
+	trait = paranoid
+	trait = forgiving
+	trait = craven
+
+	diplomacy = 3
+	martial = 5
+	stewardship = 6
+	intrigue = 5
+	learning = 10
+	prowess = 2
+
+	trait = education_learning_3
+
+	6774.8.22 = {
+		birth = yes
+	}
+
+	6816.5.5 = {
+		add_spouse = linegilrin6
+	}
+
+	6863.5.9 = {
+		death = { death_reason = death_training_accident }
+	}
+}
+
+linegilrin6 = {
+	name = _Alis
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = impatient
+	trait = fickle
+	trait = sadistic
+
+	diplomacy = 5
+	martial = 5
+	stewardship = 5
+	intrigue = 5
+	learning = 5
+	prowess = 6
+
+	trait = education_diplomacy_3
+
+	6799.7.2 = {
+		birth = yes
+	}
+
+	6880.2.16 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin7 = { # Angmar start date ruler
+	name = Haldin
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin5
+	mother = linegilrin6
+
+	sexuality = heterosexual
+
+	trait = brave
+	trait = compassionate
+	trait = diligent
+
+	diplomacy = 7
+	martial = 6
+	stewardship = 7
+	intrigue = 6
+	learning = 6
+	prowess = 4
+
+	trait = education_diplomacy_4
+
+	6840.4.6 = {
+		birth = yes
+	}
+
+	6857.6.14 = {
+		add_spouse = linegilrin8
+	}
+
+	6916.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin8 = {
+	name = Ralsora
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = wrathful
+	trait = just
+	trait = impatient
+
+	diplomacy = 8
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 6
+	prowess = 3
+
+	trait = education_diplomacy_3
+
+	6840.11.18 = {
+		birth = yes
+	}
+
+	6908.2.1 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin9 = {
+	name = Seren
+	female = yes
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin7
+	mother = linegilrin8
+
+	sexuality = heterosexual
+
+	trait = sadistic
+	trait = arrogant
+	trait = lazy
+
+	diplomacy = 6
+	martial = 6
+	stewardship = 3
+	intrigue = 6
+	learning = 6
+	prowess = 9
+
+	trait = education_diplomacy_2
+
+	6862.12.22 = {
+		birth = yes
+	}
+
+	6952.5.10 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin10 = {
+	name = Ma_a_lmadon
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin7
+	mother = linegilrin8
+
+	sexuality = heterosexual
+
+	trait = shy
+	trait = vengeful
+	trait = lazy
+
+	diplomacy = 7
+	martial = 5
+	stewardship = 6
+	intrigue = 8
+	learning = 6
+	prowess = 6
+
+	trait = education_intrigue_2
+
+	trait = rowdy
+
+	disallow_random_traits = yes
+
+	6869.4.2 = {
+		birth = yes
+	}
+
+	6896.3.3 = {
+		add_spouse = linegilrin11
+	}
+
+	6942.6.11 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin11 = {
+	name = _Alis
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = pensive
+
+	diplomacy = 3
+	martial = 7
+	stewardship = 8
+	intrigue = 6
+	learning = 8
+	prowess = 10
+
+	trait = education_stewardship_3
+
+	6879.1.11 = {
+		birth = yes
+	}
+
+	6895.1.11 = {
+		trait = temperate
+		trait = lazy
+		trait = chaste
+	}
+
+	6963.7.9 = {
+		death = { death_reason = death_plotting }
+	}
+}
+
+linegilrin12 = {
+	name = Redin
+	female = yes
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin10
+	mother = linegilrin11
+
+	sexuality = heterosexual
+
+	trait = lazy
+	trait = arbitrary
+	trait = generous
+
+	diplomacy = 5
+	martial = 4
+	stewardship = 8
+	intrigue = 4
+	learning = 6
+	prowess = 7
+
+	trait = education_stewardship_3
+
+	6900.10.20 = {
+		birth = yes
+	}
+
+	6989.10.6 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin13 = {
+	name = Haldin
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin10
+	mother = linegilrin11
+
+	sexuality = heterosexual
+
+	trait = gluttonous
+	trait = compassionate
+	trait = fickle
+
+	diplomacy = 9
+	martial = 4
+	stewardship = 6
+	intrigue = 5
+	learning = 5
+	prowess = 10
+
+	trait = education_diplomacy_3
+
+	6903.4.23 = {
+		birth = yes
+	}
+
+	6923.9.17 = {
+		add_spouse = linegilrin14
+	}
+
+	6933.3.22 = {
+		death = { death_reason = death_typhus }
+	}
+}
+
+linegilrin14 = {
+	name = _Elen
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = craven
+	trait = gluttonous
+	trait = impatient
+
+	diplomacy = 5
+	martial = 9
+	stewardship = 6
+	intrigue = 7
+	learning = 5
+	prowess = 5
+
+	trait = education_martial_3
+
+	6906.4.3 = {
+		birth = yes
+	}
+
+	6996.10.18 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin15 = {
+	name = Cadogh
+
+	dynasty = dynasty_gilrin
+	religion = faith_edain
+	culture = andrastrim
+
+	father = linegilrin10
+	mother = linegilrin11
+
+	sexuality = heterosexual
+
+	trait = temperate
+	trait = calm
+	trait = lustful
+
+	diplomacy = 3
+	martial = 6
+	stewardship = 9
+	intrigue = 5
+	learning = 5
+	prowess = 8
+
+	trait = education_stewardship_3
+
+	6908.8.26 = {
+		birth = yes
+	}
+
+	6937.6.24 = {
+		add_spouse = linegilrin16
+	}
+
+	6969.8.7 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+
+linegilrin16 = {
+	name = _Enid
+	female = yes
+
+	religion = faith_edain
+	culture = andrastrim
+
+	sexuality = heterosexual
+
+	trait = chaste
+	trait = callous
+	trait = paranoid
+
+	diplomacy = 8
+	martial = 11
+	stewardship = 5
+	intrigue = 7
+	learning = 7
+	prowess = 10
+
+	trait = education_martial_3
+
+	6920.1.2 = {
+		birth = yes
+	}
+
+	7014.5.3 = {
+		death = { death_reason = death_natural_causes }
+	}
+}
+

@@ -1,0 +1,2224 @@
+sg_imin_1 = {
+    name = Imi
+    dna = sg_imin_1
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_2 = {
+	name = Imy
+    dna = sg_imin_2
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_3 = {
+    name = Ind
+    dna = sg_imin_3
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_4 = {
+	name = Ith
+    dna = sg_imin_4
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_5 = {
+    name = Gal
+    dna = sg_imin_5
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_6 = {
+	name = Ini
+    dna = sg_imin_6
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_7 = {
+    name = Ind
+    dna = sg_imin_7
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_8 = {
+	name = Ind
+    dna = sg_imin_8
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_9 = {
+    name = Ini
+    dna = sg_imin_9
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_imin_10 = {
+	name = Gal
+    dna = sg_imin_10
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_gilmandur_1 = {
+	name = Gil
+    dna = sg_gilmandur_1
+    religion = faith_eldar
+	culture = minyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_gilmandur_2 = {
+	name = Gil
+    dna = sg_gilmandur_2
+    religion = faith_eldar
+	culture = minyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_gilmandur_3 = {
+	name = Isi
+    dna = sg_gilmandur_3
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_1 = {
+    name = Ili
+    dna = sg_ingwe_1
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_2 = {
+    name = Ing
+    dna = sg_ingwe_2
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_3 = {
+	name = Isi
+    dna = sg_ingwe_3
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_4 = {
+    name = Ing
+    dna = sg_ingwe_4
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_5 = {
+	name = Van
+    dna = sg_ingwe_5
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_6 = {
+	name = Ing
+    dna = sg_ingwe_6
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_7 = {
+    name = Ing
+    dna = sg_ingwe_7
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ingwe_8 = {
+	name = Ind
+    dna = sg_ingwe_8
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_incanus_1 = {
+	name = Inc
+    dna = sg_incanus_1
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_incanus_2 = {
+	name = Ita
+    dna = sg_incanus_2
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_incanus_3 = {
+	name = Ist
+    dna = sg_incanus_3
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_1 = {
+	name = Mal
+    dna = sg_malantur_1
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_2 = {
+	name = Ili
+    dna = sg_malantur_2
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_3 = {
+	name = Ilw
+    dna = sg_malantur_3
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_4 = {
+	name = Pal
+    dna = sg_malantur_4
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_5 = {
+	name = Yav
+    dna = sg_malantur_5
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_6 = {
+	name = Lai
+    dna = sg_malantur_6
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_7 = {
+	name = Isi
+    dna = sg_malantur_7
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_8 = {
+	name = Ast
+    dna = sg_malantur_8
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_9 = {
+	name = Ele
+    dna = sg_malantur_9
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_10 = {
+	name = Est
+    dna = sg_malantur_10
+    religion = faith_eldar
+	culture = vanyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_malantur_11 = {
+	name = Ele
+    dna = sg_malantur_11
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_amarie = {
+	name = Ama
+    dna = sg_amarie
+    religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+
+sg_tata_1 = {
+	name = Tat
+	dna = sg_tata_1
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_tata_2 = {
+	name = Tat
+	dna = sg_tata_2
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_3 = {
+	name = Cal
+	dna = sg_tata_3
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_4 = {
+	name = Hin
+	dna = sg_tata_4
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_5 = {
+	name = Eld
+	dna = sg_tata_5
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_6 = {
+	name = Rig
+	dna = sg_tata_6
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_7 = {
+	name = End
+	dna = sg_tata_7
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_8 = {
+	name = Fal
+	dna = sg_tata_8
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_9 = {
+	name = Feg
+	dna = sg_tata_9
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_10 = {
+	name = Ese
+	dna = sg_tata_10
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_11 = {
+	name = Mai
+	dna = sg_tata_11
+	religion = faith_eldar
+	culture = tatyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_tata_12 = {
+	name = Mir
+	dna = sg_tata_12
+	religion = faith_eldar
+	culture = tatyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_1 = {
+	name = Ene
+	dna = sg_enel_1
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_nurwe_1 = {
+	name = Nur
+	dna = sg_nurwe_1
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_nurwe_2 = {
+	name = Tuv
+	dna = sg_nurwe_2
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_nurwe_3 = {
+	name = Dar
+	dna = sg_nurwe_3
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_2 = {
+	name = Ene
+	dna = sg_enel_2
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_3 = {
+	name = Arw
+	dna = sg_enel_3
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_4 = {
+	name = Nen
+	dna = sg_enel_4
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_5 = {
+	name = Gal
+	dna = sg_enel_5
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_6 = {
+	name = Del
+	dna = sg_enel_6
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_7 = {
+	name = Tug
+	dna = sg_enel_7
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_8 = {
+	name = Ele
+	dna = sg_enel_8
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_9 = {
+	name = Wol
+	dna = sg_enel_9
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_10 = {
+	name = Dom
+	dna = sg_enel_10
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_11 = {
+	name = Wis
+	dna = sg_enel_11
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_12 = {
+	name = Ori
+	dna = sg_enel_12
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_13 = {
+	name = Ron
+	dna = sg_enel_13
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_cirdan = {
+	name = Cir
+	dna = sg_cirdan
+	religion = faith_eldar
+	culture = falathrim
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_morwe_1 = {
+	name = Mor
+	dna = sg_morwe_1
+	religion = faith_eldar
+	culture = nelyar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_14 = {
+	name = Tar
+	dna = sg_enel_14
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_enel_15 = {
+	name = Wat
+	dna = sg_enel_15
+	religion = faith_eldar
+	culture = nelyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elwe_1 = {
+	name = Elu
+	dna = sg_elwe_1
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_melian = {
+	name = Mel
+	dna = sg_melian
+	religion = faith_eldar
+	culture = sindar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elwe_2 = {
+	name = Lut
+	dna = sg_elwe_2
+	religion = faith_eldar
+	culture = sindar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_beren = {
+	name = Ber
+	dna = sg_beren
+	religion = faith_eldar
+	culture = beorian
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elwe_3 = {
+	name = Dio #It was with me, Dio!
+	dna = sg_elwe_3
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elwe_4 = {
+	name = Elu
+	dna = sg_elwe_4
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elwe_5 = {
+	name = Elu
+	dna = sg_elwe_5
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elwe_6 = {
+	name = Elw
+	dna = sg_elwe_6
+	religion = faith_eldar
+	culture = sindar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_olwe_1 = {
+	name = Olw
+	dna = sg_olwe_1
+	religion = faith_eldar
+	culture = teleri
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_olwe_2 = {
+	name = Tin
+	dna = sg_olwe_2
+	religion = faith_eldar
+	culture = teleri
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_olwe_3 = {
+	name = Elu
+	dna = sg_olwe_3
+	religion = faith_eldar
+	culture = teleri
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_olwe_4 = {
+	name = Gil
+	dna = sg_olwe_4
+	religion = faith_eldar
+	culture = teleri
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_olwe_5 = {
+	name = Ear
+	dna = sg_olwe_5
+	religion = faith_eldar
+	culture = teleri
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_1 = {
+	name = Elm
+	dna = sg_elmo_1
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_2 = {
+	name = Ele
+	dna = sg_elmo_2
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_3 = {
+	name = Gal
+	dna = sg_elmo_3
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_4 = {
+	name = Ala
+	dna = sg_elmo_4
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_5 = {
+	name = Cel
+	dna = sg_elmo_5
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_6 = {
+	name = Gal
+	dna = sg_elmo_6
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elmo_7 = {
+	name = Lal
+	dna = sg_elmo_7
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_elmo_8 = {
+	name = Nim
+	dna = sg_elmo_8
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_finwe_1 = {
+	name = Fin
+	dna = sg_finwe_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finwe_2 = {
+	name = Mir
+	dna = sg_finwe_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_finwe_3 = {
+	name = Fea
+	dna = sg_finwe_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finwe_4 = {
+	name = Fin
+	dna = sg_finwe_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_finwe_5 = {
+	name = Fin
+	dna = sg_finwe_5
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finwe_6 = {
+	name = Ana
+	dna = sg_finwe_6
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_finwe_7 = {
+	name = Lal
+	dna = sg_finwe_7
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_finwe_8 = {
+	name = Fin
+	dna = sg_finwe_8
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elros_1 = {
+	name = Elr
+	dna = sg_elros_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elrond_1 = {
+	name = Elr
+	dna = sg_elrond_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elrond_2 = {
+	name = Ell
+	dna = sg_elrond_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elrond_3 = {
+	name = Elr
+	dna = sg_elrond_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_elrond_4 = {
+	name = Arw
+	dna = sg_elrond_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_rumil_1 = {
+	name = Rum
+	dna = sg_rumil_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_rumil_2 = {
+	name = Tol
+	dna = sg_rumil_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_rumil_3 = {
+	name = Lin
+	dna = sg_rumil_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_mahtan_1 = {
+	name = Mah
+	dna = sg_mahtan_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_mahtan_2 = {
+	name = Ist
+	dna = sg_mahtan_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_mahtan_3 = {
+	name = Ner
+	dna = sg_mahtan_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+} 
+
+sg_feanor_1 = {
+	name = Mae
+	dna = sg_feanor_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_2 = {
+	name = Mag
+	dna = sg_feanor_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_3 = {
+	name = Cel
+	dna = sg_feanor_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_4 = {
+	name = Car
+	dna = sg_feanor_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_5 = {
+	name = Ail
+	dna = sg_feanor_5
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_6 = {
+	name = Cur
+	dna = sg_feanor_6
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_7 = {
+	name = Alm
+	dna = sg_feanor_7
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_8 = {
+	name = Amr
+	dna = sg_feanor_8
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_9 = {
+	name = Amr
+	dna = sg_feanor_9
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_feanor_10 = {
+	name = Cel
+	dna = sg_feanor_10
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_1 = {
+	name = Fin
+	dna = sg_fingolfin_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_2 = {
+	name = Tur
+	dna = sg_fingolfin_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_3 = {
+	name = Are
+	dna = sg_fingolfin_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_eol = {
+	name = Eol
+	dna = sg_eol
+	religion = faith_eldar
+	culture = sindar
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_4 = {
+	name = Arg
+	dna = sg_fingolfin_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_5 = {
+	name = Idr
+	dna = sg_fingolfin_5
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_tuor = {
+	name = Tuo
+	dna = sg_tuor
+	religion = faith_eldar
+	culture = hadorrim
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_6 = {
+	name = Mae
+	dna = sg_fingolfin_6
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_fingolfin_7 = {
+	name = Ear
+	dna = sg_fingolfin_7
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_glorfindel = {
+	name = Glo
+	dna = sg_glorfindel
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_1 = {
+	name = Fin
+	dna = sg_finarfin_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_2 = {
+	name = Ang
+	dna = sg_finarfin_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_3 = {
+	name = Eld
+	dna = sg_finarfin_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_4 = {
+	name = Aeg
+	dna = sg_finarfin_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_5 = {
+	name = Gal
+	dna = sg_finarfin_5
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_finarfin_6 = {
+	name = Cel
+	dna = sg_finarfin_6
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_orodreth_1 = {
+	name = Oro
+	dna = sg_orodreth_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_orodreth_2 = {
+	name = Fin
+	dna = sg_orodreth_2
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_orodreth_3 = {
+	name = Fin
+	dna = sg_orodreth_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	female = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_orodreth_4 = {
+	name = Gil
+	dna = sg_orodreth_4
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_mornafindor_1 = {
+	name = Mor
+	dna = sg_mornafindor_1
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_mornafindor_wife = {
+	name = Alm
+	dna = sg_mornafindor_wife
+	religion = faith_eldar
+	culture = vanyar
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_mornafindor_2 = {
+	name = Art
+	dna = sg_mornafindor_2
+	religion = faith_eldar
+	culture = noldor
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_mornafindor_3 = {
+	name = Mal
+	dna = sg_mornafindor_3
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+ 
+sg_mornafindor_4 = {
+	name = Nal
+	dna = sg_mornafindor_4
+	religion = faith_eldar
+	culture = noldor
+	female = yes
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}
+
+sg_ecthelion = {
+	name = Ect
+	dna = sg_ecthelion
+	religion = faith_eldar
+	culture = noldor
+	disallow_random_traits = yes
+	15.1.2 = {
+		birth = yes
+		effect = { make_unprunable = yes }
+	}
+	15.1.3 = {
+		death = { death_reason = death_battle }
+	}
+}

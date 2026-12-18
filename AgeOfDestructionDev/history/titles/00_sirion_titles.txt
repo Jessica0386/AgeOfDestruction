@@ -1,0 +1,29 @@
+﻿c_tol_sirion = {
+	1.1.1 = {
+		holder = k_wastelands_holder
+    	government = wastelands_government
+		liege = 0
+	}
+	1562.1.1 = { # FA 60 - Minas Tirith built by Finrod; entrusted to Orodreth
+		holder = lineoforodreth1
+		liege = e_noldor
+		government = elven_government
+		change_development_level = 10
+	}
+	1602.4.7 = { # Kingdom of Nargothrond established in existing title history
+		holder = lineoforodreth1
+		liege = k_nargothrond
+		government = elven_government
+	}
+	1959.1.1 = { # FA 457 - Tol-in-Gaurhoth
+		holder = lineofsauron
+		liege = 0
+		government = orcish_government
+	}
+	1968.1.1 = { # FA 466 - fortress destroyed after liberation; custom chronology
+		holder = k_wastelands_holder
+		liege = 0
+		government = wastelands_government
+		change_development_level = -100
+	}
+}
